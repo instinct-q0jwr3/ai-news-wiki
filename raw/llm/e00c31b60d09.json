@@ -1,0 +1,13 @@
+{
+ "id": "e00c31b60d09",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Simon Willison tests Gemini 4 Neon's design skills by asking it for an SVG poster promoting the kakapo recovery project in a 1970s graphic style, iterating through fixes the model could not see itself because AI Studio does not render SVGs. His broader point is about a trend in late-2026 frontier models: asked for a 2D image or 3D model, they produce code-defined results that are often useful and sometimes impressive, and unlike image-output models the result stays editable, by the model or by hand in Inkscape or Illustrator. He reports that AI Studio ran Google searches for the poster's figures and that he checked the numbers himself and found them correct. This is one practitioner's documented experiment with full transcript: a favorable single case, not a systematic evaluation of visual reasoning, and the model needed human-spotted corrections to reach the final result.",
+ "highlights": [
+  "Gemini 4 Neon produced an editable 1970s-style SVG poster for the kakapo recovery project after iterated fixes.",
+  "Code-defined images stay editable by the model or by hand, unlike image-model output.",
+  "AI Studio does not render SVGs, so the model could not spot its own visual mistakes; the author had to.",
+  "The poster's researched figures were checked by the author and found correct.",
+  "One documented experiment, not a systematic evaluation of visual reasoning."
+ ]
+}

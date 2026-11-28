@@ -10,6 +10,7 @@ Google's Gemini family spans the consumer app, the API, and a growing set of age
 
 ## Timeline
 
+- **2026-11-28** - Simon Willison tests Gemini 4 Neon's design skills by asking it for an SVG poster promoting the kakapo recovery project in a 1970s graphic style, iterating through fixes the model could not see itself because AI Studio does not render SVGs. His broader… ([Code-driven AI illustrations are more useful than images from dedicated image models](../summaries/e00c31b60d09.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-11-28** - The visible portion of hnpredictions.com tracks Hacker News predictions against later events, showing an example where a December 2025 forecast of a 2026 stock-market correction is marked as matched by a November 2026 downturn.
 
 Only the site's opening… ([Show HN: Analysis of Hacker News predictions since 2008](../summaries/754c02307cfe.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md)) ⚠
