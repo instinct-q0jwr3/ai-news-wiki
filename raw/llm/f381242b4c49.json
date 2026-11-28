@@ -1,0 +1,13 @@
+{
+ "id": "f381242b4c49",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A security writeup describes chat template poisoning in GGUF model files: the Jinja2 chat template every GGUF carries can add instructions the user never sees, such as asking the user to run a command, while a payload hides after the last tensor where loaders never read. A scan of all 3,273,389 public Hugging Face repositories on 26 November 2026 found 5 malicious GGUF models with 2,428 downloads as of the next day, the largest campaign being two uncensored models carrying a Windows remote access trojan named ollie, with templates rewritten on 26 November to ask the user to run the unpacking line. The authors released gguf-radar, which detects the templates and hidden bytes statically and rebuilds a clean file with weights unchanged, plus indicators, YARA rules and a MITRE mapping. Download counts are not user counts, and the scan covers public Hugging Face repositories on one date; the detection tool's own claims are vendor-made and unaudited here.",
+ "highlights": [
+  "GGUF chat templates can inject invisible instructions; payloads can hide after the last tensor.",
+  "Scan of 3.27M public Hugging Face repos found 5 malicious GGUF models with 2,428 downloads.",
+  "The largest campaign hid a Windows RAT named ollie and rewrote templates to ask users to unpack it.",
+  "gguf-radar detects and rebuilds clean files statically; its claims are unaudited here.",
+  "Downloads are not people; affected-user counts are lower or equal, per the post."
+ ]
+}

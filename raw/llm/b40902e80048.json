@@ -1,0 +1,13 @@
+{
+ "id": "b40902e80048",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "AffrescoUI is an open-source native UI engine whose applications are defined in a sandboxed Clojure dialect: windows, views, state, commands and settings are named Lisp definitions that the engine renders in C++ and OpenGL. Its central idea is live evolution: a user or an AI agent asks for a change, the request becomes a revision checked against the app's permissions and previewed for approval, and accepted changes apply in milliseconds with no rebuild; a run of revisions packages as a portable change set that works like a plugin and can move features between apps. The v2.0.0 binaries are not code-signed yet, so the project recommends building from source. All of this is the project's own README: the permission model, sandboxing and millisecond application claims are unverified, and nothing here was installed or run.",
+ "highlights": [
+  "Native UI engine where whole apps are sandboxed Clojure-dialect documents rendered in C++/OpenGL.",
+  "AI agents or users propose revisions that are permission-checked, previewed, then applied live.",
+  "Change sets package feature runs as portable, shareable plugin-like files.",
+  "v2.0.0 binaries are unsigned; the project recommends building from source.",
+  "README claims about sandboxing and permissions are unverified; nothing was executed here."
+ ]
+}

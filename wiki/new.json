@@ -1,53 +1,83 @@
 {
- "generated_at": "2026-11-28T10:35:56+00:00",
+ "generated_at": "2026-11-28T16:36:44+00:00",
  "stories": [
   {
-   "id": "846caf8c2148",
-   "title": "Google adding official Google AI plan support to Pi coding agent",
+   "id": "ca14eff72142",
+   "title": "Claude Code sabotage: preliminary benchmarking",
    "source": "Hacker News",
-   "url": "https://github.com/earendil-works/pi/pull/12614"
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
   },
   {
-   "id": "b2ada0bf4295",
-   "title": "54% faster LLM token generation by removing the Linux OS and llama.cpp",
+   "id": "f381242b4c49",
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
    "source": "Hacker News",
-   "url": "https://twitter.com/superalesha/status/2125682626056839259"
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
   },
   {
-   "id": "5a5ca850f71d",
-   "title": "Claude has not been trained to sabotage work",
+   "id": "48cab7316554",
+   "title": "Physics Breakthrough Simulator",
    "source": "Hacker News",
-   "url": "https://twitter.com/edwinarbus/status/2126507795642187855"
+   "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough"
   },
   {
-   "id": "615989dbaec6",
-   "title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
+   "id": "31720a57f636",
+   "title": "AI Isn't That Dangerous",
    "source": "Hacker News",
-   "url": "https://www.nature.com/articles/d41586-026-03875-6"
+   "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous"
   },
   {
-   "id": "83f96cf4a255",
-   "title": "What It Takes to Let AI Agents Work While You Walk Away",
+   "id": "e882a95e9230",
+   "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
    "source": "Hacker News",
-   "url": "https://ivankahl.com/blog/what-it-takes-to-let-ai-agents-work-while-you-walk-away/"
+   "url": "https://koppar.ai/blog/lte-modem-bring-up/"
   },
   {
-   "id": "59f60cb3fa11",
-   "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+   "id": "b40902e80048",
+   "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
    "source": "Hacker News",
-   "url": "https://fleetlayer.ai/"
+   "url": "https://github.com/RiccardoSottini/AffrescoUI"
   },
   {
-   "id": "8c14afb6bc6c",
-   "title": "COO Jen Wong says 80%+ of Reddit's monetization comes from logged-in users whose time on the site rises from 5 min/day in year one to 40 min/day by year five",
+   "id": "bf985e5864aa",
+   "title": "If AI takes every job who will buy things?",
+   "source": "Hacker News",
+   "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things"
+  },
+  {
+   "id": "d3858e150a19",
+   "title": "The Comprehensive Guide to Encrypted Inference with Tees",
+   "source": "Hacker News",
+   "url": "https://trynito.ai/blog/encrypted-inference-tees"
+  },
+  {
+   "id": "be1a9f8dee0d",
+   "title": "Started writing book on how ai changes development.formals, docs, tests",
+   "source": "Hacker News",
+   "url": "https://github.com/posix4e/growing-verified-systems"
+  },
+  {
+   "id": "72204e935aa6",
+   "title": "Q&A with Q.ANT CEO Michael Förtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more",
    "source": "Techmeme",
-   "url": "https://fortune.com/2026/11/26/reddit-coo-jen-wong-user-karma-moderator-model-ai/"
+   "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/"
   },
   {
-   "id": "0f31e74b1cdc",
-   "title": "Embo, which is developing world models for robotics trained on massive amounts of internet video, emerges from stealth with a $110M seed led by a16z",
+   "id": "630095c61e8c",
+   "title": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom",
    "source": "Techmeme",
-   "url": "https://embo.com/introducing-embo"
+   "url": "https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467?accessToken=zwAAAaIgiLyjkc92FDWSschC0tO_TBeqhyVUZw.MEQCIBmgVqJJzHOv1Qe-PIiWUFFtTF5ylTNetqBdlwsyHc7_AiAChLJ-vCeIaMVO5WUFLlz5TOaszBKx430YqEkEKnp9BA&sharetype=gift&token=838699d9-46f1-4d5e-8012-243438eac6c0"
+  },
+  {
+   "id": "9792fa2b35a6",
+   "title": "Pluralistic: Stop hitting yourself (28 Nov 2026)",
+   "source": "Pluralistic",
+   "url": "https://pluralistic.net/2026/11/28/power-player/"
+  },
+  {
+   "id": "12d1621d19b7",
+   "title": "Power operators are using sensors and software to dynamically adjust grid safety limits, boosting existing network capacity amid rising AI-driven energy demand",
+   "source": "Techmeme",
+   "url": "https://www.ft.com/content/7db3c2c9-dfad-4b5d-a8dc-aabf6fa87440"
   }
  ]
 }

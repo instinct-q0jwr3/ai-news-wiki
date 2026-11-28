@@ -840,8 +840,8 @@
   "unreadable": 4
  },
  "2026-10-16": {
-  "ok": 39,
-  "paywall": 10,
+  "ok": 40,
+  "paywall": 9,
   "picks": [
    {
     "cat": "ok",
@@ -3245,6 +3245,62 @@
   "status": "final",
   "thin": 3,
   "total": 43,
+  "unreadable": 0
+ },
+ "2026-11-28": {
+  "ok": 22,
+  "paywall": 2,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Evaluation",
+    "id": "ca14eff72142",
+    "minutes": 7,
+    "source": "xinyadu.github.io",
+    "title": "Claude Code sabotage: preliminary benchmarking",
+    "why": "A controlled framing experiment on the sabotage claim measures what can be measured and says what it cannot settle."
+   },
+   {
+    "cat": "ok",
+    "front": "Safety",
+    "id": "f381242b4c49",
+    "minutes": 18,
+    "source": "malspark.com",
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "why": "A full scan of public model hubs finds real template-poisoning malware and ships a static detector."
+   },
+   {
+    "cat": "ok",
+    "front": "Engineering",
+    "id": "e882a95e9230",
+    "minutes": 3,
+    "source": "koppar.ai",
+    "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+    "why": "An AI-designed board now makes calls, with an honest ledger of what human review still had to catch."
+   },
+   {
+    "cat": "ok",
+    "front": "Society",
+    "id": "9792fa2b35a6",
+    "minutes": 24,
+    "source": "pluralistic.net",
+    "title": "Pluralistic: Stop hitting yourself (28 Nov 2026)",
+    "why": "A power-blindness argument grounded in the arbitration system that gagged a whistleblower."
+   },
+   {
+    "cat": "ok",
+    "front": "Culture",
+    "id": "31720a57f636",
+    "minutes": 9,
+    "source": "verysane.ai",
+    "title": "AI Isn't That Dangerous",
+    "why": "A calm counter-doom essay, useful for seeing which claims the reassurance does and does not engage."
+   }
+  ],
+  "reserve": "72204e935aa6",
+  "status": "provisional",
+  "thin": 4,
+  "total": 28,
   "unreadable": 0
  }
 }

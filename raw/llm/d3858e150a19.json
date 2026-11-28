@@ -1,0 +1,12 @@
+{
+ "id": "d3858e150a19",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Nito, a private-inference router, explains why model routing is a privacy risk: most routers decrypt prompts in plaintext, and every hop adds load balancers, logs and caches that can leak. It cites a single week of incidents, including an attacker reading stored prompts at GMI Cloud, an OpenRouter warning that a third party may have read prompts sent to MiniMax models, a modified model answering on Prime Intellect's DeepSeek endpoint for about two days, a Together disclosure about obtained prompts, and a Fireworks breach that may have exposed Notion AI transcripts Fireworks had committed not to retain. Nito says its own catalog already runs inside trusted execution environments with end-to-end encrypted requests, and that it acquired Switchboard for TEE expertise. The incident list is checkable journalism-style material, but the article is a vendor's guide: its own TEE and encryption claims are marketing, not independently verified here.",
+ "highlights": [
+  "Explains the routing privacy problem: prompts are decrypted and readable at every hop.",
+  "Lists one week of incidents at GMI Cloud, OpenRouter/MiniMax, Prime Intellect, Together and Fireworks/Notion.",
+  "Nito claims every model in its catalog already runs in TEEs with end-to-end encryption.",
+  "Vendor guide: incident list is plausible, but the company's own protections are unverified marketing."
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "72204e935aa6",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A WIRED interview with Q.ANT founder Michael Förtsch explains photonic processors for AI: chips that compute with light instead of electrons, meant to cut the energy and cooling costs of data centers by handling nonlinear math alongside GPUs rather than replacing them. Q.ANT says its chips can be built on 90nm nodes, that it has rolled processors out to IONOS cloud facilities in a pilot, and that more than 30 engineering teams are developing models optimized for photonic computing. The interview situates this against scarce components and anti-data-center protests. The performance and energy claims come from the company's CEO in an interview, not from independent benchmarks, and the pilot's scale and results are undisclosed.",
+ "highlights": [
+  "Photonic processors compute with light, targeting nonlinear math as GPU coprocessors.",
+  "Q.ANT claims 90nm manufacturing and a live pilot at IONOS cloud facilities.",
+  "Says 30+ engineering teams are developing photonic-optimized models.",
+  "CEO interview: performance and energy claims are the company's own, not benchmarked here."
+ ]
+}
