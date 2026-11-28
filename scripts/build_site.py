@@ -282,7 +282,7 @@ def main():
     (OUT/'index.html').write_text(shell('AI News Wiki',body,'',True))
     (OUT/'assets'/'search-index.json').write_text(json.dumps(docs,ensure_ascii=False))
     (OUT/'assets'/'search.js').write_text("""const q=document.querySelector('#search'),r=document.querySelector('#results');let docs=[];fetch('assets/search-index.json').then(x=>x.json()).then(x=>docs=x);q?.addEventListener('input',()=>{let s=q.value.trim().toLowerCase();if(s.length<2){r.innerHTML='';return}let m=docs.filter(d=>(d.title+' '+d.text).toLowerCase().includes(s)).slice(0,8);r.innerHTML=m.map(d=>`<a href="${d.url}"><b>${d.title}</b><span>${d.type}</span></a>`).join('')||'<i>No results</i>'});""")
-    (OUT/'assets'/'style.css').write_text(CSS+'.a-list{list-style:none;padding:0;margin:0}.a-row{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid #1c2126}.a-n{font:700 34px/1 ui-monospace,monospace;color:var(--cyan);width:30px;flex:0 0 30px}.a-t{font-size:16px;font-weight:650;line-height:1.35;display:block}.a-m{font:11px ui-monospace,monospace;color:var(--muted);margin:6px 0}.a-w{margin:0;color:#b7c0c9;font-size:14px;line-height:1.55}@media(max-width:760px){nav{gap:8px!important;overflow-x:visible!important}nav a{font-size:12px}}'+'.src-mark{cursor:help}.row-title{flex:1 1 0}')
+    (OUT/'assets'/'style.css').write_text(CSS+'.a-list{list-style:none;padding:0;margin:0}.a-row{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid #1c2126}.a-n{font:700 34px/1 ui-monospace,monospace;color:var(--cyan);width:30px;flex:0 0 30px}.a-t{font-size:16px;font-weight:650;line-height:1.35;display:block}.a-m{font:11px ui-monospace,monospace;color:var(--muted);margin:6px 0}.a-w{margin:0;color:#b7c0c9;font-size:14px;line-height:1.55}@media(max-width:760px){nav{gap:8px!important;overflow-x:visible!important}nav a{font-size:12px}}'+'.daynav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 18px}.daynav a{font:12px ui-monospace,SFMono-Regular,monospace;color:var(--cyan);border:1px solid var(--line);border-radius:6px;padding:9px 14px;max-width:48%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.daynav a:hover{border-color:var(--cyan);color:#b8e8fb}.daynav span{flex:0 0 auto}.src-mark{cursor:help}.row-title{flex:1 1 0}')
     (OUT/'.nojekyll').write_text('')
     sj=WIKI/'signal_data.json'
     if sj.exists():
@@ -296,7 +296,13 @@ def main():
             arch=''.join(f'<a href="{d2}.html" class="{"active" if d2==day else ""}">{d2}{" (provisional)" if sd[d2].get("status")=="provisional" else ""}</a> ' for d2 in days)
             nav2=f'<p class="meta" style="margin-top:14px">Other days: {arch}</p>' if len(days)>1 else ''
             prov='<p class="meta" style="border:1px solid #b8860b;color:#e0b341;padding:6px 10px;border-radius:6px;display:inline-block">Provisional: the day is not over. Picks may change; final version follows the overnight source check.</p>' if r.get('status')=='provisional' else ''
-            body=f'<div class="page-title"><span class="eyebrow">Library</span><h1>{html.escape(SIGNAL_LABEL)}</h1><p>The 5 articles worth your time on {day}. Only fully readable sources.</p>{prov}</div><ol class="a-list">{rows}</ol>{foot}{nav2}'
+            _i=days.index(day)
+            _older=days[_i+1] if _i+1<len(days) else None
+            _newer=days[_i-1] if _i>0 else None
+            _prev=f'<a href="{_older}.html" aria-label="Previous day">\u2190 {_older}</a>' if _older else '<span></span>'
+            _next=f'<a href="{_newer}.html" aria-label="Next day">{_newer} \u2192</a>' if _newer else '<span></span>'
+            daynav=f'<div class="daynav">{_prev}{_next}</div>'
+            body=f'<div class="page-title"><span class="eyebrow">Library</span><h1>{html.escape(SIGNAL_LABEL)}</h1><p>The 5 articles worth your time on {day}. Only fully readable sources.</p>{prov}</div>{daynav}<ol class="a-list">{rows}</ol>{foot}{nav2}'
             return shell(f'{SIGNAL_LABEL} {day}',body,'../',section='signal')
         for day in days: (OUT/'signal'/f'{day}.html').write_text(_spage(day))
         (OUT/'signal'/'index.html').write_text(_spage(days[0]))
