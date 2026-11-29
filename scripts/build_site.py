@@ -289,7 +289,7 @@ def build(lang,outdir):
         if pending=='partial': banner=f'<p class="langnote">Traducción parcial: {_prog_tm[0]} de {_prog_tm[1]} bloques traducidos. El resto se muestra en inglés. <a href="__EN__">Ver el original</a></p>'
         if banner: banner=banner.replace('__EN__',rel+'../'+relpath.as_posix())
         body=render_md(text)
-        if LANG=='es' and pending!='missing' and title!=title_of(p):
+        if LANG=='es' and pending!='missing' and p.parent.name=='summaries' and title!=title_of(p):
             body=body.replace('</h1>',f'</h1>\n<p class="meta">Titular original: <i>{html.escape(title_of(p))}</i></p>',1)
         dest.write_text(shell(title,f'<article>{banner}{body}</article>',rel,section=sec))
         plain=re.sub(r'[#*_`\[\]()]',' ',text)
