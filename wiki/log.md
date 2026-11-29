@@ -373,3 +373,4 @@ Registro cronológico append-only de ingestas y mantenimiento.
 ## [2026-11-28] ingest | 320 AI stories | snapshot 20261128T163644Z
 ## [2026-11-28] ingest | 316 AI stories | snapshot 20261128T223727Z
 ## [2026-11-29] ingest | 315 AI stories | snapshot 20261129T044030Z
+## [2026-11-29] ingest | 312 AI stories | snapshot 20261129T103912Z

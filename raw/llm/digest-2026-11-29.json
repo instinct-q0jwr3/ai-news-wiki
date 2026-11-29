@@ -3,7 +3,8 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
-  "Sunday's early additions span the practical and the polemical: a tool for answering coding agents from a phone, a 24 KB assembly OS that runs a small language model without Linux, and a cognitive scientist's rebuttal of AI extinction scenarios."
+  "Sunday's early additions span the practical and the polemical: a tool for answering coding agents from a phone, a 24 KB assembly OS that runs a small language model without Linux, and a cognitive scientist's rebuttal of AI extinction scenarios.",
+  "Sunday midday adds a cluster on self-improvement claims from DeepMind, mostly seen through headlines because the FT pages were unreachable, plus a developer-commissioned DeepSeek safety evaluation and a historical Smalltalk paper."
  ],
  "sections": [
   {
@@ -20,6 +21,28 @@
    "intro": "A Quillette essay by a veteran cognitive scientist takes apart canonical AI extinction scenarios and urges focus on narrow, concrete harms instead.",
    "stories": [
     "1cee37a29d3a"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Capability leaps and the safety debate",
+   "intro": "DeepMind executives attribute a capability leap to self-improvement, a DeepSeek-commissioned evaluation reports limited deception ability, and unverified allegations of Claude sabotage and a Hotz essay on plurality keep the doom argument going.",
+   "stories": [
+    "4c2a99682247",
+    "600cadaaff10",
+    "04deecd8a400",
+    "7872c066282b",
+    "a59b02ef39d7"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Policy, industry and history",
+   "intro": "Russia's AI ambitions meet labor shortages, US law firms hold off on private-equity sales over AI billing questions, and a 1981 Smalltalk paper resurfaces on Hacker News.",
+   "stories": [
+    "83e420fd606f",
+    "7bc395ca9a05",
+    "e265c8a8332b"
    ],
    "concepts": []
   }
