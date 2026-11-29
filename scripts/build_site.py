@@ -16,7 +16,7 @@ ES={'Signal':'Señal','Daily':'Diario','Weekly':'Semanal','Stories':'Historias',
  'new':'nuevo','upd':'act.','Library':'Biblioteca','Added in the latest update':'Añadido en la última actualización','No results':'Sin resultados',
  'Behind a paywall - summary based on the feed excerpt':'Tras muro de pago: resumen basado en el extracto del feed',
  'Source could not be fully read - summary based on a short excerpt':'No se pudo leer la fuente completa: resumen basado en un extracto breve',
- 'story':'historia','entity':'entidad','concept':'concepto','daily':'diario','weekly':'semanal',
+ 'story':'historia','entity':'entidad','concept':'concepto','organization':'organización','product':'producto','synthesis':'síntesis','daily':'diario','weekly':'semanal',
  'Previous day':'Día anterior','Next day':'Día siguiente',
  'Models':'Modelos','Research':'Investigación','Safety':'Seguridad','Security':'Ciberseguridad','Business':'Negocio','Engineering':'Ingeniería','Agents':'Agentes','Evaluation':'Evaluación','Policy':'Política','Products':'Productos','Governance':'Gobernanza','Industry':'Industria','Science':'Ciencia','Trust':'Confianza','Infrastructure':'Infraestructura','Society':'Sociedad','Hardware':'Hardware','Compute':'Cómputo','Open models':'Modelos abiertos','Culture':'Cultura','Regulation':'Regulación','Economics':'Economía','Privacy':'Privacidad','Work':'Trabajo','Tools':'Herramientas','Media':'Medios','Education':'Educación','Robotics':'Robótica','Government':'Gobierno','Health':'Salud','Labor':'Empleo','Alignment':'Alineamiento','Mathematics':'Matemáticas','Climate':'Clima','Enterprise':'Empresa','Data':'Datos','Inference':'Inferencia'}
 def L(es,en): return es if LANG=='es' else en
@@ -85,10 +85,17 @@ def render_md(text):
             out.append(f'<li>{inline(line[2:])}</li>')
         elif not line:
             if in_list: out.append('</ul>'); in_list=False
-        elif line.startswith('_') and line.endswith('_'): out.append(f'<p class="meta">{inline(line[1:-1])}</p>')
+        elif line.startswith('_') and line.endswith('_'): out.append(f'<p class="meta">{inline(meta_es(line[1:-1]) if LANG=="es" else line[1:-1])}</p>')
         else: out.append(f'<p>{inline(line)}</p>')
     if in_list: out.append('</ul>')
     return '\n'.join(out)
+
+META_ES={'news-summary':'resumen de noticia','entity':'entidad','concept':'concepto','organization':'organización','product':'producto','synthesis':'síntesis','daily-digest':'resumen diario','weekly-digest':'resumen semanal','high':'alta','medium':'media','low':'baja'}
+def meta_es(t):
+    m=re.match(r'^type:\s*(.+?)\s*·\s*created:\s*(\S+)\s*·\s*updated:\s*(\S+)\s*·\s*confidence:\s*(\S+)$',t)
+    if not m: return t
+    ty,c,u,cf=m.groups()
+    return f"tipo: {META_ES.get(ty,ty)} · creado: {c} · actualizado: {u} · confianza: {META_ES.get(cf,cf)}"
 
 def title_of(p):
     for line in p.read_text().splitlines():
@@ -276,7 +283,10 @@ def build(lang,outdir):
         if pending=='missing': banner='<p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="__EN__">Ver el original</a></p>'
         elif pending=='stale': banner='<p class="langnote">Esta traducción es anterior a la última actualización del original en inglés y puede estar incompleta. <a href="__EN__">Ver el original</a></p>'
         if banner: banner=banner.replace('__EN__',rel+'../'+relpath.as_posix())
-        dest.write_text(shell(title,f'<article>{banner}{render_md(text)}</article>',rel,section=sec))
+        body=render_md(text)
+        if LANG=='es' and pending!='missing' and title!=title_of(p):
+            body=body.replace('</h1>',f'</h1>\n<p class="meta">Titular original: <i>{html.escape(title_of(p))}</i></p>',1)
+        dest.write_text(shell(title,f'<article>{banner}{body}</article>',rel,section=sec))
         plain=re.sub(r'[#*_`\[\]()]',' ',text)
         if p.name=='log.md': continue
         docs.append({'title':title,'url':relpath.as_posix(),'text':re.sub(r'\s+',' ',plain)[:2400],'type':T(p.parent.name) if p.parent.name in ('daily','weekly') else p.parent.name,'pend':1 if pending=='missing' else 0})
@@ -287,7 +297,7 @@ def build(lang,outdir):
             if not target.exists(): continue
             dest=OUT/'summaries'/f"{r['from']}.html"
             t=html.escape(r.get('title') or 'Story moved',quote=True)  # merged-story stub
-            dest.write_text(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{t}</title><meta http-equiv="refresh" content="0; url={r["to"]}.html"><link rel="canonical" href="{r["to"]}.html"></head><body style="font-family:sans-serif;background:#0e0e10;color:#ddd;padding:2em"><p>This story was merged with its canonical summary: <a style="color:#7ec8ff" href="{r["to"]}.html">{t}</a>.</p></body></html>')
+            dest.write_text(f'<!DOCTYPE html><html lang="{LANG}"><head><meta charset="utf-8"><title>{t}</title><meta http-equiv="refresh" content="0; url={r["to"]}.html"><link rel="canonical" href="{r["to"]}.html"></head><body style="font-family:sans-serif;background:#0e0e10;color:#ddd;padding:2em"><p>{L("Esta historia se fusionó con su resumen principal:","This story was merged with its canonical summary:")} <a style="color:#7ec8ff" href="{r["to"]}.html">{t}</a>.</p></body></html>')
     for folder,label in LABELS.items():
         label=T(label)
         d=WIKI/folder
@@ -358,7 +368,7 @@ def build(lang,outdir):
     (OUT/'index.html').write_text(shell('AI News Wiki',body,'',True))
     (OUT/'assets'/'search-index.json').write_text(json.dumps(docs,ensure_ascii=False))
     (OUT/'assets'/'search.js').write_text("""const q=document.querySelector('#search'),r=document.querySelector('#results');let docs=[];fetch('assets/search-index.json').then(x=>x.json()).then(x=>docs=x);q?.addEventListener('input',()=>{let s=q.value.trim().toLowerCase();if(s.length<2){r.innerHTML='';return}let m=docs.filter(d=>(d.title+' '+d.text).toLowerCase().includes(s)).slice(0,8);r.innerHTML=m.map(d=>`<a href="${d.url}"><b>${d.title}</b><span>${d.type}${d.pend?' \\u00b7 EN':''}</span></a>`).join('')||'<i>__NORES__</i>'});""".replace('__NORES__',T('No results')))
-    (OUT/'assets'/'style.css').write_text(CSS+'.a-list{list-style:none;padding:0;margin:0}.a-row{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid #1c2126}.a-n{font:700 34px/1 ui-monospace,monospace;color:var(--cyan);width:30px;flex:0 0 30px}.a-t{font-size:16px;font-weight:650;line-height:1.35;display:block}.a-m{font:11px ui-monospace,monospace;color:var(--muted);margin:6px 0}.a-w{margin:0;color:#b7c0c9;font-size:14px;line-height:1.55}@media(max-width:760px){nav{gap:8px!important;overflow-x:visible!important}nav a{font-size:12px}}'+'.lang{display:flex;gap:0;margin-left:auto;border:1px solid var(--line);border-radius:6px;overflow:hidden;flex:0 0 auto}.lang a{font:700 12px ui-monospace,monospace;color:var(--muted);padding:7px 11px}.lang a.on{background:var(--cyan);color:#06222e}.langnote{border:1px solid #b8860b;color:#e0b341;padding:8px 12px;border-radius:6px;font-size:13px!important;line-height:1.5!important;margin:0 0 20px}.row-pend{font:10px ui-monospace,monospace;color:#e0b341;border:1px solid #6b5316;border-radius:4px;padding:0 5px;margin-left:8px}.daynav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 18px}.daynav a{font:12px ui-monospace,SFMono-Regular,monospace;color:var(--cyan);border:1px solid var(--line);border-radius:6px;padding:9px 14px;max-width:48%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.daynav a:hover{border-color:var(--cyan);color:#b8e8fb}.daynav span{flex:0 0 auto}.src-mark{cursor:help}.row-title{flex:1 1 0}')
+    (OUT/'assets'/'style.css').write_text(CSS+'.a-list{list-style:none;padding:0;margin:0}.a-row{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid #1c2126}.a-n{font:700 34px/1 ui-monospace,monospace;color:var(--cyan);width:30px;flex:0 0 30px}.a-t{font-size:16px;font-weight:650;line-height:1.35;display:block}.a-m{font:11px ui-monospace,monospace;color:var(--muted);margin:6px 0}.a-w{margin:0;color:#b7c0c9;font-size:14px;line-height:1.55}@media(max-width:760px){nav{gap:6px 12px!important;overflow-x:visible!important;flex-wrap:wrap!important}nav a{font-size:12px}}'+'.lang{display:flex;gap:0;margin-left:auto;border:1px solid var(--line);border-radius:6px;overflow:hidden;flex:0 0 auto}.lang a{font:700 12px ui-monospace,monospace;color:var(--muted);padding:7px 11px}.lang a.on{background:var(--cyan);color:#06222e}.langnote{border:1px solid #b8860b;color:#e0b341;padding:8px 12px;border-radius:6px;font-size:13px!important;line-height:1.5!important;margin:0 0 20px}.row-pend{font:10px ui-monospace,monospace;color:#e0b341;border:1px solid #6b5316;border-radius:4px;padding:0 5px;margin-left:8px}.daynav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 18px}.daynav a{font:12px ui-monospace,SFMono-Regular,monospace;color:var(--cyan);border:1px solid var(--line);border-radius:6px;padding:9px 14px;max-width:48%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.daynav a:hover{border-color:var(--cyan);color:#b8e8fb}.daynav span{flex:0 0 auto}.src-mark{cursor:help}.row-title{flex:1 1 0}')
     (OUT/'.nojekyll').write_text('')
     sj=WIKI/'signal_data.json'
     if sj.exists():
