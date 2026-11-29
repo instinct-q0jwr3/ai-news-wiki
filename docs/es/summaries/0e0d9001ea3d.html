@@ -1,0 +1,20 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>What Is Reasoning · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/0e0d9001ea3d.html">Ver el original</a></p><h1>What Is Reasoning</h1>
+<p class="meta">type: news-summary · created: 2026-09-26 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Armin Ronacher demystifies 'reasoning' in LLMs: reasoning traces are not exotic internals, just text the model is trained to emit into a scratchpad before its final answer. GPT-OSS's Harmony format makes the mechanics visible - special channel tokens route analysis text into a separate stream, while closed models presumably redact and summarize it.</p>
+<p>More surprises: 'reasoning effort' is not a sampler setting but a line baked into the system prompt (which is why changing it invalidates the KV cache); some models can be tricked into leaking reasoning into the 'final' channel or even into tool calls; and disabling 'thinking' can be as mechanical as prefilling a closing token. Punchline: GPT 5.6 terra's safety filters refused to spell-check the post itself, so he switched to Kimi.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Reasoning traces are just text routed to a scratchpad channel, not exotic machinery</li>
+<li>GPT-OSS Harmony shows the plumbing: channel tokens split analysis from final</li>
+<li>'Reasoning effort' is a system-prompt line, not a sampling property</li>
+<li>Models can be tricked into leaking traces into final answers or tool calls</li>
+<li>GPT 5.6 terra refused to spell-check the article - he used Kimi instead</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://lucumr.pocoo.org/2026/8/19/what-is-reasoning/">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/openai.html">OpenAI</a> · <a href="../entities/deepseek.html">DeepSeek</a> · <a href="../concepts/small-specialist-models.html">Small and specialist models</a> · <a href="../concepts/ai-safety-incidents.html">AI safety incidents and controls</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

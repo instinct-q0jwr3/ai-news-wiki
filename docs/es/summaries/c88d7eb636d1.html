@@ -1,0 +1,21 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Unreal Agent · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/c88d7eb636d1.html">Ver el original</a></p><h1>Unreal Agent</h1>
+<p class="meta">type: news-summary · created: 2026-09-22 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Unreal Labs describes Unreal Agent, a harness that manages tool calls fully asynchronously so the model no longer handles waits, polls and heartbeats. The design lets users steer the agent mid-tool-call and lets the agent schedule useful work between model calls.</p>
+<p>The company claims up to 40% cost savings versus Codex and up to 20% versus Pi in real workloads and on shared agentic benchmarks, and argues harness design deserves treatment as a research area in its own right. The post also shares lessons from building agentic products on popular SDKs, noting trade-offs such as those of CLI-oriented SDKs like Claude's Agent SDK.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Harness manages tool calls asynchronously, removing wait/poll/heartbeat overhead from the model</li>
+<li>Users can steer the agent without waiting for tool calls to finish</li>
+<li>Agent schedules useful tool work between model calls</li>
+<li>Claims up to 40% cost savings vs Codex and 20% vs Pi in real workloads</li>
+<li>Argues harness design is a research area of its own</li>
+<li>Draws on lessons building agentic products across vendor SDKs</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://unreallabs.ai/blog/unreal-agent/">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../concepts/agentic-systems.html">Agentic systems</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

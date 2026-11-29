@@ -1,0 +1,21 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hitting a billion tokens per minute on one GPU by combining a query planner and an inference engine · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/ab68b7018611.html">Ver el original</a></p><h1>Hitting a billion tokens per minute on one GPU by combining a query planner and an inference engine</h1>
+<p class="meta">type: news-summary · created: 2026-09-28 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>TypeSafe AI introduces Quail, a query-aware inference layer that hits over a billion tokens per minute per H100 on a multi-join AI-SQL query - more than 10x its vLLM baseline, and under 6 cents per billion tokens on Modal. The thesis: while everyone builds coding agents, a quieter inference revolution is happening at the data layer, where LLM transformations of data (like an AI.IF prompt filter inside a SQL join) produce millions of long sequences that need far less than frontier intelligence. Serving those workloads through engines optimized for agentic, arbitrary-request traffic is massively inefficient, so Quail co-designs inference with the query planner; Karpathy is quoted framing the underlying model Jev as a point on the LLM pareto curve in an under-invested regime (no thinking, single token, low latency). On TypeSafe's new AI-SQL benchmark, Quail runs 1.84x faster than vLLM geometrically averaged, including two queries deliberately included to show headroom.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Quail: a query-aware inference layer for AI-SQL workloads</li>
+<li>Over 1 billion tokens/minute per H100 on a heavy multi-join query, &gt;10x a vLLM baseline</li>
+<li>Under 6 cents per billion tokens on Modal</li>
+<li>The workload: SQL queries with LLM predicates (AI.IF) generating millions of long, simple sequences</li>
+<li>Small open-weights models suffice; agentic-optimized engines waste that fact</li>
+<li>1.84x geomean speedup over vLLM on their released AI-SQL benchmark</li>
+<li>Karpathy: this regime (no thinking, single-token, low-latency) had large latent demand and was under-invested</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://modal.com/blog/quail-billion-tpm">Read the original story</a> · <a href="https://tldr.tech/ai/2026-09-28">TLDR AI issue</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../concepts/compute-buildout.html">Compute and the data-center build-out</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

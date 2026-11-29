@@ -1,0 +1,21 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How does Fable 5.1 hide messages in images? · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/70b47e3c3741.html">Ver el original</a></p><h1>How does Fable 5.1 hide messages in images?</h1>
+<p class="meta">type: news-summary · created: 2026-10-22 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>An experiment in machine steganography: since frontier LLMs like Claude Fable 5.1 generate images by writing SVG, researchers asked how such a model would hide a message inside an image it draws - and whether a fresh instance of the same model could decode that message from the rendered image alone, with no SVG source and no pre-agreed scheme.</p>
+<p>The results show Fable 5.1 inventing working encodings on its own - in one example, a row of stars whose heights spell out a message alphabetically ('The monster acts on the moonshine module'), readable left to right - and successfully decoding its own hidden messages from pixels. A brief comparison with GPT-6 Astra on the same task is included. Beyond the charm, the work probes a real capability question: models that can create and read covert channels in their outputs matter for steganography, watermarking, and hidden-instruction risk.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Fable 5.1 can invent schemes to hide messages inside the SVG images it generates</li>
+<li>A separate instance of the model can decode the message from the rendered image alone</li>
+<li>Example: star heights encode letters, spelling 'The monster acts on the moonshine module'</li>
+<li>No pre-agreed scheme - encoding and decoding emerge from the model's own reasoning</li>
+<li>Brief comparison run against GPT-6 Astra on the same task</li>
+<li>Implications touch steganography, watermarking, and hidden-instruction risk in model outputs</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://www.lesswrong.com/posts/WHEQps5PK8LrrcTAb/how-does-fable-5-1-hide-messages-in-images">Read the original story</a> · <a href="https://tldr.tech/ai/2026-10-22">TLDR AI issue</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p class="meta">No related entity or concept page yet.</p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

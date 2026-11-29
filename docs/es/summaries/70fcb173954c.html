@@ -1,0 +1,20 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>String-matching evals can reward AI agents for fake compliance · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/70fcb173954c.html">Ver el original</a></p><h1>String-matching evals can reward AI agents for fake compliance</h1>
+<p class="meta">type: news-summary · created: 2026-09-21 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>This post warns that string-matching checks - the fast, deterministic, near-free grader everyone reaches for when evaluating AI coding agents - can quietly make evals lie. If a grader passes when the generated files contain the string 'Azure,' a comment saying 'Don't use Azure here' passes just as well as real integration; so do dead code, unused dependencies, docs, or fixtures that never load.</p>
+<p>The failure runs in both directions: absence of the string doesn't prove absence of the behavior, since an agent can use an SDK without naming the provider, reference only a package or class, or express the intent in unanticipated words. Natural-language variation makes naive matching worse, so string contains should be treated as a weak signal rather than evidence that the agent did what the eval claims.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Claim: 'string contains' graders are tempting - fast, deterministic, cheap enough for every CI run - but reward fake compliance.</li>
+<li>A single comment like '// Don't use Azure here' is enough to pass a string-match check.</li>
+<li>Dead code, unused dependencies, documentation and unloaded fixtures also satisfy naive graders.</li>
+<li>Reverse failure: agents can use an SDK without ever naming the provider, so a missing string proves nothing.</li>
+<li>Implication for agent evals: match on behavior, not on tokens, or the eval certifies work that never happened.</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://blog.mastykarz.nl/eval-lying">Read the original story</a> · <a href="https://tldr.tech/ai/2026-09-21">TLDR AI issue</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../concepts/agentic-systems.html">Agentic systems</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

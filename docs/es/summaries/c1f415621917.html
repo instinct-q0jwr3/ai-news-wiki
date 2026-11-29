@@ -1,0 +1,18 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jev in 25 Lines of Python · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/c1f415621917.html">Ver el original</a></p><h1>Jev in 25 Lines of Python</h1>
+<p class="meta">type: news-summary · created: 2026-09-23 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>A skeptical counter to the Jev hype: the author reimplements the idea behind decision-type models in 25 lines of Python. The script loads a small GGUF model (Qwen3-0.6B via llama-cpp-python), prompts it to choose among labeled options (e.g. Legitimate / Spam / Phishing for an email), then reads the logits of the label tokens, converts them to log-probabilities and picks the argmax. The point: constrained-choice 'decision' inference is a logit-comparison trick any developer can reproduce, not a new paradigm.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Reimplements Jev-style typed decision inference in 25 lines of Python.</li>
+<li>Uses llama-cpp-python with Qwen3-0.6B-GGUF, n_ctx=512.</li>
+<li>Compares logits of the label tokens (A/B/C) and takes the argmax after log-softmax.</li>
+<li>Framed as a direct rebuttal to claims that Jev is 'the next frontier of LLMs'.</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://www.nobodywho.ai/posts/jev-in-25-lines/">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/typesafe.html">TypeSafe</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

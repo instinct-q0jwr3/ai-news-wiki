@@ -1,0 +1,20 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hardware-Agnostic Models in vLLM · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/84f27c7a0732.html">Ver el original</a></p><h1>Hardware-Agnostic Models in vLLM</h1>
+<p class="meta">type: news-summary · created: 2026-09-23 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>vLLM announced it is changing internal implementations in ways incompatible with fullgraph torch.compile, because frontier open-weight model architectures are diverging too fast for the old abstractions - models increasingly ship bespoke layers and optimized kernels, and even attention is fragmenting, with DeepSeek V4 and Kimi K3 reaching million-token context via completely different approaches.</p>
+<p>To keep serving out-of-tree accelerators, older GPUs and exotic models, vLLM is introducing a set of 'HW agnostic' layers. On NVIDIA H100 GPUs these achieve total token throughput within 3.4% of the native implementation (geometric mean across three recent models), aiming to let vLLM keep moving at frontier speed without sacrificing its role as the portable abstraction layer across NVIDIA, AMD, Intel XPU, Google TPU, IBM Spyre, Huawei Ascend and more.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>vLLM is moving beyond fullgraph torch.compile for frontier performance, breaking some existing compatibility.</li>
+<li>New 'HW agnostic' layers keep out-of-tree accelerators, older GPUs and exotic models supported.</li>
+<li>HW agnostic layers reach within 3.4% of native throughput on H100 (geomean over three recent models).</li>
+<li>Motivation: frontier open-weight architectures are diverging with bespoke layers and kernels.</li>
+<li>DeepSeek V4 and Kimi K3 reach million-token context through entirely different attention approaches.</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://pytorch.org/blog/hardware-agnostic-models-in-vllm/">Read the original story</a> · <a href="https://tldr.tech/ai/2026-09-23">TLDR AI issue</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p class="meta">No related entity or concept page yet.</p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

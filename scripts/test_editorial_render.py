@@ -57,4 +57,28 @@ class EditorialTests(unittest.TestCase):
             self.assertNotIn('fails',c)
             self.assertEqual(c['text'],'')
 
+    def test_i18n_hash_ignores_metadata_but_not_text(self):
+        import i18n
+        a='# T\n\n_type: news-summary · created: 2026-11-28 · updated: 2026-11-29 · confidence: high_\n\n## Summary\n\nHello world.\n\n## Related pages\n\n[X](../entities/x.md)\n'
+        b=a.replace('updated: 2026-11-29','updated: 2026-11-30').replace('[X](../entities/x.md)','[Y](../entities/y.md)')
+        c=a.replace('Hello world.','Hello there.')
+        self.assertEqual(i18n.en_sha(a),i18n.en_sha(b))
+        self.assertNotEqual(i18n.en_sha(a),i18n.en_sha(c))
+    def test_i18n_pair_check_catches_lost_links_and_bullets(self):
+        import i18n
+        en='# T\n\n## Summary\n\nText.\n\n## Highlights\n\n- one\n- two\n\n## Source\n\n[Read](https://example.com/a)\n\n## Related pages\n\n_none_\n'
+        ok='<!-- en-sha: abc123 -->\n# T\n\n## Resumen\n\nTexto.\n\n## Puntos clave\n\n- uno\n- dos\n\n## Fuente\n\n[Leer](https://example.com/a)\n\n## Páginas relacionadas\n\n_ninguna_\n'
+        self.assertEqual(i18n.check_es_pair(en,ok),[])
+        self.assertTrue(i18n.check_es_pair(en,ok.replace('https://example.com/a','https://example.com/b')))
+        self.assertTrue(i18n.check_es_pair(en,ok.replace('- dos\n','')))
+        self.assertTrue(i18n.check_es_pair(en,ok.replace('<!-- en-sha: abc123 -->\n','')))
+    def test_build_marks_pending_spanish_and_keeps_english_lang(self):
+        import build_site as B
+        B.LANG='es'
+        try:
+            self.assertIn('lang="es"',B.shell('t','<p>x</p>','../'))
+            self.assertIn('data-l="en"',B.shell('t','<p>x</p>','../'))
+        finally: B.LANG='en'
+        self.assertIn('lang="en"',B.shell('t','<p>x</p>','../'))
+
 if __name__=='__main__':unittest.main()

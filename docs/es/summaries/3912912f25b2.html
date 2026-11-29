@@ -1,0 +1,20 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Codex is EATING my Mac&#x27;s disk space · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/3912912f25b2.html">Ver el original</a></p><h1>Codex is EATING my Mac's disk space</h1>
+<p class="meta">type: news-summary · created: 2026-10-17 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>A user reports that Codex Desktop is continuously writing paired .dmp and _sidecar.json files under ~/Library/Application Support/com.openai.codex/web/Crashpad/pending - 4.9GB and 54,504 files in a single day, with the count still climbing during investigation. The app stays functional throughout, so the problem is not crashes but unbounded background dump generation eating disk space.</p>
+<p>The reporter declines to attach minidumps publicly since they can contain memory contents and local paths, but offers to share them privately with OpenAI maintainers given a safe upload path.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Codex Desktop Crashpad pending directory grows without bound</li>
+<li>4.9GB, 54,504 files (27,252 dump/sidecar pairs) in one day</li>
+<li>App remains usable; issue is background dump generation, not crashes</li>
+<li>Dumps withheld publicly for privacy; private sharing offered</li>
+<li>Repro path: watch the Crashpad pending directory while running the app</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://github.com/openai/codex/issues/25921">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/openai.html">OpenAI</a> · <a href="../concepts/ai-coding-agents.html">AI coding agents and the software pipeline</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

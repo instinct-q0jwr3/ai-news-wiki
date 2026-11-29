@@ -1,0 +1,20 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Coding Agents, Starter Kits and pgledger · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/f580d5e01aca.html">Ver el original</a></p><h1>Coding Agents, Starter Kits and pgledger</h1>
+<p class="meta">type: news-summary · created: 2026-10-29 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>The author of pgledger - a ledger implementation in pure PostgreSQL - explains why he now thinks of it as a starter kit rather than a library. pgledger is not a package you install but a set of tables and SQL functions you drop into your own migrations and then inevitably adapt: foreign keys to your users table, your currency subset, your ID conventions. Historically that adaptation was manual copy-and-edit work.</p>
+<p>Coding agents change the economics completely. 'Add pgledger to my app' sends an agent off to fetch the code and adapt it to the codebase; follow-up prompts ('change the ID format to match our conventions') handle customization. The author admits he had kept pgledger deliberately small because he assumed near-verbatim reuse - with agents absorbing the adaptation cost, he is now comfortable with richer starter kits, and suggests library authors generally rethink distribution for a world where the consumer is often an agent.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>pgledger: a Postgres ledger distributed as tables and SQL functions, not a package</li>
+<li>Starter-kit model: you are expected to adapt it - keys, currencies, ID formats</li>
+<li>Agents make 'fetch and adapt to my codebase' a one-prompt operation</li>
+<li>Author kept it minimal assuming verbatim reuse; agents remove that constraint</li>
+<li>Suggests library distribution should be rethought for agent consumers</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://www.pgrs.net/2026/10/29/coding-agents-starter-kits-and-pgledger/">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../concepts/agentic-systems.html">Agentic systems</a> · <a href="../concepts/small-specialist-models.html">Small and specialist models</a> · <a href="../concepts/ai-coding-agents.html">AI coding agents and the software pipeline</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

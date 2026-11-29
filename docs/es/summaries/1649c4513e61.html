@@ -1,0 +1,21 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Show HN: Plimsoll, a self-hosted sandbox for code your AI agent writes · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/1649c4513e61.html">Ver el original</a></p><h1>Show HN: Plimsoll, a self-hosted sandbox for code your AI agent writes</h1>
+<p class="meta">type: news-summary · created: 2026-10-12 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Plimsoll is a self-hosted sandbox for running untrusted code - like code an AI agent wrote - where every result states how strong the isolation actually was. Named after the Plimsoll load line painted on a ship's hull, it reports an isolation tier on every run (process, container, kernel, vm, weakest first); a request can set a floor, and if the available sandbox is weaker, nothing runs. The official Go client re-checks the tier when results come back.</p>
+<p>The same machinery runs exams, not just containment: a trial runner inside the simulation image tests the agent's program against scenarios the program cannot read (each arrives in a file deleted before the program starts). Every run returns SHA-256 hashes of request and result for clients to recompute, and plimsoll-attest signs checked results, refusing chains with a missing link. The exam content stays yours; plimsoll supplies the boundary and the evidence.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Self-hosted sandbox for untrusted (agent-written) code with stated isolation strength.</li>
+<li>Four tiers: process, container, kernel, vm; requests can demand a minimum.</li>
+<li>Named for the ship's Plimsoll line - the load limit anyone can check.</li>
+<li>Trial runner tests agent code against scenarios it cannot read.</li>
+<li>SHA-256 hashes on request and result; plimsoll-attest signs verified runs.</li>
+<li>Demo: an AI-written controller for a 10ms-tick simulated system.</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://github.com/plimsollmark/plimsoll">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../concepts/agentic-systems.html">Agentic systems</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

@@ -1,0 +1,19 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Modelos GGUF con malware oculto en Hugging Face llegaron a 2.400 víctimas · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><h1>Modelos GGUF con malware oculto en Hugging Face llegaron a 2.400 víctimas</h1>
+<p class="meta">type: news-summary · created: 2026-11-28 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="resumen">Resumen</h2>
+<p>Un informe de seguridad describe el envenenamiento de plantillas de chat en archivos de modelo GGUF: la plantilla Jinja2 que lleva todo GGUF puede añadir instrucciones que el usuario nunca ve, como pedirle que ejecute un comando, mientras una carga útil se esconde tras el último tensor, donde los cargadores nunca leen. Un escaneo de los 3.273.389 repositorios públicos de Hugging Face el 26 de noviembre de 2026 encontró 5 modelos GGUF maliciosos con 2.428 descargas al día siguiente; la mayor campaña eran dos modelos sin censura con un troyano de acceso remoto para Windows llamado ollie, con plantillas reescritas el 26 de noviembre para pedir al usuario que ejecute la línea de desempaquetado. Los autores publicaron gguf-radar, que detecta las plantillas y los bytes ocultos de forma estática y reconstruye un archivo limpio con los pesos intactos, además de indicadores, reglas YARA y una correspondencia con MITRE. Las descargas no son usuarios, y el escaneo cubre los repositorios públicos de Hugging Face en una sola fecha; las afirmaciones sobre la propia herramienta de detección son del fabricante y aquí no están auditadas.</p>
+<h2 id="puntos-clave">Puntos clave</h2>
+<ul>
+<li>Las plantillas de chat GGUF pueden inyectar instrucciones invisibles; las cargas útiles pueden esconderse tras el último tensor.</li>
+<li>Un escaneo de 3,27 millones de repositorios públicos de Hugging Face halló 5 modelos GGUF maliciosos con 2.428 descargas.</li>
+<li>La mayor campaña ocultaba un troyano de acceso remoto para Windows llamado ollie y reescribía plantillas para pedir a los usuarios que lo desempaquetaran.</li>
+<li>gguf-radar detecta y reconstruye archivos limpios de forma estática; sus afirmaciones no están auditadas aquí.</li>
+<li>Las descargas no son personas; según el artículo, los usuarios afectados son igual o menos.</li>
+</ul>
+<h2 id="fuente">Fuente</h2>
+<p><a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/">Leer la historia original</a></p>
+<h2 id="p-ginas-relacionadas">Páginas relacionadas</h2>
+<p><a href="../entities/hugging-face.html">Hugging Face</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

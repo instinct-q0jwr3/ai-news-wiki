@@ -1,0 +1,24 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Show HN: Reladraw – A diagram language where you decide where to place things · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/dd5ec9fc1c82.html">Ver el original</a></p><h1>Show HN: Reladraw – A diagram language where you decide where to place things</h1>
+<p class="meta">type: news-summary · created: 2026-09-26 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Reladraw is a text language for diagrams where the author, not an algorithm, decides placement - but in relative statements ('below app.ui', 'right of app', 'between cluster.desktop1 and cluster.laptop1'), never coordinates. It aims at the gap between auto-layout languages like Mermaid, Graphviz and D2 (which can't express 'I want this module over here') and absolute-positioning tools like draw.io or Figma (where every edit to a complex diagram is slow hand-work). Nothing is nested, so no line depends on another line's position or indentation, and gaps are minimum distances: insert an element between two others and they push apart, delete it and they close back up.</p>
+<p>The pitch is unusually agent-aware. Reading a pixel-positioned file, an agent must reconstruct the picture from coordinates before it can edit; with auto-layout there is nothing to read at all. With stated placement, editing the picture means editing the sentence that says where a thing goes - and the agent can re-read its own file to confirm intent (though not visual outcomes like overlaps, which need the renderer's diagnostics). Since no model has reladraw in its training data, the repo ships an installable agent skill (npx skills add reladraw/reladraw) for Claude Code, Codex, Cursor and others. v0.4.0 is a TypeScript parser, resolver and SVG renderer with zero runtime dependencies, CLI included; the language is explicitly unstable.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Reladraw: a diagram text language where placement is stated in relative sentences, never coordinates</li>
+<li>Middle ground: Mermaid/Graphviz auto-layout can't express intended arrangement; draw.io/Figma make every edit manual</li>
+<li>Example: 44 statements reproduce a hand-drawn architecture diagram with no coordinates anywhere</li>
+<li>Flat structure: nothing nested, so lines never depend on each other's indentation or order</li>
+<li>Gaps are minimum distances - inserting a node pushes neighbors apart, deleting it closes them back up</li>
+<li>Agent angle: editing = changing the sentence that says where a thing goes; intent is re-readable from the file</li>
+<li>Honest limit: an agent can confirm stated intent but not rendered outcomes (overlaps, overflows) without diagnostics</li>
+<li>Ships an agent skill (npx skills add reladraw/reladraw) since the language is too new for any training data</li>
+<li>v0.4.0: TypeScript parser/resolver/SVG renderer, no runtime dependencies; syntax explicitly unstable</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://github.com/reladraw/reladraw">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/anthropic.html">Anthropic</a> · <a href="../concepts/agentic-systems.html">Agentic systems</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

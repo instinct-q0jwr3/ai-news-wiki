@@ -1,0 +1,23 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hello Deep Learning: Convolutional networks · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/bac09a8a5150.html">Ver el original</a></p><h1>Hello Deep Learning: Convolutional networks</h1>
+<p class="meta">type: news-summary · created: 2026-09-26 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Bert Hubert's Hello Deep Learning series moves from plain linear networks to convolutional networks, motivated by a concrete failure: the previous digit recognizer drops to around 50% validation accuracy when inputs are shifted by two pixels and five random pixels are flipped - changes no human would notice. The network memorized pixel positions instead of learning what a 7 looks like, a textbook case of the overfitting battle he says defines production machine learning.</p>
+<p>The fix is the CNN toolkit. Convolutions slide small kernels over the input to scan for features wherever they appear (each kernel producing its own output layer, at the cost of billions of multiply-accumulates - few parameters, heavy compute, but very parallelizable). Max-pooling then keeps only the strongest response in each small window, discarding exact position on purpose so the network can't lean on it. He points to Yann LeCun's 1989 demo as the lineage of the network built here, which goes on to read handwritten letters as well as digits, and frames the chapter with his four phases of production neural networks: most demos declare victory at phase two; this series aims for the last one.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>The motivating failure: shifting inputs 2 pixels and flipping 5 random pixels halves the previous network's accuracy</li>
+<li>Lesson: the network memorized pixel positions rather than learning shapes - rote learning, not generalization</li>
+<li>Convolution = small kernels sliding over the input, summing element-wise products to detect features anywhere in the image</li>
+<li>Each kernel produces its own output layer; multi-channel inputs multiply the work into billions of operations</li>
+<li>CNNs use few parameters but burn CPU; low memory access makes them very parallelizable</li>
+<li>Max-pooling (typically 2x2) keeps the strongest response and deliberately throws away exact position</li>
+<li>Lineage: LeCun's 1989 demo and paper; CNNs were arguably the first neural networks in bona fide production use</li>
+<li>Hubert's four phases of production NN use - 'almost all demos declare victory after phase 2'; the series targets the final phase</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://berthub.eu/articles/posts/dl-convolutional/">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p class="meta">No related entity or concept page yet.</p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

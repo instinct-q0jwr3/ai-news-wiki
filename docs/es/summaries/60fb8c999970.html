@@ -1,0 +1,22 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hybrid Reasoning Agents: LLM agents that think in latent space, act through text · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/60fb8c999970.html">Ver el original</a></p><h1>Hybrid Reasoning Agents: LLM agents that think in latent space, act through text</h1>
+<p class="meta">type: news-summary · created: 2026-10-19 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>An arXiv paper proposing HybridAgents, an agent architecture that lets an LLM reason internally in latent (continuous) space while still acting through ordinary text. Pure text-based agents are transparent and tool-friendly but expensive; latent reasoning is efficient but opaque and cannot call tools. HybridAgents bridge the two with a lightweight 'HybridLink' module that switches between text and latent modes inside one generation process, plus a continuous working memory that keeps the hybrid context lossless across turns. Training comes in two stages: HybridSFT teaches the backbone model to coordinate with HybridLink, then HybridRL learns when to think latently and when to act in text. Across 11 benchmarks (math, science, medicine, search, agentic reasoning) at three model scales, the authors report a consistent 10.4% performance gain over frontier text-based and latent baselines, with 35-55% fewer tokens, 1.8-2.6x faster inference and 2.7-3.7x lower cost. Code and data are released.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>HybridAgents mix latent-space reasoning with text-based tool use in a single generation process</li>
+<li>A 'HybridLink' module handles transitions between text and latent modes</li>
+<li>Continuous working memory keeps hybrid context lossless across multiple turns</li>
+<li>Two-stage post-training: HybridSFT stabilizes hybrid generation, HybridRL learns when to think latently vs. act in text</li>
+<li>Reported +10.4% average performance across 11 benchmarks at 3 model scales</li>
+<li>35.5-54.7% token reduction, 1.8-2.6x faster inference, 2.7-3.7x cost savings vs. baselines</li>
+<li>Latent thoughts remain inspectable, addressing the transparency objection to latent reasoning</li>
+<li>Code and data are publicly available</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://arxiv.org/abs/2610.18861">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/hugging-face.html">Hugging Face</a> · <a href="../concepts/agentic-systems.html">Agentic systems</a> · <a href="../concepts/external-evaluation.html">External AI evaluation</a> · <a href="../concepts/compute-buildout.html">Compute and the data-center build-out</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

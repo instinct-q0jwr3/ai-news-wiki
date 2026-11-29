@@ -1,0 +1,20 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>llm-typesafe 0.1a0 · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/f80826d84a7b.html">Ver el original</a></p><h1>llm-typesafe 0.1a0</h1>
+<p class="meta">type: news-summary · created: 2026-09-25 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Simon Willison released llm-typesafe, a plugin for his LLM command-line tool adding support for TypeSafe AI's new Jev model. After 'llm install llm-typesafe' and setting an API key (the waitlist 'seems to move pretty fast'), Jev answers structured questions: yes/no 'noul' questions returning a probability ({'type':'noul','noul':0.99}), choice questions with caller-defined criteria (route this message to billing/technical/other), and scoring questions against a caller-supplied rubric (how reproducible is this bug report).</p>
+<p>The examples show Jev being used as a classification and judgment primitive inside shell pipelines rather than as a chat model.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>llm-typesafe connects Willison's LLM CLI to TypeSafe AI's Jev model</li>
+<li>Jev returns structured answers: 'noul' probabilities, criteria-based choices, rubric scores</li>
+<li>Example use: detect whether a message explicitly requests a refund, with a 0.99 confidence output</li>
+<li>Choice mode routes messages to teams using caller-defined category criteria</li>
+<li>Scoring mode grades text against a custom rubric, e.g. bug-report reproducibility</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://simonwillison.net/2026/Sep/22/llm-typesafe/">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/typesafe.html">TypeSafe</a> · <a href="../concepts/ai-policy-regulation.html">AI policy, regulation and litigation</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

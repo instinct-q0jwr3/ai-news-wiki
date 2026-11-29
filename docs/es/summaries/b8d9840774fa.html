@@ -1,0 +1,23 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Introducing Bonsai 2 27B: Near-Lossless Compression in a 9x Smaller Footprint · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/b8d9840774fa.html">Ver el original</a></p><h1>Introducing Bonsai 2 27B: Near-Lossless Compression in a 9x Smaller Footprint</h1>
+<p class="meta">type: news-summary · created: 2026-09-20 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Prism ML has released Ternary Bonsai 2 27B, a compressed version of Qwen3.8 27B that uses ternary {-1, 0, +1} weights with FP16 group-wise scaling, 1.76 effective bits per weight, for a total footprint of 5.9 GB. The model retains 98.2% of the full-precision model's aggregate benchmark performance while being more than 9x smaller, supports a 262K-token context window and multimodal input, and ships under Apache 2.0.</p>
+<p>The pitch is intelligence density for local deployment: 143 tokens/second on an RTX 5090 and 46.8 on Apple's M5 Max, at 0.714 mWh per token on an RTX 4090, which Prism says is 40% more energy-efficient than a full-precision 8B model. Retention improving from 95% (first Bonsai generation) to over 98% strengthens the case that low-bit models can be practically lossless, widening where 27B-class capability can run.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Ternary Bonsai 2 27B: 1.76 effective bits per weight, 5.9 GB total footprint, based on Qwen3.8 27B.</li>
+<li>Retains 98.2% of the full-precision model's aggregate benchmark score (83.9), up from 95% retention in the first Bonsai generation.</li>
+<li>More than 9x smaller than the full-precision counterpart; 262K-token context window; multimodal text-and-image input.</li>
+<li>Throughput: up to 143 tokens/s on RTX 5090, 46.8 tokens/s on M5 Max.</li>
+<li>Energy: 0.714 mWh/token on RTX 4090, claimed 40% more efficient than an 8B model at full precision.</li>
+<li>Released under Apache 2.0, with CUDA and MLX (Mac, iPhone, iPad) support via custom low-bit kernels.</li>
+<li>Retention is strongest in compounding-error domains: coding agents, tool use, multimodal workflows, long-horizon tasks.</li>
+<li>Prism ML is a Caltech spin-out backed by Khosla Ventures, Cerberus, Google and Samsung.</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://prismml.com/news/bonsai-2-27b">Read the original story</a> · <a href="https://tldr.tech/ai/2026-09-18">TLDR AI issue</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p class="meta">No related entity or concept page yet.</p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

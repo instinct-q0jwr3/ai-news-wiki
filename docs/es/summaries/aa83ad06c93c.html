@@ -1,0 +1,23 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Introducing touring_test: A Cucumber Extension For Agentic Usability Testing · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/aa83ad06c93c.html">Ver el original</a></p><h1>Introducing touring_test: A Cucumber Extension For Agentic Usability Testing</h1>
+<p class="meta">type: news-summary · created: 2026-09-25 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Scott Werner introduces touring_test, a Cucumber extension that replaces hardcoded integration-test steps with a computer-use agent. His critique of the status quo: traditional tests are 'mechanical gods' with perfect knowledge of your DOM - they never misread a label or click the wrong button, so they can never tell you your UI is confusing. An agent looking at a screenshot, by contrast, can be confused - and when it is, that might be the UI's fault, not the test's.</p>
+<p>The shift is from testing implementations ('a button labelled Logout exists') to testing concepts ('a reasonable entity can figure out how to log out'). He sketches an agentic BDD loop - write the behavior, let the agent try, feed the fascinating failures to a coding agent, repeat until the sprint or the token quota ends - and lists the honest objections: it will be flaky, slow, expensive, and agents sometimes hallucinate success. Still, he argues, a selenium script will never tell you your logout button is too small; an agent accidentally tells you the truth. The name is a Turing test pun: a confused tourist touring your application.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>touring_test: a Cucumber extension that sends natural-language steps to a computer-use agent (Gemini Computer Use) instead of DOM selectors</li>
+<li>The critique: traditional integration tests have superpowers no user has - perfect memory of every CSS class and button location</li>
+<li>An agent that can misread your UI is a feature: confusion in the test points at confusion in the design</li>
+<li>Tests shift from implementation ('this exact button exists') to concept ('can a reasonable entity log out?')</li>
+<li>'Reasonable entity' includes users, their AI assistants, future shopping agents, and you after three glasses of wine</li>
+<li>Agentic BDD loop: describe behavior, let the agent fail in fascinating ways, hand failures to a coding agent, repeat</li>
+<li>Stated objections: flaky (probably), slow (definitely), CI bill 'like a phone number' (maybe), hallucinated success reports</li>
+<li>The payoff: 'Your selenium tests will never tell you that your logout button is too small'</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://worksonmymachine.ai/p/introducing-touring_test-a-cucumber">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../concepts/agentic-systems.html">Agentic systems</a> · <a href="../concepts/ai-safety-incidents.html">AI safety incidents and controls</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

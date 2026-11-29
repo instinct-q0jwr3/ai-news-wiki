@@ -1,0 +1,23 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pirate Face Rescues LLM Models from Deletion · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/2381cac469f6.html">Ver el original</a></p><h1>Pirate Face Rescues LLM Models from Deletion</h1>
+<p class="meta">type: news-summary · created: 2026-09-20 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Pirate Face is a decentralized mirror for open AI models: it turns Hugging Face models, datasets and other open artifacts into checksum-verified torrents with magnet links, so no single host can take them down. Every torrent carries a web-seed (BEP-19) pointing at the original Hugging Face file, so downloads work even with zero peers, and every weight file keeps its official Hugging Face SHA-256 so any copy can be verified byte-for-byte against tampering.</p>
+<p>The pitch is permanence plus drop-in compatibility: pipelines can point at Pirate Face with the same paths and API, just a different endpoint, and no code changes. Browsing, downloading and seeding need no account; submitting a model requires it to live on Hugging Face first, with direct publishing planned. Users can reserve public handles, and verifying a matching Hugging Face identity adds a creator badge against impersonation; account perks like free compute credits and exclusive releases are promised.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Mirrors open models from Hugging Face as magnet-link torrents held by a peer swarm instead of one company.</li>
+<li>Every torrent embeds a BEP-19 web-seed to the Hugging Face file, so it downloads even with zero peers.</li>
+<li>Weight files carry their official Hugging Face SHA-256; any downloaded copy must match byte-for-byte.</li>
+<li>Drop-in migration: same paths, same API, different endpoint; zero code changes for existing pipelines.</li>
+<li>No account needed to browse, download or seed; submission currently requires the model to exist on HF first.</li>
+<li>Handle reservation plus Hugging Face identity verification for creator badges and anti-impersonation.</li>
+<li>Account perks in preparation: free compute credits and exclusive model releases.</li>
+<li>If a model is deleted from Hugging Face, surviving copies can be submitted as magnets with source evidence.</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://pirateface.co/">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p class="meta">No related entity or concept page yet.</p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

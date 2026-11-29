@@ -1,0 +1,24 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Qwen Image 2.1 · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/1ba4b92c727b.html">Ver el original</a></p><h1>Qwen Image 2.1</h1>
+<p class="meta">type: news-summary · created: 2026-09-20 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Alibaba's Qwen team open-sourced Qwen-Image-2.1, an image model that unifies text-to-image generation and image editing in a single system with just 7B parameters in its visual generation component (32 Single-Stream DiT layers). The headline addition is native transparency: the model generates regular or transparent images from the prompt, edits transparent layers directly, and can extract a subject from an ordinary photo as an RGBA layer, folding in what the dedicated Qwen-Image-Layered model introduced in December 2025.</p>
+<p>Efficiency comes from a mixed-granularity attention architecture: text uses a token-level causal mask while image generation uses a chunk-level mask, and KV cache reuse lets input images and editing instructions serve as static context computed once. Editing is the other focus: up to 10 reference images can be combined into one composition (six portraits into a group photo, five items into a virtual try-on outfit, ten furnishings into a room), local edits can be specified with colored circles, painted annotations or separate masks, and fidelity work targets preserving portrait identity and product text, textures and shape. Task coverage extends to panoramas from a selfie, infographics from a product photo, and storyboards from a three-view character reference. Weights are on GitHub, Hugging Face and ModelScope.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Qwen-Image-2.1 open-sourced September 20, 2026; weights on GitHub, Hugging Face and ModelScope.</li>
+<li>7B-parameter visual generation component, 32 Single-Stream DiT layers; unifies generation and editing in one model.</li>
+<li>Native transparency: prompt decides regular vs transparent output; transparent layers editable; photo subjects extractable as RGBA.</li>
+<li>Transparency capability absorbed from the dedicated Qwen-Image-Layered model (December 2025).</li>
+<li>Mixed-granularity attention: token-level causal mask for text, chunk-level for images, KV cache reuse for inputs and instructions.</li>
+<li>Up to 10 reference images combined into one composition (group portraits, virtual try-on, interior design).</li>
+<li>Local editing via colored circles, painted annotations, or a separate mask input; sequential edits can build simple animations.</li>
+<li>Fidelity work preserves portrait identity and product text, textures and shape across edits.</li>
+<li>Also generates panoramas from a selfie, infographics from a photo, and storyboards from a character reference.</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://qwen.ai/blog?id=qwen-image-2.1">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/alibaba.html">Alibaba</a> · <a href="../entities/qwen.html">Qwen</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

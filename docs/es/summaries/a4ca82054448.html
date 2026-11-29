@@ -1,0 +1,21 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rewriting Prime Agent in Rust · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/a4ca82054448.html">Ver el original</a></p><h1>Rewriting Prime Agent in Rust</h1>
+<p class="meta">type: news-summary · created: 2026-10-10 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Prime Intellect has rewritten its Prime Agent coding harness from TypeScript to Rust, and did it largely with its own product: over two weeks, a swarm of more than 2,000 agents rewrote the system end to end across 10,000+ sandboxes, consuming over 200 billion tokens. The company frames the project as both a performance rewrite and a stress test of its multi-agent orchestration, sandbox and inference stack.</p>
+<p>The workflow mattered as much as the result: a root agent wrote no product code and instead split work into a topological ordering of tasks, each moving through separate implementer, reviewer and verifier agents, because an agent that writes code is biased when evaluating it. Parity specifications gave objective checks so agents could catch regressions before merging, cutting human review. The payoff: a faster, leaner harness with Windows support, session crash isolation, a modularized codebase, and a Rust build now dogfooded recursively by the rewrite agents themselves.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Prime Agent rewritten from TypeScript to Rust by a swarm of 2,000+ agents</li>
+<li>10,000+ sandboxes and 200B+ tokens over two weeks</li>
+<li>Root orchestrator wrote no code; tasks topologically ordered</li>
+<li>Generation and verification kept in separate agents to avoid bias</li>
+<li>Parity specs let agents self-check and cut human review</li>
+<li>Gains: speed, Windows support, crash isolation, modular codebase</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://www.primeintellect.ai/blog/prime-agent-rust">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../concepts/agentic-systems.html">Agentic systems</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

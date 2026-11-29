@@ -1,0 +1,22 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Show HN: Omnara – Open-Source Alternative to Claude Managed Agents · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/9e63ff54b15a.html">Ver el original</a></p><h1>Show HN: Omnara – Open-Source Alternative to Claude Managed Agents</h1>
+<p class="meta">type: news-summary · created: 2026-10-22 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Omnara is an open-source, self-hostable platform for running durable AI agents, positioned as an alternative to Anthropic's Claude Managed Agents and OpenAI's Agents API. Instead of tying the agent loop to a vendor cloud, Omnara exposes an API where a call creates an agent, and the platform handles the loop, sandboxes for command execution, secrets, permissions, RBAC, and streaming. Because each agent's state lives in Postgres, agents survive restarts and cost nothing while idle, and users can message them and stream their events over the API.</p>
+<p>The project ships under Apache 2.0 and can also be used via Omnara Cloud, whose starter project comes preconfigured with an OpenRouter model provider and a pool of managed sandboxes, so a minimal agent.yaml runs out of the box. The launch post walks through the CLI flow (npx omnara agents launch with a declarative YAML config), terminal chat and a web dashboard for watching tool calls, and a TypeScript SDK for embedding agents in applications. The team previously built a remote-control phone app for Claude Code and Codex before rebuilding Omnara as a full managed-agent API.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Omnara is an open-source (Apache 2.0) managed-agent platform, self-hostable or available as Omnara Cloud</li>
+<li>An API call creates an agent; the platform runs the loop, sandboxes, secrets, permissions and RBAC</li>
+<li>Agent state is stored in Postgres, so agents survive restarts and cost nothing while idle</li>
+<li>Agents are configured declaratively in agent.yaml and launched with the npx omnara CLI</li>
+<li>A dashboard and SDK let users watch tool calls, chat with agents, and stream events programmatically</li>
+<li>Positions itself as an open alternative to Claude Managed Agents and OpenAI's Agents API</li>
+<li>The team previously built a remote-control phone app for Claude Code and Codex</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://github.com/omnara-ai/omnara">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/openai.html">OpenAI</a> · <a href="../entities/anthropic.html">Anthropic</a> · <a href="../concepts/agentic-systems.html">Agentic systems</a> · <a href="../concepts/ai-coding-agents.html">AI coding agents and the software pipeline</a> · <a href="../concepts/labor-displacement.html">AI, jobs and displacement</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

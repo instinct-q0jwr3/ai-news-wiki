@@ -1,0 +1,22 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>From Model Compression to Looped Transformers · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/a4f841826682.html">Ver el original</a></p><h1>From Model Compression to Looped Transformers</h1>
+<p class="meta">type: news-summary · created: 2026-11-27 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Shiwei Liu traces a research path from compression to underused Transformer depth and repeated computation with shared weights. The retrospective distinguishes LOOM's fixed-decay residual memory from InfiLoop's learned temporal and content weighting, arguing that extra computation must preserve useful progress rather than overwrite it.</p>
+<p>The reported 700M-model LOOM comparison approximately matches a compute proxy, with one five-loop setting using about seven percent more; it does not show universal superiority over non-looped models. Constant residual-memory size does not make total inference cost or KV storage constant. Long Sudoku recurrence, compression and speedups refer to separate experiments, not unlimited general reasoning. No architecture or benchmark was run.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Personal research retrospective rather than full survey</li>
+<li>Compression motivates studying useful depth</li>
+<li>LOOM and InfiLoop use distinct memory rules</li>
+<li>Matched compute is approximate and proxy-dependent</li>
+<li>Extra loops can overwrite earlier correct states</li>
+<li>Constant summary state is not constant total cost</li>
+<li>Claims remain limited to tested settings</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://shiweiliuiiiiiii.github.io/blog/2026/from-model-compression-to-looped-transformers/">Read the original story</a> · <a href="https://tldr.tech/ai/2026-11-27">TLDR AI issue</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p class="meta">No related entity or concept page yet.</p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

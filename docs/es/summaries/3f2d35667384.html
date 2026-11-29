@@ -1,0 +1,21 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contained: Oct 21, 2026 LiteLLM release v1.107.0 Compromised · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/3f2d35667384.html">Ver el original</a></p><h1>Contained: Oct 21, 2026 LiteLLM release v1.107.0 Compromised</h1>
+<p class="meta">type: news-summary · created: 2026-10-22 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>LiteLLM's release pipeline was compromised in the early morning of October 21, pushing version 1.107.0 to the Docker registry and PyPI with compiled malware that steals credentials and loads remote-code execution tools. All previous versions are safe, the impacted release has been pulled, and enterprise customers on the private release were not affected. The maintainers label the incident contained, with the investigation ongoing.</p>
+<p>In a 20:30 UTC update, the team said they believe they have identified the attack chain: the attacker had to compromise multiple independent security controls to succeed. The incident is a sharp supply-chain warning for the AI tooling ecosystem - LiteLLM sits in the inference path of countless applications, so a poisoned release would have harvested credentials downstream at scale.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>LiteLLM v1.107.0 shipped malware via a compromised release pipeline on Oct 21</li>
+<li>The malicious build steals credentials and loads remote-code execution tools</li>
+<li>Pushed to Docker registry and PyPI; all other versions safe, release pulled</li>
+<li>Enterprise (private release) customers were not impacted</li>
+<li>Maintainers: incident contained; attacker defeated multiple independent security controls</li>
+<li>Supply-chain risk is amplified because LiteLLM proxies model traffic for many apps</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://docs.litellm.ai/blog/security-incident-oct-21-2026">Read the original story</a> · <a href="https://tldr.tech/ai/2026-10-22">TLDR AI issue</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p class="meta">No related entity or concept page yet.</p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

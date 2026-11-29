@@ -164,6 +164,18 @@ for e in DISPUTED:
             if re.search(pat,body): fails.append(f'R8 {where} reintroduces categorical claim /{pat}/ on disputed story {e["id"]} ({e["note"]})')
         for pat in e['required']:
             if not re.search(pat,body): fails.append(f'R8 {where} lost the dispute marker /{pat}/ on {e["id"]} ({e["note"]})')
+# R9: Spanish translations (wiki_es/) must match their English page: stamp, links, bullet count.
+sys.path.insert(0,os.path.join(ROOT,'scripts'))
+import i18n
+n_es=0; n_stale=0
+for esf in glob.glob(os.path.join(ROOT,'wiki_es','**','*.md'),recursive=True):
+    rel=os.path.relpath(esf,os.path.join(ROOT,'wiki_es')); enf=os.path.join(ROOT,'wiki',rel); n_es+=1
+    if not os.path.exists(enf): fails.append(f'R9 wiki_es/{rel} has no English original'); continue
+    et=open(enf).read(); st=open(esf).read()
+    for pr in i18n.check_es_pair(et,st): fails.append(f'R9 wiki_es/{rel}: {pr}')
+    m=re.match(r'<!--\s*en-sha:\s*(\w+)',st)
+    if m and m.group(1)!=i18n.en_sha(et): n_stale+=1
+if n_es: print(f'i18n: {n_es} Spanish pages, {n_stale} stale vs English (shown with an outdated notice).')
 if fails:
     print('VERIFY CONTENT FAILED:')
     for x in fails: print(' -',x)

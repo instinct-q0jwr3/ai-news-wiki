@@ -1,0 +1,20 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agent (Muse) Compute Demand · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/35c66fe3e5e3.html">Ver el original</a></p><h1>Agent (Muse) Compute Demand</h1>
+<p class="meta">type: news-summary · created: 2026-09-28 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>SemiAnalysis-style modeling of what Meta's Muse agent would cost in infrastructure at 100 million daily users. The piece separates two very different stacks: the VM/sandbox layer (about 2 vCPUs, 8 GB RAM and 100 GB persistent storage per user) and the Spark inference layer running on Meta's external inference infrastructure. The key correction is that 100M DAU does not mean 100M live VMs: assuming two active hours per user per day yields ~8M average concurrent sandboxes, ~20M at a 2.5x peak-to-average ratio, and ~25M provisioned with headroom. Using DeepSeek's DSec production figures (about 800 microVMs per 188-core node, 380k peak sandboxes on ~160 nodes) as a benchmark for CPU oversubscription, the base case lands at roughly 1-2 GW of average total power, of which only ~0.1 GW is the CPU/VM layer, with 3-4 GW plausible depending on model-call intensity. The sandbox layer itself is under $1B of CPU content and about $2B of DRAM.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Estimates ~1-2 GW average power for 100M Muse DAU; 3-4 GW plausible at higher reasoning-call rates</li>
+<li>Only ~0.1 GW of that comes from the CPU/VM sandbox layer; inference dominates</li>
+<li>Muse sandboxes run about 2 vCPUs, 8 GB RAM, and 100 GB persistent storage per user</li>
+<li>Base case assumes 2 active agent-hours per DAU, 2.5x peak-to-average, plus 20% headroom: ~25M live VMs</li>
+<li>DeepSeek's DSec is the benchmark: ~800 microVMs per node, 380k peak sandboxes on ~160 nodes</li>
+<li>Sandbox layer totals under $1B of CPU content and roughly $2B of DRAM</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://robonomics.substack.com/p/agent-muse-compute-demand">Read the original story</a> · <a href="https://tldr.tech/ai/2026-09-28">TLDR AI issue</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/muse.html">Muse (Meta)</a> · <a href="../concepts/agentic-systems.html">Agentic systems</a> · <a href="../concepts/compute-buildout.html">Compute and the data-center build-out</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

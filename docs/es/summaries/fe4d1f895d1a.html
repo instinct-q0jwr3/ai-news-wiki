@@ -1,0 +1,22 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Show HN: Mason – A lightweight Postgres read-replica, built on columnar storage · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/fe4d1f895d1a.html">Ver el original</a></p><h1>Show HN: Mason – A lightweight Postgres read-replica, built on columnar storage</h1>
+<p class="meta">type: news-summary · created: 2026-11-24 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Mason describes a Postgres-compatible analytical read replica backed by DuckDB, with selected tables and columns synchronized through polling, on-demand updates or logical replication. Its product page emphasizes columnar scans, role-based and row-level access, query logs and an MCP interface.</p>
+<p>Publisher benchmarks favor aggregates over many rows and explicitly show primary-key lookups running slower than Postgres. The advertised speedups depend on dataset, concurrency and cold-cache protocol, not all SQL workloads. Compatibility, isolation and synchronization correctness were not independently tested, and no package or database connection was installed.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>DuckDB is the analytical storage engine</li>
+<li>Users choose synchronized tables and columns</li>
+<li>Aggregations are the intended fast path</li>
+<li>Point lookups can be slower than Postgres</li>
+<li>Benchmarks use a stated cold-start median-of-three protocol</li>
+<li>Access controls and compatibility remain product claims</li>
+<li>No private database was connected</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://masondata.ai/">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/meta.html">Meta</a> · <a href="../concepts/compute-buildout.html">Compute and the data-center build-out</a> · <a href="../concepts/labor-displacement.html">AI, jobs and displacement</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

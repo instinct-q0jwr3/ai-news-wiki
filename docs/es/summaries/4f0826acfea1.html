@@ -1,0 +1,21 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>First Token Cutoff LLM sampling · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/4f0826acfea1.html">Ver el original</a></p><h1>First Token Cutoff LLM sampling</h1>
+<p class="meta">type: news-summary · created: 2026-09-26 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>antirez's 2024 proposal for LLM sampling: First Token Cutoff (FTC), an alternative to top-p nucleus sampling. The flaw in top-p: accumulating tokens up to probability mass p can admit tokens vastly weaker than the top choice (a p of 0.4 can let a 0.01 token ride along at ~3%), derailing the generation - while the avalanche effect means variety comes free anyway from context perturbation.</p>
+<p>FTC instead bounds the worst selectable token relative to the top token T0: compute softmax, sort, and keep only tokens with r = 1 - T[i]/T0 below a cutoff 'co' (e.g. 0.5). When the model is confident, FTC picks the top token; when several candidates are genuinely close, it samples among them - a hard, understandable bound instead of TFS-style cluster heuristics. He published it as work in progress, hoping to stimulate hacking.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>FTC sampling: bound the worst token relative to the top token's probability</li>
+<li>Top-p's flaw: mass accumulation can admit tokens 25x weaker than the leader</li>
+<li>Rule: keep tokens with 1 - T[i]/T0 &lt;= co; confident states go greedy, close states diversify</li>
+<li>The avalanche effect supplies variety without picking weak tokens</li>
+<li>Published as a work in progress to invite discussion</li>
+</ul>
+<p class="meta">Only a short excerpt of the source could be read.</p>
+<h2 id="source">Source</h2>
+<p><a href="http://antirez.com/news/142">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/apple.html">Apple</a> · <a href="../entities/mistral.html">Mistral</a> · <a href="../concepts/external-evaluation.html">External AI evaluation</a> · <a href="../concepts/ai-safety-incidents.html">AI safety incidents and controls</a> · <a href="../concepts/compute-buildout.html">Compute and the data-center build-out</a> · <a href="../concepts/ai-policy-regulation.html">AI policy, regulation and litigation</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

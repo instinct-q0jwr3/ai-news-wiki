@@ -1,0 +1,23 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Show HN: Cactus Needle 3: 8-29MB automation models can match DeepSeek V4 Flash · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/307dafbc9d60.html">Ver el original</a></p><h1>Show HN: Cactus Needle 3: 8-29MB automation models can match DeepSeek V4 Flash</h1>
+<p class="meta">type: news-summary · created: 2026-09-19 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Cactus Compute's Needle 3 is a family of tiny on-device automation models, 9 to 29 MB in CQ2-bit binaries, built for tool calling rather than chat. Its 'intelligence laddering' design makes every layer a sub-network of increasing capacity, so developers pick a size from 2 to 20 layers, and the 4-layer variant, fine-tuned for one epoch on a downstream task, is claimed to match DeepSeek V4 Flash on automation tasks.</p>
+<p>The programming model is deliberately small: decorate a Python function and its docstring becomes the tool description, regex 'triggers' force routing to specific tools, and every turn returns one JSON object with function calls, a reasoning string, a calibrated confidence score and performance stats. Confidence gating lets apps auto-execute above a threshold, ask for confirmation in the middle band, or treat an empty result as a refusal, with examples like 4,300 prefill and 850 decode tokens/second at 28.5 MB peak RAM.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Needle 3 models weigh 9-29 MB (CQ2-bit), sized for tiny devices and on-device automation.</li>
+<li>'Intelligence laddering': each layer is a sub-network; developers choose 2L to 20L capacity.</li>
+<li>Claim: the 4L subnetwork, tuned one epoch on a task, can match DeepSeek V4 Flash on automation work.</li>
+<li>Python API: @needle.tool decorators; signatures give argument types, docstrings become tool descriptions.</li>
+<li>Regex 'triggers' restrict decoding to matched tools and force a call, avoiding refusals and misrouting.</li>
+<li>Structured extraction: pass a Pydantic model to needle.extract() and get a typed object back.</li>
+<li>Every response carries calibrated confidence with a 0.1 floor; suppressed calls surface below-threshold intents.</li>
+<li>Example telemetry: 4,300 prefill tps, 850 decode tps, 28.5 MB peak RAM on a tool call.</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://cactuscompute.com/needle">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/apple.html">Apple</a> · <a href="../entities/alibaba.html">Alibaba</a> · <a href="../entities/deepseek.html">DeepSeek</a> · <a href="../entities/qwen.html">Qwen</a> · <a href="../concepts/agentic-systems.html">Agentic systems</a> · <a href="../concepts/small-specialist-models.html">Small and specialist models</a> · <a href="../concepts/compute-buildout.html">Compute and the data-center build-out</a> · <a href="../concepts/labor-displacement.html">AI, jobs and displacement</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

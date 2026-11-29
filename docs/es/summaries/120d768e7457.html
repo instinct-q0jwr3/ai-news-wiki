@@ -1,0 +1,22 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A search-and-inference database from scratch in pure Zig · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/120d768e7457.html">Ver el original</a></p><h1>A search-and-inference database from scratch in pure Zig</h1>
+<p class="meta">type: news-summary · created: 2026-09-19 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Antfly has rewritten its search-and-inference database from Go to pure Zig, doing the thing startups are told never to do. Version 0.1 shipped a document store with full-text, vector and graph indexing in Go; v0.2 launches the same engine in Zig with effectively zero dependencies, chasing the deliberately impossible goal of 'perfect search'.</p>
+<p>The author explains the original Go choice (readable concurrency, etcd's battle-tested Raft) and what changed: Zig's new std.Io async machinery, a desire to reimplement the LSM, and years of admiration for TigerBeetle's rigor, including VOPR-style deterministic simulation testing with TLA+ trace validation. A core design idea survives the rewrite: users should care about the model, not the embeddings, the way Postgres users never think about B-trees, while vector databases force everyone to know HNSW, SPFresh and RaBitQ.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Antfly v0.2 rewrites the document store with full-text, vector and graph indexing from Go to pure Zig.</li>
+<li>Motivations: Zig's new std.Io async work, reimplementing the LSM, and TigerBeetle-inspired engineering discipline.</li>
+<li>Testing approach: VOPR-style deterministic simulation with TLA+ trace validation, building on etcd's Raft TLA+ spec.</li>
+<li>Original v0.1 chose Go for readable concurrency and etcd's battle-tested Raft implementation.</li>
+<li>Design philosophy: users should care about the model, not embeddings, unlike vector DBs exposing HNSW/SPFresh/RaBitQ.</li>
+<li>Early proof point: semantically searchable Wikipedia from a laptop using Antfly and Ollama.</li>
+<li>The rewrite was aided by modern coding agents (Codex, Claude, Aider, Pi named), unavailable during v0.1.</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://antfly.io/research/antfly-zig">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p class="meta">No related entity or concept page yet.</p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

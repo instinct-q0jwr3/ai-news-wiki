@@ -1,0 +1,22 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Supercharging transformer residual connections · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/168e231e43db.html">Ver el original</a></p><h1>Supercharging transformer residual connections</h1>
+<p class="meta">type: news-summary · created: 2026-11-24 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Google Research revisits DeepCrossAttention, an ICML 2025 architecture that lets each token mix representations from earlier layers using learned routing and depth-wise cross-attention. It describes experiments in language modeling, synthetic tasks and image classification and relates the approach to attention residuals and hyper-connections.</p>
+<p>The post reports up to threefold faster matching quality and 30-40% parameter reductions in its experimental settings, not universal savings for every transformer or deployment. Depth-wise routing differs from ordinary attention across tokens and introduces implementation and memory considerations. This is a November 2026 explanation of earlier research, not a newly replicated result or a drop-in improvement tested here.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>DCA routes information across depth on a per-token basis</li>
+<li>Mechanism uses learned weights and split query/key/value mixing</li>
+<li>Article describes ICML 2025 work</li>
+<li>Reported gains depend on task and baseline</li>
+<li>Depth attention differs from sequence attention</li>
+<li>Related residual architectures have distinct stability tradeoffs</li>
+<li>No universal speed or parameter reduction is established</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://research.google/blog/supercharging-transformer-residual-connections/">Read the original story</a> · <a href="https://tldr.tech/ai/2026-11-24">TLDR AI issue</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p class="meta">No related entity or concept page yet.</p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

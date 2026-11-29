@@ -1,0 +1,20 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Can modern LLMs actually count the number of b&#x27;s in &quot;blueberry&quot;? · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/d6d8d8a1a8ba.html">Ver el original</a></p><h1>Can modern LLMs actually count the number of b's in "blueberry"?</h1>
+<p class="meta">type: news-summary · created: 2026-09-25 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Max Woolf tests whether modern LLMs can count the b's in 'blueberry' - a descendant of the classic 'strawberry r's' failure. The root cause is tokenization: models see numerical token representations, not letters, so they may know 'straw'+'berry' but not the letter sequence of 'strawberry'.</p>
+<p>The fun is in the failures: models confidently walk through letter-by-letter breakdowns and still land on wrong counts - one reply asserts three b's, 'checks carefully', misses one, then re-derives three again with contradictory step-by-step 'proofs', each stamped with a checkmark.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Tokenization explains letter-counting failures: models see tokens, not characters</li>
+<li>Woolf's test: count the b's in 'blueberry' (correct answer: 2)</li>
+<li>Models produce confident, contradictory letter-by-letter 'proofs' of wrong counts</li>
+<li>One model asserts 3 b's, 'verifies' with a breakdown that actually shows 2, and still concludes 3</li>
+<li>The piece continues his series of probing LLM failure modes with humor</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://minimaxir.com/2025/08/llm-blueberry/">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p class="meta">No related entity or concept page yet.</p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

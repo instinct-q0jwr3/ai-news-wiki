@@ -1,0 +1,19 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/6a268df9aee2.html">Ver el original</a></p><h1>Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines</h1>
+<p class="meta">type: news-summary · created: 2026-10-27 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Google Project Zero compared its two production bug-finding systems on Chrome's V8 JavaScript engine: Fuzzilli, a generative fuzzer, and BigSleep, an LLM-based agentic system. Over the past six months BigSleep found more vulnerabilities than Fuzzilli - 45 versus 37 - with a measured 25% overlap in specific bugs.</p>
+<p>Because the methodology underestimates overlap, dedicated experiments on vulnerabilities reported since 2023 estimated true overlap at roughly 60%. Either way, a substantial share of bugs were findable only by one approach, so Project Zero's recommendation is to run both: fuzzing and LLM analysis remain complementary, and vendors should use each to catch vulnerabilities before users are affected.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>BigSleep (LLM) found 45 V8 bugs in six months vs Fuzzilli's 37</li>
+<li>Measured overlap 25%; dedicated experiments estimate ~60%</li>
+<li>Each approach finds bugs the other misses</li>
+<li>Project Zero recommends running both fuzzing and agentic analysis</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://projectzero.google/2026/10/fuzzing-v-AI.html">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p class="meta">No related entity or concept page yet.</p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

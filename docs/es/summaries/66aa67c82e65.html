@@ -1,0 +1,21 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Introducing Tool Retrieval in the Gemini API · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/66aa67c82e65.html">Ver el original</a></p><h1>Introducing Tool Retrieval in the Gemini API</h1>
+<p class="meta">type: news-summary · created: 2026-11-20 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Google introduces preview support for loading tool parameter schemas only when needed in the Gemini Interactions API. Names and descriptions can remain visible while larger schemas are deferred; a client-side registry option adds a separate lookup round trip.</p>
+<p>The announcement explains that loaded schemas continue to count as input later in a conversation. There is no separate retrieval fee, but this is not token-free operation or guaranteed savings for every workload. The mechanism selects descriptions, not permission to execute the selected actions.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Preview concerns deferred parameter schemas</li>
+<li>Names and descriptions still occupy context</li>
+<li>Client retrieval adds a round trip</li>
+<li>Loaded schemas remain billable input</li>
+<li>Savings depend on unused library size</li>
+<li>Tool selection does not grant execution authority</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/">Read the original story</a> · <a href="https://tldr.tech/ai/2026-11-20">TLDR AI issue</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/google.html">Google</a> · <a href="../entities/gemini.html">Google Gemini</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

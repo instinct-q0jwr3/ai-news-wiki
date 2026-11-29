@@ -1,0 +1,21 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Economics of Open-Weight Inference · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/d9380593f36b.html">Ver el original</a></p><h1>The Economics of Open-Weight Inference</h1>
+<p class="meta">type: news-summary · created: 2026-09-22 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Ornn Data challenges the assumption that each new NVIDIA generation makes the last one obsolete, arguing open-weight demand extends the economic life of older GPUs. Across eleven open-weight and eight closed models on the Artificial Analysis Intelligence Index, the cheapest qualifying open-weight model completes a task at roughly one fifth the cost of a comparable closed model, and self-hosting on rented hardware can reach $0.12 to $0.35 per million output tokens at full utilization.</p>
+<p>The economics invert hardware rankings: on gpt-oss-120b (5.1B active parameters), the A100 produces output more cheaply than the H100 at spot and term prices. Ornn's rental data shows the market agreeing - five-year A100 contracts hold 80% of the one-month price versus 44-60% for Hopper and Blackwell - and the paper notes that long-running agents, batch evaluation and RL tolerate latency, routing price-elastic demand to older hardware.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Cheapest qualifying open-weight model completes tasks at ~1/5 the cost of comparable closed models</li>
+<li>Self-hosting on rented hardware: $0.12-$0.35 per million output tokens at full utilization</li>
+<li>On gpt-oss-120b, A100 output is cheaper than H100 at spot and 3- and 5-year terms</li>
+<li>Five-year A100 rental price holds 80% of one-month price vs 44-60% for Hopper/Blackwell</li>
+<li>Compute-intensive workloads (agents, batch eval, RL) tolerate latency and are hardware-agnostic</li>
+<li>Closed-model token rate cards reset by providers; open weights keep marginal cost predictable</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://data.ornn.com/publications/the-economics-of-open-weight-inference">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p class="meta">No related entity or concept page yet.</p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

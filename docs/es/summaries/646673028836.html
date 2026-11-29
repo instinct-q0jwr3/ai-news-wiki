@@ -1,0 +1,21 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jevmem – automatic project memory for Claude Code, built on Jev · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/646673028836.html">Ver el original</a></p><h1>Jevmem – automatic project memory for Claude Code, built on Jev</h1>
+<p class="meta">type: news-summary · created: 2026-09-25 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Jevmem is automatic project memory for Claude Code, and also works with Cursor and Codex. It records project knowledge as typed, timestamped entries - decisions, constraints, superseded items - each with an id and a confidence score, so 'Use Postgres 16 as the primary store' can formally supersede the older SQLite decision it replaces.</p>
+<p>Setup takes about a minute: you need a TypeSafe AI key for Jev (an OpenAI or Anthropic key is optional), and because hooks do not read the shell profile reliably, the simplest place for it is ~/.jevmem/env.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Automatic project memory for Claude Code; works with Cursor and Codex.</li>
+<li>Typed entries: decisions, constraints, superseded items.</li>
+<li>Each entry carries an id, timestamp and confidence score.</li>
+<li>Superseded decisions link to the entry that replaced them.</li>
+<li>Needs a TypeSafe AI key for Jev; OpenAI/Anthropic key optional.</li>
+<li>Install via ~/.jevmem/env since hooks skip the shell profile.</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://github.com/Avinash-jetwani/jevmem">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/anthropic.html">Anthropic</a> · <a href="../entities/typesafe.html">TypeSafe</a> · <a href="../concepts/agentic-systems.html">Agentic systems</a> · <a href="../concepts/ai-coding-agents.html">AI coding agents and the software pipeline</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

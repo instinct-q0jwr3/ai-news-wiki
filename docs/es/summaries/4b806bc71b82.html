@@ -1,0 +1,22 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Implementing a clear room Z80 / ZX Spectrum emulator with Claude Code · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/4b806bc71b82.html">Ver el original</a></p><h1>Implementing a clear room Z80 / ZX Spectrum emulator with Claude Code</h1>
+<p class="meta">type: news-summary · created: 2026-09-26 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>antirez responds to Anthropic's experiment in which Opus 4.6 wrote a C compiler in Rust under 'clean room' conditions, by way of introducing his own project: a clean-room Z80 / ZX Spectrum emulator written with Claude Code. His critique of Anthropic's methodology: why withhold the ISA documentation, and why Rust, when a C compiler is exactly the kind of giant graph-manipulation program Rust makes hardest? A proper clean-room setup should still give the agent the established computer science - SSA, register allocation, instruction selection and scheduling - synthesized as prerequisite reading.</p>
+<p>Blocking internet access and other compilers' source was the right call, he agrees. Less understandable is the near-zero steering: fine if the goal is showcasing fully autonomous writing of a large project, but not how coding agents are used in practice - anyone who uses them extensively knows a few well-placed hints completely change the quality of the result.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>antirez builds a clean-room Z80/ZX Spectrum emulator with Claude Code</li>
+<li>Critique of Anthropic's Opus 4.6 C-compiler experiment setup</li>
+<li>No ISA docs and Rust were odd choices for a graph-manipulation-heavy program</li>
+<li>Clean room should still include established CS: SSA, register allocation, scheduling</li>
+<li>No internet and no other compilers: right call; near-zero steering: not real-world usage</li>
+<li>A few hints 'here and there' completely change agent output quality</li>
+</ul>
+<p class="meta">Only a short excerpt of the source could be read.</p>
+<h2 id="source">Source</h2>
+<p><a href="http://antirez.com/news/160">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/openai.html">OpenAI</a> · <a href="../entities/anthropic.html">Anthropic</a> · <a href="../concepts/agentic-systems.html">Agentic systems</a> · <a href="../concepts/small-specialist-models.html">Small and specialist models</a> · <a href="../concepts/ai-coding-agents.html">AI coding agents and the software pipeline</a> · <a href="../concepts/compute-buildout.html">Compute and the data-center build-out</a> · <a href="../concepts/ai-policy-regulation.html">AI policy, regulation and litigation</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

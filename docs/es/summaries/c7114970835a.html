@@ -1,0 +1,21 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Embedding EYG in Erlang programs · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/c7114970835a.html">Ver el original</a></p><h1>Embedding EYG in Erlang programs</h1>
+<p class="meta">type: news-summary · created: 2026-10-22 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>This guide shows how to embed the EYG scripting language inside an Erlang application, giving the host program a controlled scripting environment where access to capabilities is tightly governed. The walkthrough builds a minimal Erlang module, my_counters_script, that parses EYG source with eyg@parser:all_from_string and executes it with the interpreter, returning results to the Erlang shell.</p>
+<p>From that starting point the guide layers on the affordances a real embedding needs: pretty-printing of parser errors and runtime values so failures are presentable to users, and composable EYG packages installed as the toolkit. The appeal for Erlang and BEAM hosts is that EYG scripts run under explicit control of what they can reach, making the pattern suitable for exposing safe user scripting on top of a long-running system. All code is available in a linked example repository.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>EYG can be embedded in Erlang to give applications a tightly controlled scripting environment</li>
+<li>A minimal module parses EYG source with eyg@parser:all_from_string and executes it via the interpreter</li>
+<li>Pure, self-contained EYG programs run with no additional setup</li>
+<li>The guide adds pretty-printing for parser errors and runtime values for user-facing output</li>
+<li>EYG's toolkit is composable: packages are installed per need</li>
+<li>The pattern suits BEAM hosts that want safe user scripting on long-running systems</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://eyg.run/guides/embedding-eyg-in-erlang-programs">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p class="meta">No related entity or concept page yet.</p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

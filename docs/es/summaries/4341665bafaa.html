@@ -1,0 +1,20 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Nordic Token Tax · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/4341665bafaa.html">Ver el original</a></p><h1>The Nordic Token Tax</h1>
+<p class="meta">type: news-summary · created: 2026-11-03 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>A Nordic AI consultancy measured something every non-English business suspects and few have quantified: the same sentence costs more tokens - and therefore more money and more latency - in Swedish, Norwegian, Danish and Finnish than in English. They sent 3,000 identical sentences (from the FLORES-200 and NTREX-128 research datasets) through twelve flagship models from nine labs and counted what each billed. Every model charged more for every Nordic language than for English: 32-68% more for Swedish, up to 2x for Finnish.</p>
+<p>The mechanism is BPE tokenizer construction, explained cleanly: vocabularies are built once from training text by greedily gluing frequent character pairs into entries, so common English words like 'meeting' become single tokens while their Swedish equivalents get split into pieces ('mö' + 'tet'). More tokens means higher bills and slower responses, since models generate one token at a time.</p>
+<p>The practical consequence lands on pricing and product decisions: a model priced per token has a built-in language tax that never appears on the rate card, and it falls hardest on exactly the markets - smaller languages - with the least leverage to negotiate. For European enterprises budgeting agent workloads, 'tokens per task' is not a constant; it's a function of the language your customers speak.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Every tested model charges more tokens for the same content in Swedish, Norwegian, Danish and Finnish than in English: +32-68% for Swedish, up to 2x for Finnish</li>
+<li>3,000 identical sentences (FLORES-200/NTREX-128) through 12 flagship models from 9 labs, as of Nov 1, 2026</li>
+<li>Cause: BPE vocabularies are built from (mostly English) training text, so non-English words fragment into more tokens</li>
+<li>A hidden language tax on per-token pricing - more tokens also means slower generation</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://research.klang.ai/papers/the-nordic-token-tax">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p class="meta">No related entity or concept page yet.</p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

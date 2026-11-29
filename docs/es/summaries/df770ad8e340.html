@@ -1,0 +1,18 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>llm 0.37 · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795954810"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/df770ad8e340.html">Ver el original</a></p><h1>llm 0.37</h1>
+<p class="meta">type: news-summary · created: 2026-11-03 · updated: 2026-11-29 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Simon Willison's llm CLI hits 0.37 with about two months of accumulated work: support for gpt-6.1-sol and gpt-6.1-terra, a new 'llm openai endpoint add' command for OpenAI-compatible endpoints, and a new default model - gpt-6-luna, half the price of the previous default. Embeddings now handle mixed binary content types, needed for models like Gemini Embedding 2 that embed text, audio, images and video.</p>
+<p>The most quotable part is the maintainer note on AI-assisted PRs. Where many open-source maintainers complain about a flood of low-quality machine-written pull requests, Willison reports the opposite experience on this project: he triages them with Opus 5.5 and GPT-6 Astra, treats them as 'bug reports with attached examples,' sometimes landing them and sometimes reimplementing the fix himself. This release credits 12 contributors, almost all AI-assisted, and he says the review burden was smaller than expected. A small data point in the maintainer-burnout debate: the flood is manageable if you fight model output with model review.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>llm 0.37: gpt-6.1 model support, easier OpenAI-compatible endpoint config, new cheaper default (gpt-6-luna), mixed-media embeddings</li>
+<li>Willison on AI-assisted PRs: not a problem - he triages them with Opus 5.5 and GPT-6 Astra and treats them as 'bug reports with attached examples'</li>
+<li>12 contributors credited, nearly all AI-assisted; review burden 'wasn't nearly as great as I expected'</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://simonwillison.net/2026/Nov/2/llm/">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/openai.html">OpenAI</a> · <a href="../entities/google.html">Google</a> · <a href="../entities/gemini.html">Google Gemini</a> · <a href="../concepts/ai-price-war.html">The frontier model price war</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>
