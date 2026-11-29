@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-11-29",
+ "date": "2026-11-29",
+ "status": "provisional",
+ "reserve": "a59b02ef39d7",
+ "picks": [
+  {
+   "id": "deb7ad1fed82",
+   "front": "Models",
+   "source": "github.com",
+   "why": "An open Apache-2.0 full-duplex voice model with honest limits: the 4B is fast and conversational but reasons far less and cannot call tools."
+  },
+  {
+   "id": "e265c8a8332b",
+   "front": "Education",
+   "source": "cs.virginia.edu",
+   "why": "The 1981 Smalltalk design paper, read in full, is a durable account of why iterating on the language itself matters."
+  },
+  {
+   "id": "83382a6e695a",
+   "front": "Engineering",
+   "source": "tomshardware.com",
+   "why": "A 24 KB assembly OS running a small LLM is a vivid minimal-inference demo, with every number self-benchmarked."
+  },
+  {
+   "id": "1cee37a29d3a",
+   "front": "Society",
+   "source": "quillette.com",
+   "why": "A signed counter-doom essay that shows which extinction-scenario assumptions it does and does not engage."
+  },
+  {
+   "id": "d73d73003171",
+   "front": "Products",
+   "source": "pippin.chat",
+   "why": "A fragment-key encrypted room for answering coding agents from a phone, with security claims that are self-published."
+  }
+ ]
+}

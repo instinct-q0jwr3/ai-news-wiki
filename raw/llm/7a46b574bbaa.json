@@ -1,0 +1,13 @@
+{
+ "id": "7a46b574bbaa",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The Show HN post introduces ClawdTime, a computer-use agent for long-running tasks that FaceTimes its owner when it needs input or has something to show, zooming into the relevant window, and that the owner can also call to run tasks. The author says the motivation is long Codex or Claude jobs, such as coding or video editing, that stall while they are away from their computer. The captured product page is a thin shell: it shows the prompts 'Ask in plain words,' 'Click the mascot to open the chat,' a talk button and an example instruction to find a phone case and add it to a cart, with no pricing, privacy, security or technical detail. Nothing about permissions, how screen content is handled or how well it works was read, so the description rests on the author's post.",
+ "highlights": [
+  "ClawdTime is a computer-use agent that FaceTimes the owner when a long task needs input or has something to show.",
+  "The author wants to operate their computer remotely during long Codex or Claude tasks, such as coding or video editing.",
+  "The owner can also FaceTime the agent to start tasks.",
+  "The captured page is a thin shell with a demo prompt and no pricing, privacy, security or technical details.",
+  "Claims come from the author's own post and were not tested."
+ ]
+}

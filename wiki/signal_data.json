@@ -3302,5 +3302,61 @@
   "thin": 6,
   "total": 33,
   "unreadable": 0
+ },
+ "2026-11-29": {
+  "ok": 10,
+  "paywall": 4,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Models",
+    "id": "deb7ad1fed82",
+    "minutes": 8,
+    "source": "github.com",
+    "title": "Show HN: Sophon-Realtime-4B – open full-duplex voice model for a 24 GB GPU",
+    "why": "An open Apache-2.0 full-duplex voice model with honest limits: the 4B is fast and conversational but reasons far less and cannot call tools."
+   },
+   {
+    "cat": "ok",
+    "front": "Education",
+    "id": "e265c8a8332b",
+    "minutes": 21,
+    "source": "cs.virginia.edu",
+    "title": "Learning Smalltalk with AI after reading a 1981 paper",
+    "why": "The 1981 Smalltalk design paper, read in full, is a durable account of why iterating on the language itself matters."
+   },
+   {
+    "cat": "ok",
+    "front": "Engineering",
+    "id": "83382a6e695a",
+    "minutes": 6,
+    "source": "tomshardware.com",
+    "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+    "why": "A 24 KB assembly OS running a small LLM is a vivid minimal-inference demo, with every number self-benchmarked."
+   },
+   {
+    "cat": "ok",
+    "front": "Society",
+    "id": "1cee37a29d3a",
+    "minutes": 55,
+    "source": "quillette.com",
+    "title": "Will We All Go Together When We Go?",
+    "why": "A signed counter-doom essay that shows which extinction-scenario assumptions it does and does not engage."
+   },
+   {
+    "cat": "ok",
+    "front": "Products",
+    "id": "d73d73003171",
+    "minutes": 2,
+    "source": "pippin.chat",
+    "title": "Show HN: Pippin – Message your agents from any device",
+    "why": "A fragment-key encrypted room for answering coding agents from a phone, with security claims that are self-published."
+   }
+  ],
+  "reserve": "a59b02ef39d7",
+  "status": "provisional",
+  "thin": 1,
+  "total": 16,
+  "unreadable": 1
  }
 }

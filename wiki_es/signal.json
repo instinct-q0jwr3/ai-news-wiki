@@ -20,5 +20,27 @@
    "title": "La IA no es tan peligrosa",
    "why": "Un ensayo sereno contra el catastrofismo, útil para ver qué afirmaciones del tranquilizador abordan y cuáles no."
   }
+ },
+ "2026-11-29": {
+  "deb7ad1fed82": {
+   "title": "Sophon-Realtime-4B, un modelo de voz abierto full-duplex para una GPU de 24 GB",
+   "why": "Un modelo de voz full-duplex abierto con licencia Apache-2.0 y límites honestos: el de 4B es rápido y conversacional, pero razona mucho menos y no puede llamar a herramientas."
+  },
+  "e265c8a8332b": {
+   "title": "Aprender Smalltalk con IA tras leer un artículo de 1981",
+   "why": "El artículo de diseño de Smalltalk de 1981, leído entero, explica con solidez por qué importa iterar sobre el propio lenguaje."
+  },
+  "83382a6e695a": {
+   "title": "Un sistema operativo de 24 KB que arranca en 74 ms ejecuta un LLM",
+   "why": "Un sistema operativo de 24 KB en ensamblador que ejecuta un LLM pequeño es una demostración vistosa de inferencia mínima, con todas las cifras de elaboración propia."
+  },
+  "1cee37a29d3a": {
+   "title": "¿Nos iremos todos juntos cuando nos vayamos?",
+   "why": "Un ensayo firmado contra el catastrofismo que muestra qué supuestos de los escenarios de extinción aborda y cuáles no."
+  },
+  "d73d73003171": {
+   "title": "Pippin: escribe a tus agentes desde cualquier dispositivo",
+   "why": "Una sala cifrada con clave en el fragmento de la URL para contestar a agentes de programación desde el móvil, con afirmaciones de seguridad publicadas por el propio proyecto."
+  }
  }
 }
