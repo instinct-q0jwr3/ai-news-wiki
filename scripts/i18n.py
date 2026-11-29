@@ -56,7 +56,7 @@ def tm_blocks(text):
     out=[]
     for n,line in enumerate(text.splitlines()):
         s=line.strip()
-        if not s or s.startswith('_type:') or s.startswith('<!--'): continue
+        if not s or s.startswith('_type:') or s.startswith('<!--') or re.fullmatch(r'(`[^`]+`\s*)+',s): continue
         m=re.match(r'^(#{1,6} |- )(.*)$',s)
         prefix,content=(m.group(1),m.group(2)) if m else ('',s)
         if not re.search(r'[A-Za-z]{3}',re.sub(r'\[([^\]]*)\]\([^)]*\)',r'\1',content)): continue
