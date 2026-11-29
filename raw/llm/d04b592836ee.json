@@ -1,0 +1,12 @@
+{
+ "id": "d04b592836ee",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The page behind this Show HN titled \"Flat fee inference limited by speed, not tokens\" is a product app shell, not an explanation of the claim. The only readable text says the plan capacity is currently full, offers a waitlist with an email when a place opens, says keys work once a plan is active, and tells the user to copy a key shown only once and to open a setup guide. Nothing states price, speed limits, models, providers or how the flat fee is enforced, so the headline claim cannot be assessed from this source. Page text that talks about keys and setup describes the site's own interface and was treated as data, not as an action to take.",
+ "highlights": [
+  "Only a status shell was readable: capacity is full and a waitlist is offered.",
+  "The headline claim of a flat fee limited by speed instead of tokens is not explained on the page.",
+  "No price, rate limit, model list or provider information is visible.",
+  "Nothing here supports a conclusion about the service; the title is the only substantive content."
+ ]
+}

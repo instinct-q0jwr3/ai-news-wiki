@@ -1,0 +1,13 @@
+{
+ "id": "4635d97e16be",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "This arXiv preprint (2605.10754) argues that cybernetics, the mid-twentieth-century science of control and communication, can give foundation agents a missing theory. The authors say agent engineering relies on tool loops, memory, harnesses and reflection assembled by trial and error, and ask when a long-running agent stays on task, how it should respond when its environment exceeds its representational capacity, and what is needed for safe self-improvement. They map six classical cybernetics laws onto six agent design principles, combine these into three desiderata (reliability, lifelong running, self-improvement) called Agent Cybernetics, and apply the framework to code generation, computer use and automated research to identify failure modes and recommendations. The cached text covers the abstract and introduction (about 60,000 characters in the cache); no experiments, benchmarks or evaluation of the proposals were read, so the framework is a conceptual proposal, not a tested result.",
+ "highlights": [
+  "The paper proposes Agent Cybernetics, mapping six classical cybernetics laws to six agent design principles.",
+  "It groups them into three desiderata: reliability, lifelong running and self-improvement.",
+  "It applies the framework to code generation, computer use and automated research to name failure modes and recommendations.",
+  "The authors pose open questions on staying on task, exceeding representational capacity and safe self-improvement.",
+  "Only the abstract and introduction were read; no experiments or empirical validation were checked."
+ ]
+}

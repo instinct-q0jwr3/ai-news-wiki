@@ -1,0 +1,13 @@
+{
+ "id": "998c07687081",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "CyberScoop reports that a group of academic and industry cryptographers formed the Cryptography Incident Review Group (CIRG) to review advances in cryptanalysis and help organizations respond to possible encryption breaks. Its website lists 21 members from universities and research institutions in the United States, Europe and Asia plus industry, serving in a personal capacity, and advises on disclosure, communication with affected parties and resilience planning; a statement marked Forthcoming had not been published. Steve Weis, a security researcher who now works at Anthropic, announced it and wrote on X that CIRG is an independent group, not an Anthropic group, and that his post was not an intentional vague announcement. The article places this amid weekend rumors, including a Guardian report of unconfirmed cryptography-related findings at frontier AI labs. Coinbase said it saw no specific, actionable information indicating an immediate practical threat and that rumors of a polynomial-time factoring method were not confirmed, while citing work lowering quantum resource estimates and AI-assisted research that found weaknesses in a proposed post-quantum signature design. Anthropic did not respond to CyberScoop; no official finding had been released, and the site does not say how CIRG selects incidents or publishes results.",
+ "highlights": [
+  "CIRG lists 21 members from the US, Europe and Asia who serve in a personal capacity; its statement is marked Forthcoming.",
+  "Steve Weis, who works at Anthropic, said CIRG is independent and not an Anthropic group.",
+  "No official announcement or finding about an AI-driven cryptographic break had been released as of the article.",
+  "Coinbase said it saw no specific, actionable evidence of an immediate practical threat and called factoring rumors unconfirmed.",
+  "CIRG has not said whether it relates to the AI debate, how it picks incidents, how it will publish, or whether it has authority."
+ ]
+}

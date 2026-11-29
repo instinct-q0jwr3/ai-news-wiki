@@ -1,0 +1,12 @@
+{
+ "id": "a6c5b19d1e7d",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "This is a GitHub commit page, not an article. Commit fc671dd in the zkpstandard/latticefrontier repository changes one line of an event schedule (index.html): the 12:00 to 12:30 panel in the morning session is renamed from \"Understanding the Anthropic results\" to \"Discussion\". The same morning lists talks titled \"Quantum Algorithms for Lattices\" (Dan Boneh, Stanford) and \"AI for Code-Based Cryptanalysis\" (Aayush Jain, CMU), both marked as prompt talks. The Hacker News title calls it an MIT cryptography workshop, which the page excerpt does not confirm, and it shows nothing about what the Anthropic results are, who made the edit, why, or whether the event is real or a draft, and the commit message is just \"ckpt\". It surfaced in a feed during the weekend of rumors about AI and cryptography, but the diff alone is not evidence of any finding. Only the one-line wording change and the listed titles are established.",
+ "highlights": [
+  "Commit fc671dd edits one line: the 12:00-12:30 panel title changes from \"Understanding the Anthropic results\" to \"Discussion\".",
+  "The schedule lists \"Quantum Algorithms for Lattices\" (Dan Boneh, Stanford) and \"AI for Code-Based Cryptanalysis\" (Aayush Jain, CMU) as prompt talks.",
+  "The commit message is only \"ckpt\"; the page gives no author reason, date or description of any result.",
+  "The diff confirms a title edit on a schedule page and nothing about any cryptographic finding or the event's status."
+ ]
+}

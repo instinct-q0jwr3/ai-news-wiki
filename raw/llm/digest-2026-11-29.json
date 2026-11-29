@@ -4,7 +4,8 @@
  "model": "agent-pass",
  "lead": [
   "Sunday's early additions span the practical and the polemical: a tool for answering coding agents from a phone, a 24 KB assembly OS that runs a small language model without Linux, and a cognitive scientist's rebuttal of AI extinction scenarios.",
-  "Sunday midday adds a cluster on self-improvement claims from DeepMind, mostly seen through headlines because the FT pages were unreachable, plus a developer-commissioned DeepSeek safety evaluation and a historical Smalltalk paper."
+  "Sunday midday adds a cluster on self-improvement claims from DeepMind, mostly seen through headlines because the FT pages were unreachable, plus a developer-commissioned DeepSeek safety evaluation and a historical Smalltalk paper.",
+  "Sunday night adds an independent cryptographers' review group and a schedule edit amid unconfirmed AI-and-encryption rumors, a fictional sketch of a founder who replaces most of his engineers with agents, and two preprint-based items on how chatbots assign blame and how agents might be designed with control theory. Several items are headline-only or anecdotal and are marked that way."
  ],
  "sections": [
   {
@@ -56,6 +57,38 @@
     "e611cc02cd13",
     "4b7a8b38e9cc",
     "a97af91ddd1a"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Cryptography rumors and a review group",
+   "intro": "A new independent review group of 21 cryptographers and a one-line schedule edit sit inside a weekend of unconfirmed rumors about AI and encryption; neither source shows a finding.",
+   "stories": [
+    "998c07687081",
+    "a6c5b19d1e7d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Agents, advice and bias",
+   "intro": "A fictional owner who cuts his engineers, a cybernetics framework for foundation agents, a pair of preprints on gender bias in chatbot verdicts, and a headline-only report on life advice in ChatGPT chats.",
+   "stories": [
+    "335d194f6209",
+    "4635d97e16be",
+    "ad0c71b60d55",
+    "10f8fe6eac11"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Account bans, speculation and thin pages",
+   "intro": "A self-reported Google account freeze, a hypothetical about training penalties, a headline-only letter reaction, a gTLD application data page and a waitlist shell.",
+   "stories": [
+    "8754516f1ba8",
+    "6e196eb63006",
+    "6045c5255ed4",
+    "bf7f868d8b79",
+    "d04b592836ee"
    ],
    "concepts": []
   }

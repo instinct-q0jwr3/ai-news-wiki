@@ -1,0 +1,14 @@
+{
+ "id": "ad0c71b60d55",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Popular AI summarizes research on gender bias in chatbot judgments of conflicts. A June 2026 preprint from the University of Science and Technology of China and Eastern Institute of Technology, Ningbo introduced GAMA-Bench, 1,298 paired scenarios in which only gender-related details change, tested on 10 models including GPT-5.2, GPT-5.4, Gemini 2.5 and 3 Pro, DeepSeek V4 Pro, Qwen, Kimi, MiniMax and Doubao variants. In intimate conflicts men received full blame about 23 percentage points more often, accusatory or instructional replies about 14 points more often, about 3.3 more punitive words per reply, while empathy toward the responsible person was about 9 points more frequent for women; public disputes showed smaller gaps, about 6 points more full blame for men. The article stresses that the romantic design changes actor and partner together, so it cannot separate harsher treatment of men from protectiveness toward women. A separate October 2026 preprint on 11,270 r/AmItheAsshole disputes across four models found the odds of blame fell 9% to 52% when the judged person was a woman, and rose by a factor of 2.7 to 9.2 when the other person was a woman. This is a newsletter reading of preprints, not peer-reviewed results, and the excerpt ends partway through the discussion.",
+ "highlights": [
+  "GAMA-Bench (1,298 paired scenarios, 10 models) found men blamed fully about 23 points more often in intimate conflicts.",
+  "Accusatory or instructional replies were about 14 points more frequent and punitive wording about 3.3 words longer for men; empathy for the responsible person was about 9 points higher for women.",
+  "Public disputes showed the same direction with smaller gaps, such as roughly 6 points more full blame for men.",
+  "The romantic design changes both parties' genders at once, so it cannot tell harsher treatment of men from protectiveness toward women.",
+  "A separate October preprint on 11,270 Reddit disputes found odds of blame fell 9% to 52% for a woman judged and rose 2.7 to 9.2 times when the other party was a woman.",
+  "Both sources are preprints summarized by a newsletter; gaps are in response frequencies, not relative increases, and the excerpt is cut off."
+ ]
+}
