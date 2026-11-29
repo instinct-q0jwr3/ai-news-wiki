@@ -1,6 +1,6 @@
 # COO Jen Wong says 80%+ of Reddit's monetization comes from logged-in users whose time on the site rises from 5 min/day in year one to 40 min/day by year five
 
-_type: news-summary · created: 2026-11-28 · updated: 2026-11-28 · confidence: high_
+_type: news-summary · created: 2026-11-28 · updated: 2026-11-29 · confidence: high_
 
 `techmeme` `external-evaluation`
 

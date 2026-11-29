@@ -1,0 +1,13 @@
+{
+ "id": "83382a6e695a",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Tom's Hardware covers a hobbyist project that deletes Linux entirely and runs a Qwen3-0.6B model inside a 24,252-byte operating system written from scratch in pure x86-64 assembly. The Multiboot binary boots in 74 to 94 milliseconds straight into 64-bit Long Mode, wakes every core over APIC, maps the 614 MiB of Q8_0 weights from physical RAM, and serves multi-turn chat over VGA, PS/2 and serial. The author's head-to-head benchmarks against llama.cpp on the same AMD EPYC 7642 claim 23.67 versus 16.63 tokens per second on one thread (+42%) and up to +54% at four threads, with a diskless 2 GiB Proxmox VM demo reaching the prompt in under five seconds. Output is reported bit-exact across thread counts and at 0.99965 cosine similarity against PyTorch FP32 over 64 greedy tokens. All performance numbers are self-benchmarked by the developer and relayed by the article; the model is a 0.6B-parameter system, so the result is a demonstration of minimal-OS inference rather than a practical serving stack.",
+ "highlights": [
+  "A from-scratch 24 KB x86-64 assembly OS runs Qwen3-0.6B with no Linux, libc, C or Rust underneath, booting in 74-94 ms.",
+  "Self-reported benchmarks claim 42-54% faster decoding than llama.cpp on the same EPYC 7642 at low thread counts, narrowing to +31% at 16 threads.",
+  "The whole system, OS plus inference, boots to a chat prompt in under 5 seconds on a diskless 2 GiB VM.",
+  "Output is claimed bit-exact across thread counts and 0.99965 cosine-similar to PyTorch FP32.",
+  "All numbers are the developer's own, relayed by Tom's Hardware, and involve a small 0.6B model rather than a production workload."
+ ]
+}

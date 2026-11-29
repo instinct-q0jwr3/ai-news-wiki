@@ -1,0 +1,27 @@
+{
+ "id": "2026-11-29",
+ "schema": 3,
+ "model": "agent-pass",
+ "lead": [
+  "Sunday's early additions span the practical and the polemical: a tool for answering coding agents from a phone, a 24 KB assembly OS that runs a small language model without Linux, and a cognitive scientist's rebuttal of AI extinction scenarios."
+ ],
+ "sections": [
+  {
+   "title": "Agent tooling and bare-metal inference",
+   "intro": "Pippin lets you answer coding agents from your phone over end-to-end-encrypted rooms, while a hobbyist project runs Qwen3-0.6B inside a 24 KB pure-assembly OS that boots in under 100 milliseconds.",
+   "stories": [
+    "d73d73003171",
+    "83382a6e695a"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "The argument over AI doom",
+   "intro": "A Quillette essay by a veteran cognitive scientist takes apart canonical AI extinction scenarios and urges focus on narrow, concrete harms instead.",
+   "stories": [
+    "1cee37a29d3a"
+   ],
+   "concepts": []
+  }
+ ]
+}

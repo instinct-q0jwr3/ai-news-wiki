@@ -162,9 +162,26 @@ def cache_entry(x):
 def save_entry(x,status,text,note='',kind=None):
     f=CACHE/f"{x['id']}.json"
     fails=0
-    if status=='error' and f.exists():
-        try: fails=int(json.loads(f.read_text()).get('fails',0))+1
-        except Exception: fails=1
+    old=None
+    if f.exists():
+        try: old=json.loads(f.read_text())
+        except Exception: old=None
+    if status=='error' and old:
+        fails=int(old.get('fails',0))+1
+        # A failed refetch must not downgrade valid content to error. Feed
+        # URLs drift (tracking params, .html suffixes), which re-opens the
+        # fetch for a story whose text we already hold; when that refetch
+        # fails, keep the ok/thin entry with its original fetch stamp,
+        # record the failed attempt visibly, and bind the drifted URL via
+        # feed_url so later passes hit the cache instead of retrying.
+        if old.get('status') in ('ok','thin') and old.get('text'):
+            old['feed_url']=x.get('url')
+            old['refetch_error']=(note or 'fetch failed')[:160]
+            old['refetch_error_at']=dt.datetime.now(dt.timezone.utc).isoformat()
+            if kind: old['refetch_block']=kind
+            old['fails']=fails
+            f.write_text(json.dumps(old,ensure_ascii=False))
+            return
     d={'url':x.get('url'),'fetched_at':dt.datetime.now(dt.timezone.utc).isoformat(),'status':status,'note':note,'text':text[:MAX_TEXT]}
     if kind: d['block']=kind
     if fails: d['fails']=fails
