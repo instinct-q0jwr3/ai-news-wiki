@@ -41,3 +41,65 @@ def check_es_pair(en_text,es_text):
     if bullets_of(en_b)!=bullets_of(es_b): probs.append('bullet count differs from the English page')
     if not re.search(r'^# \S',es_text,re.M): probs.append('missing title')
     return probs
+
+# ---- Paragraph-level translation memory (daily / weekly digests) -------------------
+# wiki_es/tm.json maps tm_key(English block) -> Spanish block. Digest pages are rebuilt
+# every pass and mostly keep earlier paragraphs unchanged, so a block-level memory keeps
+# the Spanish page current without re-translating the whole page each time.
+import json
+def tm_key(block): return hashlib.sha1(re.sub(r'\s+',' ',block).strip().encode()).hexdigest()[:12]
+def tm_load():
+    f=WIKI_ES/'tm.json'
+    return json.loads(f.read_text()) if f.exists() else {}
+def tm_blocks(text):
+    """Translatable blocks of an English page: (line_index, kind, prefix, content)."""
+    out=[]
+    for n,line in enumerate(text.splitlines()):
+        s=line.strip()
+        if not s or s.startswith('_type:') or s.startswith('<!--'): continue
+        m=re.match(r'^(#{1,6} |- )(.*)$',s)
+        prefix,content=(m.group(1),m.group(2)) if m else ('',s)
+        if not re.search(r'[A-Za-z]{3}',re.sub(r'\[([^\]]*)\]\([^)]*\)',r'\1',content)): continue
+        out.append((n,prefix,content))
+    return out
+RULES=[
+ (r'^AI in the news - (\S+)$',lambda m:f'La IA en las noticias - {m.group(1)}'),
+ (r'^Week (\S+)$',lambda m:f'Semana {m.group(1)}'),
+ (r'^Updated: (`.*`)$',lambda m:f'Actualizado: {m.group(1)}'),
+ (r'^Sources: (.*)\.$',lambda m:'Fuentes: '+m.group(1).replace(', and ',' y ').replace(' and ',' y ')+'.'),
+ (r'^Digest drawn from (\d+) feed entries first observed on (\S+?)\. Each inline story link opens a generated summary with its original source\.$',lambda m:f'Resumen elaborado a partir de {m.group(1)} entradas de feeds observadas por primera vez el {m.group(2)}. Cada enlace de historia abre un resumen generado con su fuente original.'),
+ (r'^Synthesis of (\d+) unique stories first observed in (\S+?)\. Each inline story link opens a generated summary with its original source\.$',lambda m:f'Síntesis de {m.group(1)} historias únicas observadas por primera vez en {m.group(2)}. Cada enlace de historia abre un resumen generado con su fuente original.'),
+ (r'^(.+): (\d+) feed entries$',lambda m:f'{m.group(1)}: {m.group(2)} entradas de feeds'),
+ (r'^_(\d+) feed entries processed this day\. Each briefing link opens the full story page; the complete list lives under Stories\._$',lambda m:f'_{m.group(1)} entradas de feeds procesadas este día. Cada enlace del resumen abre la página completa de la historia; la lista completa está en Historias._'),
+ (r'^Concepts: (.*)$',lambda m:'Conceptos: '+m.group(1)),
+ (r'^(Sources|Tensions and open debates|Coverage appendix)$',lambda m:{'Sources':'Fuentes','Tensions and open debates':'Tensiones y debates abiertos','Coverage appendix':'Apéndice de cobertura'}[m.group(1)]),
+]
+_prose=None
+def _norm(t): return re.sub(r'\s+',' ',t).strip()
+def _seed():
+    global _prose
+    if _prose is None:
+        _prose=[]
+        for f in (WIKI_ES/'summaries').glob('*.md') if (WIKI_ES/'summaries').exists() else []:
+            en=WIKI/'summaries'/f.name
+            if not en.exists(): continue
+            def para(t,h):
+                m=re.search(r'^## '+h+r'\n\n(.*?)\n\n',t,re.M|re.S); return _norm(m.group(1)) if m else ''
+            e,x=para(en.read_text(),'Summary'),para(f.read_text(),'Resumen')
+            if e and x: _prose.append((e,x))
+    return _prose
+def tm_apply(text,tm):
+    lines=text.splitlines(); done=total=0
+    for n,prefix,content in tm_blocks(text):
+        total+=1
+        es=tm.get(tm_key(content))
+        if es is None:
+            for pat,fn in RULES:
+                m=re.match(pat,content.strip())
+                if m: es=fn(m); break
+        if es is None:
+            c=_norm(content)
+            for e,x in _seed():
+                if c.startswith(e): es=x+c[len(e):].replace('[read more]','[leer más]'); break
+        if es is not None: lines[n]=prefix+es; done+=1
+    return '\n'.join(lines)+'\n',done,total

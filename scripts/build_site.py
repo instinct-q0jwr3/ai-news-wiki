@@ -274,6 +274,10 @@ def build(lang,outdir):
             _t=es_text(p)
             if _t is not None:
                 text=_t; title=tp(p); pending='stale' if es_stale(p) else False
+            elif p.parent.name in ('daily','weekly'):
+                from i18n import tm_apply,tm_load
+                text,_d,_n=tm_apply(text,tm_load()); title=text.splitlines()[0][2:].strip() if text.startswith('# ') else title
+                pending=False if _d>=_n else 'partial'; _prog_tm=(_d,_n)
             else: pending='missing'
         if p.name=='log.md':
             _l=text.split('\n'); _e=[l for l in _l if l.startswith('## ')]
@@ -282,6 +286,7 @@ def build(lang,outdir):
         banner=''
         if pending=='missing': banner='<p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="__EN__">Ver el original</a></p>'
         elif pending=='stale': banner='<p class="langnote">Esta traducción es anterior a la última actualización del original en inglés y puede estar incompleta. <a href="__EN__">Ver el original</a></p>'
+        if pending=='partial': banner=f'<p class="langnote">Traducción parcial: {_prog_tm[0]} de {_prog_tm[1]} bloques traducidos. El resto se muestra en inglés. <a href="__EN__">Ver el original</a></p>'
         if banner: banner=banner.replace('__EN__',rel+'../'+relpath.as_posix())
         body=render_md(text)
         if LANG=='es' and pending!='missing' and title!=title_of(p):

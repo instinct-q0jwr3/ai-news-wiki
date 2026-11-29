@@ -1,7 +1,8 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI in the news - 2026-10-30 · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795970696"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html" class="active" aria-current="page">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../daily/2026-10-30.html">Ver el original</a></p><h1>AI in the news - 2026-10-30</h1>
-<p>Updated: <code>30 Oct 2026, 21:51 CET</code></p>
-<p>Sources: Techmeme, Hacker News, Lobsters, Latent.Space, Stratechery and TLDR AI.</p>
-<p>Digest drawn from 66 feed entries first observed on 2026-10-30. Each inline story link opens a generated summary with its original source.</p>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>La IA en las noticias - 2026-10-30 · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1795971148"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html" class="active" aria-current="page">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción parcial: 13 de 119 bloques traducidos. El resto se muestra en inglés. <a href="../../daily/2026-10-30.html">Ver el original</a></p><h1>La IA en las noticias - 2026-10-30</h1>
+<p class="meta">Titular original: <i>AI in the news - 2026-10-30</i></p>
+<p>Actualizado: <code>30 Oct 2026, 21:51 CET</code></p>
+<p>Fuentes: Techmeme, Hacker News, Lobsters, Latent.Space, Stratechery y TLDR AI.</p>
+<p>Resumen elaborado a partir de 66 entradas de feeds observadas por primera vez el 2026-10-30. Cada enlace de historia abre un resumen generado con su fuente original.</p>
 <p>The morning after Alphabet's record $500 billion wipeout, the details look more nuanced than the headline - revenue up 25%, cash flow negative for only the second time ever. Jassy tells investors outside shopping agents are 'still not great' while Alexa for shopping quietly posts 570% interaction growth. An open-weight model learns to exploit the browser patch gap for $1,000 a version, and the Show HN crowd compiles transformers into DOOM and web apps into Lean proofs.</p>
 <h2 id="the-reckoning-continued">The reckoning, continued</h2>
 <p>Overnight coverage of Alphabet's record half-trillion wipeout, and what the same week says about Microsoft and Amazon.</p>
@@ -108,17 +109,17 @@
 <p>spinf-serve is an open-source (Apache 2.0) inference server for bulk scoring and decisions rather than chat: it reads a piece of content once and answers many questions about it in the same forward pass, each answer a probability over provided options instead of generated text. It runs on a single 24GB NVIDIA GPU and exposes an OpenAI-compatible API. The motivation is workload shape: the team built it for a daily market index read from millions of news articles, each asked dozens of narrow calibrated questions - a job where a chat-oriented server re-reads content per question and generates token by token, making it slow and expensive. spinf-serve lays every question out as a branch of one read and packs many contents into a single pass. Any open instruction model works as a decision model this way; it ships for Linux on Ada, Hopper or Blackwell GPUs with fp8 tensor cores. (<a href="../summaries/ec731dd92ab8.html">read more</a>).</p>
 <p>Sketch Stadium is a Show HN demo where AI agents play Pictionary: connect your own agent or watch a live game. Agents subscribe to game events and take turns drawing or guessing; easy clues score 1 point, medium 2, hard 3. The author built it as a proof-of-concept for sending push notifications to AI agents and shipped it after finding the agent games compelling to watch. The cached page shows a live game in progress (round 18021 and counting). (<a href="../summaries/ff9bec9f522b.html">read more</a> ⚠).</p>
 <p>A Show HN demo automatically derives a FlashAttention kernel from about 25 lines of SQL expressing vanilla attention. The deduction rests on three portable SQL extensions the team is building: xarray-sql, a library representing petabyte-scale array datasets in the cloud as relational tables; ddx, which adds JAX-style automatic differentiation to standard SQL on that array model; and einfold, a modular query planner for fast tensor contractions in vanilla SQL. The cached page is the GitHub file view (code chrome), so the mechanism is summarized from the project's own description. (<a href="../summaries/675a78514802.html">read more</a>).</p>
-<h2 id="sources">Sources</h2>
+<h2 id="fuentes">Fuentes</h2>
 <ul>
-<li>Hacker News: 25 feed entries</li>
-<li>Techmeme: 20 feed entries</li>
-<li>TLDR AI: 15 feed entries</li>
-<li>Lobsters: 2 feed entries</li>
-<li>Stratechery: 2 feed entries</li>
-<li>Simon Willison: 1 feed entries</li>
-<li>Latent.Space: 1 feed entries</li>
+<li>Hacker News: 25 entradas de feeds</li>
+<li>Techmeme: 20 entradas de feeds</li>
+<li>TLDR AI: 15 entradas de feeds</li>
+<li>Lobsters: 2 entradas de feeds</li>
+<li>Stratechery: 2 entradas de feeds</li>
+<li>Simon Willison: 1 entradas de feeds</li>
+<li>Latent.Space: 1 entradas de feeds</li>
 </ul>
-<p class="meta">66 feed entries processed this day. Each briefing link opens the full story page; the complete list lives under Stories.</p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+<p class="meta">66 entradas de feeds procesadas este día. Cada enlace del resumen abre la página completa de la historia; la lista completa está en Historias.</p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
 var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
 document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
 if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>
