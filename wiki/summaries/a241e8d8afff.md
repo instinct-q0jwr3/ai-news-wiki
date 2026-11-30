@@ -1,6 +1,6 @@
 # Connect to a livestream and make a robot toss balls
 
-_type: news-summary · created: 2026-11-28 · updated: 2026-11-29 · confidence: high_
+_type: news-summary · created: 2026-11-28 · updated: 2026-11-30 · confidence: high_
 
 `hacker-news`
 

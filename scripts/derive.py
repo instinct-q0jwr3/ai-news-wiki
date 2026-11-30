@@ -375,7 +375,16 @@ def load_stories():
             del rows[k]
     xs=list(rows.values()); stamp=max((x.get('last_seen','') for x in xs),default='')
     red=[{'from':k,'to':v['to'],'title':v['title']} for k,v in sorted(MERGED.items())]
-    (RAW.parent/'redirects.json').write_text(json.dumps(red,ensure_ascii=False,indent=1))
+    # Preserve pre-existing redirects: history can outlive the snapshots the merge is derived from.
+    redfile=RAW.parent/'redirects.json'
+    try:
+        old=json.loads(redfile.read_text())
+        have={r['from'] for r in red}
+        red += [r for r in old if r.get('from') not in have]
+        red.sort(key=lambda r:r['from'])
+    except (FileNotFoundError, json.JSONDecodeError):
+        pass
+    redfile.write_text(json.dumps(red,ensure_ascii=False,indent=1))
     return xs,stamp
 
 def story_summary(x):

@@ -1,0 +1,61 @@
+{
+ "id": "2026-11-30",
+ "schema": 3,
+ "model": "agent-pass",
+ "lead": [
+  "Monday's early additions open with an unverified claim of an Anthropic cryptanalysis breakthrough, seen only through one commentator's X thread, and a self-published announcement that a Claude model helped find a dwarf planet candidate. A decoding preprint, a podcast appearance, an ethics essay and three headline-only items round out the batch, with paywalled and thin sources marked as such."
+ ],
+ "sections": [
+  {
+   "title": "Cryptanalysis claims remain one commentator's inference",
+   "intro": "Andrew Curran's X thread infers an Anthropic breakthrough in theoretical cryptanalysis from a renamed workshop panel and a new 21-member review group; CyberScoop reports no official finding, and the group says it is independent of Anthropic.",
+   "stories": [
+    "128f274d45fc"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "An AI-assisted dwarf planet candidate is a self-announcement",
+   "intro": "Joshua Wolk says he and Claude found a roughly 590 km trans-Neptunian candidate with a 12-year archival track, filed with the Minor Planet Center; no independent confirmation or MPC designation was read here.",
+   "stories": [
+    "01001c07b830"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Faster decoding and the engineering that remains",
+   "intro": "The Floodgates preprint claims up to 7.5x lossless decoding for looped models from its abstract alone, while Simon Willison tells Lenny's Podcast that coding agents have removed typing, not engineering judgment.",
+   "stories": [
+    "7a96b85c6a16",
+    "c7efd2bf8c09"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Ethics doubts meet an investment headline",
+   "intro": "Tim Bray's essay sees no path to ethical AI despite conceding its coding competence, and a paywalled FT report, headline-only here, credits AI-driven software spending and data centers with lifting UK business investment.",
+   "stories": [
+    "bf7a3f055552",
+    "8b55006fdcdb"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "A shutdown and an expansion plan, both partly unread",
+   "intro": "Rocket.new will shut down on 31 December, blaming a canceled round after its CEO's medical event while disputing a report of revenue discrepancies; Mercor's reported talks with Chinese AI companies are headline-only behind The Information's paywall.",
+   "stories": [
+    "0aecd181e59e",
+    "3a2fc245333c"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "A weekly update readable only by title",
+   "intro": "Troy Hunt's Weekly Update 532 lists the HIBP CLI, MZK9-GH0 and an AI breach disclosure analysis, but the page returned no usable text, so nothing beyond the title could be checked.",
+   "stories": [
+    "f34895fdc2b6"
+   ],
+   "concepts": []
+  }
+ ]
+}

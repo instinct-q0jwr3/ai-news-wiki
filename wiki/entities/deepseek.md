@@ -1,6 +1,6 @@
 # DeepSeek
 
-_type: organization · created: 2026-09-19 · updated: 2026-11-29 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-11-30 · confidence: medium_
 
 `entity` `deepseek` `agentic-systems` `ai-coding-agents` `ai-policy-regulation` `ai-price-war`
 
@@ -10,7 +10,7 @@ DeepSeek is the Chinese AI lab whose open-weight models set the pace for the ope
 
 ## Timeline
 
-- **2026-11-29** - The page behind this Show HN titled "Flat fee inference limited by speed, not tokens" is a product app shell, not an explanation of the claim. The only readable text says the plan capacity is currently full, offers a waitlist with an email when a place… ([Show HN: Flat fee inference limited by speed, not tokens](../summaries/d04b592836ee.md) · [Anthropic](../entities/anthropic.md) · [Microsoft](../entities/microsoft.md) · [DeepSeek](../entities/deepseek.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI, jobs and displacement](../concepts/labor-displacement.md)) ⚠
+- **2026-11-30** - The page behind this Show HN titled "Flat fee inference limited by speed, not tokens" is a product app shell, not an explanation of the claim. The only readable text says the plan capacity is currently full, offers a waitlist with an email when a place… ([Show HN: Flat fee inference limited by speed, not tokens](../summaries/d04b592836ee.md) · [Anthropic](../entities/anthropic.md) · [Microsoft](../entities/microsoft.md) · [DeepSeek](../entities/deepseek.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI, jobs and displacement](../concepts/labor-displacement.md)) ⚠
 - **2026-11-29** - Techmeme links to a South China Morning Post report that DeepSeek commissioned a third-party evaluation from Chinese AI safety consultancy Concordia AI, which found its V4 Pro model showed limited ability to self-replicate or deceive its creators. Only the… ([A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed "limited ability" to self-replicate or deceive its creators](../summaries/04deecd8a400.md) · [DeepSeek](../entities/deepseek.md) · [External AI evaluation](../concepts/external-evaluation.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md)) ⚠
 - **2026-11-19** - A Bloomberg excerpt indexed by Techmeme describes criticism of Sarvam for offering access to Chinese open-weight models while promoting sovereign AI. The full article was inaccessible. Hosting or serving another model is distinct from claiming to have… ([Indian startup Sarvam, which is pursuing sovereign AI, is facing online backlash for offering Chinese open-weight models on its Token Factory inference service](../summaries/d18b873eafe8.md) · [DeepSeek](../entities/deepseek.md)) 🔒
 - **2026-11-17** - TrnRT presents an open inference engine for AWS Trainium, initially supporting GLM-5.3-Flash on a single Trainium2 instance. Its repository describes compiled kernels, host and device prefix caching and an OpenAI-compatible serving API.

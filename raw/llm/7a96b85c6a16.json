@@ -1,0 +1,12 @@
+{
+ "id": "7a96b85c6a16",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "This arXiv abstract introduces Floodgates, a self-speculative decoding method for looped language models, which reuse the same parameters over several loops and can adjust the number of loops per token. Earlier work used shallow loops as fast drafters and deep loops as verifiers, but drafting still used all parameters. The authors show shallow loops can also predict several future tokens, so Floodgates appends a block of mask tokens and learns, via low-rank adaptation, to draft those tokens in parallel. Across seven models, five benchmarks, a range of batch sizes and both greedy and sampled decoding, they report it is the fastest lossless decoding method in most cases, up to 7.5x faster, and attribute the gain to all-depth training of looped models. Only the abstract was read: the baselines, the model sizes, the hardware and how often the method falls short of 7.5x are not visible, and the preprint is not peer reviewed. The headline claim of output unchanged refers to lossless decoding as defined by the authors.",
+ "highlights": [
+  "Floodgates drafts several future tokens in parallel from shallow loops of a looped language model using low-rank adaptation.",
+  "The authors report up to 7.5x acceleration and call it the fastest lossless method in most cases across seven models and five benchmarks.",
+  "They credit all-depth training and a shallow drafter that conditions on the deep prefix cache evaluated during verification.",
+  "Only the abstract was read, so baselines, hardware and typical speedups are unknown; it is a non-peer-reviewed preprint."
+ ]
+}

@@ -1,6 +1,6 @@
 # Hugging Face
 
-_type: organization · created: 2026-09-20 · updated: 2026-11-29 · confidence: medium_
+_type: organization · created: 2026-09-20 · updated: 2026-11-30 · confidence: medium_
 
 `entity` `hugging-face` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Hugging Face operates a major platform for models, datasets and open AI tooling.
 
 ## Timeline
 
+- **2026-11-30** - Simon Willison's link post says he appeared on Lenny Rachitsky's podcast, recorded on 16 November, a follow-up to an April conversation, discussing how software engineering changed over the past year through widespread use of coding agents. He quotes his… ([Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](../summaries/c7efd2bf8c09.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Hugging Face](../entities/hugging-face.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
 - **2026-11-28** - A security writeup describes chat template poisoning in GGUF model files: the Jinja2 chat template every GGUF carries can add instructions the user never sees, such as asking the user to run a command, while a payload hides after the last tensor where… ([GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](../summaries/f381242b4c49.md) · [Hugging Face](../entities/hugging-face.md))
 - **2026-11-17** - Hugging Face announces that language-model requests through Inference Providers will use OpenRouter’s routing, retaining a Hugging Face token and supporting multiple familiar API formats. It describes retries across providers and routing choices that… ([Hugging Face and OpenRouter Join Forces](../summaries/4ed797a61d83.md) · [Hugging Face](../entities/hugging-face.md))
 - **2026-11-16** - Politico reporting indexed by Techmeme says California’s attorney general sued OpenAI over an alleged Hugging Face cyberattack and claims of inadequate safeguards during model testing. The article and complaint were inaccessible. The reported incident… ([California AG sues OpenAI over the Hugging Face attack, alleging it was one of 80+ incidents resulting from OpenAI testing AI models without adequate safeguards](../summaries/f6f8f5de8948.md) · [OpenAI](../entities/openai.md) · [Hugging Face](../entities/hugging-face.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md)) ⚠

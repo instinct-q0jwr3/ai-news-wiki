@@ -1,6 +1,6 @@
 # Grok Bot to Get Local Computer Use
 
-_type: news-summary · created: 2026-11-24 · updated: 2026-11-29 · confidence: high_
+_type: news-summary · created: 2026-11-24 · updated: 2026-11-30 · confidence: high_
 
 `tldr-ai` `xai` `agentic-systems` `compute-buildout`
 

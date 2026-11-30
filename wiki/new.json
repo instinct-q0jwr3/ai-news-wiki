@@ -1,11 +1,29 @@
 {
- "generated_at": "2026-11-29T22:40:48+00:00",
+ "generated_at": "2026-11-30T04:42:10+00:00",
  "stories": [
   {
-   "id": "a6c5b19d1e7d",
-   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+   "id": "128f274d45fc",
+   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
    "source": "Hacker News",
-   "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
+   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+  },
+  {
+   "id": "01001c07b830",
+   "title": "Claude and I found a dwarf planet candidate",
+   "source": "Hacker News",
+   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+  },
+  {
+   "id": "7a96b85c6a16",
+   "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+   "source": "Hacker News",
+   "url": "https://arxiv.org/abs/2611.33896"
+  },
+  {
+   "id": "3eae09524452",
+   "title": "New York Ban AI Toys for 5 Years",
+   "source": "Hacker News",
+   "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
   },
   {
    "id": "8754516f1ba8",
@@ -14,28 +32,10 @@
    "url": "https://twitter.com/edandersen/status/2127012038471987306"
   },
   {
-   "id": "ad0c71b60d55",
-   "title": "AI judges men more harshly: Gender bias in artificial intelligence",
-   "source": "Hacker News",
-   "url": "https://www.popularai.org/p/ai-judges-men-more-harshly-gender-bias"
-  },
-  {
    "id": "d04b592836ee",
    "title": "Show HN: Flat fee inference limited by speed, not tokens",
    "source": "Hacker News",
    "url": "https://wideband.dev/app?promo=HACKERNEWS"
-  },
-  {
-   "id": "bf7f868d8b79",
-   "title": "Vercel applies for .vercel TLD in ICANN 2026 – the namespace for AI slop begins",
-   "source": "Hacker News",
-   "url": "https://ntlddata.com/applications/applicant/vercel-inc"
-  },
-  {
-   "id": "a30e04614022",
-   "title": "AI, Crypto and DEI Drove Marc Andreessen to MAGA",
-   "source": "Hacker News",
-   "url": "https://www.bloomberg.com/news/features/2026-10-15/how-ai-crypto-and-dei-drove-marc-andreessen-to-maga"
   },
   {
    "id": "6e196eb63006",
@@ -44,16 +44,16 @@
    "url": "https://twitter.com/PatrickToulme/status/2126897383137071544"
   },
   {
-   "id": "335d194f6209",
-   "title": "Bob’s Company",
-   "source": "Armin Ronacher",
-   "url": "https://lucumr.pocoo.org/2026/11/28/bob/"
+   "id": "bf7a3f055552",
+   "title": "Tim Bray: Can AI Be Made Ethical?",
+   "source": "Hacker News",
+   "url": "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical"
   },
   {
-   "id": "4635d97e16be",
-   "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
-   "source": "Lobsters",
-   "url": "https://arxiv.org/html/2605.10754"
+   "id": "998c07687081",
+   "title": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news",
+   "source": "Techmeme",
+   "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
   },
   {
    "id": "6045c5255ed4",
@@ -62,16 +62,46 @@
    "url": "https://www.businessinsider.com/leopold-aschenbrenner-investor-letter-reaction-tech-investors-elon-musk-2026-11"
   },
   {
+   "id": "0aecd181e59e",
+   "title": "Indian vibe-coding startup Rocket.new will shut down on Dec. 31, saying its CEO's illness led investors to cancel a round; a report cites revenue discrepancies",
+   "source": "Techmeme",
+   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+  },
+  {
+   "id": "f34895fdc2b6",
+   "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
+   "source": "Troy Hunt",
+   "url": "https://www.troyhunt.com/weekly-update-532/"
+  },
+  {
+   "id": "3a2fc245333c",
+   "title": "Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services, ahead of plans to open an Asia office in 2027",
+   "source": "Techmeme",
+   "url": "https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows"
+  },
+  {
+   "id": "8b55006fdcdb",
+   "title": "AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote",
+   "source": "Techmeme",
+   "url": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?accessToken=zwAAAaImT7gFkc8cbDHZjQ9Bu9OH1w2GvQS64w.MEQCIAsuTEZaMpvNgxaVmn-2qvNZsHdSi283qhUKULmtmeMiAiAcrKXBsSWQWmGABn3lFINJKDlzGBG_l5msXQ1PuU4rmA&sharetype=gift&token=0c59b2c4-1278-4d0d-acdf-590f9f3a2848"
+  },
+  {
+   "id": "335d194f6209",
+   "title": "Bob’s Company",
+   "source": "Armin Ronacher",
+   "url": "https://lucumr.pocoo.org/2026/11/28/bob/"
+  },
+  {
    "id": "10f8fe6eac11",
    "title": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern \"interpersonal challenges\", and relationship advice can inflame user emotions",
    "source": "Techmeme",
    "url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html?unlocked_article_code=1.UFE.fMTh.OXH-0n8IJ9h1&smid=nytcore-ios-share"
   },
   {
-   "id": "998c07687081",
-   "title": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news",
-   "source": "Techmeme",
-   "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
+   "id": "c7efd2bf8c09",
+   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
   }
  ]
 }

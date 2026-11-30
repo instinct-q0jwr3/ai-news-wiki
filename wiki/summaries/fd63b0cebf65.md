@@ -1,6 +1,6 @@
 # Browser use has been rolling out in Antigravity
 
-_type: news-summary · created: 2026-11-12 · updated: 2026-11-29 · confidence: high_
+_type: news-summary · created: 2026-11-12 · updated: 2026-11-30 · confidence: high_
 
 `tldr-ai`
 
