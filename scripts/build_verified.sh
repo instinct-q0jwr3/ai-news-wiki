@@ -6,6 +6,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 python3 scripts/test_editorial_render.py
 python3 scripts/derive.py
+python3 scripts/test_snapshots_redirects.py
 python3 scripts/verify_content.py
 python3 scripts/build_site.py
 python3 scripts/test_signal_nav.py
