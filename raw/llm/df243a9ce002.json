@@ -1,0 +1,11 @@
+{
+ "id": "df243a9ce002",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "NPR reports that Anthropic has found a theoretical way to attack lattice-based encryption, which was thought to resist even quantum computers, according to three independent researchers who reviewed an unpublished Anthropic paper and spoke on condition of anonymity. They say the attack is completely impractical, needing a quantum computer with at least 2^1000 qubits, affects only lattice-based schemes and not RSA, and could be countered by a relatively simple change. One researcher says the result is a surprise as theory but that speculation created unnecessary alarm. Researchers learned of it after an MIT 'Lattice Frontier' workshop in mid-November, and a 'Cryptographic Incident Review Group' appeared online. Anthropic, a financial supporter of NPR, had not responded. This moves the earlier unverified commentary to attributed reporting, but the paper is unpublished and the reviewers anonymous.",
+ "highlights": [
+  "Three anonymous researchers who saw an unpublished Anthropic paper told NPR the lattice-encryption attack is real in theory but completely impractical.",
+  "They say it would need a quantum computer with at least 2^1000 qubits, spares RSA and could be countered by a simple change to lattice methods.",
+  "Researchers learned of it after an MIT workshop in mid-November; Anthropic, a financial supporter of NPR, had not commented and the paper is unpublished."
+ ]
+}

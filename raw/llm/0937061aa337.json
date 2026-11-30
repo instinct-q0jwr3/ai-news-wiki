@@ -1,0 +1,11 @@
+{
+ "id": "0937061aa337",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Simon Willison posts a small tool, Week Progress, that visualizes how far through the week it is as a percentage. His Anthropic subscription limits reset every Wednesday at 11am while Claude Code reports quotas as percentages. He says he is 72% through his allowance on Monday at 2:30pm and wanted to compare that with his progress through the week. A short personal tool note, with no claims beyond his own usage.",
+ "highlights": [
+  "Willison built Week Progress to compare his weekly Claude Code quota percentage with time elapsed before his Wednesday 11am reset.",
+  "He reports being 72% through his allowance on Monday at 2:30pm.",
+  "A short personal note about his own usage."
+ ]
+}

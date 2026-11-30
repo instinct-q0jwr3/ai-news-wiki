@@ -1,0 +1,11 @@
+{
+ "id": "0e3981db4e47",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The Guardian reports, citing its understanding of the matter, that Anthropic will announce it has found a quantum algorithm that breaks ML-KEM (Kyber), the NIST-promoted post-quantum encryption standard. It says the finding needs a quantum computer to run, so it is unlikely to cause immediate chaos, but will cost time and money for cloud providers, VPNs and messaging apps that use the standard, and the algorithm may be hard to deploy. RSA is untouched so far. Scott Aaronson says he had known of it for some time and that other revelations are plausible. Nadim Kobeissi said on X he obtained a copy and that the result is very significant and appears to have been discovered by prompting Claude. Anthropic had been contacted for comment. The article also covers Amodei's six-week pretraining delay. Details are as reported by the Guardian; NPR's anonymous researchers describe the attack differently in scope (lattice schemes, impractical).",
+ "highlights": [
+  "The Guardian reports Anthropic will announce a quantum algorithm that breaks ML-KEM (Kyber), a NIST post-quantum standard; it needs a quantum computer and RSA is untouched.",
+  "Scott Aaronson says he had known of it, and Nadim Kobeissi says he saw a copy and that it was found by prompting Claude.",
+  "Anthropic had not commented; the paper is unpublished and NPR's anonymous reviewers call the lattice attack impractical."
+ ]
+}

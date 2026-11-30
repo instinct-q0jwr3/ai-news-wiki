@@ -5,7 +5,8 @@
  "lead": [
   "The week opens with an unverified claim of an Anthropic cryptanalysis breakthrough and a self-published dwarf planet candidate found with Claude's help. A lossless-decoding preprint, a podcast on what engineering remains, an ethics essay and three headline-only items keep their source limits explicit.",
   "Monday midday adds a CEO reply on account bans, a self-hosting debate, AWS's agent-native office suite and a reported look at data-center labor, with three paywalled items kept at headline level.",
-  "Monday evening adds Amodei's pacing essay with a reported six-week pretraining delay, UK PM Burnham's frontier-risk warning and a set of LessWrong, eval and tooling pieces, with many paywalled items kept at headline level."
+  "Monday evening adds Amodei's pacing essay with a reported six-week pretraining delay, UK PM Burnham's frontier-risk warning and a set of LessWrong, eval and tooling pieces, with many paywalled items kept at headline level.",
+  "Late Monday adds Guardian and NPR reporting on Anthropic's encryption result, OpenAI's control principles, Google's reversal on search-history training and several headline-only compute financing items."
  ],
  "sections": [
   {
@@ -163,6 +164,61 @@
     "e21e07d56437",
     "d0c8f73d8981",
     "8abb20ae101f"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Anthropic's encryption result moves from rumor to reporting",
+   "intro": "The Guardian reports Anthropic will announce a quantum algorithm breaking ML-KEM (Kyber), and NPR's three anonymous reviewers of an unpublished paper call the lattice attack real in theory but impractical, needing about 2^1000 qubits, with RSA untouched. The paper is unpublished and Anthropic had not commented.",
+   "stories": [
+    "0e3981db4e47",
+    "df243a9ce002"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "OpenAI's control principles and a skeptical reply",
+   "intro": "OpenAI proposes evolving limits on how smart superintelligence gets relative to people and safeguards before capability thresholds, using perplexity and monitorability. lcamtuf answers the OpenAI and Anthropic essays as a bid to cement leading labs.",
+   "stories": [
+    "2b5885627f27",
+    "33415ba20f28"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Google, Nvidia and the money behind compute",
+   "intro": "Google decouples search history from AI training after backlash. Nvidia's Israel buildout (200,000+ chips by 2030) and Crux AI's reported loan increase are headline-level, as is the NYT report on Trump family ties to Nvidia.",
+   "stories": [
+    "fbd69da8eb7b",
+    "cfe40e94abdd",
+    "09a4610c94b6",
+    "656106a3f2ab",
+    "78226ce96ae8"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Spend, tools and learning projects",
+   "intro": "OpenRouter says Google models out-earned Anthropic's on one day, and Hotz's account of models beating him recurs via Techmeme. CrowdGPT, Gentable, TrenTorch, a piano trainer and a books catalog are self-described projects, DoorDash's 98% cost claim and a death report about the Heretic author are unread and unverified.",
+   "stories": [
+    "9b18b39f7df0",
+    "f923461b6c5b",
+    "a2f130abf42a",
+    "82260ab90624",
+    "147623771a80",
+    "339886fc4794",
+    "b30a13d709ba",
+    "fab8676e8f76",
+    "f3a0e8695735"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Brain maps and a small tool",
+   "intro": "A Latent Space episode with Google Research's Viren Jain on the fly-brain map, and Simon Willison's Week Progress tool for tracking his Claude quota.",
+   "stories": [
+    "a1d8533d43c8",
+    "0937061aa337"
    ],
    "concepts": []
   }

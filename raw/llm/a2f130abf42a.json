@@ -1,0 +1,11 @@
+{
+ "id": "a2f130abf42a",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "CrowdGPT describes itself as a community-driven AI lab that trains one shared open model on volunteers' own computers instead of a datacenter. A desktop app (Windows, Linux, macOS) or a headless client (CUDA, ROCm, MPS, XPU or CPU) streams 10MB data chunks from a public Hugging Face dataset and shows live predictions, loss history and training stats. The page says the trained model belongs to everyone who helped build it and that no personal files or browsing history are used. These are the project's own claims; model quality, scale, how updates from many machines are combined and any independent evaluation were not read.",
+ "highlights": [
+  "CrowdGPT proposes a free, datacenterless open model trained on volunteers' idle gaming PCs and other machines.",
+  "Clients stream 10MB chunks of a public Hugging Face dataset; a desktop app and a headless client are offered.",
+  "Self-described; no benchmark, training scale or independent evaluation was read."
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "82260ab90624",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Gentable is a product page for a spreadsheet-style tool to compare AI models side by side. Columns are either manual inputs or AI generations, each with its own provider configuration, system prompt and temperature, covering Claude, GPT, Gemini, Grok, Llama and Mistral. Editing an input cell regenerates dependent AI columns, an LLM judge can score, pass/fail or categorize rows, and the page says it can alert you when a better model appears. Cost and speed comparison are advertised. The page text mixes in an unrelated office chair product example. These are the vendor's own feature descriptions; no pricing, accuracy or privacy details were read.",
+ "highlights": [
+  "Gentable is a spreadsheet-like tool for running prompts across Claude, GPT, Gemini, Grok, Llama and Mistral and comparing quality, cost and speed.",
+  "Editing an input cell regenerates dependent AI columns; an LLM judge can score or categorize rows.",
+  "Vendor descriptions only; pricing, accuracy and data handling were not read."
+ ]
+}

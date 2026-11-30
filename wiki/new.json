@@ -1,59 +1,11 @@
 {
- "generated_at": "2026-11-30T16:43:51+00:00",
+ "generated_at": "2026-11-30T22:44:07+00:00",
  "stories": [
-  {
-   "id": "e376603c315f",
-   "title": "People report Claude sabotages any ML-related projects/tasks",
-   "source": "Hacker News",
-   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"
-  },
   {
    "id": "64c1a2f18844",
    "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
    "source": "Hacker News",
    "url": "https://weights-as-code.pages.dev/"
-  },
-  {
-   "id": "7aaabd34fffd",
-   "title": "Cryptanalytic result from Anthropic: paper title leaked",
-   "source": "Hacker News",
-   "url": "https://twitter.com/justalexoki/status/2127397764250456277"
-  },
-  {
-   "id": "c3c0bed0030f",
-   "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
-   "source": "Hacker News",
-   "url": "https://symphony.stavros.io"
-  },
-  {
-   "id": "2a2f2eb2392a",
-   "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-   "source": "Hacker News",
-   "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
-  },
-  {
-   "id": "e00c31b60d09",
-   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
-  },
-  {
-   "id": "9ba8db8d9fa1",
-   "title": "UK PM Andy Burnham says a cyber attack on the Department for Work and Pensions last week was \"AI-enabled\" and he is \"drawing a line in the sand\" on AI control",
-   "source": "Techmeme",
-   "url": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f"
-  },
-  {
-   "id": "61c27b0e6e58",
-   "title": "Apple will pay publishers based on how much of their content is used in Siri AI answers, out of a pool of money Apple has set aside",
-   "source": "Techmeme",
-   "url": "https://www.theinformation.com/"
-  },
-  {
-   "id": "44a4b3a313e3",
-   "title": "Comments on Anthropic's Strategy",
-   "source": "TLDR AI",
-   "url": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy"
   },
   {
    "id": "493b897fff8f",
@@ -62,148 +14,130 @@
    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
   },
   {
-   "id": "8bb4d457963d",
-   "title": "R&D compute explains much of Anthropic's acceleration",
-   "source": "TLDR AI",
-   "url": "https://www.lesswrong.com/posts/Foq3GrbvKoLGbfxdc/r-and-d-compute-explains-much-of-anthropic-s-acceleration"
+   "id": "a2f130abf42a",
+   "title": "CrowdGPT – A Collaboratively Trained AI",
+   "source": "Hacker News",
+   "url": "https://www.crowdgpt.net/"
   },
   {
-   "id": "a4fc0de9a84d",
-   "title": "NVIDIA Releases Nemotron's 30B Image Generator",
-   "source": "TLDR AI",
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
+   "id": "fab8676e8f76",
+   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+   "source": "Hacker News",
+   "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
   },
   {
-   "id": "9949dd609120",
-   "title": "Code Mode Explained: Why AI Agents Write Code Instead of Tool Calls",
-   "source": "TLDR AI",
-   "url": "https://saybackend.com/blog/code-mode-explained/"
-  },
-  {
-   "id": "d0c8f73d8981",
-   "title": "Apple partners with the AP, BBC, CNN, The Guardian, WaPo, Condé, and others to integrate their reporting into Siri AI responses with source attribution links",
+   "id": "2b5885627f27",
+   "title": "OpenAI proposes principles to keep human control of superintelligence: evolving limits on how smart it can get relative to people and shared safety standards",
    "source": "Techmeme",
-   "url": "http://www.apple.com/newsroom/"
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
   },
   {
-   "id": "f53968b7f0dd",
-   "title": "Designing functions for AI isn't the same as designing them for humans",
-   "source": "TLDR AI",
-   "url": "https://www.nijho.lt/post/designing-functions-for-ai/"
+   "id": "82260ab90624",
+   "title": "Compare AI models side by side in a spreadsheet format",
+   "source": "Hacker News",
+   "url": "https://gentable.ai/"
   },
   {
-   "id": "0d5c9c16b5dd",
-   "title": "Auto Ontology",
-   "source": "TLDR AI",
-   "url": "https://github.com/NVIDIA/auto-ontology"
+   "id": "339886fc4794",
+   "title": "Show HN: Web app to practice piano from a MIDI file",
+   "source": "Hacker News",
+   "url": "https://piano.alexitc.com"
   },
   {
-   "id": "13f666db5c2c",
-   "title": "Dario Amodei says Anthropic delayed the pretraining of its next model by at least six weeks to January to improve the model's security and alignment",
-   "source": "Techmeme",
-   "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
+   "id": "9b18b39f7df0",
+   "title": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\"",
+   "source": "Hacker News",
+   "url": "https://twitter.com/OpenRouter/status/2127441848339988867"
   },
   {
-   "id": "20aa4551f037",
-   "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+   "id": "09a4610c94b6",
+   "title": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
+   "source": "Hacker News",
+   "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/"
+  },
+  {
+   "id": "147623771a80",
+   "title": "TrenTorch: Learn machine learning by building it",
+   "source": "Hacker News",
+   "url": "https://trentorch.com/"
+  },
+  {
+   "id": "b30a13d709ba",
+   "title": "Show HN: 15,000 HN-recommended books, 100 AI insights per book",
+   "source": "Hacker News",
+   "url": "https://books.opendb.app/"
+  },
+  {
+   "id": "f3a0e8695735",
+   "title": "Heretic LLM Abliteration tool author found dead",
+   "source": "Hacker News",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gv9p/creator_of_ai_uncensoring_tool_heretic_dound_dead/"
+  },
+  {
+   "id": "df243a9ce002",
+   "title": "Anthropic has found a theoretical way to crack advanced encryption",
+   "source": "Hacker News",
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+  },
+  {
+   "id": "a1d8533d43c8",
+   "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
    "source": "Latent.Space",
-   "url": "https://latent.space/p/canva/"
+   "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/"
   },
   {
-   "id": "ca14eff72142",
-   "title": "Claude Code sabotage: preliminary benchmarking",
-   "source": "Hacker News",
-   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
-  },
-  {
-   "id": "20a7f58b92bf",
-   "title": "Google develops Bundles and Agent creation for Antigravity",
-   "source": "TLDR AI",
-   "url": "https://www.testingcatalog.com/google-develops-bundles-and-agent-creation-for-antigravity/"
-  },
-  {
-   "id": "ec29a4b59baa",
-   "title": "Reflections from Vibecheck, the formal methods hackathon",
-   "source": "TLDR AI",
-   "url": "https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon"
-  },
-  {
-   "id": "006a33257b46",
-   "title": "Dario Amodei says Anthropic is working \"to replace as many third-party dependencies as we can\" with internally built software",
+   "id": "cfe40e94abdd",
+   "title": "Nvidia announces an AI infrastructure buildout in Israel, working with Crusoe, Highrise AI, Nebius, and SDS AI to deploy 200,000+ advanced chips by 2030",
    "source": "Techmeme",
-   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+   "url": "https://apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe"
   },
   {
-   "id": "5f640f4d2681",
-   "title": "UK PM Andy Burnham warns frontier AI capabilities risk outpacing human control, citing an AISI finding that RSI has accelerated significantly in recent months",
+   "id": "0937061aa337",
+   "title": "Week Progress",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/30/week-progress/"
+  },
+  {
+   "id": "0e3981db4e47",
+   "title": "Anthropic plans to announce a quantum algorithm that can break ML-KEM, or Kyber, a widely used NIST post-quantum encryption standard",
    "source": "Techmeme",
-   "url": "https://www.reuters.com/legal/litigation/uk-pm-burnham-highlight-huge-risks-frontier-ai-2026-11-30/"
+   "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
   },
   {
-   "id": "deb7ad1fed82",
-   "title": "Show HN: Sophon-Realtime-4B – open full-duplex voice model for a 24 GB GPU",
-   "source": "Hacker News",
-   "url": "https://github.com/adventists-ai/sophon-realtime"
-  },
-  {
-   "id": "6f939b1bfcc4",
-   "title": "Pluralistic: Personal computing (30 Nov 2026)",
-   "source": "Pluralistic",
-   "url": "https://pluralistic.net/2026/11/30/rainbows-end/"
-  },
-  {
-   "id": "e21e07d56437",
-   "title": "An internal Google roadmap outlines plans to transform Search into a proactive \"personal knowledge agent\" starting in 2027, moving beyond information retrieval",
+   "id": "78226ce96ae8",
+   "title": "Filings show nearly a dozen ties between the Trump family and Nvidia, including investments in companies that partner with Nvidia and Trump's own Nvidia stock",
    "source": "Techmeme",
-   "url": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11"
+   "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html"
   },
   {
-   "id": "11471aade2cc",
-   "title": "The State of AI Evaluation: Models, Agents, Products, and Physical AI",
-   "source": "TLDR AI",
-   "url": "https://pengandy.com/blog/2026/evals/"
-  },
-  {
-   "id": "a8ecbbfda07f",
-   "title": "Jensen Huang is set to testify about Alice Huang and Nvidia's China sales at closed-door House hearings on Tuesday and a public Senate hearing on Thursday",
+   "id": "656106a3f2ab",
+   "title": "Blackstone and Alphabet's neocloud Crux AI, which buys chips to lease compute, has approached banks about boosting an existing $22B loan to up to $29B",
    "source": "Techmeme",
-   "url": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47"
+   "url": "https://www.bloomberg.com/news/articles/2026-11-30/blackstone-backed-crux-ai-aims-to-boost-chip-loan-to-29-billion"
   },
   {
-   "id": "8abb20ae101f",
-   "title": "Nuvacore, which is developing powerful, energy-efficient general-purpose CPUs to work alongside AI chips, is finalizing a $200M+ Series A at a $2.2B+ valuation",
+   "id": "33415ba20f28",
+   "title": "Not all frontiers are worth pacing",
+   "source": "lcamtuf",
+   "url": "https://blog.coredump.cx/p/not-all-frontiers-are-worth-pacing"
+  },
+  {
+   "id": "2878b6d7a330",
+   "title": "Hands-on with the \"Install as app\" feature for Claude artifacts: they are HTML apps wrapped inside an Electron shim, which is managed via the main Claude app",
    "source": "Techmeme",
-   "url": "https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm"
+   "url": "https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/"
   },
   {
-   "id": "df70d673483a",
-   "title": "AI is Now Smarter than Me",
-   "source": "geohot",
-   "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html"
+   "id": "fbd69da8eb7b",
+   "title": "Google backtracks on its AI training policy, giving users granular controls to decouple their search history from the data that is used for AI training",
+   "source": "Techmeme",
+   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
   },
   {
-   "id": "b66223aac255",
-   "title": "d1.3-ultra",
-   "source": "TLDR AI",
-   "url": "https://x.com/liquidai/status/2126374995399975380"
-  },
-  {
-   "id": "a193df7d07ed",
-   "title": "Verified Garbage: An Experimental Formally Verified Cryptography Library",
-   "source": "TLDR AI",
-   "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/"
-  },
-  {
-   "id": "c259913b186f",
-   "title": "Google Antigravity and Gemini Neon: what gets accounts banned (and how to stay safe)",
-   "source": "TLDR AI",
-   "url": "https://flaviocopes.com/google-ai-account-bans/"
-  },
-  {
-   "id": "50b1023dd65a",
-   "title": "Agentic Commerce and Cart Construction",
-   "source": "Stratechery",
-   "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/"
+   "id": "f923461b6c5b",
+   "title": "George Hotz says Astra 6.2, Gemini Neon, and Fable 5.2 outperformed him at some tasks and expects local AI \"that's clearly smarter than me\" in a year or two",
+   "source": "Techmeme",
+   "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html"
   }
  ]
 }
