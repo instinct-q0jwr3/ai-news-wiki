@@ -1,0 +1,11 @@
+{
+ "id": "ec29a4b59baa",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A LessWrong reflection on Vibecheck, a formal methods hackathon, starts from the question of whether formal methods are ready for mainstream targets such as Microsoft Word, Flappy Bird or Claude Code, not only the mathematical, dependency-free software they have been used on. The author notes formal methods have long protected critical systems such as the Mars rover, nuclear reactors and airborne detect-and-avoid software, and frames readiness as easy use by non-experts on less critical software. Only the opening of a long post was read; the hackathon results and conclusions are unread. It is an organizer's reflection.",
+ "highlights": [
+  "Vibecheck asked whether formal methods can handle mainstream software with GUIs, databases and third-party APIs, not just academic code.",
+  "The author notes experts have used formal methods on the Mars rover, nuclear reactors and airborne collision-avoidance for decades.",
+  "Only the opening was read; the hackathon results are unread."
+ ]
+}

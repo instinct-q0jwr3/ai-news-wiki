@@ -1,0 +1,11 @@
+{
+ "id": "2a2f2eb2392a",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Anthropic says verified US public-sector security teams can now use Claude Mythos 5.2, Opus 5.5 and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US). It says this is the first time Mythos, its most advanced cybersecurity model, is available in GovCloud and the first region where approved customers can use Mythos with ITAR-controlled workloads. Account owners apply through Anthropic's Cyber Verification Program. The page argues that checking code one service at a time can hide exploit chains built from weaknesses that look minor alone. This is a vendor announcement: the capability claims are Anthropic's own and no independent evaluation was read.",
+ "highlights": [
+  "Mythos 5.2, Opus 5.5 and Sonnet 5.5 become available to verified US public-sector security teams in AWS GovCloud via Bedrock.",
+  "Anthropic says it is the first GovCloud availability of Mythos and the first region approved for ITAR workloads.",
+  "Access requires applying through the Cyber Verification Program; vendor claims only."
+ ]
+}

@@ -17,10 +17,11 @@ AI agents that browse, decide and buy on a user's behalf force a negotiation bet
 
 ## Related entities
 
-[Amazon](../entities/amazon.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md) · [Shopify](../entities/shopify.md)
+[Meta](../entities/meta.md) · [Amazon](../entities/amazon.md) · [Muse (Meta)](../entities/muse.md) · [Shopify](../entities/shopify.md)
 
 ## Timeline
 
+- **2026-11-30** - Stratechery's piece argues that agentic commerce is misunderstood: the purchase is not the point, and the future lies in an agent that solves problems and constructs carts, an opportunity it says Meta can exploit. It opens with Black Friday figures quoted… ([Agentic Commerce and Cart Construction](../summaries/50b1023dd65a.md) · [Meta](../entities/meta.md) · [Agentic systems](../concepts/agentic-systems.md) · [Agentic commerce](../concepts/agentic-commerce.md))
 - **2026-11-19** - Stratechery’s teaser introduces an interview about agentic commerce, advertising and retailers serving automated buyers. The retrieved page otherwise contains subscription material rather than the interview. The competing arguments and supporting evidence… ([An Interview With Eric Seufert About Agentic Commerce](../summaries/8d3c9acf2822.md) · [Agentic systems](../concepts/agentic-systems.md) · [Agentic commerce](../concepts/agentic-commerce.md))
 - **2026-11-11** - The accessible opening of an Upstarts report says Imprint raised $130 million at a $1.88 billion valuation for its co-branded credit-card business. It reports more than two million cardholders and expected annual GAAP revenue of about $400 million, with… ([Imprint, which helps companies offer co-branded credit cards and manage loyalty programs, raised $130M led by Khosla Ventures at a ~$1.9B valuation](../summaries/f59fc7b65017.md) · [Agentic systems](../concepts/agentic-systems.md) · [Agentic commerce](../concepts/agentic-commerce.md))
 - **2026-10-30** - On Amazon's earnings call, Andy Jassy told investors not to worry about outside shopping agents invading its store: few customers are buying through them because the experience is, in his words, still not great and no more convenient than coming to a… ([On Amazon's earnings call, Andy Jassy says outside AI shopping agents are "still not great, nor more convenient than coming to a retailer directly"](../summaries/06eaf86e2ab0.md) · [Amazon](../entities/amazon.md) · [Agentic systems](../concepts/agentic-systems.md) · [Agentic commerce](../concepts/agentic-commerce.md))

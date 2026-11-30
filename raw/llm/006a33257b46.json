@@ -1,0 +1,11 @@
+{
+ "id": "006a33257b46",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "TechCrunch reports that in his latest essay on pacing AI development, Anthropic CEO Dario Amodei says the lab delayed pretraining of its next model by at least six weeks, from November to January, to improve the security guarding its model weights and the quality of its alignment. He says the delay was not a response to any specific safety or security incident but a higher standard, and that more than 100 technical staff on reinforcement learning, pretraining and inference are moving to alignment, security, monitoring and safeguards. A footnote says smaller-scale internal R&D has not paused, letting Anthropic make up some but far from all of the delay. The headline adds that Anthropic is working to replace third-party dependencies with internal software. These are Amodei's own statements as reported.",
+ "highlights": [
+  "Amodei says Anthropic delayed pretraining of its next model by at least six weeks, from November to January, for weight security and alignment.",
+  "He says it was not prompted by a specific incident, and 100+ technical staff are moving to alignment, security, monitoring and safeguards.",
+  "A footnote says smaller-scale internal R&D continues; the claims are the CEO's own, as reported by TechCrunch."
+ ]
+}

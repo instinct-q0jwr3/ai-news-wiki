@@ -1,0 +1,11 @@
+{
+ "id": "c3c0bed0030f",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Symphony is an open tool that runs coding agents on tickets: you write a ticket, press Start, and it clones the repository, runs OpenCode, OMP or pi in a bubblewrap sandbox, and posts the reply as a comment. Questions from the agent arrive as cards you answer with a tap, and your reply resumes the same session. The page says the sandbox lets a turn write to its own checkout and tool caches, with the rest of the machine read-only and SSH keys, cloud credential directories and other tickets hidden. It installs with uvx and needs git, a logged-in agent and bubblewrap. These are the author's own descriptions; the sandbox claims were not tested here.",
+ "highlights": [
+  "Tickets act as prompts: Symphony clones the repo, runs a coding agent in a bubblewrap sandbox and replies as a comment.",
+  "Agent questions are answerable by tap, and replies resume the same agent session.",
+  "The page claims SSH keys, cloud credentials and other tickets are hidden from the sandbox; not independently tested."
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "8bb4d457963d",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A LessWrong post responds to METR's report that Anthropic's AI R&D has accelerated over the past year, with 80% of that acceleration due to AI itself. The author argues Anthropic would have a strong incentive to scale R&D compute in proportion to any AI uplift, and that accounting for this scale-up reduces the AI-attributed share of the acceleration to below 50%, which he says favors regulations that restrict R&D compute. He models software progress as research labor combined with R&D compute, citing Ryan Greenblatt's form of labor to the 0.55 times compute to the 0.45. Only the opening was read; the full derivation is unread. It is the author's modeling argument, not a measurement.",
+ "highlights": [
+  "The post says METR's finding that 80% of Anthropic's acceleration is due to AI ignores that R&D compute was scaled up alongside AI uplift.",
+  "Accounting for that, the author puts the AI-attributed share below 50% and argues this favors restricting R&D compute.",
+  "It uses a labor-compute model (exponents 0.55 and 0.45); only the opening was read, and it is a modeling argument."
+ ]
+}

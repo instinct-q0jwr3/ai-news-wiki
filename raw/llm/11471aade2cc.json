@@ -1,0 +1,11 @@
+{
+ "id": "11471aade2cc",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A long survey by Andy Peng, written after a seven-week AI evals course by Shreya Shankar and Hamel Husain, argues that benchmarks tell you about the model while evals tell you about your product. It notes that launch-day numbers on Terminal-Bench, SWE-Bench Pro, Humanity's Last Exam, ARC-AGI-2 and OSWorld do not tell a team whether its agent refunds the right order, and covers who builds the benchmarks that matter, how agent evaluation differs, company-internal benchmarks such as KiroBench, evaluating your own product and why physical AI is the hardest eval problem. Only the opening was read; the survey's findings are the author's synthesis and were not checked.",
+ "highlights": [
+  "The thesis: benchmarks describe a model, evals describe your product, and launch benchmark numbers do not show whether an agent does the right task.",
+  "The survey covers benchmark builders, agent versus model evaluation, internal benchmarks like KiroBench, product evals and physical AI.",
+  "Only the opening was read; the author's synthesis was not independently checked."
+ ]
+}

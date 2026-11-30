@@ -1,0 +1,11 @@
+{
+ "id": "a193df7d07ed",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The announcement of Verified Garbage, an experimental formally verified cryptography library, says implementors face trade-offs between performance, security and verifiability, complexity and cross-platform support. Its core approach is to write everything in assembly and formally verify that the assembly is correct, well-defined and constant-time, inspired by AWS's s2n-bignum. The excerpt cuts off while discussing doing this at scale; supported primitives, platforms, proof tooling and any audit status were not read. The page describes the authors' own design and does not show independent review.",
+ "highlights": [
+  "Verified Garbage writes everything in assembly and formally verifies correctness, well-definedness and constant-time behavior.",
+  "The approach is inspired by AWS's s2n-bignum and aims to resolve trade-offs among speed, verifiability and portability.",
+  "The excerpt cuts off; primitives, platforms and independent review were not read. Described as experimental."
+ ]
+}

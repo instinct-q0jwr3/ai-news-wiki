@@ -4,7 +4,8 @@
  "model": "agent-pass",
  "lead": [
   "Monday's early additions open with an unverified claim of an Anthropic cryptanalysis breakthrough, seen only through one commentator's X thread, and a self-published announcement that a Claude model helped find a dwarf planet candidate. A decoding preprint, a podcast appearance, an ethics essay and three headline-only items round out the batch, with paywalled and thin sources marked as such.",
-  "Monday midday adds a Google CEO reply on Gemini-related account bans, an Ask HN on self-hosted LLM rigs, AWS's agent-native office suite and CNBC's look at data-center labor in Abilene. Three Techmeme items on Amazon chips, Japan cyberattacks and Manhattan offices remain headline-only behind paywalls."
+  "Monday midday adds a Google CEO reply on Gemini-related account bans, an Ask HN on self-hosted LLM rigs, AWS's agent-native office suite and CNBC's look at data-center labor in Abilene. Three Techmeme items on Amazon chips, Japan cyberattacks and Manhattan offices remain headline-only behind paywalls.",
+  "Monday evening is dominated by Dario Amodei's pacing essay and reporting that Anthropic delays its next pretraining run by at least six weeks, plus UK and US political attention to frontier AI risk. Several items rest on paywalled headlines only."
  ],
  "sections": [
   {
@@ -90,6 +91,78 @@
    "intro": "CNBC reports from Abilene, Texas, where the $500B Stargate build and projects like it are pulling electricians and homebuilders into data center work, with a trade group estimating 349,000 net new workers needed in 2026.",
    "stories": [
     "70f2c830e2fa"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Anthropic's pacing essay and delayed pretraining",
+   "intro": "Dario Amodei's essay urges laws on risk assessment and on preventing full recursive self-improvement. TechCrunch reports the next pretraining run slips by at least six weeks to January, with 100+ technical staff moving to safety work. Reuters is headline-only. A Reddit sabotage claim and a leaked cryptanalysis paper title remain unverified.",
+   "stories": [
+    "493b897fff8f",
+    "006a33257b46",
+    "13f666db5c2c",
+    "e376603c315f",
+    "7aaabd34fffd"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Governments and Congress turn to frontier AI risk",
+   "intro": "UK PM Andy Burnham cites an AISI finding on accelerating recursive self-improvement and calls a DWP cyber attack AI-enabled. Jensen Huang is due to testify on China sales. All three are headline-only behind paywalls.",
+   "stories": [
+    "9ba8db8d9fa1",
+    "5f640f4d2681",
+    "a8ecbbfda07f"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Debating Anthropic's acceleration",
+   "intro": "Two LessWrong posts argue over Anthropic's strategy and whether R&D compute explains its acceleration. Both are opinion and modeling arguments, only openings read.",
+   "stories": [
+    "44a4b3a313e3",
+    "8bb4d457963d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Models, evals and tooling",
+   "intro": "Liquid AI's d1.3-ultra, NVIDIA's Auto Ontology and Mythos in GovCloud are vendor claims. George Hotz reports Astra 6.2 beating him at small programming tasks, an anecdote. Others cover tool design, evals, sandboxed ticket agents and a compiled-weights model.",
+   "stories": [
+    "b66223aac255",
+    "0d5c9c16b5dd",
+    "2a2f2eb2392a",
+    "df70d673483a",
+    "f53968b7f0dd",
+    "11471aade2cc",
+    "c3c0bed0030f",
+    "64c1a2f18844",
+    "9949dd609120",
+    "a4fc0de9a84d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Verification, platforms and commerce",
+   "intro": "A formal methods hackathon recap and a formally verified assembly crypto library sit alongside Google Antigravity ban statements and unreleased Bundles, Stratechery on agentic commerce, a Canva interview and Doctorow on personal computing.",
+   "stories": [
+    "ec29a4b59baa",
+    "a193df7d07ed",
+    "c259913b186f",
+    "20a7f58b92bf",
+    "50b1023dd65a",
+    "20aa4551f037",
+    "6f939b1bfcc4"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Headline-only business items",
+   "intro": "Google's reported 2027 personal knowledge agent roadmap, Apple's news publisher deals for Siri and Nuvacore's reported Series A are headline-level with no readable source.",
+   "stories": [
+    "e21e07d56437",
+    "d0c8f73d8981",
+    "8abb20ae101f"
    ],
    "concepts": []
   }

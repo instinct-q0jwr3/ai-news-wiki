@@ -1,0 +1,11 @@
+{
+ "id": "df70d673483a",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "George Hotz writes that Astra 6.2 is the first model he saw exceed him at micro-level programming, where for small blocks of code it often writes a better solution than he would. He says he had all models do the first week's 10-411 assignment: Astra was the only model to fail none of the hidden tests, with code a third of the length of Kimi, Opus or GLM. He adds that Gemini Neon can outperform him at GPU kernel writing and that he had Fable 5.2 control several Opuses to build the tinygrad-based server hosting the freegpt party, getting something better performing than he could make with any time limit. This is one developer's personal account of one assignment and a few tasks, not a benchmark.",
+ "highlights": [
+  "Hotz says Astra 6.2 is the first model to beat him at micro-level programming, failing none of the hidden tests on one course assignment with code a third the length of rivals.",
+  "He says Gemini Neon outperforms him at GPU kernel writing and that Fable 5.2 directing several Opuses built a tinygrad-based server.",
+  "One developer's anecdote on a few tasks, not a controlled benchmark."
+ ]
+}

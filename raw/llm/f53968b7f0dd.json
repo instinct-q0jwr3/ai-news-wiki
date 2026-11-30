@@ -1,0 +1,11 @@
+{
+ "id": "f53968b7f0dd",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The author of MindRoom argues that converting a REST API straight into an MCP server, one tool per endpoint, is probably the least token-efficient way to give an AI tools, because every request carries tool schemas as structured data. After redesigning all 155 built-in toolkits, he reports cutting 729 default functions to 298, shrinking total tool schemas by 50% and cutting the fixed per-turn prefix of a representative agent fixture by 57%, while the redesigned tools support more options. The excerpt is the start of a long practical post. The numbers are the author's own measurement on his own project and were not independently checked.",
+ "highlights": [
+  "Mapping each REST endpoint to an MCP tool is argued to be the least token-efficient design.",
+  "The author reports cutting 729 default functions to 298 and tool schemas by 50% across 155 toolkits, with the fixed per-turn prefix down 57%.",
+  "Self-reported numbers on one project; only the start of the post was read."
+ ]
+}
