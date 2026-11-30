@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-11-30",
+ "date": "2026-11-30",
+ "status": "provisional",
+ "reserve": "c7efd2bf8c09",
+ "picks": [
+  {
+   "id": "01001c07b830",
+   "front": "Science",
+   "source": "joshuawolk.com",
+   "why": "A self-published dwarf planet candidate with a 12-year archival track, found after Claude reportedly spotted an orbit-code bug; named verifiers, but independent confirmation is still pending."
+  },
+  {
+   "id": "70f2c830e2fa",
+   "front": "Society",
+   "source": "cnbc.com",
+   "why": "CNBC's reported look at Abilene shows the data-center boom through electricians and homebuilders, with named local sources and a trade-association worker-gap estimate."
+  },
+  {
+   "id": "0aecd181e59e",
+   "front": "Industry",
+   "source": "techcrunch.com",
+   "why": "Rocket's shutdown pairs the company's medical-emergency account with a disputed report of revenue discrepancies, and keeps the two versions separate."
+  },
+  {
+   "id": "029964f10ca1",
+   "front": "Engineering",
+   "source": "news.ycombinator.com",
+   "why": "A self-hosting thread with a concrete used-EPYC dual-GPU MoE build and a dissenting cost argument; experiences, not benchmarks."
+  },
+  {
+   "id": "6211361a6f46",
+   "front": "Products",
+   "source": "aboutamazon.com",
+   "why": "AWS's agent-native Docs, Sheets and Slides launch maps where Amazon thinks office work is going; every claim is the vendor's own."
+  }
+ ]
+}

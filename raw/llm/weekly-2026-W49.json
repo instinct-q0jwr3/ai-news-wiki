@@ -3,7 +3,8 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
-  "The week opens with an unverified claim of an Anthropic cryptanalysis breakthrough and a self-published dwarf planet candidate found with Claude's help. A lossless-decoding preprint, a podcast on what engineering remains, an ethics essay and three headline-only items keep their source limits explicit."
+  "The week opens with an unverified claim of an Anthropic cryptanalysis breakthrough and a self-published dwarf planet candidate found with Claude's help. A lossless-decoding preprint, a podcast on what engineering remains, an ethics essay and three headline-only items keep their source limits explicit.",
+  "Monday midday adds a CEO reply on account bans, a self-hosting debate, AWS's agent-native office suite and a reported look at data-center labor, with three paywalled items kept at headline level."
  ],
  "sections": [
   {
@@ -54,6 +55,41 @@
    "intro": "Troy Hunt's Weekly Update 532 lists the HIBP CLI, MZK9-GH0 and an AI breach disclosure analysis, but the page returned no usable text, so nothing beyond the title could be checked.",
    "stories": [
     "f34895fdc2b6"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "A CEO reply on account bans, and the rigs people run at home",
+   "intro": "Sundar Pichai confirms automated security signals, not Antigravity usage, locked one user's Google account and promises SMS verification from tomorrow, while an Ask HN thread weighs a used-EPYC MoE rig against simply buying tokens.",
+   "stories": [
+    "9912cff43bd0",
+    "029964f10ca1"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Amazon's two pushes: agent-native office tools and chips",
+   "intro": "AWS launches Quick Docs, Sheets and Slides with an industry agent catalog, all vendor claims, while a Bloomberg feature on Amazon's AI-chip business and its 2027 direct-sales plan stays headline-only here.",
+   "stories": [
+    "6211361a6f46",
+    "98392f3115a1"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Security and property headlines remain at deck level",
+   "intro": "An FT analysis putting Japan ahead of the US in per-capita cyberattacks and NYT leasing data crediting AI firms with 8% of new Manhattan office deals are both paywalled; only the headlines and decks were read.",
+   "stories": [
+    "d9cce9b32a23",
+    "ea85fc8eddd8"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Data center construction strains local labor",
+   "intro": "CNBC reports from Abilene, Texas, where the $500B Stargate build and projects like it are pulling electricians and homebuilders into data center work, with a trade group estimating 349,000 net new workers needed in 2026.",
+   "stories": [
+    "70f2c830e2fa"
    ],
    "concepts": []
   }

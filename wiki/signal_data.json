@@ -3358,5 +3358,61 @@
   "thin": 1,
   "total": 21,
   "unreadable": 1
+ },
+ "2026-11-30": {
+  "ok": 13,
+  "paywall": 6,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Science",
+    "id": "01001c07b830",
+    "minutes": 2,
+    "source": "joshuawolk.com",
+    "title": "Claude and I found a dwarf planet candidate",
+    "why": "A self-published dwarf planet candidate with a 12-year archival track, found after Claude reportedly spotted an orbit-code bug; named verifiers, but independent confirmation is still pending."
+   },
+   {
+    "cat": "ok",
+    "front": "Society",
+    "id": "70f2c830e2fa",
+    "minutes": 5,
+    "source": "cnbc.com",
+    "title": "The AI data center boom in Abilene, Texas, has drawn thousands of construction workers while local homebuilders and contractors struggle to retain skilled labor",
+    "why": "CNBC's reported look at Abilene shows the data-center boom through electricians and homebuilders, with named local sources and a trade-association worker-gap estimate."
+   },
+   {
+    "cat": "ok",
+    "front": "Industry",
+    "id": "0aecd181e59e",
+    "minutes": 5,
+    "source": "techcrunch.com",
+    "title": "Indian vibe-coding startup Rocket.new will shut down on Dec. 31, saying its CEO's illness led investors to cancel a round; a report cites revenue discrepancies",
+    "why": "Rocket's shutdown pairs the company's medical-emergency account with a disputed report of revenue discrepancies, and keeps the two versions separate."
+   },
+   {
+    "cat": "ok",
+    "front": "Engineering",
+    "id": "029964f10ca1",
+    "minutes": 4,
+    "source": "news.ycombinator.com",
+    "title": "Ask HN: What software and hardware are you sing for self hosted LLM rigs?",
+    "why": "A self-hosting thread with a concrete used-EPYC dual-GPU MoE build and a dissenting cost argument; experiences, not benchmarks."
+   },
+   {
+    "cat": "ok",
+    "front": "Products",
+    "id": "6211361a6f46",
+    "minutes": 13,
+    "source": "aboutamazon.com",
+    "title": "AWS Launches Quick Docs, Sheets and Slides",
+    "why": "AWS's agent-native Docs, Sheets and Slides launch maps where Amazon thinks office work is going; every claim is the vendor's own."
+   }
+  ],
+  "reserve": "c7efd2bf8c09",
+  "status": "provisional",
+  "thin": 3,
+  "total": 22,
+  "unreadable": 0
  }
 }
