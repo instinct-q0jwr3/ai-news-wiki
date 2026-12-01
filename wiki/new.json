@@ -1,143 +1,83 @@
 {
- "generated_at": "2026-11-30T22:44:07+00:00",
+ "generated_at": "2026-12-01T04:45:07+00:00",
  "stories": [
   {
-   "id": "64c1a2f18844",
-   "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-   "source": "Hacker News",
-   "url": "https://weights-as-code.pages.dev/"
+   "id": "baa97e604516",
+   "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
+   "source": "Lobsters",
+   "url": "https://cirg.org/statements/1/"
   },
   {
-   "id": "493b897fff8f",
-   "title": "Dario Amodei releases a new \"pacing the frontier\" essay, urging Congress to pass laws on risk assessments and preventing full RSI, and details Anthropic's moves",
+   "id": "02c3e49f847d",
+   "title": "From one Claude Code session to a team of agents",
+   "source": "Hacker News",
+   "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html"
+  },
+  {
+   "id": "5a912c8ef991",
+   "title": "Anthropic Papers on Lattice Attacks",
+   "source": "Hacker News",
+   "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
+  },
+  {
+   "id": "fd69e47466b4",
+   "title": "Claude silently prevents security camera code from describing ethnicity, age",
+   "source": "Hacker News",
+   "url": "https://twitter.com/anorthwall/status/2127113022972088758"
+  },
+  {
+   "id": "17973806a68b",
+   "title": "Internal message: OpenAI's Mark Chen told researchers to stop using its AI on math that might break cryptography, as a breakthrough could \"melt the internet\"",
    "source": "Techmeme",
-   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+   "url": "https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math"
   },
   {
-   "id": "a2f130abf42a",
-   "title": "CrowdGPT – A Collaboratively Trained AI",
-   "source": "Hacker News",
-   "url": "https://www.crowdgpt.net/"
-  },
-  {
-   "id": "fab8676e8f76",
-   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-   "source": "Hacker News",
-   "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
-  },
-  {
-   "id": "2b5885627f27",
-   "title": "OpenAI proposes principles to keep human control of superintelligence: evolving limits on how smart it can get relative to people and shared safety standards",
+   "id": "5ae44aeda267",
+   "title": "The Cryptography Incident Review Group (CIRG) says Anthropic's attack on NIST PQC standards needs far more computation than prior ones, but urges alternatives",
    "source": "Techmeme",
-   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+   "url": "https://cirg.org/"
   },
   {
-   "id": "82260ab90624",
-   "title": "Compare AI models side by side in a spreadsheet format",
-   "source": "Hacker News",
-   "url": "https://gentable.ai/"
-  },
-  {
-   "id": "339886fc4794",
-   "title": "Show HN: Web app to practice piano from a MIDI file",
-   "source": "Hacker News",
-   "url": "https://piano.alexitc.com"
-  },
-  {
-   "id": "9b18b39f7df0",
-   "title": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\"",
-   "source": "Hacker News",
-   "url": "https://twitter.com/OpenRouter/status/2127441848339988867"
-  },
-  {
-   "id": "09a4610c94b6",
-   "title": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
-   "source": "Hacker News",
-   "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/"
-  },
-  {
-   "id": "147623771a80",
-   "title": "TrenTorch: Learn machine learning by building it",
-   "source": "Hacker News",
-   "url": "https://trentorch.com/"
-  },
-  {
-   "id": "b30a13d709ba",
-   "title": "Show HN: 15,000 HN-recommended books, 100 AI insights per book",
-   "source": "Hacker News",
-   "url": "https://books.opendb.app/"
-  },
-  {
-   "id": "f3a0e8695735",
-   "title": "Heretic LLM Abliteration tool author found dead",
-   "source": "Hacker News",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gv9p/creator_of_ai_uncensoring_tool_heretic_dound_dead/"
-  },
-  {
-   "id": "df243a9ce002",
-   "title": "Anthropic has found a theoretical way to crack advanced encryption",
-   "source": "Hacker News",
-   "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
-  },
-  {
-   "id": "a1d8533d43c8",
-   "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-   "source": "Latent.Space",
-   "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/"
-  },
-  {
-   "id": "cfe40e94abdd",
-   "title": "Nvidia announces an AI infrastructure buildout in Israel, working with Crusoe, Highrise AI, Nebius, and SDS AI to deploy 200,000+ advanced chips by 2030",
-   "source": "Techmeme",
-   "url": "https://apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe"
-  },
-  {
-   "id": "0937061aa337",
-   "title": "Week Progress",
+   "id": "ccf307ceebc5",
+   "title": "llm-glm 0.1",
    "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/30/week-progress/"
+   "url": "https://simonwillison.net/2026/Nov/23/llm-glm/"
   },
   {
-   "id": "0e3981db4e47",
-   "title": "Anthropic plans to announce a quantum algorithm that can break ML-KEM, or Kyber, a widely used NIST post-quantum encryption standard",
+   "id": "e2762cd43c77",
+   "title": "Filing: Apple says it has identified 481+ trade secrets stolen by OpenAI in a talent raid, calling them \"the tip of the iceberg\", and seeks to amend its lawsuit",
    "source": "Techmeme",
-   "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+   "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg"
   },
   {
-   "id": "78226ce96ae8",
-   "title": "Filings show nearly a dozen ties between the Trump family and Nvidia, including investments in companies that partner with Nvidia and Trump's own Nvidia stock",
+   "id": "d58613c685e7",
+   "title": "Anthropic's breakthrough involves an algorithm that solves certain module-lattice problems faster in theory, but slower than brute force at real-world key sizes",
    "source": "Techmeme",
-   "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html"
+   "url": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/"
   },
   {
-   "id": "656106a3f2ab",
-   "title": "Blackstone and Alphabet's neocloud Crux AI, which buys chips to lease compute, has approached banks about boosting an existing $22B loan to up to $29B",
+   "id": "ee616a8a85bc",
+   "title": "Canada took a government web service temporarily offline to apply security patches and warns others could follow after a cyberattack involving AI-enabled tools",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-30/blackstone-backed-crux-ai-aims-to-boost-chip-loan-to-29-billion"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach"
   },
   {
-   "id": "33415ba20f28",
-   "title": "Not all frontiers are worth pacing",
-   "source": "lcamtuf",
-   "url": "https://blog.coredump.cx/p/not-all-frontiers-are-worth-pacing"
-  },
-  {
-   "id": "2878b6d7a330",
-   "title": "Hands-on with the \"Install as app\" feature for Claude artifacts: they are HTML apps wrapped inside an Electron shim, which is managed via the main Claude app",
+   "id": "6afccf1e5031",
+   "title": "The FBI launches Countershift, a 90-day campaign across its 55 field offices to help organizations of all sizes defend against faster, AI-driven cyberattacks",
    "source": "Techmeme",
-   "url": "https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/"
+   "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks"
   },
   {
-   "id": "fbd69da8eb7b",
-   "title": "Google backtracks on its AI training policy, giving users granular controls to decouple their search history from the data that is used for AI training",
+   "id": "00a84221259e",
+   "title": "Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical consequences (@anthropicai)",
    "source": "Techmeme",
-   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+   "url": "https://x.com/anthropicai/status/2127538548119339339"
   },
   {
-   "id": "f923461b6c5b",
-   "title": "George Hotz says Astra 6.2, Gemini Neon, and Fable 5.2 outperformed him at some tasks and expects local AI \"that's clearly smarter than me\" in a year or two",
+   "id": "66662dd08b45",
+   "title": "Core Scientific says it has secured a $1.1B bridge loan to finance its data center buildout, as elevated yields on AI debt narrow long-term financing options",
    "source": "Techmeme",
-   "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html"
+   "url": "https://www.bloomberg.com/news/articles/2026-11-30/core-scientific-gets-1-1-billion-bridge-loan-for-data-centers"
   }
  ]
 }

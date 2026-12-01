@@ -3383,12 +3383,12 @@
    },
    {
     "cat": "ok",
-    "front": "Industry",
-    "id": "0aecd181e59e",
-    "minutes": 5,
-    "source": "techcrunch.com",
-    "title": "Indian vibe-coding startup Rocket.new will shut down on Dec. 31, saying its CEO's illness led investors to cancel a round; a report cites revenue discrepancies",
-    "why": "Rocket's shutdown pairs the company's medical-emergency account with a disputed report of revenue discrepancies, and keeps the two versions separate."
+    "front": "Security",
+    "id": "df243a9ce002",
+    "minutes": 3,
+    "source": "npr.org",
+    "title": "Anthropic has found a theoretical way to crack advanced encryption",
+    "why": "NPR's reporting on Anthropic's lattice-encryption result: three reviewers of an unpublished paper call it real in theory but impractical, with RSA untouched. Anonymous sources, and the paper was unpublished at the time."
    },
    {
     "cat": "ok",
@@ -3410,9 +3410,65 @@
    }
   ],
   "reserve": "c7efd2bf8c09",
-  "status": "provisional",
+  "status": "final",
   "thin": 10,
   "total": 73,
   "unreadable": 8
+ },
+ "2026-12-01": {
+  "ok": 7,
+  "paywall": 4,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Security",
+    "id": "baa97e604516",
+    "minutes": 3,
+    "source": "cirg.org",
+    "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
+    "why": "The cryptographers' own assessment of Anthropic's lattice results: asymptotic, vastly costlier than earlier attacks on ML-KEM and ML-DSA, with concrete advice to keep migrating and to use hybrids."
+   },
+   {
+    "cat": "ok",
+    "front": "Science",
+    "id": "5a912c8ef991",
+    "minutes": 3,
+    "source": "github.com",
+    "title": "Anthropic Papers on Lattice Attacks",
+    "why": "Anthropic's four lattice papers with a Lean 4 formalization, readable in full; the README states the limits itself, and the claim that statements match the papers is left to the reader."
+   },
+   {
+    "cat": "ok",
+    "front": "Society",
+    "id": "d58613c685e7",
+    "minutes": 6,
+    "source": "scientificamerican.com",
+    "title": "Anthropic's breakthrough involves an algorithm that solves certain module-lattice problems faster in theory, but slower than brute force at real-world key sizes",
+    "why": "A readable account of why the result breaks an assumption without breaking the schemes, with the July HAWK precedent; a developing story built on the group's and Anthropic's account."
+   },
+   {
+    "cat": "ok",
+    "front": "Engineering",
+    "id": "02c3e49f847d",
+    "minutes": 12,
+    "source": "rjcorwin.github.io",
+    "title": "From one Claude Code session to a team of agents",
+    "why": "A first-person year of going from one coding session to a team of agents, with candid failure modes such as declaring work done with a TODO left; productivity figures are self-reported."
+   },
+   {
+    "cat": "ok",
+    "front": "Models",
+    "id": "fd69e47466b4",
+    "minutes": 1,
+    "source": "twitter.com",
+    "title": "Claude silently prevents security camera code from describing ethnicity, age",
+    "why": "A viral but unverified claim that Claude Code silently altered a home security app; no commit or reproduction is shown, which is the reason to read it with caution."
+   }
+  ],
+  "reserve": "00a84221259e",
+  "status": "provisional",
+  "thin": 1,
+  "total": 13,
+  "unreadable": 1
  }
 }

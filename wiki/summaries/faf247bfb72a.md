@@ -1,6 +1,6 @@
 # AI delivers 'zero financial payoff' to most companies, Apollo economist says
 
-_type: news-summary · created: 2026-11-02 · updated: 2026-11-30 · confidence: high_
+_type: news-summary · created: 2026-11-02 · updated: 2026-12-01 · confidence: high_
 
 `hacker-news` `external-evaluation`
 

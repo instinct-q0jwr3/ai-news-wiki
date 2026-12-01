@@ -1,6 +1,6 @@
 # Concept: Ai Risk Debate
 
-_type: concept · created: 2026-11-30 · updated: 2026-11-30 · confidence: medium_
+_type: concept · created: 2026-12-01 · updated: 2026-12-01 · confidence: medium_
 
 `concept` `ai-risk-debate`
 

@@ -1,6 +1,6 @@
 # Apple
 
-_type: organization · created: 2026-09-19 · updated: 2026-11-30 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-01 · confidence: medium_
 
 `entity` `apple` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Apple integrates AI into devices and services, with an emphasis on on-device pro
 
 ## Timeline
 
+- **2026-12-01** - Only the headline and Techmeme's deck are available. Bloomberg reports, from a court filing, that Apple says it has identified at least 481 trade secrets it alleges OpenAI stole in a talent raid, calling them the tip of the iceberg, and that it seeks to… ([Filing: Apple says it has identified 481+ trade secrets stolen by OpenAI in a talent raid, calling them "the tip of the iceberg", and seeks to amend its lawsuit](../summaries/e2762cd43c77.md) · [OpenAI](../entities/openai.md) · [Apple](../entities/apple.md) · [Amazon](../entities/amazon.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md)) 🔒
 - **2026-11-30** - In his Pluralistic daily post, Cory Doctorow's lead piece on personal computing begins with Vernor Vinge's novel Rainbows End, which won the 2007 Hugo Award and which Vinge put online for free, and recalls a long friendship, including advice from Vinge to… ([Pluralistic: Personal computing (30 Nov 2026)](../summaries/6f939b1bfcc4.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md) · [Alibaba](../entities/alibaba.md) · [Hugging Face](../entities/hugging-face.md) · [Amazon](../entities/amazon.md) · [Qwen](../entities/qwen.md) · [Agentic systems](../concepts/agentic-systems.md) · [Small and specialist models](../concepts/small-specialist-models.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))
 - **2026-11-30** - Only the headline and Techmeme's deck are available. Apple announces commercial partnerships with publishers including the AP, BBC, CNN, The Guardian, the Washington Post and Condé Nast to bring their news into Siri AI responses with source attribution… ([Apple partners with the AP, BBC, CNN, The Guardian, WaPo, Condé, and others to integrate their reporting into Siri AI responses with source attribution links](../summaries/d0c8f73d8981.md) · [Apple](../entities/apple.md)) ⚠
 - **2026-11-30** - Only the headline and Techmeme's deck are available. Axios reports that Nuvacore, a startup developing powerful, energy-efficient general-purpose CPUs to work alongside AI chips, is finalizing a Series A of more than $200 million at a valuation above $2.2… ([Nuvacore, which is developing powerful, energy-efficient general-purpose CPUs to work alongside AI chips, is finalizing a $200M+ Series A at a $2.2B+ valuation](../summaries/8abb20ae101f.md) · [Apple](../entities/apple.md)) ⚠

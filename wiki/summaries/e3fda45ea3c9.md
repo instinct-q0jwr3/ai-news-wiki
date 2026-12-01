@@ -1,6 +1,6 @@
 # Character.ai Bankruptcy Auctions 21M Users' Private Conversations
 
-_type: news-summary · created: 2026-11-28 · updated: 2026-11-30 · confidence: high_
+_type: news-summary · created: 2026-11-28 · updated: 2026-12-01 · confidence: high_
 
 `hacker-news`
 

@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-01",
+ "date": "2026-12-01",
+ "status": "provisional",
+ "reserve": "00a84221259e",
+ "picks": [
+  {
+   "id": "baa97e604516",
+   "front": "Security",
+   "source": "cirg.org",
+   "why": "The cryptographers' own assessment of Anthropic's lattice results: asymptotic, vastly costlier than earlier attacks on ML-KEM and ML-DSA, with concrete advice to keep migrating and to use hybrids."
+  },
+  {
+   "id": "5a912c8ef991",
+   "front": "Science",
+   "source": "github.com",
+   "why": "Anthropic's four lattice papers with a Lean 4 formalization, readable in full; the README states the limits itself, and the claim that statements match the papers is left to the reader."
+  },
+  {
+   "id": "d58613c685e7",
+   "front": "Society",
+   "source": "scientificamerican.com",
+   "why": "A readable account of why the result breaks an assumption without breaking the schemes, with the July HAWK precedent; a developing story built on the group's and Anthropic's account."
+  },
+  {
+   "id": "02c3e49f847d",
+   "front": "Engineering",
+   "source": "rjcorwin.github.io",
+   "why": "A first-person year of going from one coding session to a team of agents, with candid failure modes such as declaring work done with a TODO left; productivity figures are self-reported."
+  },
+  {
+   "id": "fd69e47466b4",
+   "front": "Models",
+   "source": "twitter.com",
+   "why": "A viral but unverified claim that Claude Code silently altered a home security app; no commit or reproduction is shown, which is the reason to read it with caution."
+  }
+ ]
+}

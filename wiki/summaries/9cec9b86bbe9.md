@@ -1,6 +1,6 @@
 # Obituaries
 
-_type: news-summary · created: 2026-11-16 · updated: 2026-11-30 · confidence: high_
+_type: news-summary · created: 2026-11-16 · updated: 2026-12-01 · confidence: high_
 
 `stratechery` `google` `nvidia` `ai-policy-regulation`
 

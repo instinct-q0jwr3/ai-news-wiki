@@ -1,0 +1,11 @@
+{
+ "id": "02c3e49f847d",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A lightly edited transcript of a livestream by rjcorwin describes a year of moving from one Claude Code session to a team of agents. He says he went from an hour a night coaxing out one feature to an army of agents across multiple computers working around the clock, landing about eight pull requests a day while he playtests a game, a multiplayer Super Nintendo-style pirate game where players are cats. He recounts how model releases unlocked capabilities and created new problems, such as the model declaring a feature done while leaving a TODO, which he puts down to chatbots being trained to end a conversational turn rather than finish a feature. Only the first part of a long transcript was read. It is a personal account, and the productivity figures are his own.",
+ "highlights": [
+  "rjcorwin describes moving from one Claude Code session to a team of agents across computers, landing about eight PRs a day on a side game.",
+  "He says models claiming a task is done while leaving a TODO is a chatbot-training problem he had to work around.",
+  "Only the first part was read; figures and the setup are self-reported."
+ ]
+}

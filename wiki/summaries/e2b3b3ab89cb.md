@@ -1,6 +1,6 @@
 # Chinese civilian and military studies show a growing concern that US AI advances may cut nuclear decision-making to 90 seconds, undermining Beijing's deterrent
 
-_type: news-summary · created: 2026-11-23 · updated: 2026-11-30 · confidence: high_
+_type: news-summary · created: 2026-11-23 · updated: 2026-12-01 · confidence: high_
 
 `techmeme`
 

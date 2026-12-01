@@ -1,6 +1,6 @@
 # Amazon
 
-_type: organization · created: 2026-09-19 · updated: 2026-11-30 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-01 · confidence: medium_
 
 `entity` `amazon` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,7 @@ Amazon operates the largest cloud platform and a growing AI stack, from AWS infr
 
 ## Timeline
 
+- **2026-12-01** - Only the headline and Techmeme's deck are available. Bloomberg reports, from a court filing, that Apple says it has identified at least 481 trade secrets it alleges OpenAI stole in a talent raid, calling them the tip of the iceberg, and that it seeks to… ([Filing: Apple says it has identified 481+ trade secrets stolen by OpenAI in a talent raid, calling them "the tip of the iceberg", and seeks to amend its lawsuit](../summaries/e2762cd43c77.md) · [OpenAI](../entities/openai.md) · [Apple](../entities/apple.md) · [Amazon](../entities/amazon.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md)) 🔒
 - **2026-11-30** - In a November 2026 essay, Anthropic CEO Dario Amodei argues the frontier of AI should be paced. He recounts starting as a biologist, joining AI in 2014 for its biomedical promise and coming to see that AI would bring serious risks along with great… ([Dario Amodei releases a new "pacing the frontier" essay, urging Congress to pass laws on risk assessments and preventing full RSI, and details Anthropic's moves](../summaries/493b897fff8f.md) · [Anthropic](../entities/anthropic.md) · [Amazon](../entities/amazon.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))
 - **2026-11-30** - In his Pluralistic daily post, Cory Doctorow's lead piece on personal computing begins with Vernor Vinge's novel Rainbows End, which won the 2007 Hugo Award and which Vinge put online for free, and recalls a long friendship, including advice from Vinge to… ([Pluralistic: Personal computing (30 Nov 2026)](../summaries/6f939b1bfcc4.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md) · [Alibaba](../entities/alibaba.md) · [Hugging Face](../entities/hugging-face.md) · [Amazon](../entities/amazon.md) · [Qwen](../entities/qwen.md) · [Agentic systems](../concepts/agentic-systems.md) · [Small and specialist models](../concepts/small-specialist-models.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))
 - **2026-11-30** - AWS announced updates to AWS Quick, its AI workspace for businesses. The headline additions are Quick Docs, Quick Sheets and Quick Slides, described as AI-native documents, spreadsheets and presentations built for people and agents to work together from… ([AWS Launches Quick Docs, Sheets and Slides](../summaries/6211361a6f46.md) · [Amazon](../entities/amazon.md))

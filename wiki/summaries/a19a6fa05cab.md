@@ -1,6 +1,6 @@
 # Decision models like Jev don't beat LLM-as-a-judge or traditional classifiers
 
-_type: news-summary · created: 2026-10-02 · updated: 2026-11-30 · confidence: high_
+_type: news-summary · created: 2026-10-02 · updated: 2026-12-01 · confidence: high_
 
 `hacker-news` `typesafe`
 

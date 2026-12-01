@@ -1,6 +1,6 @@
 # Concept: AI policy, regulation and litigation
 
-_type: concept · created: 2026-09-19 · updated: 2026-11-30 · confidence: medium_
+_type: concept · created: 2026-09-19 · updated: 2026-12-01 · confidence: medium_
 
 `concept` `ai-policy-regulation`
 
@@ -37,10 +37,11 @@ Governments, regulators and courts are moving from AI principles to enforcement:
 
 ## Related entities
 
-[OpenAI](../entities/openai.md) · [Amazon](../entities/amazon.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md) · [Microsoft](../entities/microsoft.md) · [NVIDIA](../entities/nvidia.md)
+[OpenAI](../entities/openai.md) · [Amazon](../entities/amazon.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Apple](../entities/apple.md) · [Meta](../entities/meta.md) · [Microsoft](../entities/microsoft.md) · [NVIDIA](../entities/nvidia.md)
 
 ## Timeline
 
+- **2026-12-01** - Only the headline and Techmeme's deck are available. Bloomberg reports, from a court filing, that Apple says it has identified at least 481 trade secrets it alleges OpenAI stole in a talent raid, calling them the tip of the iceberg, and that it seeks to… ([Filing: Apple says it has identified 481+ trade secrets stolen by OpenAI in a talent raid, calling them "the tip of the iceberg", and seeks to amend its lawsuit](../summaries/e2762cd43c77.md) · [OpenAI](../entities/openai.md) · [Apple](../entities/apple.md) · [Amazon](../entities/amazon.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md)) 🔒
 - **2026-11-30** - Techmeme's entry for the OpenAI post links the same statement already summarized from its first feed: OpenAI, Sam Altman and Greg Brockman propose two principles to keep human control of superintelligence, evolving limits on how smart it can get relative… ([OpenAI proposes principles to keep human control of superintelligence: evolving limits on how smart it can get relative to people and shared safety standards](../summaries/2b5885627f27.md) · [OpenAI](../entities/openai.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))
 - **2026-11-30** - TechCrunch reports that Google is backing away from a policy announced earlier this year that let it train AI models on users' search history unless they turned search history off entirely. The policy covered history tied to Search, Maps, Shopping,… ([Google backtracks on its AI training policy, giving users granular controls to decouple their search history from the data that is used for AI training](../summaries/fbd69da8eb7b.md) · [Google](../entities/google.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))
 - **2026-11-30** - In a November 2026 essay, Anthropic CEO Dario Amodei argues the frontier of AI should be paced. He recounts starting as a biologist, joining AI in 2014 for its biomedical promise and coming to see that AI would bring serious risks along with great… ([Dario Amodei releases a new "pacing the frontier" essay, urging Congress to pass laws on risk assessments and preventing full RSI, and details Anthropic's moves](../summaries/493b897fff8f.md) · [Anthropic](../entities/anthropic.md) · [Amazon](../entities/amazon.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))
@@ -72,4 +73,3 @@ Governments, regulators and courts are moving from AI principles to enforcement:
 
 Its presence in a broad feed does… ([Pluralistic: Lisa Hanawalt's "I Can't Stop Thinking About Horses and Sex" (20 Nov 2026)](../summaries/f127e25cab2c.md) · [Anthropic](../entities/anthropic.md) · [Amazon](../entities/amazon.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))
 - **2026-11-20** - A Bloomberg excerpt indexed by Techmeme reports licensing scrutiny of Nscale’s proposed remote GPU access for ByteDance and a large customer-revenue concentration. The full report and underlying rules were inaccessible. An attributed licensing requirement… ([Nscale must seek a US license to provide ByteDance remote access to Nvidia GPUs under new rules; ByteDance made up ~73% of Nscale's 2025 revenue](../summaries/a65946ee4a9e.md) · [NVIDIA](../entities/nvidia.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md)) 🔒
-- **2026-11-20** - A Hacker News listing links to Techdirt coverage of a court dispute over AI-generated probable cause. The article was inaccessible and no judgment or substantive excerpt was available. The court, facts, legal reasoning and scope of any ruling could not be… ([Court: 4th Amendment Disallows Use Of AI-Generated 'Probable Cause'](../summaries/951c8cf16a4e.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md)) ⚠

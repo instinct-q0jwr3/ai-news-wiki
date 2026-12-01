@@ -1,6 +1,6 @@
 # An Interview With Intuit CEO Sasan Goodarzi About Accounting and AI
 
-_type: news-summary · created: 2026-11-05 · updated: 2026-11-30 · confidence: high_
+_type: news-summary · created: 2026-11-05 · updated: 2026-12-01 · confidence: high_
 
 `stratechery`
 

@@ -1,6 +1,6 @@
 # Reflections from Vibecheck, the formal methods hackathon
 
-_type: news-summary · created: 2026-11-30 · updated: 2026-11-30 · confidence: high_
+_type: news-summary · created: 2026-11-30 · updated: 2026-12-01 · confidence: high_
 
 `tldr-ai` `ai-safety-incidents`
 

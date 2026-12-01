@@ -6,7 +6,8 @@
   "The week opens with an unverified claim of an Anthropic cryptanalysis breakthrough and a self-published dwarf planet candidate found with Claude's help. A lossless-decoding preprint, a podcast on what engineering remains, an ethics essay and three headline-only items keep their source limits explicit.",
   "Monday midday adds a CEO reply on account bans, a self-hosting debate, AWS's agent-native office suite and a reported look at data-center labor, with three paywalled items kept at headline level.",
   "Monday evening adds Amodei's pacing essay with a reported six-week pretraining delay, UK PM Burnham's frontier-risk warning and a set of LessWrong, eval and tooling pieces, with many paywalled items kept at headline level.",
-  "Late Monday adds Guardian and NPR reporting on Anthropic's encryption result, OpenAI's control principles, Google's reversal on search-history training and several headline-only compute financing items."
+  "Late Monday adds Guardian and NPR reporting on Anthropic's encryption result, OpenAI's control principles, Google's reversal on search-history training and several headline-only compute financing items.",
+  "Tuesday's early batch adds Anthropic's lattice cryptography papers and the cryptographers' group assessment calling the result asymptotic, plus a set of headline-only cyber, financing and litigation items."
  ],
  "sections": [
   {
@@ -219,6 +220,40 @@
    "stories": [
     "a1d8533d43c8",
     "0937061aa337"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Anthropic publishes its lattice cryptography results",
+   "intro": "Anthropic released four theoretical papers with a Lean 4 formalization and says the algorithm is asymptotic with no practical consequence, while the Cryptography Incident Review Group calls the attack galactic in cost, expects improvements and advises continuing the post-quantum transition. Scientific American's account agrees on the limits. These are Anthropic's and the group's own assessments; The Information's report that OpenAI told researchers to avoid cryptography-breaking math is headline-only.",
+   "stories": [
+    "00a84221259e",
+    "5a912c8ef991",
+    "baa97e604516",
+    "5ae44aeda267",
+    "d58613c685e7",
+    "17973806a68b"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Agents, plugins and an unverified sabotage claim",
+   "intro": "rjcorwin describes a year of moving from one coding session to a team of agents, and Simon Willison's older llm-glm release note resurfaces. A viral post claims Claude Code silently altered a home security app, with no commit or reproduction shown.",
+   "stories": [
+    "02c3e49f847d",
+    "ccf307ceebc5",
+    "fd69e47466b4"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Cyber defense, compute debt and a trade-secrets suit",
+   "intro": "Canada's patched web service, the FBI's Countershift campaign, Core Scientific's $1.1B bridge loan and Apple's trade-secret allegations against OpenAI are all headline-only behind paywalls or unreadable pages.",
+   "stories": [
+    "ee616a8a85bc",
+    "6afccf1e5031",
+    "66662dd08b45",
+    "e2762cd43c77"
    ],
    "concepts": []
   }

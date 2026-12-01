@@ -1,7 +1,7 @@
 {
  "id": "signal-2026-11-30",
  "date": "2026-11-30",
- "status": "provisional",
+ "status": "final",
  "reserve": "c7efd2bf8c09",
  "picks": [
   {
@@ -17,10 +17,10 @@
    "why": "CNBC's reported look at Abilene shows the data-center boom through electricians and homebuilders, with named local sources and a trade-association worker-gap estimate."
   },
   {
-   "id": "0aecd181e59e",
-   "front": "Industry",
-   "source": "techcrunch.com",
-   "why": "Rocket's shutdown pairs the company's medical-emergency account with a disputed report of revenue discrepancies, and keeps the two versions separate."
+   "id": "df243a9ce002",
+   "front": "Security",
+   "source": "npr.org",
+   "why": "NPR's reporting on Anthropic's lattice-encryption result: three reviewers of an unpublished paper call it real in theory but impractical, with RSA untouched. Anonymous sources, and the paper was unpublished at the time."
   },
   {
    "id": "029964f10ca1",

@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-01",
+ "schema": 3,
+ "model": "agent-pass",
+ "lead": [
+  "Tuesday's early batch is dominated by Anthropic's publication of its lattice cryptography papers, with the cryptographers' group, Scientific American and Anthropic's own post agreeing the result is asymptotic and not a practical threat. Several cyber, financing and litigation items stay headline-only."
+ ],
+ "sections": [
+  {
+   "title": "Anthropic publishes its lattice cryptography results",
+   "intro": "Anthropic released four theoretical papers with a Lean 4 formalization and says the algorithm is asymptotic with no practical consequence, while the Cryptography Incident Review Group calls the attack galactic in cost, expects improvements and advises continuing the post-quantum transition. Scientific American's account agrees on the limits. These are Anthropic's and the group's own assessments; The Information's report that OpenAI told researchers to avoid cryptography-breaking math is headline-only.",
+   "stories": [
+    "00a84221259e",
+    "5a912c8ef991",
+    "baa97e604516",
+    "5ae44aeda267",
+    "d58613c685e7",
+    "17973806a68b"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Agents, plugins and an unverified sabotage claim",
+   "intro": "rjcorwin describes a year of moving from one coding session to a team of agents, and Simon Willison's older llm-glm release note resurfaces. A viral post claims Claude Code silently altered a home security app, with no commit or reproduction shown.",
+   "stories": [
+    "02c3e49f847d",
+    "ccf307ceebc5",
+    "fd69e47466b4"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Cyber defense, compute debt and a trade-secrets suit",
+   "intro": "Canada's patched web service, the FBI's Countershift campaign, Core Scientific's $1.1B bridge loan and Apple's trade-secret allegations against OpenAI are all headline-only behind paywalls or unreadable pages.",
+   "stories": [
+    "ee616a8a85bc",
+    "6afccf1e5031",
+    "66662dd08b45",
+    "e2762cd43c77"
+   ],
+   "concepts": []
+  }
+ ]
+}

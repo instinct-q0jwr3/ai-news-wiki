@@ -1,6 +1,6 @@
 # FLAWED's Flaws and What This Means for Industry Research
 
-_type: news-summary · created: 2026-09-24 · updated: 2026-11-30 · confidence: high_
+_type: news-summary · created: 2026-09-24 · updated: 2026-12-01 · confidence: high_
 
 `hacker-news` `amazon`
 

@@ -1,0 +1,11 @@
+{
+ "id": "00a84221259e",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Anthropic's X post says it released theoretical papers on lattice cryptography, found with unreleased Claude models, as part of its work on evaluating its models and making cryptographic security harder to attack. It says the results have no practical real-world consequences: the main result is an algorithm that in theory solves some of the math problems behind ML-KEM and ML-DSA on quantum computers asymptotically faster than known methods, but only for very large key sizes, and for real-world sizes it is dramatically slower than existing methods. Anthropic says it tested whether it could pose a practical threat and it could not. It says the results lower its long-term confidence in structured lattices but raise confidence in unstructured ones, shared drafts with outside cryptographers and the US government, and recommends continuing the post-quantum transition with hybrids and agile systems. The post showed about 3.8M views. These are Anthropic's own claims about its own results.",
+ "highlights": [
+  "Anthropic says its lattice papers have no practical consequences: the quantum algorithm is asymptotically faster only for very large keys and dramatically slower at real sizes.",
+  "It says the results lower long-term confidence in structured lattices (behind ML-KEM and ML-DSA) and raise it for unstructured ones.",
+  "It shared drafts with outside cryptographers and the US government and recommends continuing the post-quantum transition; claims are Anthropic's own."
+ ]
+}

@@ -1,6 +1,6 @@
 # ML compiler eng, your job is NP-hard
 
-_type: news-summary · created: 2026-11-25 · updated: 2026-11-30 · confidence: high_
+_type: news-summary · created: 2026-11-25 · updated: 2026-12-01 · confidence: high_
 
 `tldr-ai`
 
