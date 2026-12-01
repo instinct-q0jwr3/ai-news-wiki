@@ -428,6 +428,21 @@ def mark(i):
     c=SOURCE_CAT.get(i)
     return ' 🔒' if c=='paywall' else (' ⚠' if c in ('thin','unreadable','unknown') else '')
 
+X_GROK='X (from Grok Bot)'  # unverified X leads forwarded by Oscar; label fixed by user (2026-12-01)
+def x_grok_ids():
+    # Stories whose authored summary cites the X (from Grok Bot) source.
+    ids=set()
+    for f in (ROOT/'raw'/'llm').glob('*.json'):
+        if f.name.startswith(('digest-','weekly-')): continue
+        try:
+            if X_GROK in f.read_text(): ids.add(f.stem)
+        except Exception: pass
+    return ids
+def x_grok_in_digest(day):
+    f=ROOT/'raw'/'llm'/f'digest-{day}.json'
+    try: return X_GROK in f.read_text()
+    except Exception: return False
+
 def build_feeds(xs):
     import sys; sys.path.insert(0,str(ROOT/'src'))
     from update_feed import SOURCES as FEEDS
@@ -436,6 +451,10 @@ def build_feeds(xs):
     for x in xs: last[x.get('source','?')]=max(last.get(x.get('source','?'),''),x.get('first_seen','') or '')
     names=list(urls)+[n for n in cnt if n not in urls]
     rows=[{'name':n,'url':urls.get(n,''),'stories':cnt.get(n,0),'last':fmt_date(last[n]) if n in last and last[n] else ''} for n in names]
+    _xi=x_grok_ids()
+    if _xi:
+        _xs=[x for x in xs if x.get('id') in _xi]
+        rows.append({'name':X_GROK,'url':'','stories':len(_xs),'last':max((fmt_date(x.get('first_seen')) for x in _xs if x.get('first_seen')),default='')})
     rows.sort(key=lambda r:(-r['stories'],r['name'].lower()))
     (WIKI/'feeds.json').write_text(json.dumps(rows,ensure_ascii=False,indent=1))
 
@@ -653,7 +672,7 @@ def render_daily(day,items,generated):
         generated=datetime.datetime.fromisoformat(generated).astimezone(ZoneInfo('Europe/Madrid')).strftime('%d %b %Y, %H:%M %Z')
     except Exception: pass
     lines=[f"# AI in the news - {day}","",f"Updated: `{generated}`","",
-           "Sources: Techmeme, Hacker News, Lobsters, Latent.Space, Stratechery and TLDR AI.",""]
+           ("Sources: Techmeme, Hacker News, Lobsters, Latent.Space, Stratechery, TLDR AI and "+X_GROK+"." if x_grok_in_digest(day) else "Sources: Techmeme, Hacker News, Lobsters, Latent.Space, Stratechery and TLDR AI."),""]
     lines.append(f'Digest drawn from {len(items)} feed entries first observed on {day}. Each inline story link opens a generated summary with its original source.')
     lines.append('')
     bf=ROOT/'raw'/'llm'/f"digest-{day}.json"
