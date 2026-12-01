@@ -1,0 +1,11 @@
+{
+ "id": "40f54e32b8bc",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Hetzner's inference API page lists hosted open models with per-million-token billing, usage limits, a lower rate for repeated (cached) input prompts, and OpenAI- and Anthropic-compatible interfaces. The listed models include two zai-org models (320B and 753B, both with 1,048,576-token context), an Aleph-Alpha 78B model with 262,144 tokens, and a BAAI 0.57B embedding model. Hetzner says it stores no chat histories or outputs, does not train on them, and runs the models in its own GDPR-compliant, ISO 27001-certified data centers. Prices were not captured in the readable text; these are Hetzner's own product claims.",
+ "highlights": [
+  "Hetzner lists hosted open models (zai-org 320B and 753B, Aleph-Alpha 78B, a BAAI embedding model) with token-based billing and user-set usage limits.",
+  "The API is compatible with the OpenAI and Anthropic formats, so existing code can switch by changing the base URL and key.",
+  "Hetzner says it stores no prompts or outputs, does not train on them, and runs models in its own GDPR-compliant, ISO 27001 data centers; these are its own claims and prices were not captured."
+ ]
+}

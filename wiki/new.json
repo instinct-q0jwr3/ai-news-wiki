@@ -1,59 +1,59 @@
 {
- "generated_at": "2026-12-01T04:45:07+00:00",
+ "generated_at": "2026-12-01T10:46:29+00:00",
  "stories": [
   {
-   "id": "baa97e604516",
-   "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
+   "id": "40f54e32b8bc",
+   "title": "Hetzner Inference API",
+   "source": "Hacker News",
+   "url": "https://www.hetzner.com/ai/inference-api/"
+  },
+  {
+   "id": "50a319350765",
+   "title": "Advent of CVE - 24 daily security puzzles on a 100% static site",
    "source": "Lobsters",
-   "url": "https://cirg.org/statements/1/"
+   "url": "https://adventofcve.com/"
   },
   {
-   "id": "02c3e49f847d",
-   "title": "From one Claude Code session to a team of agents",
-   "source": "Hacker News",
-   "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html"
-  },
-  {
-   "id": "5a912c8ef991",
-   "title": "Anthropic Papers on Lattice Attacks",
-   "source": "Hacker News",
-   "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
-  },
-  {
-   "id": "fd69e47466b4",
-   "title": "Claude silently prevents security camera code from describing ethnicity, age",
-   "source": "Hacker News",
-   "url": "https://twitter.com/anorthwall/status/2127113022972088758"
-  },
-  {
-   "id": "17973806a68b",
-   "title": "Internal message: OpenAI's Mark Chen told researchers to stop using its AI on math that might break cryptography, as a breakthrough could \"melt the internet\"",
+   "id": "0cb4d4271d40",
+   "title": "At GTC in Washington, Nvidia touts new AI servers designed for space, a deal to have Foxconn make some systems in Houston, new AI safety software, and more",
    "source": "Techmeme",
-   "url": "https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-to-tout-space-computers-us-production-at-washington-expo"
   },
   {
-   "id": "5ae44aeda267",
-   "title": "The Cryptography Incident Review Group (CIRG) says Anthropic's attack on NIST PQC standards needs far more computation than prior ones, but urges alternatives",
+   "id": "e881257cbf09",
+   "title": "Get in losers, we’re building AI",
+   "source": "geohot",
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html"
+  },
+  {
+   "id": "cde071f7b8f2",
+   "title": "Nvidia unveils Kyber Galaxy, a space-designed AI system that packs 72 Rubin GPUs and 36 Vera CPUs into a compact box, set to launch via SpaceX in 2027",
    "source": "Techmeme",
-   "url": "https://cirg.org/"
+   "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
   },
   {
-   "id": "ccf307ceebc5",
-   "title": "llm-glm 0.1",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/23/llm-glm/"
+   "id": "823eb9d43397",
+   "title": "You have to be disagreeable to use AI well",
+   "source": "seangoedecke",
+   "url": "https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/"
   },
   {
-   "id": "e2762cd43c77",
-   "title": "Filing: Apple says it has identified 481+ trade secrets stolen by OpenAI in a talent raid, calling them \"the tip of the iceberg\", and seeks to amend its lawsuit",
+   "id": "18f0513445b4",
+   "title": "The MSCI metals and mining index is down ~25% from its August peak, shedding $500B, as investors worry about data center demand for metals amid a fading AI boom",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg"
+   "url": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194"
   },
   {
-   "id": "d58613c685e7",
-   "title": "Anthropic's breakthrough involves an algorithm that solves certain module-lattice problems faster in theory, but slower than brute force at real-world key sizes",
+   "id": "b71198ce6302",
+   "title": "Is RSA in Jeopardy?",
+   "source": "Lobsters",
+   "url": "https://lobste.rs/s/jsq2jy/is_rsa_jeopardy"
+  },
+  {
+   "id": "39c66a652bc0",
+   "title": "OpenAI has been struggling to close a $20B round at a $1.25T valuation, having cut its $30B target at $1.4T+ and extended the deadline for investors",
    "source": "Techmeme",
-   "url": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/"
+   "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26"
   },
   {
    "id": "ee616a8a85bc",
@@ -62,22 +62,34 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach"
   },
   {
-   "id": "6afccf1e5031",
-   "title": "The FBI launches Countershift, a 90-day campaign across its 55 field offices to help organizations of all sizes defend against faster, AI-driven cyberattacks",
+   "id": "3fbaad9bc2a7",
+   "title": "Berlin-based Reonic, which uses AI to help solar and heat pump installers quote, design, and manage projects, raised a €40M+ Series B led by Lazard Elaia",
    "source": "Techmeme",
-   "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks"
+   "url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/"
   },
   {
-   "id": "00a84221259e",
-   "title": "Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical consequences (@anthropicai)",
+   "id": "b05f746829b8",
+   "title": "London-based Aries Global, which acquires established enterprise software companies and modernizes them with AI, raised $500M from General Catalyst",
    "source": "Techmeme",
-   "url": "https://x.com/anthropicai/status/2127538548119339339"
+   "url": "https://www.bloomberg.com/"
   },
   {
-   "id": "66662dd08b45",
-   "title": "Core Scientific says it has secured a $1.1B bridge loan to finance its data center buildout, as elevated yields on AI debt narrow long-term financing options",
+   "id": "88af6f4905e0",
+   "title": "South Korea's November exports doubled YoY to $121.6B on AI-driven chip demand, with chips making up 51.8%; exports hit $1.05T YTD with $1.17T forecast for 2026",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-30/core-scientific-gets-1-1-billion-bridge-loan-for-data-centers"
+   "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8"
+  },
+  {
+   "id": "a645bc9872dd",
+   "title": "Singapore saw 40+ AI companies open or announce offices in 2026, with ~50% from the US and ~20% from Europe; most US firms chose it as their first Asian office",
+   "source": "Techmeme",
+   "url": "https://www.bloomberg.com/news/features/2026-11-30/singapore-draws-dozens-of-ai-firms-in-asia-hub-push"
+  },
+  {
+   "id": "71c32e5b2cf4",
+   "title": "Malaysia asks the US to list the companies importing Nvidia's AI chips, saying it lacks the basic information needed to enforce the US' tighter restrictions",
+   "source": "Techmeme",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement"
   }
  ]
 }

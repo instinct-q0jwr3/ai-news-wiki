@@ -2,13 +2,13 @@
  {
   "name": "Hacker News",
   "url": "https://news.ycombinator.com/",
-  "stories": 1622,
+  "stories": 1623,
   "last": "2026-12-01"
  },
  {
   "name": "Techmeme",
   "url": "https://www.techmeme.com/feed.xml",
-  "stories": 1565,
+  "stories": 1574,
   "last": "2026-12-01"
  },
  {
@@ -26,7 +26,7 @@
  {
   "name": "Lobsters",
   "url": "https://lobste.rs/rss",
-  "stories": 99,
+  "stories": 101,
   "last": "2026-12-01"
  },
  {
@@ -74,8 +74,8 @@
  {
   "name": "seangoedecke",
   "url": "https://www.seangoedecke.com/rss.xml",
-  "stories": 20,
-  "last": "2026-11-27"
+  "stories": 21,
+  "last": "2026-12-01"
  },
  {
   "name": "Works on My Machine",
@@ -102,16 +102,16 @@
   "last": "2026-11-12"
  },
  {
+  "name": "geohot",
+  "url": "https://geohot.github.io/blog/feed.xml",
+  "stories": 12,
+  "last": "2026-12-01"
+ },
+ {
   "name": "Dwarkesh Podcast",
   "url": "https://www.dwarkesh.com/feed",
   "stories": 11,
   "last": "2026-11-13"
- },
- {
-  "name": "geohot",
-  "url": "https://geohot.github.io/blog/feed.xml",
-  "stories": 11,
-  "last": "2026-11-30"
  },
  {
   "name": "Gwern",

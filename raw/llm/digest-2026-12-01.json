@@ -3,7 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
-  "Tuesday's early batch is dominated by Anthropic's publication of its lattice cryptography papers, with the cryptographers' group, Scientific American and Anthropic's own post agreeing the result is asymptotic and not a practical threat. Several cyber, financing and litigation items stay headline-only."
+  "Tuesday's batch is led by Anthropic's lattice cryptography papers, with the cryptographers' group, Scientific American and Anthropic's own post agreeing the result is asymptotic and not a practical threat, and by Nvidia's space-designed Kyber Galaxy system. Several cyber, financing and litigation items stay headline-only, and Radar's X leads are checked against press and kept unverified where uncorroborated."
  ],
  "sections": [
   {
@@ -37,6 +37,33 @@
     "6afccf1e5031",
     "66662dd08b45",
     "e2762cd43c77"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Nvidia's space servers and the money around AI",
+   "intro": "CNBC reports Nvidia's Kyber Galaxy, a space-designed system due to launch with SpaceX next year, with the specifications being Nvidia's own claims; Bloomberg's GTC Washington preview and Malaysia's request for a list of Nvidia chip importers are headline-only. The FT's items on OpenAI's struggle to close a $20B round, South Korea's chip-driven exports and a 25% fall in the MSCI metals and mining index are also headline-only behind paywalls, and Tech.eu covers Reonic's €40M+ Series B and Hetzner publishes an open-model inference API.",
+   "stories": [
+    "cde071f7b8f2",
+    "0cb4d4271d40",
+    "71c32e5b2cf4",
+    "a645bc9872dd",
+    "39c66a652bc0",
+    "88af6f4905e0",
+    "18f0513445b4",
+    "3fbaad9bc2a7",
+    "40f54e32b8bc"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Cryptography reactions, opinion posts and Radar leads from X",
+   "intro": "A Lobsters thread on RSA gets replies pointing to Schneier and the cryptography review group and saying lattices, not RSA, are at issue; Advent of CVE is a small security puzzle calendar with a thin source. George Hotz restates his safety and regulation views and Sean Goedecke argues that using AI well means constantly disagreeing with it; both are single-author opinions. Radar's X leads could not be opened here, so none is verified at source. Independent coverage exists for Google's Antigravity terms update (9to5Google, Android Authority: calling the Antigravity harness from other harnesses is allowed, and violations affect only Antigravity access), StepFun's Step 5 scoring 40 on the Artificial Analysis index (ORIENS, Crypto Briefing), OpenAI's proposal to limit how far superintelligence can exceed people (OpenAI, TechCrunch, The Next Web), Claude Projects in beta on Team and Enterprise plans and the retirement of Claude Dispatch on December 7 (Anthropic, XDA, Unite.AI). The other Radar items, including Mi:dm K 3.0 Pro, AA-3D Showcase, OSC 7577, a Perplexity usage figure, Cursor renamed Grok Build and Inkling-2-Mini-pi, have no independent corroboration yet and stay unverified leads.",
+   "stories": [
+    "b71198ce6302",
+    "50a319350765",
+    "e881257cbf09",
+    "823eb9d43397"
    ],
    "concepts": []
   }

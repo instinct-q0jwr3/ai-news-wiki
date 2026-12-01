@@ -1,0 +1,11 @@
+{
+ "id": "50a319350765",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A Lobsters post introduces Advent of CVE, an Advent-of-Code-style daily security calendar built for openSUSE Hack Week 26 and running December 1 to 24. Each day unlocks a 3 to 5 minute, two-part puzzle based on real, publicly patched CVEs across four tracks: Linux, cloud-native (runc, Kubernetes), AI infrastructure (Ollama, model proxies) and a 'Signal vs. Noise' track on scanner triage. Day 00 (warm-up) and Day 01 (Shellshock) were live. The site is fully static (Vite, TypeScript, vanilla CSS). The linked site itself returned almost no readable text, so this rests on the author's post.",
+ "highlights": [
+  "Advent of CVE is a daily security puzzle calendar for December 1 to 24, built for openSUSE Hack Week 26.",
+  "Puzzles use real patched CVEs across Linux, cloud-native, AI infrastructure (Ollama, model proxies) and scanner-triage tracks.",
+  "The site is fully static; the linked page was nearly unreadable, so details come from the author's own post."
+ ]
+}
