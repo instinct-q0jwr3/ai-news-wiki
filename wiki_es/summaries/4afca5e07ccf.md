@@ -1,4 +1,4 @@
-<!-- en-sha: 5d953ab011 -->
+<!-- en-sha: fce71bac8a -->
 # OpenRouter: los usuarios gastaron más en modelos de Google que de Anthropic por primera vez en 2026
 
 _type: news-summary · created: 2026-12-01 · updated: 2026-12-01 · confidence: high_
@@ -7,7 +7,7 @@ _type: news-summary · created: 2026-12-01 · updated: 2026-12-01 · confidence:
 
 ## Resumen
 
-Un elemento de TLDR AI enlaza una publicación de OpenRouter en X que dice que los usuarios gastaron más en modelos de Google que de Anthropic por primera vez en 2026. La página de X no se pudo leer, así que solo está el titular de TLDR. El informe de Radar del 30 de noviembre cita la misma afirmación de OpenRouter, y las cifras son de OpenRouter.
+Un elemento de TLDR AI enlaza una publicación de OpenRouter en X que dice que los usuarios gastaron más en modelos de Google que de Anthropic por primera vez en 2026. La página de X no se pudo leer, así que solo está el titular de TLDR. El informe de X (from Grok Bot) del 30 de noviembre cita la misma afirmación de OpenRouter, y las cifras son de OpenRouter.
 
 ## Puntos clave
 

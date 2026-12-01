@@ -6,7 +6,7 @@ _type: news-summary · created: 2026-12-01 · updated: 2026-12-01 · confidence:
 
 ## Summary
 
-A TLDR AI item links an OpenRouter post on X saying users spent more on Google models than on Anthropic models for the first time in 2026. The X page was not readable, so only TLDR's headline is available here. The Radar report of 30 November quotes the same claim from OpenRouter, and the figures are OpenRouter's own.
+A TLDR AI item links an OpenRouter post on X saying users spent more on Google models than on Anthropic models for the first time in 2026. The X page was not readable, so only TLDR's headline is available here. The X (from Grok Bot) report of 30 November quotes the same claim from OpenRouter, and the figures are OpenRouter's own.
 
 ## Highlights
 
