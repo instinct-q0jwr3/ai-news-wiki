@@ -1,0 +1,11 @@
+{
+ "id": "7ceae101b1b2",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A Linux kernel mailing list thread covers Phillip Lougher's 23-patch Squashfs series, inspired by a wave of AI-generated code reports, and Andrew Morton's remark that he fed it to Claude Fable, which flagged a bug in patch 08/23 (a pr_debug trace using the wrong inode variable) worth a queued fix. Lougher replies that AI-assisted fault-finding is exhausting, amplifies problems because it lacks context, and can contradict itself depending on depth of analysis. The thread is the maintainers' own exchange and opinion.",
+ "highlights": [
+  "Lougher's 23-patch Squashfs series was prompted by AI-generated code reports; Morton ran it through Claude Fable, which flagged a real bug in patch 08/23.",
+  "Lougher says AI-assisted fault-finding is exhausting and can lead to endless cycles because models lack context and contradict themselves.",
+  "This is a maintainer exchange on a mailing list, so views are the participants' own."
+ ]
+}

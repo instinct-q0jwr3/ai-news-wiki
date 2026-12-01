@@ -1,0 +1,11 @@
+{
+ "id": "63fbdf5a1eaf",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The Perfetto blog post shows a workflow in which an AI agent analyzes an Android heap dump with SQL queries over a Perfetto trace, finds that a destroyed fragment is retained through an ActivityResultRegistry callback (about 142 MB across five instances), and traces it to the register call in the source code. The shown dialogue is an illustrative example from the Perfetto team, not a measured case study, and the fix details were cut off in the readable text.",
+ "highlights": [
+  "Perfetto shows an AI agent running SQL over a heap dump to find a leak: five destroyed fragments retained via an ActivityResultRegistry callback, about 142 MB.",
+  "The agent then locates the register call in source code that keeps the fragment reachable.",
+  "The dialogue is an illustrative example from the Perfetto team and the text was cut off before the fix."
+ ]
+}

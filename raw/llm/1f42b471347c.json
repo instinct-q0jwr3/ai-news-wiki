@@ -1,0 +1,11 @@
+{
+ "id": "1f42b471347c",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Amazon says Project Code Confidence (Project C2) combines large language models with automated reasoning to find hard-to-spot bugs, and that AWS found over 800 bugs in 22 popular open source projects and shared fixes with maintainers. It is also being applied to Aurora, DynamoDB and EBS, and AWS is opening Project C2 to select customers, with wider access planned. The bug counts and effectiveness claims are AWS's own and were not independently checked.",
+ "highlights": [
+  "AWS's Project C2 pairs LLM agents with automated reasoning to find hard bugs, such as race conditions and thread-safety issues.",
+  "AWS says it found over 800 bugs across 22 open source projects and shared fixes, and is applying it to Aurora, DynamoDB and EBS.",
+  "Access opens to select customers first; the counts and claims are AWS's own."
+ ]
+}

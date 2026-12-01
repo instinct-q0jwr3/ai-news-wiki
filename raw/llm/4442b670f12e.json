@@ -1,0 +1,11 @@
+{
+ "id": "4442b670f12e",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Zvi Mowshowitz's post collects reactions to OpenAI chief scientist Jakub Pachocki's proposal to use perplexity (cross-entropy loss) as a metric for comparing model developers and informing shared safety standards, with OpenAI publishing its own pretraining perplexity measurements. Sam Altman calls it among the most important things OpenAI has published in a while; Ajeya Cotra welcomes it and hopes others follow; Nathan Calvin suspects an unredacted Anthropic METR report has equivalent scores. The summary rests on Zvi's selection of quotes and commentary, not the OpenAI post itself.",
+ "highlights": [
+  "Pachocki proposes perplexity as a metric to compare labs and inform shared safety standards, and OpenAI published its pretraining perplexity figures.",
+  "Altman calls it among OpenAI's most important recent publications; Cotra welcomes it; Calvin suspects Anthropic has equivalent scores.",
+  "This rests on Zvi's quotes and commentary, not the OpenAI post itself."
+ ]
+}

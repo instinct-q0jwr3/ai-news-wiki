@@ -1,0 +1,24 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Initial Weights an LLM Can Write as Code · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1796144023"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/e0145f5ab575.html">Ver el original</a></p><h1>Initial Weights an LLM Can Write as Code</h1>
+<p class="meta">tipo: resumen de noticia · creado: 2026-12-01 · actualizado: 2026-12-01 · confianza: alta</p>
+<h2 id="summary">Summary</h2>
+<p>Initial Weights an LLM Can Write as Code.</p>
+<p>An LLM writes the program that fills 97% of a language model's stored weights with corpus statistics, with no gradient step.</p>
+<p>Gradient descent trains only a 103M-parameter network on top, and the model supports continual knowledge updates without training .</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Abstract Weight-space programming (WSP) is the idea that a frontier LLM can read and write the weights of a neural network directly, without gradient descent.</li>
+<li>So far, however, WSP has been limited to small networks or to sparse edits of existing models, and it has not been used to build a language model from scratch.</li>
+<li>We instead have an LLM write a compiler that builds the model's initial weights.</li>
+<li>The compiler turns 31.8B tokens of corpus statistics into a 7.96 GiB bank of sparse tables, over 97% of the model's stored bytes, without a single gradient step.</li>
+<li>Gradient descent then trains a 103M-parameter network on top of the frozen tables.</li>
+<li>After pretraining, an external edit layer adds new facts without any training, enabling continual knowledge updates.</li>
+<li>Trained on 10B tokens on a single GPU, the table model reaches a word-level perplexity of 46.4 on held-out FineWeb-Edu documents, 11% lower than a parameter-matched model without tables (52.1), comparable under standard parameter…</li>
+<li>Word-level perplexity on 2,000 held-out FineWeb-Edu test documents, context 1,024.</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://weights-as-code.pages.dev/">Read the original story</a> · <a href="https://tldr.tech/ai/2026-12-01">TLDR AI issue</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p class="meta">No related entity or concept page yet.</p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

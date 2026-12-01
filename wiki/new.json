@@ -1,95 +1,197 @@
 {
- "generated_at": "2026-12-01T10:46:29+00:00",
+ "generated_at": "2026-12-01T16:47:25+00:00",
  "stories": [
   {
-   "id": "40f54e32b8bc",
-   "title": "Hetzner Inference API",
+   "id": "7ceae101b1b2",
+   "title": "Squashfs: Fix a lot of AI issues and AI style issues",
    "source": "Hacker News",
-   "url": "https://www.hetzner.com/ai/inference-api/"
+   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html"
   },
   {
-   "id": "50a319350765",
-   "title": "Advent of CVE - 24 daily security puzzles on a 100% static site",
-   "source": "Lobsters",
-   "url": "https://adventofcve.com/"
+   "id": "64f01614c77d",
+   "title": "It seems a Gemini ban might not be limited to just Gemini",
+   "source": "Hacker News",
+   "url": "https://flaviocopes.com/google-ai-account-bans/"
   },
   {
-   "id": "0cb4d4271d40",
-   "title": "At GTC in Washington, Nvidia touts new AI servers designed for space, a deal to have Foxconn make some systems in Houston, new AI safety software, and more",
+   "id": "29b3a4b67f90",
+   "title": "AI is now the biggest threat to global finance",
+   "source": "Hacker News",
+   "url": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202"
+  },
+  {
+   "id": "63fbdf5a1eaf",
+   "title": "Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",
+   "source": "Hacker News",
+   "url": "https://perfetto.dev/blog/hunting-android-memory-leaks"
+  },
+  {
+   "id": "569988a16947",
+   "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+   "source": "Hacker News",
+   "url": "https://gomodel.enterpilot.io/"
+  },
+  {
+   "id": "e5ce8c120f9f",
+   "title": "AI Agents Can Optimize Machine Code Beyond -O3, with Equivalence Proved in Lean4",
+   "source": "Hacker News",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with/"
+  },
+  {
+   "id": "7ef6edbd5ef6",
+   "title": "Google Adds an AI Training Opt-Out for Search History",
+   "source": "TLDR AI",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
+  },
+  {
+   "id": "4afca5e07ccf",
+   "title": "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026",
+   "source": "TLDR AI",
+   "url": "https://x.com/OpenRouter/status/2127441848339988867"
+  },
+  {
+   "id": "e0145f5ab575",
+   "title": "Initial Weights an LLM Can Write as Code",
+   "source": "TLDR AI",
+   "url": "https://weights-as-code.pages.dev/"
+  },
+  {
+   "id": "6c8f30ec772e",
+   "title": "Baidu's new AI marketplace Token Exchange no longer lists OpenAI and Google models, after a reporter's inquiries; OpenAI confirms the listings were unauthorized",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-to-tout-space-computers-us-production-at-washington-expo"
+   "url": "https://www.semafor.com/article/12/01/2026/openai-and-google-models-vanish-from-baidus-new-ai-marketplace"
   },
   {
-   "id": "e881257cbf09",
-   "title": "Get in losers, we’re building AI",
-   "source": "geohot",
-   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html"
-  },
-  {
-   "id": "cde071f7b8f2",
-   "title": "Nvidia unveils Kyber Galaxy, a space-designed AI system that packs 72 Rubin GPUs and 36 Vera CPUs into a compact box, set to launch via SpaceX in 2027",
+   "id": "493b897fff8f",
+   "title": "Dario Amodei releases a new \"pacing the frontier\" essay, urging Congress to pass laws on risk assessments and preventing full RSI, and details Anthropic's moves",
    "source": "Techmeme",
-   "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
   },
   {
-   "id": "823eb9d43397",
-   "title": "You have to be disagreeable to use AI well",
-   "source": "seangoedecke",
-   "url": "https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/"
+   "id": "1b9bda19a546",
+   "title": "Safety-case-based pacing is the wrong way to slow frontier AI right now",
+   "source": "TLDR AI",
+   "url": "https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the"
   },
   {
-   "id": "18f0513445b4",
-   "title": "The MSCI metals and mining index is down ~25% from its August peak, shedding $500B, as investors worry about data center demand for metals amid a fading AI boom",
+   "id": "c7f7e0eb19ff",
+   "title": "Hut 8 signs an 18-year, $7.2B lease with an unnamed frontier AI lab, expecting to earn an average of $400M per year in net operating income; HUT jumps 13%+",
    "source": "Techmeme",
-   "url": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194"
+   "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243"
   },
   {
-   "id": "b71198ce6302",
-   "title": "Is RSA in Jeopardy?",
-   "source": "Lobsters",
-   "url": "https://lobste.rs/s/jsq2jy/is_rsa_jeopardy"
+   "id": "8f4921d6334b",
+   "title": "Inside GitHub Copilot Code Review",
+   "source": "TLDR AI",
+   "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
   },
   {
-   "id": "39c66a652bc0",
-   "title": "OpenAI has been struggling to close a $20B round at a $1.25T valuation, having cut its $30B target at $1.4T+ and extended the deadline for investors",
+   "id": "4cd162b6fe42",
+   "title": "Cursor has been officially Grok-ified",
+   "source": "TLDR AI",
+   "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/"
+  },
+  {
+   "id": "ea4f0683f3bc",
+   "title": "The Rot-Bomb Bubble",
+   "source": "Ed Zitron",
+   "url": "https://www.wheresyoured.at/the-rot-bomb-bubble/"
+  },
+  {
+   "id": "5387a73678e3",
+   "title": "Mistral Multimodal Embed",
+   "source": "TLDR AI",
+   "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+  },
+  {
+   "id": "ccfe52340e63",
+   "title": "Valve cancels Steam Next Fest in February 2027 due to \"the recent substantial increase in games\"; the October 2026 event had 7,240 free demos, up 65% from June",
    "source": "Techmeme",
-   "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26"
+   "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
   },
   {
-   "id": "ee616a8a85bc",
-   "title": "Canada took a government web service temporarily offline to apply security patches and warns others could follow after a cyberattack involving AI-enabled tools",
-   "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach"
+   "id": "df1930c48a88",
+   "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+   "source": "Stratechery",
+   "url": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/"
   },
   {
-   "id": "3fbaad9bc2a7",
-   "title": "Berlin-based Reonic, which uses AI to help solar and heat pump installers quote, design, and manage projects, raised a €40M+ Series B led by Lazard Elaia",
-   "source": "Techmeme",
-   "url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/"
+   "id": "54712d3955f6",
+   "title": "Belfort's Bel-0 Never Sees the Prompt",
+   "source": "TLDR AI",
+   "url": "https://belfortlabs.com/blog/bel-0"
   },
   {
-   "id": "b05f746829b8",
-   "title": "London-based Aries Global, which acquires established enterprise software companies and modernizes them with AI, raised $500M from General Catalyst",
+   "id": "a393e0780d58",
+   "title": "Petual, which builds AI tools to help companies with Sarbanes-Oxley financial compliance, raised a $25M Series A led by Iconiq, taking its total raised to $45M",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/"
+   "url": "https://fortune.com/2026/12/01/startup-petual-25-million-ai-tools-burden-sarbanes-oxley-compliance/"
   },
   {
-   "id": "88af6f4905e0",
-   "title": "South Korea's November exports doubled YoY to $121.6B on AI-driven chip demand, with chips making up 51.8%; exports hit $1.05T YTD with $1.17T forecast for 2026",
-   "source": "Techmeme",
-   "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8"
+   "id": "7a96b85c6a16",
+   "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+   "source": "Hacker News",
+   "url": "https://arxiv.org/abs/2611.33896"
   },
   {
-   "id": "a645bc9872dd",
-   "title": "Singapore saw 40+ AI companies open or announce offices in 2026, with ~50% from the US and ~20% from Europe; most US firms chose it as their first Asian office",
-   "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/features/2026-11-30/singapore-draws-dozens-of-ai-firms-in-asia-hub-push"
+   "id": "1f42b471347c",
+   "title": "Project C2: new AWS technique spots the rare bugs the most advanced models miss",
+   "source": "TLDR AI",
+   "url": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss"
   },
   {
-   "id": "71c32e5b2cf4",
-   "title": "Malaysia asks the US to list the companies importing Nvidia's AI chips, saying it lacks the basic information needed to enforce the US' tighter restrictions",
+   "id": "e22edd8011af",
+   "title": "Bengaluru-based Soket AI, which released Eka-1, a 26.3B-parameter open model optimized for 22 Indian languages, raised a $27M seed led by the Indian government",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement"
+   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+  },
+  {
+   "id": "23b4d7e7755b",
+   "title": "Eon, a cloud backup startup that simulates customers' companies to help mitigate AI agent risks, raised a $250M Series E at a $7B valuation, up from $4B in 2025",
+   "source": "Techmeme",
+   "url": "https://fortune.com/2026/12/01/cyber-eon-7-billion-valuation-ofir-ehrlich/"
+  },
+  {
+   "id": "f923461b6c5b",
+   "title": "George Hotz says Astra 6.2, Gemini Neon, and Fable 5.2 outperformed him at some tasks and expects local AI \"that's clearly smarter than me\" in a year or two",
+   "source": "Techmeme",
+   "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html"
+  },
+  {
+   "id": "4ddd3aa01dc6",
+   "title": "Claude projects now in beta on Team and Enterprise plans",
+   "source": "TLDR AI",
+   "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+  },
+  {
+   "id": "4442b670f12e",
+   "title": "OpenAI Shares Perplexity As Measure of Intelligence",
+   "source": "TLDR AI",
+   "url": "https://thezvi.wordpress.com/2026/11/30/openai-shares-perplexity-as-measure-of-intelligence/"
+  },
+  {
+   "id": "c827dfde6ca7",
+   "title": "Quoting Josh Dunsterville",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/"
+  },
+  {
+   "id": "14094639dc1d",
+   "title": "Olmicro: Efficient Hybrid Models",
+   "source": "TLDR AI",
+   "url": "https://allenai.org/blog/olmicro"
+  },
+  {
+   "id": "6211361a6f46",
+   "title": "AWS Launches Quick Docs, Sheets and Slides",
+   "source": "Hacker News",
+   "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+  },
+  {
+   "id": "777c02364e7b",
+   "title": "Silent speech startup Tacit, which raised $68.5M in June and $20M in 2024, unveils test headphones that use radio waves and AI to turn mouthed words into text",
+   "source": "Techmeme",
+   "url": "https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html?unlocked_article_code=1.UlE.Ev7t.Y5u8Loq-TGoF&smid=url-share"
   }
  ]
 }

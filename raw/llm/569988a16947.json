@@ -1,0 +1,11 @@
+{
+ "id": "569988a16947",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The author of GoModel, an open-source, self-hosted AI gateway positioned as a LiteLLM alternative, posts a Show HN update: the project says it now has 145K+ Docker pulls and 45+ contributors, and that some companies migrated from LiteLLM or OmniRoute. The site describes an MIT-licensed Go binary with an OpenAI- and Anthropic-compatible API, exact-match caching, per-request usage tracking and audit logs, and claims 25x lower latency than LiteLLM. Usage numbers and the latency claim are the author's own and were not independently checked.",
+ "highlights": [
+  "GoModel is an open-source, self-hosted AI gateway (MIT, Go) offering OpenAI- and Anthropic-compatible APIs, caching, usage tracking and audit logs.",
+  "The author says it has 145K+ Docker pulls and 45+ contributors and that some companies moved from LiteLLM or OmniRoute.",
+  "The 25x lower latency than LiteLLM and the adoption figures are the author's own claims."
+ ]
+}

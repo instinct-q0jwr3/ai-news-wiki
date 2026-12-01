@@ -3,7 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
-  "Tuesday's batch is led by Anthropic's lattice cryptography papers, with the cryptographers' group, Scientific American and Anthropic's own post agreeing the result is asymptotic and not a practical threat, and by Nvidia's space-designed Kyber Galaxy system. Several cyber, financing and litigation items stay headline-only, and Radar's X leads are checked against press and kept unverified where uncorroborated."
+  "Tuesday's batch is led by Anthropic's lattice cryptography papers, with the cryptographers' group, Scientific American and Anthropic's own post agreeing the result is asymptotic and not a practical threat, by Nvidia's space-designed Kyber Galaxy system, and by Claude projects and Cursor's rename to Grok Build. Several cyber, financing and litigation items stay headline-only, and Radar's X leads are checked against press and kept unverified where uncorroborated."
  ],
  "sections": [
   {
@@ -57,8 +57,62 @@
    "concepts": []
   },
   {
+   "title": "Claude projects, Grok Build and developer tools",
+   "intro": "Anthropic's article puts redesigned Claude projects in beta on Team and Enterprise, and Engadget reports Cursor is now Grok Build after SpaceX's acquisition, with the speed claims the company's own. Google adds a Search history opt-out for AI training, AWS describes Project C2 for finding hard bugs with the counts its own, and Perfetto, GoModel and a kernel mailing-list thread cover agents in debugging, gateways and code review. GitHub's Copilot review post and a Reddit claim on machine-code optimization are title-only.",
+   "stories": [
+    "4ddd3aa01dc6",
+    "4cd162b6fe42",
+    "c827dfde6ca7",
+    "7ef6edbd5ef6",
+    "1f42b471347c",
+    "63fbdf5a1eaf",
+    "569988a16947",
+    "7ceae101b1b2",
+    "8f4921d6334b",
+    "e5ce8c120f9f"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Encrypted inference and small open models",
+   "intro": "Belfort's Bel-0 runs Llama 3.1 8B on encrypted data at two tokens per second by its own account, Mistral releases a 1.2B multimodal embedding model and Ai2 releases five small fully open Olmicro base models, all with performance claims from the releasing labs.",
+   "stories": [
+    "54712d3955f6",
+    "5387a73678e3",
+    "14094639dc1d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Pacing proposals and bubble talk",
+   "intro": "Zvi collects reactions to OpenAI's perplexity proposal and the AI Futures blog argues against safety-case-based pacing, while Ed Zitron's bubble essay, an FT headline on AI and global finance and Stratechery's paywalled piece are opinion, title-only or partial. OpenRouter's Google-over-Anthropic spend claim is headline-only.",
+   "stories": [
+    "4442b670f12e",
+    "1b9bda19a546",
+    "ea4f0683f3bc",
+    "29b3a4b67f90",
+    "df1930c48a88",
+    "4afca5e07ccf"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Funding, leases and platform limits",
+   "intro": "Semafor says OpenAI and Google models left Baidu's Token Exchange and OpenAI called the listings unauthorized. TechCrunch, Fortune and Ars Technica report Soket AI's government-led seed, Eon's $250M round at $7B, Petual's Series A and Valve's canceled Next Fest; Hut 8's $7.2B lease and Tacit's silent-speech headphones are headline-only.",
+   "stories": [
+    "6c8f30ec772e",
+    "e22edd8011af",
+    "23b4d7e7755b",
+    "a393e0780d58",
+    "c7f7e0eb19ff",
+    "777c02364e7b",
+    "ccfe52340e63"
+   ],
+   "concepts": []
+  },
+  {
    "title": "Cryptography reactions, opinion posts and Radar leads from X",
-   "intro": "A Lobsters thread on RSA gets replies pointing to Schneier and the cryptography review group and saying lattices, not RSA, are at issue; Advent of CVE is a small security puzzle calendar with a thin source. George Hotz restates his safety and regulation views and Sean Goedecke argues that using AI well means constantly disagreeing with it; both are single-author opinions. Radar's X leads could not be opened here, so none is verified at source. Independent coverage exists for Google's Antigravity terms update (9to5Google, Android Authority: calling the Antigravity harness from other harnesses is allowed, and violations affect only Antigravity access), StepFun's Step 5 scoring 40 on the Artificial Analysis index (ORIENS, Crypto Briefing), OpenAI's proposal to limit how far superintelligence can exceed people (OpenAI, TechCrunch, The Next Web), Claude Projects in beta on Team and Enterprise plans and the retirement of Claude Dispatch on December 7 (Anthropic, XDA, Unite.AI). The other Radar items, including Mi:dm K 3.0 Pro, AA-3D Showcase, OSC 7577, a Perplexity usage figure, Cursor renamed Grok Build and Inkling-2-Mini-pi, have no independent corroboration yet and stay unverified leads.",
+   "intro": "A Lobsters thread on RSA gets replies pointing to Schneier and the cryptography review group and saying lattices, not RSA, are at issue; Advent of CVE is a small security puzzle calendar with a thin source. George Hotz restates his safety and regulation views and Sean Goedecke argues that using AI well means constantly disagreeing with it; both are single-author opinions. Radar's X leads could not be opened here, so none is verified at source. Independent coverage exists for Google's Antigravity terms update and its later quota reset that removed Gemini 3.8 Flash and Argon (9to5Google, Android Authority, Crypto Briefing), StepFun's Step 5 scoring 40 on the Artificial Analysis index (ORIENS, Crypto Briefing), OpenAI's proposal to limit how far superintelligence can exceed people (OpenAI, TechCrunch, The Next Web), Claude projects in beta and the retirement of Claude Dispatch on December 7 (Anthropic, XDA, Unite.AI), The Information's report that OpenAI walled off cryptography research (The Information, Investing.com), OpenAI's global reset of ChatGPT Work and Codex limits (Crypto Briefing, Dataconomy), the Artificial Analysis Safety Index (Artificial Analysis, Crypto Briefing) and Mistral's Voxtral Small 24B topping open models in Voice Arena's entity benchmark (Crypto Briefing, Wisevoter). Cursor becoming Grok Build, Belfort's Bel-0 and the OpenRouter spend claim now have their own stories. The other Radar items, including Mi:dm K 3.0 Pro, AA-3D Showcase, OSC 7577 and a Perplexity usage figure, have no independent corroboration yet and stay unverified leads.",
    "stories": [
     "b71198ce6302",
     "50a319350765",

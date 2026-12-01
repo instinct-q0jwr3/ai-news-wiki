@@ -1,0 +1,11 @@
+{
+ "id": "54712d3955f6",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Belfort's press release introduces Bel-0, a research preview of what it calls the first large language model running entirely on encrypted data, so the provider never sees the prompt or the answer. It says Bel-0 runs Llama 3.1 8B at two tokens per second, more than 20 times faster than the best academic prototypes, and can be tried at bel.belfortlabs.com. The pitch targets companies that cannot share sensitive data with cloud providers. Speeds and the 'first' claim are Belfort's own and were not independently verified.",
+ "highlights": [
+  "Belfort released Bel-0, a research preview that runs Llama 3.1 8B on encrypted data so the provider never sees prompt or answer.",
+  "It claims two tokens per second, over 20 times faster than the best academic prototypes.",
+  "The 'first' and speed claims are Belfort's own and unverified."
+ ]
+}
