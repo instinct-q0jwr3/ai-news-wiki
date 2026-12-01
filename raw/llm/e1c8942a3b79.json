@@ -1,0 +1,11 @@
+{
+ "id": "e1c8942a3b79",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Wired reports that Amazon released Ergo, a 1.1-trillion-parameter open-weight mixture-of-experts model for coding and agentic work, announced at re:Invent. Amazon's own benchmarks put it first or second among open-weight models, behind Moonshot's Kimi on some, and Wired notes it still lags the best closed models from Anthropic and OpenAI. The Techmeme headline gives $1 per million input tokens and $3 per million output. Amazon's claims rest on its own and private benchmarks.",
+ "highlights": [
+  "Amazon released Ergo, a 1.1T-parameter open-weight MoE model for coding and agent tasks, at re:Invent.",
+  "Amazon's benchmarks rank it first or second among open-weight models; Wired says it lags the best closed models.",
+  "The ranking rests on Amazon's own and private benchmarks."
+ ]
+}

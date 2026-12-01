@@ -2,13 +2,13 @@
  {
   "name": "Hacker News",
   "url": "https://news.ycombinator.com/",
-  "stories": 1629,
+  "stories": 1637,
   "last": "2026-12-01"
  },
  {
   "name": "Techmeme",
   "url": "https://www.techmeme.com/feed.xml",
-  "stories": 1581,
+  "stories": 1590,
   "last": "2026-12-01"
  },
  {
@@ -20,7 +20,7 @@
  {
   "name": "Simon Willison",
   "url": "https://simonwillison.net/atom/everything/",
-  "stories": 139,
+  "stories": 140,
   "last": "2026-12-01"
  },
  {
@@ -32,8 +32,8 @@
  {
   "name": "Latent.Space",
   "url": "https://www.latent.space/feed",
-  "stories": 82,
-  "last": "2026-11-30"
+  "stories": 83,
+  "last": "2026-12-01"
  },
  {
   "name": "Daring Fireball",
@@ -54,16 +54,16 @@
   "last": "2026-12-01"
  },
  {
+  "name": "Marcus on AI",
+  "url": "https://garymarcus.substack.com/feed",
+  "stories": 35,
+  "last": "2026-12-01"
+ },
+ {
   "name": "Bert Hubert",
   "url": "https://berthub.eu/articles/index.xml",
   "stories": 34,
   "last": "2026-11-10"
- },
- {
-  "name": "Marcus on AI",
-  "url": "https://garymarcus.substack.com/feed",
-  "stories": 34,
-  "last": "2026-11-24"
  },
  {
   "name": "antirez",

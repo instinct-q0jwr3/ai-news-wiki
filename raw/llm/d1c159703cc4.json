@@ -1,0 +1,11 @@
+{
+ "id": "d1c159703cc4",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "CNBC reports that Cerebras stock rose 17.29% on Tuesday after it announced a multiyear partnership with Nvidia for agentic inference. In the first step Nvidia systems handle prompt processing while Cerebras handles token generation, coordinated by Nvidia's open-source Dynamo software. Cerebras says it aims to integrate Nvidia Vera Rubin chips and its CS-4 and CS-5 systems into its design next year. The performance benefits are the companies' own claims.",
+ "highlights": [
+  "Cerebras stock closed up 17.29% after a multiyear partnership with Nvidia on agentic inference.",
+  "Nvidia systems would handle prompt processing and Cerebras token generation, coordinated by Dynamo.",
+  "The speed and productivity claims come from the companies."
+ ]
+}

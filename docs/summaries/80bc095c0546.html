@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1796165889"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Signal</a><a href="../daily/index.html">Daily</a><a href="../weekly/index.html">Weekly</a><a href="../summaries/index.html" class="active" aria-current="page">Stories</a><a href="../entities/index.html">Entities</a><a href="../concepts/index.html">Concepts</a><a href="../feeds/index.html">Feeds</a></nav><a class="search-link" href="../index.html#search">Search</a><div class="lang"><a data-l="en" href="../index.html" class="on">EN</a><a data-l="es" href="../es/index.html">ES</a></div></header><main><article><h1>Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses</h1>
+<p class="meta">type: news-summary · created: 2026-12-01 · updated: 2026-12-01 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Requesty's analysis of 30 days of coding-agent traffic (24 October to 22 November 2026) says 23.1% of the Claude bill across Claude Code, OpenCode, Codex, Pi and Kilo went to rebuilding expired prompt caches, against 9.3% on GPT models. The gap comes from the default cache lifetime of 5 minutes for Claude against 30 minutes for GPT; on breaks over 30 minutes both lose about the same share. The figures come from Requesty's own traffic and a vendor selling routing, so they are not independent.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>23.1% of the Claude bill went to rebuilding expired caches versus 9.3% on GPT models, over 30 days of traffic.</li>
+<li>Breaks of 5 to 30 minutes cost Claude 15.2% of the bill and GPT 0.8%, because of the 5-minute versus 30-minute default timer.</li>
+<li>The data is Requesty's own and the post is from a vendor; it was not independently checked.</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/anthropic.html">Anthropic</a></p></article></main><footer>AI News Wiki · Sources linked in every entry</footer><script>(function(){var R="../",D="en";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

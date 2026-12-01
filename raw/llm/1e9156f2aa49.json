@@ -1,0 +1,11 @@
+{
+ "id": "1e9156f2aa49",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "An AI support-agent startup writes that the Claude model it builds on, claude-opus-5-5, began returning a 'suspended for this organization' error on one afternoon in the week after Black Friday. A week earlier its inference provider's Trust & Safety team had said some traffic looked inconsistent with Anthropic's usage policy, in effect suspected distillation. The company says the traffic was its own regression test suite and that it trains no models. This is the company's own account and Anthropic has not been heard here.",
+ "highlights": [
+  "The startup says claude-opus-5-5 was suspended for its organization with no email before or after, only an error message.",
+  "It says a provider warning a week earlier flagged traffic as possible distillation, and that the traffic was its scripted test suite.",
+  "This is one company's first-person account; Anthropic's side is not in the text."
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "4ec14d5d90c4",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Simon Willison links Astral's announcement that ty, its fast Python type checker, reached 1.0 and is recommended for production use. He quotes that ty is now OpenAI's default type checker, covering many millions of lines of Python, with a median 24x speedup and 73% lower peak memory after migration. The performance figures are Astral's and OpenAI's own, and the post is a short link note.",
+ "highlights": [
+  "Astral's Python type checker ty reached 1.0 and is recommended for production.",
+  "Per the quoted announcement, it is OpenAI's default checker, with a median 24x speedup and 73% less peak memory.",
+  "The figures are the vendor's own and were not tested here."
+ ]
+}

@@ -7,7 +7,8 @@
   "Monday midday adds a CEO reply on account bans, a self-hosting debate, AWS's agent-native office suite and a reported look at data-center labor, with three paywalled items kept at headline level.",
   "Monday evening adds Amodei's pacing essay with a reported six-week pretraining delay, UK PM Burnham's frontier-risk warning and a set of LessWrong, eval and tooling pieces, with many paywalled items kept at headline level.",
   "Late Monday adds Guardian and NPR reporting on Anthropic's encryption result, OpenAI's control principles, Google's reversal on search-history training and several headline-only compute financing items.",
-  "Tuesday's early batch adds Anthropic's lattice cryptography papers and the cryptographers' group assessment calling the result asymptotic, plus a set of headline-only cyber, financing and litigation items."
+  "Tuesday's early batch adds Anthropic's lattice cryptography papers and the cryptographers' group assessment calling the result asymptotic, plus a set of headline-only cyber, financing and litigation items.",
+  "Late Tuesday adds AWS re:Invent news, led by Amazon's Ergo open-weight model, Character.AI's auction of minors' chats and New York's ban on AI chatbot toys, with X (from Grok Bot) leads checked against press."
  ],
  "sections": [
   {
@@ -306,6 +307,47 @@
     "c7f7e0eb19ff",
     "777c02364e7b",
     "ccfe52340e63"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Late Tuesday: AWS re:Invent, Amazon's Ergo model and compute deals",
+   "intro": "Amazon releases Ergo, a 1.1-trillion-parameter open-weight model it ranks first or second among open models on its own benchmarks, and AWS says it will add 2 million Nvidia GPUs by the end of 2028, move its analytics onto DuckDB and launch Greenlight in preview. Cerebras rose 17.29% after a multiyear deal with Nvidia, and Kernel raised $60 million for cloud browsers for agents. Amazon's rankings and AWS's fleet claims are the companies' own; the DuckDB and Greenlight items are headline-only.",
+   "stories": [
+    "e1c8942a3b79",
+    "3b1790c31faf",
+    "0db541dc5fb9",
+    "a007e7a4d93f",
+    "d1c159703cc4",
+    "e5f9c2a6b1b0"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Late Tuesday: policy, platform limits and opinion",
+   "intro": "Character.AI's bankruptcy auction of 2.1 million minors' accounts draws a 42-state attorney-general challenge, New York bans toys with built-in AI chatbots, and a startup says Anthropic suspended its Claude access. Fast Company's account of Anthropic's lattice rollout, The Information's OpenAI cash-burn figures and a Microsoft AI chief quote are headline-only. Opinion pieces from Gary Marcus and Machine Society, and Requesty's vendor data on cache costs, are one-sided and unchecked.",
+   "stories": [
+    "4504c8aa435d",
+    "0b053c6c83ce",
+    "1e9156f2aa49",
+    "793d52982aa6",
+    "c4022c3fdadb",
+    "a00024343dc6",
+    "ce019421d364",
+    "a62683fd3327",
+    "80bc095c0546"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Late Tuesday: models, research and tools, with X (from Grok Bot) leads checked",
+   "intro": "Google DeepMind's CellGemma predicts cell responses to treatments, Google renames Preferred Sources as Favorites, Astral's ty reaches 1.0 and a Latent Space episode covers how Gemini 4 is trained. X (from Grok Bot) leads of 23:45 and 17:30 were checked against press or primary pages: Ergo (Wired, VentureBeat, Amazon), CellGemma (Google), Claude on-premises through AWS (TechCrunch), the 18-year-old UEFI flaw found by Gemini and Claude (Anthropic, The Hacker News), Horizon3's Rejetto HFS chain (Ostorlab, Rescana), the Docker Sandboxes key-leak flaw (BleepingComputer, Endor Labs), Meta's $299 Muse Charm (The Verge, CNBC), Nemotron 4, Model Risk Bench and OpenShell (Nvidia), Cerebras and Nvidia (CNBC), Embo's Cortex (Embo, Interesting Engineering), Ai2's DR Tulu 2 (Ai2), TorchTLX (PyTorch coverage on daily.dev), White Circle's Halo competition (White Circle's own post), Laravel Rust (SiliconANGLE), and UK testing of GPT-6.2 Astra (UK AI Security Institute, The Guardian). Trainium3 against GB300 is SemiAnalysis's own result, reported by secondary outlets. Not corroborated: the Gemini 4 Helium Arena sighting, Claude for Apple Watch, SpaceX's Groktimus, Perplexity's supplier calls, the Arena 3D table, Artificial Analysis's Progress Index, the Canada and UK AI-attack reports, and the remaining 17:30 leads.",
+   "stories": [
+    "ce27c29e3801",
+    "22ba68812eef",
+    "4ec14d5d90c4",
+    "8a967a991591",
+    "763e9685e65a"
    ],
    "concepts": []
   }
