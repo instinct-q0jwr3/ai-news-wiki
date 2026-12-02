@@ -1,0 +1,11 @@
+{
+ "id": "c0798d1419a6",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A Hacker News link points to Google DeepMind's CellGemma page, which describes a model built on the Gemma 4 E4B architecture. The page says its small footprint lets biological scientists run large-scale virtual screens quickly and affordably on a single modern workstation GPU. Only that short excerpt could be read, so benchmarks, training data, licensing and any cancer-therapy results were not verified here.",
+ "highlights": [
+  "CellGemma is a Gemma 4 E4B-based model described by DeepMind as small enough for virtual screens on one workstation GPU.",
+  "The headline ties it to accelerating discovery of cancer therapies.",
+  "Only a short page excerpt was readable; benchmarks, licence and results are unverified."
+ ]
+}

@@ -9,7 +9,8 @@
   "Late Monday adds Guardian and NPR reporting on Anthropic's encryption result, OpenAI's control principles, Google's reversal on search-history training and several headline-only compute financing items.",
   "Tuesday's early batch adds Anthropic's lattice cryptography papers and the cryptographers' group assessment calling the result asymptotic, plus a set of headline-only cyber, financing and litigation items.",
   "Late Tuesday adds AWS re:Invent news, led by Amazon's Ergo open-weight model, Character.AI's auction of minors' chats and New York's ban on AI chatbot toys, with X (from Grok Bot) leads checked against press.",
-  "Wednesday's first batch adds Canada's suspected AI-enabled breach, the OpenAI Foundation's tax filing and Nvidia's chip-diversion hearings, with X (from Grok Bot) leads checked against press."
+  "Wednesday's first batch adds Canada's suspected AI-enabled breach, the OpenAI Foundation's tax filing and Nvidia's chip-diversion hearings, with X (from Grok Bot) leads checked against press.",
+  "Wednesday midday adds Nvidia's slowed shipments under new US export-control checks, Stripe's low agent-order total and DeepMind's CellGemma, with X (from Grok Bot) leads checked against press."
  ],
  "sections": [
   {
@@ -367,6 +368,18 @@
    "intro": "Compunity, a Show HN, is a local Windows tool that answers questions about the user's own files. X (from Grok Bot) leads of 05:45 were checked against press or primary pages: Claude for Apple Watch (TechCrunch, MacRumors, 9to5Mac), OpenAI's GPT-6.2 Cyber and AWS credits (OpenAI, Amazon), CISA's warning on agentic offensive frameworks and the FBI's Countershift campaign (CISA, BleepingComputer, Infosecurity Magazine), USB2Shell CVE-2026-98232 (The Hacker News, KernelScan), Anthropic delaying its next model's pretraining to January with five proposed principles (CNBC, Bloomberg, The Verge), RightNow Mini (RightNow, TLDR), ScaleDown's $5 million pre-seed (secondary coverage), Nemotron 3.5 Decision due in mid-December (Nvidia), Nvidia's OpenShell moving to the CNCF (CNCF, Nvidia), the Datasette advent calendar (Simon Willison), and the Center for AI Safety's Sentience Engineering (secondary coverage). The LingX-Live-1 result is Artificial Analysis's own post, reported by aggregators. Not corroborated: the six-week and 60-to-90-day details of the Anthropic item, Seed TTS 3.0 topping the Controlled Voice Arena, Gemini 4 Neon as default and Decision 1, Mollick and Orosz opinions, SemiAnalysis commentary, and the DESeq2 bug claim, which a preprint and a rumor tracker say does not support the 100,000-papers figure.",
    "stories": [
     "973db15e8044"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday midday: Nvidia's shipment checks, Stripe's agent orders and a small cancer-screening model, with X (from Grok Bot) leads checked",
+   "intro": "Nikkei Asia reports that new US export-control compliance checks are halting some Nvidia server shipments from Taiwan, Stripe says AI agent orders through Link totaled only about $20 million from Black Friday to Cyber Monday, and Google DeepMind's CellGemma is a small Gemma 4 E4B model for virtual screens on one GPU. Stratechery's AWS re:Invent piece is paywalled and a Pluralistic book roundup has no AI content. Stripe's figure is from a headline because the New York Times page was blocked. X (from Grok Bot) leads of 11:40 were checked against press or primary pages: Apple's amended complaint accusing OpenAI of taking 481 trade secrets, up from 104 (The Verge, Business Insider; the claims are allegations); SemiAnalysis's RSI results with GPT-6.2 Astra at 33.2% and $145.93 per task (its own post, reported by trackers); AWS Quick Docs, Sheets and Slides (Amazon, CNBC, The Verge); CVE-2026-136998 in Docker Sandboxes, found by Endor Labs (Endor Labs, BleepingComputer, The Hacker News); INC Ransom's claim on Accenture, which Accenture is investigating after a 'single environment' intrusion (Cyber Daily; the group's claim is unconfirmed); Osaic Wealth's breach of 3.3 million people (SecurityWeek, California AG notice); LifeStance Health's data leak, with details still developing (Cybernews); the React2Keys campaign using React2Shell (CloudSEK, Dark Reading, CSO Online); WhatsApp's push for iPhone users to update iOS (The Hacker News); Tower Records Online's breach corrected to about 13.1 million (Japanese press); Perplexity Decider on OpenRouter (aggregators); ChatGPT's US event and movie search and gift cards (OpenAI release notes via press); and Nvidia's experimental Linux support for RTX Spark laptops (The Verge, Canonical, VideoCardz). Not corroborated: the ransomware group n0n victim list (Autodesk, Zillow and others, group claims only), Addy Osmani's essay as more than an opinion, the AK paper link, Tibo's usage-limit reset, and SGLang's Vera Rubin throughput figures beyond SemiAnalysis's post.",
+   "stories": [
+    "153ab968e9d2",
+    "27a326e0fe63",
+    "c0798d1419a6",
+    "b8819ace6f8e",
+    "502641abc11c"
    ],
    "concepts": []
   }
