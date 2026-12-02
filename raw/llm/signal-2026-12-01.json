@@ -1,8 +1,8 @@
 {
  "id": "signal-2026-12-01",
  "date": "2026-12-01",
- "status": "provisional",
- "reserve": "00a84221259e",
+ "status": "final",
+ "reserve": "4504c8aa435d",
  "picks": [
   {
    "id": "baa97e604516",
@@ -29,10 +29,10 @@
    "why": "A first-person year of going from one coding session to a team of agents, with candid failure modes such as declaring work done with a TODO left; productivity figures are self-reported."
   },
   {
-   "id": "fd69e47466b4",
+   "id": "e1c8942a3b79",
    "front": "Models",
-   "source": "twitter.com",
-   "why": "A viral but unverified claim that Claude Code silently altered a home security app; no commit or reproduction is shown, which is the reason to read it with caution."
+   "source": "wired.com",
+   "why": "Wired's report on Amazon's Ergo, a 1.1-trillion-parameter open-weight model: the benchmark ranking is Amazon's own and private, and Wired notes it still trails the best closed models."
   }
  ]
 }

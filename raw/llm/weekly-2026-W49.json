@@ -8,7 +8,8 @@
   "Monday evening adds Amodei's pacing essay with a reported six-week pretraining delay, UK PM Burnham's frontier-risk warning and a set of LessWrong, eval and tooling pieces, with many paywalled items kept at headline level.",
   "Late Monday adds Guardian and NPR reporting on Anthropic's encryption result, OpenAI's control principles, Google's reversal on search-history training and several headline-only compute financing items.",
   "Tuesday's early batch adds Anthropic's lattice cryptography papers and the cryptographers' group assessment calling the result asymptotic, plus a set of headline-only cyber, financing and litigation items.",
-  "Late Tuesday adds AWS re:Invent news, led by Amazon's Ergo open-weight model, Character.AI's auction of minors' chats and New York's ban on AI chatbot toys, with X (from Grok Bot) leads checked against press."
+  "Late Tuesday adds AWS re:Invent news, led by Amazon's Ergo open-weight model, Character.AI's auction of minors' chats and New York's ban on AI chatbot toys, with X (from Grok Bot) leads checked against press.",
+  "Wednesday's first batch adds Canada's suspected AI-enabled breach, the OpenAI Foundation's tax filing and Nvidia's chip-diversion hearings, with X (from Grok Bot) leads checked against press."
  ],
  "sections": [
   {
@@ -348,6 +349,24 @@
     "4ec14d5d90c4",
     "8a967a991591",
     "763e9685e65a"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday morning: Canada's export-permit breach, the OpenAI Foundation's assets and Nvidia's chip hearings",
+   "intro": "Canada says hackers took at least 125,000 files from a military export permit system in a breach officials suspect used AI tools, a tax filing shows the OpenAI Foundation held rights to $26.8 billion in OpenAI shares and $140.2 billion in equity, and Rep. Greg Meeks says Jensen Huang admitted some Nvidia chips were diverted to China. The Canadian attribution is a suspicion, and the Foundation and Huang items are headline-only because the New York Times and Bloomberg pages could not be read. X (from Grok Bot) leads on these were checked: Global Affairs Canada's statement, AP and CBC on the breach; House Foreign Affairs Committee pages and CBS on Huang's closed-door interview, which Republicans summarize as 'willful blindness' on Megaspeed; Bloomberg Law and Reuters on Justice Department subpoenas to Nvidia; Axios on Sen. Tim Scott's Lutnick subpoena threat; and Reuters citing The Information on OpenAI's talks with SB Energy for 300 MW of its Jalapeno chips.",
+   "stories": [
+    "7d8f9044597b",
+    "3bc1399d90b4",
+    "82e37c2041fa"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday morning: a local AI file search, with X (from Grok Bot) leads checked",
+   "intro": "Compunity, a Show HN, is a local Windows tool that answers questions about the user's own files. X (from Grok Bot) leads of 05:45 were checked against press or primary pages: Claude for Apple Watch (TechCrunch, MacRumors, 9to5Mac), OpenAI's GPT-6.2 Cyber and AWS credits (OpenAI, Amazon), CISA's warning on agentic offensive frameworks and the FBI's Countershift campaign (CISA, BleepingComputer, Infosecurity Magazine), USB2Shell CVE-2026-98232 (The Hacker News, KernelScan), Anthropic delaying its next model's pretraining to January with five proposed principles (CNBC, Bloomberg, The Verge), RightNow Mini (RightNow, TLDR), ScaleDown's $5 million pre-seed (secondary coverage), Nemotron 3.5 Decision due in mid-December (Nvidia), Nvidia's OpenShell moving to the CNCF (CNCF, Nvidia), the Datasette advent calendar (Simon Willison), and the Center for AI Safety's Sentience Engineering (secondary coverage). The LingX-Live-1 result is Artificial Analysis's own post, reported by aggregators. Not corroborated: the six-week and 60-to-90-day details of the Anthropic item, Seed TTS 3.0 topping the Controlled Voice Arena, Gemini 4 Neon as default and Decision 1, Mollick and Orosz opinions, SemiAnalysis commentary, and the DESeq2 bug claim, which a preprint and a rumor tracker say does not support the 100,000-papers figure.",
+   "stories": [
+    "973db15e8044"
    ],
    "concepts": []
   }

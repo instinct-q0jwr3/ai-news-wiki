@@ -1,6 +1,6 @@
 # Relicensing to CC BY-SA and making it visible in Schema metadata
 
-_type: news-summary · created: 2026-11-21 · updated: 2026-12-01 · confidence: high_
+_type: news-summary · created: 2026-11-21 · updated: 2026-12-02 · confidence: high_
 
 `terence-eden` `meta`
 

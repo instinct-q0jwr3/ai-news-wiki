@@ -1,6 +1,6 @@
 # OpenAI
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-01 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-02 · confidence: medium_
 
 `entity` `openai` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ OpenAI develops frontier AI models and products, including the GPT, ChatGPT and 
 
 ## Timeline
 
+- **2026-12-02** - Only the Techmeme headline is available: a tax filing reported by the New York Times shows the OpenAI Foundation held rights to $26.8 billion in for-profit OpenAI shares and $140.2 billion in OpenAI equity at the end of 2025, making it the largest US… ([Filing: OpenAI Foundation held rights to $26.8B in for-profit OpenAI shares and $140.2B in OpenAI equity at end of 2025, making it the largest US charity](../summaries/3bc1399d90b4.md) · [OpenAI](../entities/openai.md)) 🔒
 - **2026-12-01** - Simon Willison links Astral's announcement that ty, its fast Python type checker, reached 1.0 and is recommended for production use. He quotes that ty is now OpenAI's default type checker, covering many millions of lines of Python, with a median 24x… ([ty 1.0](../summaries/4ec14d5d90c4.md) · [OpenAI](../entities/openai.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
 - **2026-12-01** - Only the Techmeme headline and its excerpt are available: The Information reports that OpenAI is on track to burn $45 billion in cash this year, about 80% above projections, and $40 billion in 2027, while expecting $35 billion in 2026 revenue, 16% above… ([OpenAI is on track to burn $45B in cash this year, up ~80% from projections, and $40B in 2027; it expects $35B in 2026 revenue, up 16% from projections](../summaries/c4022c3fdadb.md) · [OpenAI](../entities/openai.md)) 🔒
 - **2026-12-01** - The author of GoModel, an open-source, self-hosted AI gateway positioned as a LiteLLM alternative, posts a Show HN update: the project says it now has 145K+ Docker pulls and 45+ contributors, and that some companies migrated from LiteLLM or OmniRoute. The… ([Show HN: GoModel – an open-source AI gateway – LiteLLM alternative](../summaries/569988a16947.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [External AI evaluation](../concepts/external-evaluation.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))

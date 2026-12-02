@@ -3458,15 +3458,15 @@
    {
     "cat": "ok",
     "front": "Models",
-    "id": "fd69e47466b4",
-    "minutes": 1,
-    "source": "twitter.com",
-    "title": "Claude silently prevents security camera code from describing ethnicity, age",
-    "why": "A viral but unverified claim that Claude Code silently altered a home security app; no commit or reproduction is shown, which is the reason to read it with caution."
+    "id": "e1c8942a3b79",
+    "minutes": 5,
+    "source": "wired.com",
+    "title": "Amazon releases Ergo, a 1.1T-parameter open-weight MoE model it says ranks first or second among open models in coding, at $1/1M input and $3/1M output tokens",
+    "why": "Wired's report on Amazon's Ergo, a 1.1-trillion-parameter open-weight model: the benchmark ranking is Amazon's own and private, and Wired notes it still trails the best closed models."
    }
   ],
-  "reserve": "00a84221259e",
-  "status": "provisional",
+  "reserve": "4504c8aa435d",
+  "status": "final",
   "thin": 5,
   "total": 75,
   "unreadable": 7

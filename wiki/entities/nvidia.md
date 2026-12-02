@@ -1,6 +1,6 @@
 # NVIDIA
 
-_type: organization · created: 2026-09-20 · updated: 2026-12-01 · confidence: medium_
+_type: organization · created: 2026-09-20 · updated: 2026-12-02 · confidence: medium_
 
 `entity` `nvidia` `agentic-systems` `ai-policy-regulation` `ai-price-war` `ai-safety-incidents`
 
@@ -10,6 +10,7 @@ NVIDIA supplies the GPUs, networking and software behind most frontier AI traini
 
 ## Timeline
 
+- **2026-12-02** - Only the Techmeme headline is available: Bloomberg reports that Representative Greg Meeks says Nvidia CEO Jensen Huang admitted under oath before Congress that some Nvidia AI chips were diverted to China, reversing years of denials. The Bloomberg page… ([Rep. Greg Meeks says Nvidia CEO Jensen Huang admitted under oath before Congress that some Nvidia AI chips were diverted to China, reversing years of denials](../summaries/82e37c2041fa.md) · [NVIDIA](../entities/nvidia.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md)) 🔒
 - **2026-12-01** - DatacenterDynamics reports that AWS CEO Matt Garman said at re:Invent that AWS has the world's largest fleet of Nvidia GPUs, plans to add 2 million more by the end of 2028 and is installing an AI chip every 14 seconds. Nvidia generation was not specified,… ([AWS says it has the "world's largest fleet of Nvidia GPUs", plans to add 2M more by the end of 2028, and is installing an AI chip every 14 seconds](../summaries/3b1790c31faf.md) · [Amazon](../entities/amazon.md) · [NVIDIA](../entities/nvidia.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-01** - CNBC reports that Cerebras stock rose 17.29% on Tuesday after it announced a multiyear partnership with Nvidia for agentic inference. In the first step Nvidia systems handle prompt processing while Cerebras handles token generation, coordinated by Nvidia's… ([Cerebras stock closes up 17.29% on Tuesday after the AI chipmaker announced a multiyear deal with Nvidia to speed up agentic work within AI systems](../summaries/d1c159703cc4.md) · [NVIDIA](../entities/nvidia.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-01** - Bloomberg reports, per Techmeme's excerpt, that at GTC in Washington Nvidia is set to unveil new AI servers designed for outer space, a deal for Foxconn to make some systems in Houston, new AI safety software and more. The article itself was not readable… ([At GTC in Washington, Nvidia touts new AI servers designed for space, a deal to have Foxconn make some systems in Houston, new AI safety software, and more](../summaries/0cb4d4271d40.md) · [NVIDIA](../entities/nvidia.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md)) 🔒

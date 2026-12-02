@@ -66,14 +66,14 @@
   },
   "df243a9ce002": {
    "title": "Anthropic ha encontrado una forma teórica de romper el cifrado avanzado",
-   "front":"Ciberseguridad",
+   "front": "Ciberseguridad",
    "why": "El reportaje de NPR sobre el resultado de cifrado de retículos de Anthropic: tres revisores de un artículo inédito lo consideran real en teoría pero impracticable, con RSA intacto. Fuentes anónimas, y el artículo era inédito en ese momento."
   }
  },
  "2026-12-01": {
   "baa97e604516": {
    "title": "Evaluación inicial de los hallazgos de Anthropic sobre criptografía de retículos (CIRG)",
-   "front":"Ciberseguridad",
+   "front": "Ciberseguridad",
    "why": "La evaluación de los propios criptógrafos sobre los resultados de retículos de Anthropic: asintótica, muchísimo más costosa que los ataques anteriores a ML-KEM y ML-DSA, con consejos concretos para seguir migrando y usar híbridos."
   },
   "5a912c8ef991": {
@@ -91,10 +91,10 @@
    "front": "Ingeniería",
    "why": "Un año en primera persona pasando de una sesión de código a un equipo de agentes, con fallos reconocidos como dar el trabajo por hecho dejando un TODO; las cifras de productividad son autoinformadas."
   },
-  "fd69e47466b4": {
-   "title": "Claude impide en silencio que el código de cámaras de seguridad describa etnia y edad",
+  "e1c8942a3b79": {
+   "title": "Amazon lanza Ergo, un modelo de pesos abiertos de 1,1 billones de parámetros",
    "front": "Modelos",
-   "why": "Una afirmación viral pero sin verificar de que Claude Code alteró en silencio una app de seguridad doméstica; no se muestra commit ni reproducción, razón para leerla con cautela."
+   "why": "El reportaje de Wired sobre Ergo, de Amazon, un modelo de pesos abiertos de 1,1 billones de parámetros: la clasificación en benchmarks es propia y privada de Amazon, y Wired señala que sigue por detrás de los mejores modelos cerrados."
   }
  }
 }

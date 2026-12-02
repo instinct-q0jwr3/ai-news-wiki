@@ -1,6 +1,6 @@
 # Anthropic's Disproof of the ETH
 
-_type: news-summary · created: 2026-10-27 · updated: 2026-12-01 · confidence: high_
+_type: news-summary · created: 2026-10-27 · updated: 2026-12-02 · confidence: high_
 
 `hacker-news` `anthropic`
 

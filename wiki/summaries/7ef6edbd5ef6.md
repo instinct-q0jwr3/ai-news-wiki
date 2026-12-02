@@ -1,6 +1,6 @@
 # Google Adds an AI Training Opt-Out for Search History
 
-_type: news-summary · created: 2026-12-01 · updated: 2026-12-01 · confidence: high_
+_type: news-summary · created: 2026-12-01 · updated: 2026-12-02 · confidence: high_
 
 `tldr-ai` `google`
 

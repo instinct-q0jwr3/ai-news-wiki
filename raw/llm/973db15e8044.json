@@ -1,0 +1,11 @@
+{
+ "id": "973db15e8044",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A Show HN post introduces Compunity, a small local AI tool for Windows 10 and 11 that indexes chosen folders into a vector database so users can ask in natural language where a file is or what they did last summer. The product page says it runs without the cloud, does not read files that exist only in the cloud and works on documents, images, videos and saved emails, with macOS to follow. The page examples are the company's own demo and accuracy, privacy and pricing were not tested here.",
+ "highlights": [
+  "Compunity indexes chosen folders on Windows 10 and 11 into a vector database and answers questions about files in natural language.",
+  "It says it runs locally without the cloud and reads only the folders the user picks; macOS is announced for later.",
+  "The examples are the vendor's own demo; accuracy, privacy and price were not tested."
+ ]
+}
