@@ -1,167 +1,113 @@
 {
- "generated_at": "2026-12-02T16:48:20+00:00",
+ "generated_at": "2026-12-02T22:38:57+00:00",
  "stories": [
   {
-   "id": "2b9e7b52d4db",
-   "title": "Objections to \"AI\"",
+   "id": "06c6e8a9e0e1",
+   "title": "Anthropic and OpenAI should release their secret internal models",
    "source": "Hacker News",
-   "url": "https://eugenrochko.com/robots"
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
   },
   {
-   "id": "3d5e39f73625",
-   "title": "The Bitter Lesson Ate Your AI Factory",
+   "id": "5850691f80c2",
+   "title": "The end of freelance web development",
    "source": "Hacker News",
-   "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/"
+   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me"
   },
   {
-   "id": "2814df242c14",
-   "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+   "id": "206088186486",
+   "title": "Gemini 4 Live and Gemini 4 Live Translate",
    "source": "Hacker News",
-   "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions"
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
   },
   {
-   "id": "5a9bd7edbde1",
-   "title": "AI 'Prepping' for the Medium Term",
-   "source": "Hacker News",
-   "url": "https://anil.recoil.org/notes/ai-prepping"
-  },
-  {
-   "id": "62e238cde3a7",
-   "title": "Creator of Heretic found dead, a day after GitHub goodbye",
-   "source": "Hacker News",
-   "url": "https://www.indiatoday.in/technology/news/story/creator-of-popular-ai-uncensoring-tool-heretic-found-dead-in-bhopal-home-a-day-after-chilling-github-goodbye-3051013-2026-12-01"
-  },
-  {
-   "id": "645d847216b6",
-   "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-   "source": "Hacker News",
-   "url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub"
-  },
-  {
-   "id": "0c24130b2b1f",
-   "title": "The heart of Starmind: Nvidia announces new computing platform for SpaceX AI",
-   "source": "Hacker News",
-   "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites"
-  },
-  {
-   "id": "885fb1ce9edf",
-   "title": "OpenAI frontier model cracks UK's most sophisticated cyber-test in five hours",
-   "source": "Hacker News",
-   "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours"
-  },
-  {
-   "id": "aefacceba530",
-   "title": "NVIDIA Nemotron 4",
+   "id": "41562af36550",
+   "title": "Faster Quantum Algorithms with Agents and Formal Verification",
    "source": "TLDR AI",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
   },
   {
-   "id": "30c5332075c3",
-   "title": "Meta is testing whether AI agents can sell hardware",
-   "source": "TLDR AI",
-   "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
-  },
-  {
-   "id": "4fc80168f42e",
-   "title": "Reward Hacking Benchmark",
-   "source": "TLDR AI",
-   "url": "https://grayswan.ai/hazards/reward-hacking?released-from=2026-07-01&released-to=2026-11-27"
-  },
-  {
-   "id": "e9ccefe889c8",
-   "title": "AWS Context is now generally available",
-   "source": "TLDR AI",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/"
-  },
-  {
-   "id": "09717345a52c",
-   "title": "Unlimited SVG Works",
-   "source": "TLDR AI",
-   "url": "https://github.com/baidu/Unlimited-SVG"
-  },
-  {
-   "id": "87bfb10d27ad",
-   "title": "The State of Post-Training Systems",
-   "source": "TLDR AI",
-   "url": "https://georgianailab.substack.com/p/the-state-of-post-training-systems"
-  },
-  {
-   "id": "b0c31fca6029",
-   "title": "Research note: Takeaways from practicing incident investigation",
-   "source": "TLDR AI",
-   "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/#summary?utm_source=tldrai"
-  },
-  {
-   "id": "ce27c29e3801",
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "id": "3b00e6274ee6",
+   "title": "AI adoption is an org design problem",
    "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+   "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem"
   },
   {
-   "id": "ef828d77c23b",
-   "title": "OpenAI rolls out Dots access to ChatGPT Plus subscribers at no extra cost in the US, the UK, the EEA, and Switzerland; US users can now use Wallet for purchases",
+   "id": "93bd88b6ecfd",
+   "title": "SubQSavant: 4M Context Window LLM",
+   "source": "Hacker News",
+   "url": "https://subq.ai/"
+  },
+  {
+   "id": "067849848d1a",
+   "title": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
+   "source": "Hacker News",
+   "url": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook"
+  },
+  {
+   "id": "49dd79c17108",
+   "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+   "source": "Hacker News",
+   "url": "https://therightsmonster.org/"
+  },
+  {
+   "id": "509e94ad2b06",
+   "title": "Ask HN: Should kids today learn programming or jump to directing agents",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50734479"
+  },
+  {
+   "id": "6af9f26112b8",
+   "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
+   "source": "Hacker News",
+   "url": "https://pumpup.com"
+  },
+  {
+   "id": "94f516f8e3eb",
+   "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT and the Results Are Astounding",
+   "source": "Hacker News",
+   "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding"
+  },
+  {
+   "id": "2df49cf0cb1d",
+   "title": "Finding logic bugs without general-purpose bug oracles",
+   "source": "Hacker News",
+   "url": "https://www.anthropic.com/research/finding-logic-bugs"
+  },
+  {
+   "id": "30cefc60ad45",
+   "title": "Search Providers Don't See the Same Web",
+   "source": "Hacker News",
+   "url": "https://telem.ai/blog/search-providers-dont-see-the-same-web"
+  },
+  {
+   "id": "3d83ccc502ba",
+   "title": "Meta nears deals, each potentially worth tens of billions, to lease ~375MW of TPUs from Google-Blackstone JV Crux AI and for Google Cloud capacity",
    "source": "Techmeme",
-   "url": "https://www.thedeepview.com/articles/dots-opens-up-with-app-redesign-and-new-users"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture"
   },
   {
-   "id": "eb964993b095",
-   "title": "Groq names former Google Cloud and Cisco executive Sachin Gupta as its CEO; Nvidia licensed its chip tech and hired most of its staff for $20B in December 2025",
+   "id": "91e3ceb9b96e",
+   "title": "Chinese companies consider clustering US export-compliant Nvidia desktop GPUs like the RTX Pro 5500 for AI training, as a fallback amid US export rules",
    "source": "Techmeme",
-   "url": "https://www.forbes.com/sites/giacomotognini/2026/12/02/exclusive-nvidia-backed-ai-cloud-groq-names-google-veteran-as-ceo/"
-  },
-  {
-   "id": "25fff5055699",
-   "title": "Amazon Unveils Trainium3SR, a Faster AI Inference Chip",
-   "source": "TLDR AI",
-   "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
-  },
-  {
-   "id": "572234843f13",
-   "title": "Prepared remarks: Bernie Sanders declares AI a national emergency, citing existential risks and calling for immediate action; he plans an AI moratorium in 2027",
-   "source": "Techmeme",
-   "url": "https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency"
-  },
-  {
-   "id": "9c2cdc2da6bc",
-   "title": "Google updates Antigravity terms to prevent account bans, allow ‘supported interfaces'",
-   "source": "TLDR AI",
-   "url": "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/"
-  },
-  {
-   "id": "057ee3914a97",
-   "title": "Epochal Nearly Doubles Qwen's Forecasting Skill With Historical Web Data",
-   "source": "TLDR AI",
-   "url": "https://epochal.com/blog/training-a-forecasting-agent-with-the-time-portal"
-  },
-  {
-   "id": "354335051a35",
-   "title": "Ora, which helps websites optimize their infrastructure for AI agents, emerges from stealth with $75M across seed and Series A at a $435M post-money valuation",
-   "source": "Techmeme",
-   "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
-  },
-  {
-   "id": "91c24b672a7f",
-   "title": "AWS and Anthropic say enterprise customers will be able to run Claude in their own data centers for the first time, available via AWS' AI Factories and Bedrock",
-   "source": "Techmeme",
-   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
-  },
-  {
-   "id": "b6a2d5330349",
-   "title": "Amazon Ergo",
-   "source": "TLDR AI",
-   "url": "https://www.aboutamazon.com/amazon-ergo"
-  },
-  {
-   "id": "a0f0bfc9e4b6",
-   "title": "Jeff Dean's Discovery Loop raised a $1.2B seed led by Radical Ventures to accelerate scientific progress using AI and hired 43 staff; the startup is a PBC",
-   "source": "Techmeme",
-   "url": "https://www.ft.com/content/58cb20e7-359f-4bc3-a30f-eeb271a57235"
+   "url": "https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-ai-training"
   },
   {
    "id": "9440de0cc10e",
    "title": "Meta expands AI labeling requirements to include AI-generated photorealistic images and bans \"unlabeled realistic AI content\" from recommendations",
    "source": "Techmeme",
    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IldlaWhzdjZUS1IiLCJwIjoiL3RlY2gvMTA0ODY5OS9pbnN0YWdyYW0tdW5sYWJlbGVkLWFpLWNvbnRlbnQtcmVjb21tZW5kYXRpb25zLWJsb2NrZWQiLCJleHAiOjE3OTY2NTk5OTEsImlhdCI6MTc5NjIyNzk5Mn0.KAWsPmwD9EM4_rzM52PANdZ47IsPn2E6ylLh-pd_s9g&utm_medium=gift-link"
+  },
+  {
+   "id": "bf853a64f416",
+   "title": "NSA, CISA, and ONCD say US AI companies disclosed discoveries that impact some cryptography in use, but those do not pose \"an immediate and widespread threat\"",
+   "source": "Techmeme",
+   "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+  },
+  {
+   "id": "9b6c3603aa44",
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "source": "Lobsters",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
   }
  ]
 }

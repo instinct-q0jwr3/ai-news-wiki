@@ -11,7 +11,8 @@
   "Late Tuesday adds AWS re:Invent news, led by Amazon's Ergo open-weight model, Character.AI's auction of minors' chats and New York's ban on AI chatbot toys, with X (from Grok Bot) leads checked against press.",
   "Wednesday's first batch adds Canada's suspected AI-enabled breach, the OpenAI Foundation's tax filing and Nvidia's chip-diversion hearings, with X (from Grok Bot) leads checked against press.",
   "Wednesday midday adds Nvidia's slowed shipments under new US export-control checks, Stripe's low agent-order total and DeepMind's CellGemma, with X (from Grok Bot) leads checked against press.",
-  "Wednesday evening adds 26 stories: Claude on-premises via AWS, Amazon's Ergo, the UK AISI cyber test, Discovery Loop's seed and Sen. Sanders's AI declaration, with X (from Grok Bot) leads checked against press."
+  "Wednesday evening adds 26 stories: Claude on-premises via AWS, Amazon's Ergo, the UK AISI cyber test, Discovery Loop's seed and Sen. Sanders's AI declaration, with X (from Grok Bot) leads checked against press.",
+  "Wednesday night adds 18 stories: Gemini 4 Live, the NSA and CISA statement on AI cryptography findings and Meta's reported TPU lease, with X (from Grok Bot) leads checked against press."
  ],
  "sections": [
   {
@@ -442,6 +443,43 @@
    "stories": [
     "09717345a52c",
     "4fc80168f42e"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday night: Gemini 4 Live arrives, the NSA and CISA weigh in on AI cryptography findings, and Meta's reported TPU lease",
+   "intro": "Google launched Gemini 4 Live and Live Translate with proactive video and translation in more than 70 languages, with speed figures that are Google's own. The NSA, CISA and the Office of the National Cyber Director said AI firms disclosed discoveries affecting some cryptography but no immediate and widespread threat, and Jason Donenfeld posted to the WireGuard list on post-quantum plans. Techmeme headlines say Meta is nearing deals to lease about 375 MW of TPUs through Crux AI and Google Cloud, and that Chinese firms weigh clustering export-compliant Nvidia desktop GPUs; both pages were blocked, so they are headline-level.",
+   "stories": [
+    "206088186486",
+    "bf853a64f416",
+    "9b6c3603aa44"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday night: Night reading: internal models, freelance work, agent products and AI in everyday life",
+   "intro": "A Dwarkesh essay argues the labs should release their internal models, a freelance developer says cheap tokens are ending his web business, and a post frames AI adoption as an organizational design problem. Pump Up and SubQSavant are vendor claims, Anthropic published research on finding logic bugs without bug oracles, and Telem.ai compared the top results of 12 search providers. Artists leaving Instagram and Facebook, an Ask HN on teaching kids to program, a case against AI personhood and a Jeep Cherokee wired to ChatGPT complete the batch. Most are opinions or single-source claims.",
+   "stories": [
+    "06c6e8a9e0e1",
+    "5850691f80c2",
+    "3b00e6274ee6",
+    "6af9f26112b8",
+    "93bd88b6ecfd",
+    "2df49cf0cb1d",
+    "30cefc60ad45",
+    "067849848d1a",
+    "509e94ad2b06",
+    "49dd79c17108",
+    "94f516f8e3eb"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday night: X (from Grok Bot) leads of 23:35 checked against press",
+   "intro": "X (from Grok Bot) leads were checked against press or primary pages: Gemini 4 Live and Live Translate (Google blog, DeepMind model card, Ars Technica); the NSA, CISA and ONCD statement (CISA, The Record, CyberScoop); Anthropic's wellbeing study of about 2,000 Claude users, observational and with only 28% of the March group completing the September survey (Anthropic, TNW); OpenAI models in AWS AI Factories (AWS, OpenAI); Anthropic's invariant-subspace counterexample, with a Lean proof said to exist but mathematician review pending (alphaxiv and others); Amazon Bedrock Gateway in gated preview (AWS); Perplexity's autonomous attacker research (Perplexity, BleepingComputer, TechCrunch), where the compromise of two other companies is Perplexity's inference; the pCloud Pass breach and Foxconn's confirmed breach after a $15 million demand (BleepingComputer, The Record); WP Rocket exploitation (SecurityWeek, NHS Digital); Salesforce's record third quarter with $11.63 billion in revenue (Salesforce, CNBC); Meta's TPU lease (Bloomberg Law, TNW); the Chinese RTX Pro 5500 clustering report (The Information via aggregators); Scale's RSI Bench; the Godfather Tech Android malware; the OpenAI and Salesforce partnership; and Meta's MobileLLM-R2 2.5B. The GitHub Actions and Webhooks outage rests on secondary sites. Not corroborated: Fish Audio S3 Pro, the Ramp pivot, free DeepSeek and GLM Flash models on Perplexity, Agent Arena Index, Perplexity Computer hosting apps, Google Labs in Gemini web, Zapier agents, the Linux SMS profiling claim, an AI-pentest ISP compromise, SemiAnalysis neocloud claims, TZRat, a viral Rust use-after-free claim, a Microsoft Xbox CLI and one commentator's read of the NSA statement.",
+   "stories": [
+    "3d83ccc502ba",
+    "91e3ceb9b96e"
    ],
    "concepts": []
   }
