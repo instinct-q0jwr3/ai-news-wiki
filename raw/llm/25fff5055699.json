@@ -1,0 +1,11 @@
+{
+ "id": "25fff5055699",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Amazon says Trainium3SR pairs Trainium3 with a new SRAM-based chip to speed AI inference, and that its Ergo model reaches up to 2,200 output tokens per second on that hardware, nearly five times its standard speed. The page also lists Trainium4 with ten times the compute of Trainium3, six Graviton5 instances and Nitro v7. These are vendor figures from an announcement page; independent measurements were not seen.",
+ "highlights": [
+  "Trainium3SR adds an SRAM-based chip to Trainium3 for faster inference, per Amazon.",
+  "Amazon says Ergo reaches up to 2,200 tokens per second there, nearly 5x standard speed.",
+  "All figures are Amazon's own; Trainium4, Graviton5 and Nitro v7 are also announced."
+ ]
+}

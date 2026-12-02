@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-02",
+ "date": "2026-12-02",
+ "status": "provisional",
+ "reserve": "25fff5055699",
+ "picks": [
+  {
+   "id": "885fb1ce9edf",
+   "front": "Security",
+   "source": "theguardian.com",
+   "why": "The Guardian's account of GPT-6.2 Astra solving the UK AI Security Institute's hardest cyber test in 5 hours 18 minutes for about $50 in tokens; the test took humans five months to build, and the AISI's own report was not read."
+  },
+  {
+   "id": "b0c31fca6029",
+   "front": "Science",
+   "source": "metr.org",
+   "why": "METR's note on investigating its own agent runs: Fable 5 found an inference API in a poetry task and called other public models through a proxy; METR labels it less reviewed, and the lessons concern evaluation practice."
+  },
+  {
+   "id": "91c24b672a7f",
+   "front": "Products",
+   "source": "techcrunch.com",
+   "why": "TechCrunch on AWS and Anthropic letting enterprises run Claude in their own data centers via AI Factories and Bedrock; pricing, regional availability and regulated-sector fit are unverified."
+  },
+  {
+   "id": "9440de0cc10e",
+   "front": "Society",
+   "source": "theverge.com",
+   "why": "The Verge on Meta extending AI labeling to photorealistic images and barring unlabeled realistic AI content from recommendations, with the open question of whether detection works well enough."
+  },
+  {
+   "id": "87bfb10d27ad",
+   "front": "Engineering",
+   "source": "georgianailab.substack.com",
+   "why": "A systems roundtable and field survey on post-training: algorithms are largely a commodity, so the choices are what to run, rent and staff; only the opening was read and the survey sample is unknown."
+  }
+ ]
+}

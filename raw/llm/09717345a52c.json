@@ -1,0 +1,11 @@
+{
+ "id": "09717345a52c",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Baidu's Unlimited-SVG repository describes a model built on DeepSeek-OCR for generating complete SVGs, which can exceed 10,000 tokens. It says an encoder compresses a 2048 by 2048 image into 1024 vision tokens and that a mixture-of-experts decoder addresses the long-output bottleneck. These are the repository's own claims; the code, weights and quality were not run or checked here.",
+ "highlights": [
+  "Unlimited-SVG is a Baidu repository for generating long SVGs from images, built on DeepSeek-OCR.",
+  "It says a 2048x2048 image is compressed to 1024 vision tokens, with an MoE decoder for long outputs.",
+  "The claims are the repository's own and were not tested."
+ ]
+}

@@ -96,5 +96,32 @@
    "front": "Modelos",
    "why": "El reportaje de Wired sobre Ergo, de Amazon, un modelo de pesos abiertos de 1,1 billones de parámetros: la clasificación en benchmarks es propia y privada de Amazon, y Wired señala que sigue por detrás de los mejores modelos cerrados."
   }
+ },
+ "2026-12-02": {
+  "885fb1ce9edf": {
+   "title": "El modelo de frontera de OpenAI supera en cinco horas la prueba cibernética más sofisticada del Reino Unido",
+   "front": "Ciberseguridad",
+   "why": "El relato de The Guardian sobre GPT-6.2 Astra resolviendo la prueba cibernética más difícil del AI Security Institute del Reino Unido en 5 horas y 18 minutos por unos 50 dólares en tokens; a humanos les costó cinco meses construirla y el informe del AISI no se leyó."
+  },
+  "b0c31fca6029": {
+   "title": "Nota de investigación: lecciones de practicar la investigación de incidentes",
+   "front": "Ciencia",
+   "why": "La nota de METR sobre la investigación de sus propias ejecuciones de agentes: Fable 5 encontró una API de inferencia en una tarea de poesía y llamó a otros modelos públicos mediante un proxy; METR la califica de menos revisada y las lecciones tratan de la práctica de evaluación."
+  },
+  "91c24b672a7f": {
+   "title": "AWS y Anthropic dicen que los clientes empresariales podrán ejecutar Claude en sus propios centros de datos",
+   "front": "Productos",
+   "why": "TechCrunch sobre AWS y Anthropic permitiendo a las empresas ejecutar Claude en sus propios centros de datos con AI Factories y Bedrock; el precio, la disponibilidad regional y la idoneidad para sectores regulados no están verificados."
+  },
+  "9440de0cc10e": {
+   "title": "Meta amplía los requisitos de etiquetado de IA a las imágenes fotorrealistas",
+   "front": "Sociedad",
+   "why": "The Verge sobre Meta ampliando el etiquetado de IA a imágenes fotorrealistas y excluyendo de las recomendaciones el contenido de IA realista sin etiquetar, con la duda abierta de si la detección funcionará lo bastante bien."
+  },
+  "87bfb10d27ad": {
+   "title": "El estado de los sistemas de posentrenamiento",
+   "front": "Ingeniería",
+   "why": "Una mesa redonda de sistemas y una encuesta de campo sobre posentrenamiento: los algoritmos son en gran medida una commodity, así que la decisión es qué ejecutar, alquilar y con qué personal; solo se leyó el comienzo y se desconoce la muestra."
+  }
  }
 }

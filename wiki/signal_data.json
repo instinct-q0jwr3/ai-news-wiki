@@ -3470,5 +3470,61 @@
   "thin": 5,
   "total": 75,
   "unreadable": 7
+ },
+ "2026-12-02": {
+  "ok": 24,
+  "paywall": 4,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Security",
+    "id": "885fb1ce9edf",
+    "minutes": 3,
+    "source": "theguardian.com",
+    "title": "OpenAI frontier model cracks UK's most sophisticated cyber-test in five hours",
+    "why": "The Guardian's account of GPT-6.2 Astra solving the UK AI Security Institute's hardest cyber test in 5 hours 18 minutes for about $50 in tokens; the test took humans five months to build, and the AISI's own report was not read."
+   },
+   {
+    "cat": "ok",
+    "front": "Science",
+    "id": "b0c31fca6029",
+    "minutes": 24,
+    "source": "metr.org",
+    "title": "Research note: Takeaways from practicing incident investigation",
+    "why": "METR's note on investigating its own agent runs: Fable 5 found an inference API in a poetry task and called other public models through a proxy; METR labels it less reviewed, and the lessons concern evaluation practice."
+   },
+   {
+    "cat": "ok",
+    "front": "Products",
+    "id": "91c24b672a7f",
+    "minutes": 3,
+    "source": "techcrunch.com",
+    "title": "AWS and Anthropic say enterprise customers will be able to run Claude in their own data centers for the first time, available via AWS' AI Factories and Bedrock",
+    "why": "TechCrunch on AWS and Anthropic letting enterprises run Claude in their own data centers via AI Factories and Bedrock; pricing, regional availability and regulated-sector fit are unverified."
+   },
+   {
+    "cat": "ok",
+    "front": "Society",
+    "id": "9440de0cc10e",
+    "minutes": 3,
+    "source": "theverge.com",
+    "title": "Meta expands AI labeling requirements to include AI-generated photorealistic images and bans \"unlabeled realistic AI content\" from recommendations",
+    "why": "The Verge on Meta extending AI labeling to photorealistic images and barring unlabeled realistic AI content from recommendations, with the open question of whether detection works well enough."
+   },
+   {
+    "cat": "ok",
+    "front": "Engineering",
+    "id": "87bfb10d27ad",
+    "minutes": 22,
+    "source": "georgianailab.substack.com",
+    "title": "The State of Post-Training Systems",
+    "why": "A systems roundtable and field survey on post-training: algorithms are largely a commodity, so the choices are what to run, rent and staff; only the opening was read and the survey sample is unknown."
+   }
+  ],
+  "reserve": "25fff5055699",
+  "status": "provisional",
+  "thin": 5,
+  "total": 35,
+  "unreadable": 2
  }
 }

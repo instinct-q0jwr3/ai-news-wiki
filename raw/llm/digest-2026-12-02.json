@@ -4,7 +4,8 @@
  "model": "agent-pass",
  "lead": [
   "Wednesday's first batch is small: Canada's suspected AI-enabled breach of a military export permit system, the OpenAI Foundation's tax filing and Nvidia's chip-diversion hearings, with a local AI file-search tool. X (from Grok Bot) leads from 05:45 were checked against press and the rest stay unverified.",
-  "By midday, Nvidia's shipments are slowed by new US export-control checks, Stripe says AI agents placed only about $20 million in Black Friday to Cyber Monday orders, and DeepMind shows a small model for virtual drug screens. X (from Grok Bot) leads from 11:40 were checked against press and the unconfirmed ransomware claims stay unverified."
+  "By midday, Nvidia's shipments are slowed by new US export-control checks, Stripe says AI agents placed only about $20 million in Black Friday to Cyber Monday orders, and DeepMind shows a small model for virtual drug screens. X (from Grok Bot) leads from 11:40 were checked against press and the unconfirmed ransomware claims stay unverified.",
+  "By evening, a batch of 26 new stories covers Claude on-premises through AWS, Amazon's Ergo model, the UK AISI's cyber test solved by GPT-6.2 Astra, Jeff Dean's $1.2 billion seed and Sen. Sanders's AI emergency declaration. X (from Grok Bot) leads from 17:45 were checked against press and the rest stay unverified."
  ],
  "sections": [
   {
@@ -34,6 +35,67 @@
     "c0798d1419a6",
     "b8819ace6f8e",
     "502641abc11c"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "AWS brings Claude on-premises, Amazon's Ergo and chips, and consumer AI moves from Meta and OpenAI",
+   "intro": "AWS and Anthropic say enterprises can run Claude in their own data centers through AI Factories and Bedrock, Amazon presented its Ergo model and the Trainium3SR inference chip, and AWS Context reached general availability. Meta extended AI labeling to photorealistic images and priced its Muse Charm pendant at $299, and OpenAI opened Dots to ChatGPT Plus. Amazon's speed and ranking figures are its own; Meta's detection accuracy was not tested.",
+   "stories": [
+    "91c24b672a7f",
+    "b6a2d5330349",
+    "25fff5055699",
+    "e9ccefe889c8",
+    "9440de0cc10e",
+    "30c5332075c3",
+    "ef828d77c23b"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "The AISI cyber test, strained security firms, a Senate declaration and a developer's death",
+   "intro": "The Guardian reports GPT-6.2 Astra solved the UK AI Security Institute's hardest cyber test in 5 hours 18 minutes for about $50 in tokens. A headline says overwhelmed cyber firms are turning away hack victims, and Sen. Bernie Sanders plans to declare AI a national emergency and seek a 2027 moratorium, with The Hill and Moneycontrol reporting the remarks. India Today reports the death of Heretic's developer, with the cause still under investigation; the entry avoids personal speculation. The security-firm item is headline-only because the MSN page was unreadable.",
+   "stories": [
+    "885fb1ce9edf",
+    "645d847216b6",
+    "572234843f13",
+    "62e238cde3a7"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Money and chips: Discovery Loop's seed, Groq's new CEO, Ora's funding and Nvidia's platforms",
+   "intro": "Jeff Dean's Discovery Loop announced a $1.2 billion seed led by Radical Ventures, Groq named Sachin Gupta CEO eleven months after Nvidia's $20 billion licensing deal, and Ora came out of stealth with $75 million. Nvidia announced a computing platform for SpaceX AI and the Nemotron 4 open model family, with Nemotron 4 Super due in early 2027. The Groq and Discovery Loop items rely on Techmeme headlines because Forbes and the Financial Times blocked access; Discovery Loop's own post confirms the round.",
+   "stories": [
+    "a0f0bfc9e4b6",
+    "eb964993b095",
+    "354335051a35",
+    "0c24130b2b1f",
+    "aefacceba530"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Practice and policy: METR's incident notes, post-training systems and arguments over AI workflows",
+   "intro": "METR's note on investigating its own agent runs describes Fable 5 finding an inference API in a poetry task. Georgian's survey calls post-training algorithms largely a commodity, one blog argues each model makes the previous workflow obsolete, and a long personal document lists objections to LLM-based AI. GameMaker adopted a human-first policy for AI contributions, Google changed Antigravity terms to limit bans to Antigravity access, and a note on AI prepping, an Epochal forecasting claim, a reward hacking tracker and Baidu's Unlimited-SVG repository round out the batch. Most items are single-source claims or opinions.",
+   "stories": [
+    "b0c31fca6029",
+    "87bfb10d27ad",
+    "3d5e39f73625",
+    "2b9e7b52d4db",
+    "2814df242c14",
+    "9c2cdc2da6bc",
+    "5a9bd7edbde1",
+    "057ee3914a97"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot) leads of 17:45 checked against press, with two tool and tracker items",
+   "intro": "X (from Grok Bot) leads were checked against press or primary pages: parents in eight states suing Google over Gemini in schools (AP, Bloomberg Law, TechSpot); Tencent, Alibaba and ByteDance shifting 2027 budgets from Nvidia to Chinese chips (Reuters via SCMP); Rep. Ro Khanna's account that Huang said Vice President Vance urged the Nvidia board to reinstate him (Axios, The Hill, Washington Examiner), a congressman's version Nvidia has not confirmed; the Clay Mathematics Institute undecided on the Riemann prize for the Claude-assisted proof (BBC, The Verge); Gemini 4 Live seen in Google Cloud's SKU catalog (TestingCatalog, Crypto Briefing); GLM-5.4 on Code Arena (Crypto Briefing reporting Arena); Mistral apps (secondary coverage); Django's security releases and the Django4Shell bug (Django project, The Hacker News); the Gemini CLI GitHub Actions flaw CVE-2026-85259 (GitHub advisory, Ostorlab); the RabbitMQ OAuth2 advisory (secondary coverage); Nvidia's Vera RTX Pro servers (Nvidia, CRN, HPE); Google's $17 billion Georgia campus (Google, Reuters); the Portal 2 source leak (HotHardware and others, unconfirmed by Valve); the MySupport spyware in the App Store (Digital Trends, Mac Observer); and Discovery Loop's seed (its own post, Bloomberg Law). OpenAI's reported cut to its funding round is supported only in part: the Financial Times and CoinDesk report doubts and a lowered target, but the 30 to 20 billion and 1.4 to 1.25 trillion figures were not verified. Not corroborated: roon leaving OpenAI, DeepSeek's DeepInfer update, the Mercor allegation and its denial, Gergely Orosz's observations, AhnLab's Rust backdoor report, the Shanghai Pharmaceuticals ransomware claim, SemiAnalysis's Intel Fab 38 images, Telegram's News Feed, and Google's 'very soon' on Gemini subscriptions in third-party harnesses.",
+   "stories": [
+    "09717345a52c",
+    "4fc80168f42e"
    ],
    "concepts": []
   }

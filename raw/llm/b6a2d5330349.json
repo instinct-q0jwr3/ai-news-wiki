@@ -1,0 +1,11 @@
+{
+ "id": "b6a2d5330349",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Amazon's Ergo page presents the company's new model, with benchmark charts for tasks such as DeepSWE, Terminal-Bench Science and an AutomationBench score. The page says results marked with a dagger come from an independently run public leaderboard and unmarked results are Amazon's own runs. It calls Ergo best among open-weights models and in the mix with frontier models; those rankings are Amazon's own presentation, and the excerpt does not show the underlying numbers.",
+ "highlights": [
+  "Amazon's Ergo page shows benchmark charts for coding and automation tasks.",
+  "Unmarked results are Amazon's own runs; daggers mark an independent public leaderboard.",
+  "Claims of best open-weights status are Amazon's own."
+ ]
+}
