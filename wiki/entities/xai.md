@@ -1,6 +1,6 @@
 # SpaceXAI (xAI)
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-02 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-03 · confidence: medium_
 
 `entity` `xai` `agentic-systems` `ai-coding-agents` `ai-policy-regulation` `ai-price-war`
 
@@ -10,6 +10,7 @@ SpaceXAI (formerly xAI) develops the Grok model family and its voice and transcr
 
 ## Timeline
 
+- **2026-12-03** - The Techmeme headline says OpenAI and SpaceX reached an agreement to bring OpenAI models to Grok Build, formerly Cursor, reversing a plan OpenAI announced in August to cut access. The source page blocked access, but TechCrunch, Reuters via Investing.com… ([OpenAI and SpaceX reach an agreement to bring OpenAI models to Grok Build, formerly Cursor; OpenAI said in August it planned to stop providing models to Cursor](../summaries/50b41ee8b736.md) · [OpenAI](../entities/openai.md) · [SpaceXAI (xAI)](../entities/xai.md)) ⚠
 - **2026-12-02** - A Show HN introduces Pump Up, a product for building teams of agents that own whole processes, triaged through a shared inbox. The page says a user describes an idea to automate, Pump Up turns it into a workflow that agents run and improve, and shows a… ([Show HN: Pump Up – Build agentic workflows to grow your startup](../summaries/6af9f26112b8.md) · [Anthropic](../entities/anthropic.md) · [SpaceXAI (xAI)](../entities/xai.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md))
 - **2026-12-01** - Simon Willison quotes Josh Dunsterville's joke on the renaming: 'Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI) by SpaceX'. It pokes fun at the… ([Quoting Josh Dunsterville](../summaries/c827dfde6ca7.md) · [SpaceXAI (xAI)](../entities/xai.md))
 - **2026-12-01** - Engadget reports that Cursor is now Grok Build, following SpaceX's August acquisition of Cursor. Grok Build's post says it was rewritten from scratch and is 3 to 10 times faster with less memory; Cursor's Michael Truell, now a SpaceXSI vice president, says… ([Cursor has been officially Grok-ified](../summaries/4cd162b6fe42.md) · [SpaceXAI (xAI)](../entities/xai.md))

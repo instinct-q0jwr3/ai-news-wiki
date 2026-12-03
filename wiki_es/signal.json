@@ -113,15 +113,42 @@
    "front": "Productos",
    "why": "TechCrunch sobre AWS y Anthropic permitiendo a las empresas ejecutar Claude en sus propios centros de datos con AI Factories y Bedrock; el precio, la disponibilidad regional y la idoneidad para sectores regulados no están verificados."
   },
-  "9440de0cc10e": {
-   "title": "Meta amplía los requisitos de etiquetado de IA a las imágenes fotorrealistas",
-   "front": "Sociedad",
-   "why": "The Verge sobre Meta ampliando el etiquetado de IA a imágenes fotorrealistas y excluyendo de las recomendaciones el contenido de IA realista sin etiquetar, con la duda abierta de si la detección funcionará lo bastante bien."
-  },
   "87bfb10d27ad": {
    "title": "El estado de los sistemas de posentrenamiento",
    "front": "Ingeniería",
    "why": "Una mesa redonda de sistemas y una encuesta de campo sobre posentrenamiento: los algoritmos son en gran medida una commodity, así que la decisión es qué ejecutar, alquilar y con qué personal; solo se leyó el comienzo y se desconoce la muestra."
+  },
+  "bf853a64f416": {
+   "title": "La NSA, la CISA y la ONCD dicen que empresas de IA divulgaron descubrimientos que afectan a cierta criptografía en uso",
+   "front": "Sociedad",
+   "why": "The Record sobre la declaración conjunta de la NSA, la CISA y la ONCD: empresas de IA divulgaron descubrimientos que afectan a cierta criptografía en uso, sin una amenaza inmediata y generalizada; es la valoración de las propias agencias y no se revisaron los hallazgos técnicos."
+  }
+ },
+ "2026-12-03": {
+  "12abb52b6673": {
+   "title": "Sanders declara una emergencia nacional por la IA",
+   "front": "Política",
+   "why": "Las declaraciones preparadas del senador Sanders ante el pleno, que piden al Congreso pausar la IA avanzada y prohibir la superinteligencia, leídas completas en su propia oficina; es una postura política y no se ha aprobado ninguna ley."
+  },
+  "2356fb16b772": {
+   "title": "Declaración conjunta de grandes tecnológicas sobre la transición a la criptografía poscuántica",
+   "front": "Ciberseguridad",
+   "why": "La declaración conjunta de ocho grandes tecnológicas que respaldan la guía de EE. UU. para migrar con rapidez a los estándares poscuánticos del NIST: breve y primaria, pero es una postura de política sin calendario."
+  },
+  "575245f7b525": {
+   "title": "Declaración preparada de Jensen Huang ante la Comisión Bancaria del Senado",
+   "front": "Negocios",
+   "why": "La declaración inicial preparada de Jensen Huang para la Comisión Bancaria del Senado sobre el escándalo del desvío de chips a Megaspeed, antes de una audiencia del jueves; son declaraciones preparadas, no testimonio."
+  },
+  "a06fc95df21d": {
+   "title": "La IA hace más rápidos a los individuos pero más lentos a los equipos",
+   "front": "Trabajo",
+   "why": "Harvard Business Review sobre cómo la IA puede acelerar a los individuos y frenar a los equipos, con estudios citados sobre una semana laboral más larga; solo se leyó el comienzo y no se comprobaron los estudios."
+  },
+  "5816e962ee29": {
+   "title": "Por qué los LLM pueden aprender el método científico antes que la biología",
+   "front": "Ciencia",
+   "why": "Una entrevista de Latent Space en la que el CEO de Octant sostiene que los LLM pueden aprender el método científico antes que la biología; se leyeron las notas del episodio y las afirmaciones son del invitado."
   }
  }
 }

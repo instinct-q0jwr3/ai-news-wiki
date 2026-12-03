@@ -1,6 +1,6 @@
 # Google Gemini
 
-_type: product · created: 2026-09-19 · updated: 2026-12-02 · confidence: medium_
+_type: product · created: 2026-09-19 · updated: 2026-12-03 · confidence: medium_
 
 `entity` `gemini` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Google's Gemini family spans the consumer app, the API, and a growing set of age
 
 ## Timeline
 
+- **2026-12-03** - The Techmeme headline says sources report Chinese AI companies are rushing to distill Google's Gemini 4 Carbon and Neon after Anthropic and OpenAI cracked down on distillation. The Information, Benzinga and others carry the report. Techmeme's page blocked… ([Chinese AI companies rush to distill Google's Gemini 4 Carbon and Neon after Anthropic and OpenAI crackdowns; Google is banning suspicious accounts](../summaries/66c3f1521473.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md)) 🔒
 - **2026-12-02** - Google announced Gemini 4 Live and Gemini 4 Live Translate, real-time audio models with proactive video and live translation across more than 70 languages and over 2,000 expressive voices. Techmeme's headline says Live is more than three times faster than… ([Gemini 4 Live and Gemini 4 Live Translate](../summaries/206088186486.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))
 - **2026-12-01** - A Latent Space episode from AI Engineer CODE has Google DeepMind's Melvin Johnson and Omar Sanseviero explain how Gemini 4 is post-trained for real engineering work. Listed topics include mergeability of a correct patch, multi-day agent tasks, how 100,000+… ([How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero](../summaries/8a967a991591.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))
 - **2026-12-01** - Violations now explicitly affect only your Antigravity access (with an appeal path to re-enable it) and will have no impact on your broader Google account . ([It seems a Gemini ban might not be limited to just Gemini](../summaries/64f01614c77d.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))

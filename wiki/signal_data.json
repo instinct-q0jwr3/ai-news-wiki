@@ -3505,11 +3505,11 @@
    {
     "cat": "ok",
     "front": "Society",
-    "id": "9440de0cc10e",
-    "minutes": 3,
-    "source": "theverge.com",
-    "title": "Meta expands AI labeling requirements to include AI-generated photorealistic images and bans \"unlabeled realistic AI content\" from recommendations",
-    "why": "The Verge on Meta extending AI labeling to photorealistic images and barring unlabeled realistic AI content from recommendations, with the open question of whether detection works well enough."
+    "id": "bf853a64f416",
+    "minutes": 4,
+    "source": "therecord.media",
+    "title": "NSA, CISA, and ONCD say US AI companies disclosed discoveries that impact some cryptography in use, but those do not pose \"an immediate and widespread threat\"",
+    "why": "The Record on the NSA, CISA and ONCD joint statement: AI firms disclosed discoveries affecting some cryptography in use, with no immediate and widespread threat; it is the agencies' own assessment and the technical findings were not reviewed."
    },
    {
     "cat": "ok",
@@ -3522,9 +3522,65 @@
    }
   ],
   "reserve": "25fff5055699",
-  "status": "provisional",
+  "status": "final",
   "thin": 6,
   "total": 51,
   "unreadable": 2
+ },
+ "2026-12-03": {
+  "ok": 10,
+  "paywall": 2,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Policy",
+    "id": "12abb52b6673",
+    "minutes": 9,
+    "source": "sanders.senate.gov",
+    "title": "Sanders Declares a National Emergency on AI",
+    "why": "Sen. Sanders's prepared floor remarks urging Congress to pause advanced AI and ban superintelligence, read in full from his own office; it is a political position, and no legislation has passed."
+   },
+   {
+    "cat": "ok",
+    "front": "Security",
+    "id": "2356fb16b772",
+    "minutes": 1,
+    "source": "openai.com",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "why": "The joint statement from eight large tech firms backing US guidance to move quickly to NIST post-quantum standards: short and primary, but a policy position without a timeline."
+   },
+   {
+    "cat": "ok",
+    "front": "Business",
+    "id": "575245f7b525",
+    "minutes": 6,
+    "source": "cbsnews.com",
+    "title": "Prepared statement to the Senate Banking Committee: Jensen Huang vows to \"get to the bottom of\" the Megaspeed scandal and cooperate on any investigations",
+    "why": "Jensen Huang's prepared opening statement for the Senate Banking Committee on the Megaspeed chip-diversion scandal, in advance of a Thursday hearing; prepared remarks, not testimony."
+   },
+   {
+    "cat": "ok",
+    "front": "Work",
+    "id": "a06fc95df21d",
+    "minutes": 1,
+    "source": "hbr.org",
+    "title": "AI Makes Individuals Faster but Teams Slower",
+    "why": "Harvard Business Review on how AI can make individuals faster while slowing teams, with studies cited on a longer work week; only the opening was read and the studies were not checked."
+   },
+   {
+    "cat": "ok",
+    "front": "Science",
+    "id": "5816e962ee29",
+    "minutes": 1,
+    "source": "latent.space",
+    "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+    "why": "A Latent Space interview in which Octant's CEO argues LLMs may learn the scientific method before biology; show notes were read, and the claims are the guest's own."
+   }
+  ],
+  "reserve": "3a2c3a601dca",
+  "status": "provisional",
+  "thin": 0,
+  "total": 15,
+  "unreadable": 3
  }
 }

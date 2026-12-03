@@ -1,6 +1,6 @@
 # Meta
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-02 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-03 · confidence: medium_
 
 `entity` `meta` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,7 @@ Meta develops open-weight Llama models and deploys AI across its social products
 
 ## Timeline
 
+- **2026-12-03** - The Techmeme headline says Meta is updating Facebook Dating with quizzes and more to help its AI make better matches. The source page blocked access, so only the headline was available; the features, rollout and how the AI uses the answers were not… ([Meta updates its Facebook Dating platform by adding quizzes and more to help its AI make better matches and allowing users to directly import Instagram photos](../summaries/27e509ae113e.md) · [Meta](../entities/meta.md)) 🔒
 - **2026-12-02** - The Techmeme headline, citing Bloomberg, says sources report Meta is nearing deals, each potentially worth tens of billions of dollars, to lease about 375 MW of TPUs from Crux AI, a Google-Blackstone joint venture, and for Google Cloud capacity. The… ([Meta nears deals, each potentially worth tens of billions, to lease ~375MW of TPUs from Google-Blackstone JV Crux AI and for Google Cloud capacity](../summaries/3d83ccc502ba.md) · [Google](../entities/google.md) · [Meta](../entities/meta.md)) 🔒
 - **2026-12-02** - CNBC reports that Meta will sell its Muse Charm pendant, a hand-held device for its Muse AI agent, for $299 with a year of free Verizon 5G service in the US, orderable through the Muse app and site. The article frames it as a test of whether consumers will… ([Meta is testing whether AI agents can sell hardware](../summaries/30c5332075c3.md) · [Meta](../entities/meta.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-02** - The Verge reports that Meta is expanding its AI labeling requirements on Instagram and Facebook to include AI-generated photorealistic images, and making unlabeled realistic AI content ineligible for recommendations. The article raises whether Meta can… ([Meta expands AI labeling requirements to include AI-generated photorealistic images and bans "unlabeled realistic AI content" from recommendations](../summaries/9440de0cc10e.md) · [Meta](../entities/meta.md))

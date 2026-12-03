@@ -1,6 +1,6 @@
 # Amazon
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-02 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-03 · confidence: medium_
 
 `entity` `amazon` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,8 @@ Amazon operates the largest cloud platform and a growing AI stack, from AWS infr
 
 ## Timeline
 
+- **2026-12-03** - Anthropic's AWS re:Invent 2026 resources hub collects frameworks and research for teams planning AI strategy, including a decision framework for agent architectures from single agents to multi-agent systems, a three-step enterprise adoption plan, a tiered… ([AWS re:Invent 2026 Resources Hub](../summaries/829680024157.md) · [Amazon](../entities/amazon.md))
+- **2026-12-03** - Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle published a joint statement on 2 December strongly supporting US government guidance that urges organizations to move to the NIST post-quantum cryptography standards and to… ([Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography](../summaries/487fd04ee2e3.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Microsoft](../entities/microsoft.md) · [Apple](../entities/apple.md) · [Amazon](../entities/amazon.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))
 - **2026-12-02** - Amazon's Ergo page presents the company's new model, with benchmark charts for tasks such as DeepSWE, Terminal-Bench Science and an AutomationBench score. The page says results marked with a dagger come from an independently run public leaderboard and… ([Amazon Ergo](../summaries/b6a2d5330349.md) · [Amazon](../entities/amazon.md))
 - **2026-12-02** - Amazon says Trainium3SR pairs Trainium3 with a new SRAM-based chip to speed AI inference, and that its Ergo model reaches up to 2,200 output tokens per second on that hardware, nearly five times its standard speed. The page also lists Trainium4 with ten… ([Amazon Unveils Trainium3SR, a Faster AI Inference Chip](../summaries/25fff5055699.md) · [Amazon](../entities/amazon.md))
 - **2026-12-02** - AWS announced general availability of AWS Context, a service meant to give agents a shared understanding of how a business works. It connects to sources such as AWS Glue Data Catalog, S3, Redshift, Aurora, RDS, DynamoDB, SharePoint, Google Drive,… ([AWS Context is now generally available](../summaries/e9ccefe889c8.md) · [Amazon](../entities/amazon.md))

@@ -1,6 +1,72 @@
 {
- "generated_at": "2026-12-02T22:38:57+00:00",
+ "generated_at": "2026-12-03T04:52:14+00:00",
  "stories": [
+  {
+   "id": "12abb52b6673",
+   "title": "Sanders Declares a National Emergency on AI",
+   "source": "Hacker News",
+   "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/"
+  },
+  {
+   "id": "2356fb16b772",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "source": "Hacker News",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+  },
+  {
+   "id": "a90fbd0a9c0d",
+   "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
+   "source": "Hacker News",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana"
+  },
+  {
+   "id": "829680024157",
+   "title": "AWS re:Invent 2026 Resources Hub",
+   "source": "Hacker News",
+   "url": "https://resources.anthropic.com/2026-aws-reinvent-resources-hub"
+  },
+  {
+   "id": "0471a63f2136",
+   "title": "Joint statement from Anthropic et al. on transition to post-quantum cryptography",
+   "source": "Hacker News",
+   "url": "https://twitter.com/AnthropicAI/status/2128328091781226844"
+  },
+  {
+   "id": "a06fc95df21d",
+   "title": "AI Makes Individuals Faster but Teams Slower",
+   "source": "Hacker News",
+   "url": "https://hbr.org/2026/12/ai-makes-individuals-faster-but-teams-slower"
+  },
+  {
+   "id": "5816e962ee29",
+   "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+   "source": "Latent.Space",
+   "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/"
+  },
+  {
+   "id": "575245f7b525",
+   "title": "Prepared statement to the Senate Banking Committee: Jensen Huang vows to \"get to the bottom of\" the Megaspeed scandal and cooperate on any investigations",
+   "source": "Techmeme",
+   "url": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/"
+  },
+  {
+   "id": "66c3f1521473",
+   "title": "Chinese AI companies rush to distill Google's Gemini 4 Carbon and Neon after Anthropic and OpenAI crackdowns; Google is banning suspicious accounts",
+   "source": "Techmeme",
+   "url": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack"
+  },
+  {
+   "id": "8bfa012293b4",
+   "title": "Salesforce omits Agentforce annual recurring revenue in Q3, unlike previous quarters, instead reporting AI usage of 7.2B \"Agentic Work Units\", up from 4B in Q2",
+   "source": "Techmeme",
+   "url": "https://www.implicator.ai/salesforce-reports-q3-revenue-up-13-yoy-11-6b-vs-11-5b-est/"
+  },
+  {
+   "id": "27e509ae113e",
+   "title": "Meta updates its Facebook Dating platform by adding quizzes and more to help its AI make better matches and allowing users to directly import Instagram photos",
+   "source": "Techmeme",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/facebook-dating-updated-with-new-ai-features-improved-instagram-integration"
+  },
   {
    "id": "06c6e8a9e0e1",
    "title": "Anthropic and OpenAI should release their secret internal models",
@@ -8,106 +74,28 @@
    "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
   },
   {
-   "id": "5850691f80c2",
-   "title": "The end of freelance web development",
-   "source": "Hacker News",
-   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me"
-  },
-  {
-   "id": "206088186486",
-   "title": "Gemini 4 Live and Gemini 4 Live Translate",
-   "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
-  },
-  {
-   "id": "41562af36550",
-   "title": "Faster Quantum Algorithms with Agents and Formal Verification",
-   "source": "TLDR AI",
-   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
-  },
-  {
-   "id": "3b00e6274ee6",
-   "title": "AI adoption is an org design problem",
-   "source": "Hacker News",
-   "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem"
-  },
-  {
-   "id": "93bd88b6ecfd",
-   "title": "SubQSavant: 4M Context Window LLM",
-   "source": "Hacker News",
-   "url": "https://subq.ai/"
-  },
-  {
-   "id": "067849848d1a",
-   "title": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
-   "source": "Hacker News",
-   "url": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook"
-  },
-  {
-   "id": "49dd79c17108",
-   "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
-   "source": "Hacker News",
-   "url": "https://therightsmonster.org/"
-  },
-  {
-   "id": "509e94ad2b06",
-   "title": "Ask HN: Should kids today learn programming or jump to directing agents",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50734479"
-  },
-  {
-   "id": "6af9f26112b8",
-   "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
-   "source": "Hacker News",
-   "url": "https://pumpup.com"
-  },
-  {
-   "id": "94f516f8e3eb",
-   "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT and the Results Are Astounding",
-   "source": "Hacker News",
-   "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding"
-  },
-  {
-   "id": "2df49cf0cb1d",
-   "title": "Finding logic bugs without general-purpose bug oracles",
-   "source": "Hacker News",
-   "url": "https://www.anthropic.com/research/finding-logic-bugs"
-  },
-  {
-   "id": "30cefc60ad45",
-   "title": "Search Providers Don't See the Same Web",
-   "source": "Hacker News",
-   "url": "https://telem.ai/blog/search-providers-dont-see-the-same-web"
-  },
-  {
-   "id": "3d83ccc502ba",
-   "title": "Meta nears deals, each potentially worth tens of billions, to lease ~375MW of TPUs from Google-Blackstone JV Crux AI and for Google Cloud capacity",
+   "id": "e0380e17f8ea",
+   "title": "Narrative, which builds AI agents to help banks handle compliance reviews, comes out of stealth with $30M in funding, including a $25M Series A led by Threshold",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture"
+   "url": "https://www.axios.com/pro/fintech-deals/2026/12/02/narrative-30m-bank-compliance-ai"
   },
   {
-   "id": "91e3ceb9b96e",
-   "title": "Chinese companies consider clustering US export-compliant Nvidia desktop GPUs like the RTX Pro 5500 for AI training, as a fallback amid US export rules",
+   "id": "3a2c3a601dca",
+   "title": "Top Five Takeaways From Jensen Huang’s Transcribed Interview With the House Foreign Affairs Committee",
+   "source": "Daring Fireball",
+   "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee"
+  },
+  {
+   "id": "50b41ee8b736",
+   "title": "OpenAI and SpaceX reach an agreement to bring OpenAI models to Grok Build, formerly Cursor; OpenAI said in August it planned to stop providing models to Cursor",
    "source": "Techmeme",
-   "url": "https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-ai-training"
+   "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/"
   },
   {
-   "id": "9440de0cc10e",
-   "title": "Meta expands AI labeling requirements to include AI-generated photorealistic images and bans \"unlabeled realistic AI content\" from recommendations",
+   "id": "487fd04ee2e3",
+   "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography",
    "source": "Techmeme",
-   "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IldlaWhzdjZUS1IiLCJwIjoiL3RlY2gvMTA0ODY5OS9pbnN0YWdyYW0tdW5sYWJlbGVkLWFpLWNvbnRlbnQtcmVjb21tZW5kYXRpb25zLWJsb2NrZWQiLCJleHAiOjE3OTY2NTk5OTEsImlhdCI6MTc5NjIyNzk5Mn0.KAWsPmwD9EM4_rzM52PANdZ47IsPn2E6ylLh-pd_s9g&utm_medium=gift-link"
-  },
-  {
-   "id": "bf853a64f416",
-   "title": "NSA, CISA, and ONCD say US AI companies disclosed discoveries that impact some cryptography in use, but those do not pose \"an immediate and widespread threat\"",
-   "source": "Techmeme",
-   "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
-  },
-  {
-   "id": "9b6c3603aa44",
-   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-   "source": "Lobsters",
-   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
   }
  ]
 }

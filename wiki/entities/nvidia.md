@@ -1,6 +1,6 @@
 # NVIDIA
 
-_type: organization · created: 2026-09-20 · updated: 2026-12-02 · confidence: medium_
+_type: organization · created: 2026-09-20 · updated: 2026-12-03 · confidence: medium_
 
 `entity` `nvidia` `agentic-systems` `ai-policy-regulation` `ai-price-war` `ai-safety-incidents`
 
@@ -10,6 +10,8 @@ NVIDIA supplies the GPUs, networking and software behind most frontier AI traini
 
 ## Timeline
 
+- **2026-12-03** - Daring Fireball lists five takeaways from the transcribed interview of Nvidia CEO Jensen Huang with the House Foreign Affairs Committee. The first says Huang, with 27 days to prepare, told two congressional committees he did not recall basic facts about… ([Top Five Takeaways From Jensen Huang’s Transcribed Interview With the House Foreign Affairs Committee](../summaries/3a2c3a601dca.md) · [NVIDIA](../entities/nvidia.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))
+- **2026-12-03** - Nvidia CEO Jensen Huang plans to tell senators on Thursday that Nvidia did not knowingly sell advanced AI chips to companies that diverted them to China, including Singapore-based Megaspeed, and vows to get to the bottom of the scandal, according to his… ([Prepared statement to the Senate Banking Committee: Jensen Huang vows to "get to the bottom of" the Megaspeed scandal and cooperate on any investigations](../summaries/575245f7b525.md) · [NVIDIA](../entities/nvidia.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))
 - **2026-12-02** - The Techmeme headline, citing The Information, says sources report Chinese companies are considering clustering US export-compliant Nvidia desktop GPUs such as the RTX Pro 5500 for AI training as a fallback under US export rules. The Information page… ([Chinese companies consider clustering US export-compliant Nvidia desktop GPUs like the RTX Pro 5500 for AI training, as a fallback amid US export rules](../summaries/91e3ceb9b96e.md) · [NVIDIA](../entities/nvidia.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md)) 🔒
 - **2026-12-02** - Only the Space.com headline is available: Nvidia announces a new computing platform for SpaceX AI, called the heart of Starmind. The page text was not readable beyond page furniture, so the platform's specifications, the customer arrangement, timelines and… ([The heart of Starmind: Nvidia announces new computing platform for SpaceX AI](../summaries/0c24130b2b1f.md) · [NVIDIA](../entities/nvidia.md))
 - **2026-12-02** - NVIDIA announced new open models and tools at GTC Washington, D.C. Nemotron 4 Super will be the first in the new Nemotron 4 open model family, coming in early 2027, built with the Nemotron Coalition, which has added cybersecurity partners. This is NVIDIA's… ([NVIDIA Nemotron 4](../summaries/aefacceba530.md) · [NVIDIA](../entities/nvidia.md))

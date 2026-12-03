@@ -1,6 +1,6 @@
 # Microsoft
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-02 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-03 · confidence: medium_
 
 `entity` `microsoft` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Microsoft develops and distributes AI through Azure, Copilot, research and major
 
 ## Timeline
 
+- **2026-12-03** - Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle published a joint statement on 2 December strongly supporting US government guidance that urges organizations to move to the NIST post-quantum cryptography standards and to… ([Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography](../summaries/487fd04ee2e3.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Microsoft](../entities/microsoft.md) · [Apple](../entities/apple.md) · [Amazon](../entities/amazon.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))
 - **2026-12-01** - Only the title of a GitHub blog post, 'Inside GitHub Copilot Code Review' (slug: more agents, fewer blind spots), was readable, so the details of the post are not available. Its claims about how the review feature works are GitHub's and were not verified here. ([Inside GitHub Copilot Code Review](../summaries/8f4921d6334b.md) · [Microsoft](../entities/microsoft.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md)) ⚠
 - **2026-11-30** - The page behind this Show HN titled "Flat fee inference limited by speed, not tokens" is a product app shell, not an explanation of the claim. The only readable text says the plan capacity is currently full, offers a waitlist with an email when a place… ([Show HN: Flat fee inference limited by speed, not tokens](../summaries/d04b592836ee.md) · [Anthropic](../entities/anthropic.md) · [Microsoft](../entities/microsoft.md) · [DeepSeek](../entities/deepseek.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI, jobs and displacement](../concepts/labor-displacement.md)) ⚠
 - **2026-11-26** - The Record reports Microsoft attributing use of Artex to Chinese and North Korean state-backed groups and financially motivated attackers. It describes automation of familiar intrusion steps and emphasizes bursts of varied machine-speed activity as a… ([Microsoft says state-backed hacking groups in China and North Korea, including Salt Typhoon, have added AI penetration testing tool ARTEX to their arsenals](../summaries/816c6bc42ebf.md) · [Microsoft](../entities/microsoft.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))

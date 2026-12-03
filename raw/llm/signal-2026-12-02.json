@@ -1,7 +1,7 @@
 {
  "id": "signal-2026-12-02",
  "date": "2026-12-02",
- "status": "provisional",
+ "status": "final",
  "reserve": "25fff5055699",
  "picks": [
   {
@@ -23,10 +23,10 @@
    "why": "TechCrunch on AWS and Anthropic letting enterprises run Claude in their own data centers via AI Factories and Bedrock; pricing, regional availability and regulated-sector fit are unverified."
   },
   {
-   "id": "9440de0cc10e",
+   "id": "bf853a64f416",
    "front": "Society",
-   "source": "theverge.com",
-   "why": "The Verge on Meta extending AI labeling to photorealistic images and barring unlabeled realistic AI content from recommendations, with the open question of whether detection works well enough."
+   "source": "therecord.media",
+   "why": "The Record on the NSA, CISA and ONCD joint statement: AI firms disclosed discoveries affecting some cryptography in use, with no immediate and widespread threat; it is the agencies' own assessment and the technical findings were not reviewed."
   },
   {
    "id": "87bfb10d27ad",

@@ -1,6 +1,6 @@
 # July 2020 gwern.net newsletter
 
-_type: news-summary · created: 2026-09-25 · updated: 2026-12-02 · confidence: high_
+_type: news-summary · created: 2026-09-25 · updated: 2026-12-03 · confidence: high_
 
 `gwern`
 

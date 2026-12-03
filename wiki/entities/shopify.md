@@ -1,6 +1,6 @@
 # Shopify
 
-_type: organization · created: 2026-09-22 · updated: 2026-12-02 · confidence: medium_
+_type: organization · created: 2026-09-22 · updated: 2026-12-03 · confidence: medium_
 
 `entity` `shopify` `agentic-commerce` `agentic-systems`
 

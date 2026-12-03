@@ -1,6 +1,6 @@
 # Google
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-02 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-03 · confidence: medium_
 
 `entity` `google` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,8 @@ Google builds AI across Google DeepMind, Gemini and its consumer and cloud produ
 
 ## Timeline
 
+- **2026-12-03** - Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle published a joint statement on 2 December strongly supporting US government guidance that urges organizations to move to the NIST post-quantum cryptography standards and to… ([Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography](../summaries/487fd04ee2e3.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Microsoft](../entities/microsoft.md) · [Apple](../entities/apple.md) · [Amazon](../entities/amazon.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))
+- **2026-12-03** - The Techmeme headline says sources report Chinese AI companies are rushing to distill Google's Gemini 4 Carbon and Neon after Anthropic and OpenAI cracked down on distillation. The Information, Benzinga and others carry the report. Techmeme's page blocked… ([Chinese AI companies rush to distill Google's Gemini 4 Carbon and Neon after Anthropic and OpenAI crackdowns; Google is banning suspicious accounts](../summaries/66c3f1521473.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md)) 🔒
 - **2026-12-02** - Google announced Gemini 4 Live and Gemini 4 Live Translate, real-time audio models with proactive video and live translation across more than 70 languages and over 2,000 expressive voices. Techmeme's headline says Live is more than three times faster than… ([Gemini 4 Live and Gemini 4 Live Translate](../summaries/206088186486.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))
 - **2026-12-02** - The Techmeme headline, citing Bloomberg, says sources report Meta is nearing deals, each potentially worth tens of billions of dollars, to lease about 375 MW of TPUs from Crux AI, a Google-Blackstone joint venture, and for Google Cloud capacity. The… ([Meta nears deals, each potentially worth tens of billions, to lease ~375MW of TPUs from Google-Blackstone JV Crux AI and for Google Cloud capacity](../summaries/3d83ccc502ba.md) · [Google](../entities/google.md) · [Meta](../entities/meta.md)) 🔒
 - **2026-12-02** - 9to5Google reports that Google updated the Antigravity terms to prevent account bans and allow 'supported interfaces'. The quoted terms say violations may suspend Antigravity access with an appeal path and no effect on the broader Google account, and list… ([Google updates Antigravity terms to prevent account bans, allow ‘supported interfaces'](../summaries/9c2cdc2da6bc.md) · [Google](../entities/google.md))

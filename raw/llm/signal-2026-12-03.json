@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-03",
+ "date": "2026-12-03",
+ "status": "provisional",
+ "reserve": "3a2c3a601dca",
+ "picks": [
+  {
+   "id": "12abb52b6673",
+   "front": "Policy",
+   "source": "sanders.senate.gov",
+   "why": "Sen. Sanders's prepared floor remarks urging Congress to pause advanced AI and ban superintelligence, read in full from his own office; it is a political position, and no legislation has passed."
+  },
+  {
+   "id": "2356fb16b772",
+   "front": "Security",
+   "source": "openai.com",
+   "why": "The joint statement from eight large tech firms backing US guidance to move quickly to NIST post-quantum standards: short and primary, but a policy position without a timeline."
+  },
+  {
+   "id": "575245f7b525",
+   "front": "Business",
+   "source": "cbsnews.com",
+   "why": "Jensen Huang's prepared opening statement for the Senate Banking Committee on the Megaspeed chip-diversion scandal, in advance of a Thursday hearing; prepared remarks, not testimony."
+  },
+  {
+   "id": "a06fc95df21d",
+   "front": "Work",
+   "source": "hbr.org",
+   "why": "Harvard Business Review on how AI can make individuals faster while slowing teams, with studies cited on a longer work week; only the opening was read and the studies were not checked."
+  },
+  {
+   "id": "5816e962ee29",
+   "front": "Science",
+   "source": "latent.space",
+   "why": "A Latent Space interview in which Octant's CEO argues LLMs may learn the scientific method before biology; show notes were read, and the claims are the guest's own."
+  }
+ ]
+}

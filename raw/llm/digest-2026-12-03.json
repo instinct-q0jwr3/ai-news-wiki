@@ -1,0 +1,53 @@
+{
+ "id": "digest-2026-12-03",
+ "schema": 3,
+ "model": "agent-pass",
+ "lead": [
+  "Thursday's first batch of 15 stories covers the joint post-quantum statement from eight tech companies, Sen. Sanders's floor remarks, Jensen Huang's Senate Banking hearing and a report that Chinese labs are distilling Gemini 4. X (from Grok Bot) leads from 05:40 were checked against press and the rest stay unverified."
+ ],
+ "sections": [
+  {
+   "title": "Big tech backs post-quantum migration, Sanders's floor remarks and Huang's Senate hearing",
+   "intro": "Eight large tech companies issued a joint statement backing US guidance to move quickly to NIST post-quantum standards, a policy position without a timeline. Sen. Sanders delivered floor remarks urging Congress to pause advanced AI and ban superintelligence, and Nvidia's Jensen Huang has a Senate Banking hearing on Thursday after a House interview Daring Fireball summarizes as a series of things he did not recall. A Hacker News item carries a CNN report of an Iranian threat against AI data centers; only a snippet was readable.",
+   "stories": [
+    "2356fb16b772",
+    "0471a63f2136",
+    "12abb52b6673",
+    "3a2c3a601dca",
+    "575245f7b525",
+    "a90fbd0a9c0d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Distillation, Salesforce's metrics and small funding and product moves",
+   "intro": "Techmeme headlines say Chinese AI companies are rushing to distill Google's Gemini 4 Carbon and Neon after Anthropic and OpenAI cracked down, that Salesforce dropped Agentforce annual recurring revenue from its Q3 report in favor of usage metrics, that Narrative came out of stealth with $30 million and that Meta added quizzes to Facebook Dating. Every source page was blocked, so these are headline-level.",
+   "stories": [
+    "66c3f1521473",
+    "8bfa012293b4",
+    "e0380e17f8ea",
+    "27e509ae113e"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Teams, science and resources: slower teams, a virtual-cell oracle and Anthropic's re:Invent hub",
+   "intro": "HBR argues AI makes individuals faster and teams slower, Latent Space interviews Octant's CEO on LLMs and the scientific method, and Anthropic's re:Invent hub collects agent-architecture and Zero Trust guides. All three are opinion or vendor material, read only in part.",
+   "stories": [
+    "a06fc95df21d",
+    "5816e962ee29",
+    "829680024157"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot) leads of 05:40 checked against press",
+   "intro": "X (from Grok Bot) leads were checked against press or primary pages: OpenAI models staying in Grok Build, formerly Cursor, after a deal with SpaceX (TechCrunch, Reuters via Investing.com, CNA); the joint post-quantum statement (OpenAI and Anthropic pages); Telegram's Dictator agent for macOS in beta (Telegram's beta page, GitHub, TestingCatalog); Chinese distillation of Gemini 4 (The Information, Benzinga); Microsoft's analysis of the compromised SoftwareOK installers (Microsoft Security, BleepingComputer); CISA's addition of Rejetto HFS and TYPO3 flaws to its KEV catalog on 30 November (CISA, The Hacker News); DirectX Shader Model 6.10 (Microsoft DirectX blog, Wccftech); Anthropic's lattice papers (Nature, CyberScoop), though the 2^1000 operations figure and the reviewers' advice were not confirmed; the TeamCity flaw CVE-2026-136858 (JetBrains blog); the Synology MailPlus advisory (Synology, CERT-FR); NVIDIA's OpenShell pitch (NVIDIA blog); and SubQ Savant (TestingCatalog report). Arena's Alignment Index already existed in October, so the item is an update rather than a launch, and SemiAnalysis's subscription value claim rests on tracker sites. Not corroborated: Theo's claim that non-Grok models need credits in Cursor, T3 Code's priority change, the Turso outage, the Outlook outage cost figure, Datasette Charts, the Valley Health breach, vBulletin2Shell, Inception's claims, the ApeChain exploit, the Movable Type and Drupal installer attacks, the Peninsula Energy incident, the Linux kernel proof of concept, one post's numbers on Claude rediscovering 11 of 21 logic bugs, and the reply to Amodei's essay.",
+   "stories": [
+    "487fd04ee2e3",
+    "50b41ee8b736"
+   ],
+   "concepts": []
+  }
+ ]
+}
