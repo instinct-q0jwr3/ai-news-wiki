@@ -1,0 +1,11 @@
+{
+ "id": "c7284c8ece6d",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Scale AI's labs introduce RSI Bench, 45 tasks from about 60 researchers across 10 areas of AI research and development, scoring how much of the gap between a baseline and the best possible score an agent closes. Its main finding is that recursive self-improvement has not arrived: the strongest of 13 models closes 29.7% of the gap, the next 27.4%, and no model averages more than 6.2% on pre-training tasks. These are Scale's own results and were not reproduced.",
+ "highlights": [
+  "RSI Bench has 45 AI R&D tasks and scores how much of the gap to the best score agents close.",
+  "The best of 13 models closes 29.7%; none exceeds 6.2% on pre-training tasks.",
+  "The results are Scale's own."
+ ]
+}

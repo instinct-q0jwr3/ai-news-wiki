@@ -1,0 +1,11 @@
+{
+ "id": "0f1eff8a3410",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Berkeley's BAIR blog presents FrontierCS 2, a benchmark of 48 open-ended R&D tasks in 13 computer science domains, each built by deleting the key contribution from a published paper's repository. An agent has five hours and passes only if its patch beats the authors' code on every metric and held-out workload. Across 20 models, the best agent passes 28 of 48 tasks (58%), with the next at 26 and 24. These are the authors' own results.",
+ "highlights": [
+  "FrontierCS 2 has 48 tasks built by removing a paper's key contribution from its repository.",
+  "The best agent passes 28 of 48 tasks, ahead of 26 and 24.",
+  "The results are the benchmark authors' own."
+ ]
+}

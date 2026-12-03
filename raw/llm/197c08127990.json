@@ -1,0 +1,11 @@
+{
+ "id": "197c08127990",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Quadrillion's Qualia page shows a notebook-style system that runs research experiments in parallel, with an example that loads WikiText-103, counts GPT-2 tokens, computes corpus stats and finds duplicates with MinHash LSH. The page is a product demonstration; the system's capabilities were not tested.",
+ "highlights": [
+  "Qualia runs research experiments as parallel notebook steps.",
+  "The demo processes WikiText-103 with tokenization and deduplication.",
+  "It is a product demo; capabilities were not tested."
+ ]
+}

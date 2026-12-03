@@ -1,0 +1,11 @@
+{
+ "id": "194c04734f1f",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The Techmeme headline, citing Bloomberg, says MiniMax launched M4, a 2.74-trillion-parameter model it says runs more efficiently on Huawei Ascend 950DT chips than many smaller open-weight models do on Nvidia GB300s. MiniMax's own blog describes M4 as natively multimodal with 66 billion active parameters and a 1-million-token context, and Arena reports it as the top open model on its Agent Arena Index. Bloomberg blocked access; efficiency claims are MiniMax's own.",
+ "highlights": [
+  "MiniMax launched M4, a 2.74-trillion-parameter open-weight model.",
+  "It says M4 runs more efficiently on Huawei Ascend 950DT than smaller models on Nvidia GB300s.",
+  "MiniMax's blog and Arena's ranking back the launch; the efficiency claim is MiniMax's."
+ ]
+}

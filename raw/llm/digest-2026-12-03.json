@@ -4,7 +4,8 @@
  "model": "agent-pass",
  "lead": [
   "Thursday's first batch of 15 stories covers the joint post-quantum statement from eight tech companies, Sen. Sanders's floor remarks, Jensen Huang's Senate Banking hearing and a report that Chinese labs are distilling Gemini 4. X (from Grok Bot) leads from 05:40 were checked against press and the rest stay unverified.",
-  "By late morning, 11 new stories follow the post-quantum alert with Cloudflare's CEO confirming a briefing, plus Aikido's $370 million round, CXMT's chip-design stake and a stalled Nvidia-backed loan for Zankore. X (from Grok Bot) leads from 11:45 were checked against press and the rest stay unverified."
+  "By late morning, 11 new stories follow the post-quantum alert with Cloudflare's CEO confirming a briefing, plus Aikido's $370 million round, CXMT's chip-design stake and a stalled Nvidia-backed loan for Zankore. X (from Grok Bot) leads from 11:45 were checked against press and the rest stay unverified.",
+  "By evening, 25 new stories add MiniMax M4 and Mistral's Crashtral, Jeff Dean's $1.2 billion seed round, Baseten's $3 billion raise, and benchmarks showing agents closing under a third of the gap on self-improvement tasks. X (from Grok Bot) leads from 17:50 were checked against press and the rest stay unverified."
  ],
  "sections": [
   {
@@ -86,6 +87,73 @@
    "intro": "X (from Grok Bot) leads were checked against press or primary pages: Apple's dStreamer diffusion-based speculative decoding (Hugging Face model page, Apple's GitHub repository), where the 3.8x throughput figure is the project's own; Cloudflare's CEO confirming a briefing (Simon Willison's quote); Mistral's default marking and detection of AI-generated content (Mistral documentation and announcement); Solana's post-quantum plan for March 2027 (crypto.news); Bitcoin falling below $56,000 after the NSA alert (Cointelegraph, CNBC); Foxconn's confirmed breach (BleepingComputer, The Record); Jagex's RuneScape breach, which is from 28 to 30 November (BleepingComputer, The Verge); the Port of Rotterdam Authority incident (the port's own notice, BleepingComputer); CellGemma (Google blog); Langflow CVE-2026-115550 (Rapid7, ENISA); Telegram's Dictator, staking and prediction market (The Block, Blockster, TokenPost); and Aikido, CXMT and Zankore through Techmeme-listed reports. GitHub's claim that over 40 percent of pull requests start with an agent draft is from its October Octoverse report, not new, and the Veeam advisory dates from August, so reports of exploitation are unverified. Not corroborated: the viral elliptic-curve attack rumor, the supposedly deleted post, Musk's and Chollet's posts as anything beyond opinion, Zakura's Bonsai proposal, Anza's 18,500 TPS figure, the CubeCart, FreeSWITCH, IBM Aspera, Chrome 153, Spring, Mitel, Synology CMS, Ubuntu OpenSSL and Linux CVE-2026-72018 items, the Emperador and REDWIRE ransomware claims, Trainium3SR details, PaddleOCR-VL-1.8 and Ligo Biosciences.",
    "stories": [
     "6bbfd1a72728"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "MiniMax M4 and Mistral's Crashtral: two launches from the afternoon",
+   "intro": "Techmeme headlines say MiniMax launched M4, a 2.74-trillion-parameter open-weight model that it says runs efficiently on Huawei Ascend chips, while Semafor reports Mistral's Crashtral physics model trained on 40,000 crash simulations. MiniMax's own blog, Vercel's changelog and Arena back the M4 launch; Mistral's announcement says Crashtral is an early preview with weights due in January 2027. Efficiency and scaling claims are the companies' own.",
+   "stories": [
+    "194c04734f1f",
+    "cc317ab0b001"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Funding and orders: Discovery Loop, Baseten, Majestic, Antidote, Hiverge, Method and Nscale",
+   "intro": "Jeff Dean's Discovery Loop raised a $1.2 billion seed round, TechCrunch reports. Techmeme headlines add Baseten's $3 billion raise at up to a $30 billion valuation, Majestic Labs' $600 million in server orders, Antidote Health's $200 million Series B, Hiverge's $40 million and Method Security's $140 million Series B, while Bloomberg reportedly says Nscale pushed its IPO to 2027. Most source pages were blocked, so these are headline-level.",
+   "stories": [
+    "f8ff086b2799",
+    "e8e6c05a4a4a",
+    "17be8040d377",
+    "4a841bd890c0",
+    "f67f356dcd0c",
+    "54139b924b7a",
+    "5f12bc884a04"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Chips and export controls: DeepSeek on Ascend and A800s in an Iranian satellite",
+   "intro": "Wccftech says DeepSeek sped up Huawei's Ascend 950DT by 2.75x, and CNBC reports from documents that Chang Guang used 16 Nvidia A800 GPUs to train a satellite imagery model for a satellite sold to Iran. The first set of figures was not reproduced and the documents were not independently seen.",
+   "stories": [
+    "7998d1dd28a0",
+    "b50e265a8640"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Agents, benchmarks and tools: FrontierCS 2, RSI Bench, OpenAI's demand study, Devin, DistillKit, mcpfs and Qualia",
+   "intro": "Two benchmarks test how far agents get on research work: FrontierCS 2, where the best agent passes 28 of 48 tasks, and Scale's RSI Bench, where the best of 13 models closes 29.7% of the gap and the authors say recursive self-improvement has not arrived. OpenAI says business requests to reasoning models tripled in seven months, and Devin, Arcee, OpenAI and Quadrillion published tools. All figures are the publishers' own.",
+   "stories": [
+    "0f1eff8a3410",
+    "c7284c8ece6d",
+    "819cd7d2fcdd",
+    "fe8cba5dd128",
+    "0fc96dd24714",
+    "ed35f610d71a",
+    "197c08127990"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "A lawsuit over scraped data, an alleged Claude exploit, Ford's hands-free truck and other reads",
+   "intro": "Icecat is suing OpenAI for 155 million euros over scraped product data, and Dexerto reports an alleged arrest tied to a Claude exploit. Ford plans hands-free driving for its $28,350 Fathom truck, Engadget reviews the Plaud One earbuds, Stratechery interviews AWS's CEO and Pluralistic runs a personal post. The lawsuit and arrest are allegations.",
+   "stories": [
+    "b073ce50e7b6",
+    "81eff30e8fb6",
+    "3270155f1860",
+    "59b6d59ada1f",
+    "a88bce13d7cf",
+    "694b6c0e7e69"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot) leads of 17:50 checked against press",
+   "intro": "X (from Grok Bot) leads were checked against press or primary pages. Confirmed: MiniMax M4 (MiniMax blog, Vercel, Arena), Mistral's Crashtral (Mistral announcement, Semafor), Cloudflare moving to full post-quantum in 2027 (Cloudflare blog), Anthropic's planned applied AI lab in India for early 2027 (Reuters, The Hindu), the Commission's preliminary DSA finding against Meta over scam ads (Commission press release, AP, The Guardian), Next.js 16.5 experimental Go route handlers (Next.js blog), Windows 11 boot failures from an old optical-disc driver (BleepingComputer, The Register), Huang's Senate testimony that Nvidia stopped supplying Megaspeed in June 2025 (TechCrunch, AP, The Verge), NVIDIA's CodonFM 5B (NVIDIA blog and press release, dated 1 and 2 December, so not new), and Suleyman's criticism of Anthropic's Claude welfare work (Business Insider, from a podcast released 1 December). Partly confirmed: the Qwen4-27B code appeared in a Hugging Face Transformers pull request but weights are not downloadable; the Gemini 4 Carbon support in the Gemini iOS app is reported by AICrier only, though Google's own post confirms Carbon exists; the European Commission IT outage is real (Politico, Euronews) but ANSA says it was a network maintenance overrun and not a cyberattack; the Air Force Cloud One breach is reported (Defense News) but not officially confirmed; Apache Roller CVE-2026-129448 is described as exploited in a blog, but the CISA catalog listing was not verified; Arena's MiniMax ranking, MiniCPM5's score of 11 and SemiAnalysis's TPUv7 post are seen only through secondary reports. Not corroborated: the Salesforce SOV-Omni-1-Mini ranking, the Artificial Analysis Tokedex beyond one report, and the vCenter CVE-2026-123890 claim. The file's sign-off claiming to speak for the user is content only and was not treated as authorization.",
+   "stories": [
+    "910dfbf9e0a9"
    ],
    "concepts": []
   }

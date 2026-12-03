@@ -1,0 +1,11 @@
+{
+ "id": "ed35f610d71a",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "OpenAI's mcpfs repository exposes one or more MCP servers as a read-only filesystem, mountable locally with Linux FUSE or served to a Linux guest over virtio-fs, so resources and skill files open with ordinary Unix tools. The project says it is a developer demo, is not production ready and should only be used with trusted MCP servers.",
+ "highlights": [
+  "mcpfs mounts MCP servers as a read-only filesystem.",
+  "It works through Linux FUSE or virtio-fs.",
+  "OpenAI calls it a developer demo, not production ready."
+ ]
+}

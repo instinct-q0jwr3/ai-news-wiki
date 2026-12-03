@@ -1,0 +1,11 @@
+{
+ "id": "7998d1dd28a0",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Wccftech reports that DeepSeek optimized Huawei's Ascend 950DT accelerator for a 2.75x inference speedup, to about 6,800 tokens per second, which it says generates roughly 40% of NVIDIA Blackwell's hourly revenue with 17% of its FLOPS. It ties this to DeepSeek's stack for Ascend, including the TileLang kernel compiler. The figures come from DeepSeek-related reports and Wccftech's reading of them and were not reproduced.",
+ "highlights": [
+  "Wccftech says DeepSeek sped up Huawei's Ascend 950DT by 2.75x to about 6,800 tokens per second.",
+  "It claims roughly 40% of Blackwell's hourly revenue with 17% of the FLOPS.",
+  "The figures were not reproduced."
+ ]
+}

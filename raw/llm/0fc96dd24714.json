@@ -1,0 +1,11 @@
+{
+ "id": "0fc96dd24714",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Arcee AI's DistillKit is an open-source research effort in model distillation offering logit-based distillation for models sharing an architecture and hidden-states-based distillation that works across architectures, with supervised fine-tuning supported and DPO and CPT planned. This is the project page; no results were reproduced.",
+ "highlights": [
+  "DistillKit is Arcee AI's open-source model distillation toolkit.",
+  "It supports logit-based and hidden-states-based distillation.",
+  "Supervised fine-tuning is supported; DPO and CPT are planned."
+ ]
+}

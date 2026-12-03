@@ -1,0 +1,11 @@
+{
+ "id": "cc317ab0b001",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Semafor reports that Mistral announced Crashtral, a 1.5-billion-parameter model trained on 40,000 full vehicle crash simulations instead of text, aimed at automakers to speed up and lower the cost of crash-test modeling. Mistral says the model improved with more data, echoing scaling in text models. Mistral's own announcement describes it as an early preview with weights due in January 2027.",
+ "highlights": [
+  "Mistral's Crashtral has 1.5 billion parameters and was trained on 40,000 crash simulations.",
+  "It targets faster, cheaper crash-test modeling for automakers.",
+  "The scaling claim is Mistral's; weights are due in January 2027."
+ ]
+}
