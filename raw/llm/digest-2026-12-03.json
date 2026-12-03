@@ -3,7 +3,8 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
-  "Thursday's first batch of 15 stories covers the joint post-quantum statement from eight tech companies, Sen. Sanders's floor remarks, Jensen Huang's Senate Banking hearing and a report that Chinese labs are distilling Gemini 4. X (from Grok Bot) leads from 05:40 were checked against press and the rest stay unverified."
+  "Thursday's first batch of 15 stories covers the joint post-quantum statement from eight tech companies, Sen. Sanders's floor remarks, Jensen Huang's Senate Banking hearing and a report that Chinese labs are distilling Gemini 4. X (from Grok Bot) leads from 05:40 were checked against press and the rest stay unverified.",
+  "By late morning, 11 new stories follow the post-quantum alert with Cloudflare's CEO confirming a briefing, plus Aikido's $370 million round, CXMT's chip-design stake and a stalled Nvidia-backed loan for Zankore. X (from Grok Bot) leads from 11:45 were checked against press and the rest stay unverified."
  ],
  "sections": [
   {
@@ -46,6 +47,45 @@
    "stories": [
     "487fd04ee2e3",
     "50b41ee8b736"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Cryptography alert follow-up, a fictional AI kill chain and a task force on work",
+   "intro": "Latent Space's AINews and Simon Willison's quote of Cloudflare's CEO follow the post-quantum alert: Cloudflare says it was briefed on something serious but gives no details, while the agencies said the disclosures pose no immediate and widespread threat. Airwars published a fictional walkthrough of an AI-enabled attack, and the SCSP-NVIDIA task force released its final report on AI and work.",
+   "stories": [
+    "86eaae124a11",
+    "a0bd57678220",
+    "2d75f4354f20",
+    "73037710a58c"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Funding, chips and a Meta profile: Aikido, CXMT, Zankore's stalled loan and Dina Powell McCormick",
+   "intro": "Techmeme headlines say Aikido Security raised $370 million at a $4 billion valuation and that a $3.1 billion Nvidia-backed loan for Zankore has stalled, while a WSJ profile covers Meta's president. SCMP reports CXMT plans a $135 million stake in an edge AI chip designer. Several source pages were blocked, so these are headline-level.",
+   "stories": [
+    "910550420ca2",
+    "404133fb3cd8",
+    "b40d308e1782",
+    "3b889c4189f1"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Search and decision models: Circleback's Rust engine and SideQuestions",
+   "intro": "Circleback describes moving 1.7 TB of meeting search from pgvector to its own Rust engine, and Compound AI introduces SideQuestions for optimizing decision models. Both are vendor claims that were not reproduced.",
+   "stories": [
+    "82741b97229a",
+    "43dd614a76f6"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot) leads of 11:45 checked against press",
+   "intro": "X (from Grok Bot) leads were checked against press or primary pages: Apple's dStreamer diffusion-based speculative decoding (Hugging Face model page, Apple's GitHub repository), where the 3.8x throughput figure is the project's own; Cloudflare's CEO confirming a briefing (Simon Willison's quote); Mistral's default marking and detection of AI-generated content (Mistral documentation and announcement); Solana's post-quantum plan for March 2027 (crypto.news); Bitcoin falling below $56,000 after the NSA alert (Cointelegraph, CNBC); Foxconn's confirmed breach (BleepingComputer, The Record); Jagex's RuneScape breach, which is from 28 to 30 November (BleepingComputer, The Verge); the Port of Rotterdam Authority incident (the port's own notice, BleepingComputer); CellGemma (Google blog); Langflow CVE-2026-115550 (Rapid7, ENISA); Telegram's Dictator, staking and prediction market (The Block, Blockster, TokenPost); and Aikido, CXMT and Zankore through Techmeme-listed reports. GitHub's claim that over 40 percent of pull requests start with an agent draft is from its October Octoverse report, not new, and the Veeam advisory dates from August, so reports of exploitation are unverified. Not corroborated: the viral elliptic-curve attack rumor, the supposedly deleted post, Musk's and Chollet's posts as anything beyond opinion, Zakura's Bonsai proposal, Anza's 18,500 TPS figure, the CubeCart, FreeSWITCH, IBM Aspera, Chrome 153, Spring, Mitel, Synology CMS, Ubuntu OpenSSL and Linux CVE-2026-72018 items, the Emperador and REDWIRE ransomware claims, Trainium3SR details, PaddleOCR-VL-1.8 and Ligo Biosciences.",
+   "stories": [
+    "6bbfd1a72728"
    ],
    "concepts": []
   }

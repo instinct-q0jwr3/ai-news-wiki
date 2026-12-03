@@ -1,0 +1,11 @@
+{
+ "id": "43dd614a76f6",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Compound AI introduces SideQuestions, an optimizer for decision models, the fast and cheap kind that return typed answers as probabilities and do not reason like large LLMs. It works by identifying additional helpful questions to ask the model, and complements the earlier ReAnchor optimizer that adjusts thresholds and weights, both supported in DSPy. These are the vendor's own descriptions; results and benchmark gains were not read or reproduced.",
+ "highlights": [
+  "SideQuestions optimizes decision models by finding additional helpful questions.",
+  "Decision models are fast, cheap and return typed answers as probabilities.",
+  "The descriptions are the vendor's; results were not reproduced."
+ ]
+}

@@ -2,7 +2,7 @@
 
 _type: news-summary · created: 2026-12-02 · updated: 2026-12-03 · confidence: high_
 
-`hacker-news`
+`hacker-news` `anthropic` `agentic-systems` `ai-coding-agents`
 
 ## Summary
 
@@ -20,4 +20,4 @@ Anthropic's research post by Marius Fleischer, Alex Matrosov, Nicholas Carlini a
 
 ## Related pages
 
-_No related entity or concept page yet._
+[Anthropic](../entities/anthropic.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md)

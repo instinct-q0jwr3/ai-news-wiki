@@ -1,0 +1,11 @@
+{
+ "id": "82741b97229a",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Circleback, a meeting-transcription product, describes moving its search off Postgres and pgvector, where on its largest accounts a search could take up to 40 seconds and some searches missed meetings they should have found. It says the rewrite, onto its own Rust search engine called Orion, makes search instant, finds more and costs a fraction as much. The title says 1.7 TB moved. These are the company's own before-and-after claims; the benchmarks and costs were not reproduced.",
+ "highlights": [
+  "Circleback moved meeting search from Postgres and pgvector to its own Rust engine, Orion.",
+  "It says searches that took up to 40 seconds are now instant and cheaper.",
+  "The figures are the company's own and were not reproduced."
+ ]
+}
