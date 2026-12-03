@@ -1,0 +1,11 @@
+{
+ "id": "7f6453295750",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The fastforks repository offers faster versions of published vision models behind one API, covering stereo matching, depth, classification, segmentation, detection and feature backbones such as DINOv2 and DINOv3, with GPU kernels where supported and a portable fallback elsewhere. The title claims 3 to 5 times faster inference. The speedups come from the project's own recorded measurements and were not reproduced.",
+ "highlights": [
+  "fastforks wraps published vision models in one API with optimized kernels.",
+  "The title claims 3-5x faster inference.",
+  "Speedups are the project's own measurements."
+ ]
+}

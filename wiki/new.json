@@ -1,17 +1,23 @@
 {
- "generated_at": "2026-12-03T16:45:04+00:00",
+ "generated_at": "2026-12-03T22:40:16+00:00",
  "stories": [
   {
-   "id": "b073ce50e7b6",
-   "title": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
+   "id": "59287c385acf",
+   "title": "A fictional, and simplified, account of an AI-enabled attack",
    "source": "Hacker News",
-   "url": "https://maccus.fr/en/icecat-openai-lawsuit/"
+   "url": "https://ai-killchain.airwars.org"
   },
   {
-   "id": "81eff30e8fb6",
-   "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
+   "id": "dd97f21ec1b8",
+   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
    "source": "Hacker News",
-   "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/"
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+  },
+  {
+   "id": "c69b5691ae87",
+   "title": "Redmond WA Police secretly implemented AI mass surveillance",
+   "source": "Hacker News",
+   "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/"
   },
   {
    "id": "910dfbf9e0a9",
@@ -20,136 +26,94 @@
    "url": "https://mistral.ai/news/mistral-crash-dynamics/"
   },
   {
-   "id": "3270155f1860",
-   "title": "Ford plans to equip its $28,350 Fathom electric truck with its hands-free BlueCruise system, powered by Latitude AI, aiming to democratize Level 2 autonomy",
+   "id": "94f516f8e3eb",
+   "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT and the Results Are Astounding",
+   "source": "Hacker News",
+   "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding"
+  },
+  {
+   "id": "e4997849643c",
+   "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+   "source": "Hacker News",
+   "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html"
+  },
+  {
+   "id": "7ef9a2bf229f",
+   "title": "Flux 3.1 Image",
+   "source": "Hacker News",
+   "url": "https://bfl.ai/blog/flux-3-1"
+  },
+  {
+   "id": "b29d74bc6243",
+   "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+   "source": "Hacker News",
+   "url": "https://arktype.io/docs/blog/3.0"
+  },
+  {
+   "id": "20544ed24b27",
+   "title": "Frontier AI has found a classical attack on elliptic curve discrete log",
+   "source": "Hacker News",
+   "url": "https://twitter.com/drakefjustin/status/2128545577956782355"
+  },
+  {
+   "id": "5f375d7cd29f",
+   "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
+   "source": "Hacker News",
+   "url": "https://github.com/parterburn/even-more-gestures"
+  },
+  {
+   "id": "6aecc2d510db",
+   "title": "Multiple LLM systems exhibit robust semantic collapse",
+   "source": "Hacker News",
+   "url": "https://www.nature.com/articles/s42256-026-01345-2.epdf?sharing_token=nBFNfCHNvC7ujFXYDMGwX9RgN0jAjWel9jnR3ZoTv0OKzwJk1dWNxGsq65suNfOTSDK1Pf0Z6HfHe05RupAuxvj9TIbcAHkltTpjgp4nqiMMKmJtEQn0PPL3roKgJTHFdwk7Pw1FS_3JvcY017_j5aHtDfsDtfMXT6RdhWoBbuQ%3D"
+  },
+  {
+   "id": "e9847af67cd6",
+   "title": "Try Pillowfort, an experimental game creation tool built with game creators",
+   "source": "Hacker News",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+  },
+  {
+   "id": "7f6453295750",
+   "title": "Show HN: 3–5x faster inference for computer vision models, fastforks",
+   "source": "Hacker News",
+   "url": "https://github.com/kleinicke/fastforks"
+  },
+  {
+   "id": "b63c1fc00240",
+   "title": "Google releases MedGemma 2, an open model for health AI developers, built on Gemma 4 with native medical tool calling and grounding, in 26B MoE and E4B sizes",
    "source": "Techmeme",
-   "url": "https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving"
+   "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
   },
   {
-   "id": "7998d1dd28a0",
-   "title": "DeepSeek Speeds Up Huawei's Ascend 950DT By 2.75x To ~6,800 Tokens/Sec While Generating ~40% of NVIDIA Blackwell's Hourly Revenue With Only 17% Of Its FLOPS",
-   "source": "TLDR AI",
-   "url": "https://wccftech.com/deepseek-speeds-up-huaweis-ascend-950dt-by-2-75x-to-6800-tokens-sec-while-generating-40-of-nvidia-blackwells-hourly-revenue-with-only-17-of-its-flops/"
-  },
-  {
-   "id": "b50e265a8640",
-   "title": "Docs: Chinese company Chang Guang used 16 Nvidia A800 GPUs to train an AI model that analyzes Jilin-1 satellite imagery; Iran bought a Jilin-1 satellite in 2024",
+   "id": "69da894830e7",
+   "title": "Jensen Huang blames a \"complicated supply chain\" for Nvidia chips reaching China, says \"leakages\" happen \"down the road from our customers' customer's customer\"",
    "source": "Techmeme",
-   "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+   "url": "http://www.forbes.com/sites/rashishrivastava/2026/12/03/nvidias-jensen-huang-finally-admits-how-its-advanced-ai-chips-ended-up-in-china/"
   },
   {
-   "id": "f67f356dcd0c",
-   "title": "Cambridge-based Hiverge, which uses a sandboxed \"society of agents\" to propose, test, and evolve complex algorithms in parallel, raised $40M led by Plural",
+   "id": "1cd8cbb359a8",
+   "title": "CoreWeave is lowering the borrowing cost on a $4.3B, six-year investment-grade loan backed by AI chips deployed for Meta, after drawing $10B+ in orders",
    "source": "Techmeme",
-   "url": "https://www.forbes.com/sites/timkeary/2026/12/03/ex-deepmind-researchers-raise-40-million-for-an-ai-discovery-engine/"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/coreweave-cuts-4-3-billion-loan-cost-as-orders-top-10-billion"
   },
   {
-   "id": "0f1eff8a3410",
-   "title": "Delete the Paper, Beat the Authors: FrontierCS 2",
-   "source": "TLDR AI",
-   "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
-  },
-  {
-   "id": "194c04734f1f",
-   "title": "MiniMax launches M4, a 2.74T-parameter model it says runs more efficiently on Huawei Ascend 950DT chips than many smaller open-weight models do on Nvidia GB300s",
+   "id": "c245d01da209",
+   "title": "the NSA recently asked OpenAI and Anthropic to pause cryptography research and limit further work to a small team coordinating closely with the agency",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips"
+   "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html?unlocked_article_code=1.VFE.f28J.N8JwGPx1-bwU&smid=url-share"
   },
   {
-   "id": "ed35f610d71a",
-   "title": "OpenAI's mcpfs",
-   "source": "TLDR AI",
-   "url": "https://github.com/openai/mcpfs"
-  },
-  {
-   "id": "c7284c8ece6d",
-   "title": "Introducing RSI Bench: Measuring Whether AI Agents Can Improve Themselves",
-   "source": "TLDR AI",
-   "url": "https://labs.scale.com/blog/rsi-bench"
-  },
-  {
-   "id": "e8e6c05a4a4a",
-   "title": "Baseten raised $3B across two tranches, one at a $26B valuation and another at $30B, up from its $13B valuation in June and bringing its total funding to $5B+",
+   "id": "655d43ece7c2",
+   "title": "OpenAI and Anthropic breakthroughs, not Anthropic's published papers, prompted the NSA's encryption alert; the findings did not compromise RSA-2048",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai"
+   "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39"
   },
   {
-   "id": "5f12bc884a04",
-   "title": "Nscale pushed its IPO until 2027, likely in March, as investor confidence in the AI buildout wavers; Nscale needs $30B+ for a data center for Anthropic",
+   "id": "5665dacef128",
+   "title": "Cognition raised $3B+ at a $78B valuation, up from $26B in May and $48B in September, and says its revenue run rate jumped from $900M in September to $1.4B+",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances"
-  },
-  {
-   "id": "59b6d59ada1f",
-   "title": "Plaud One review: the AI earbuds have good audio quality, stellar AI notetaking, and 4G connectivity included, but recording impacts battery and ANC is mediocre",
-   "source": "Techmeme",
-   "url": "https://www.engadget.com/2331559/plaud-one-review/"
-  },
-  {
-   "id": "cc317ab0b001",
-   "title": "Mistral launches Crashtral, a 1.5B-parameter physics AI model trained on 40K vehicle crash simulations to reduce compute time and crash test modeling costs",
-   "source": "Techmeme",
-   "url": "https://www.semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language"
-  },
-  {
-   "id": "819cd7d2fcdd",
-   "title": "The demand for frontier intelligence",
-   "source": "TLDR AI",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence/"
-  },
-  {
-   "id": "197c08127990",
-   "title": "Quadrillion's Qualia Runs Research Experiments in Parallel",
-   "source": "TLDR AI",
-   "url": "https://quadrillion.ai/qualia"
-  },
-  {
-   "id": "54139b924b7a",
-   "title": "Method Security, whose forward deployed engineers secure critical institutions using AI, raised a $140M Series B led by Thrive and Elad Gil at a $1.4B valuation",
-   "source": "Techmeme",
-   "url": "https://www.wsj.com/cio-journal/cyber-startup-method-raises-140-million-to-secure-critical-services-3cdc71ed?st=nJJqfF&reflink=desktopwebshare_permalink"
-  },
-  {
-   "id": "17be8040d377",
-   "title": "AI hardware startup Majestic Labs says it secured $600M+ in client orders for its Prometheus AI servers, set to ship in H2 2027, as it seeks to challenge Nvidia",
-   "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-rival-majestic-wins-600-million-in-orders-for-ai-server"
-  },
-  {
-   "id": "fe8cba5dd128",
-   "title": "Devin Gets a GPU",
-   "source": "TLDR AI",
-   "url": "https://devin.ai/blog/devin-gets-a-gpu"
-  },
-  {
-   "id": "0fc96dd24714",
-   "title": "DistillKit",
-   "source": "TLDR AI",
-   "url": "https://www.arcee.ai/tools/distillkit"
-  },
-  {
-   "id": "694b6c0e7e69",
-   "title": "Pluralistic: A year in illustration (2026 edition) (03 Dec 2026)",
-   "source": "Pluralistic",
-   "url": "https://pluralistic.net/2026/12/03/eating-the-elephant/"
-  },
-  {
-   "id": "f8ff086b2799",
-   "title": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
-   "source": "TLDR AI",
-   "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
-  },
-  {
-   "id": "a88bce13d7cf",
-   "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
-   "source": "Stratechery",
-   "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/"
-  },
-  {
-   "id": "4a841bd890c0",
-   "title": "Antidote Health, an AI-powered health insurer with its own virtual primary care providers, raised a $200M Series B led by Flint Capital at a $1.2B valuation",
-   "source": "Techmeme",
-   "url": "https://www.axios.com/pro/health-tech-deals/2026/12/03/antidote-200-million-series-b-flint-capital"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round"
   }
  ]
 }

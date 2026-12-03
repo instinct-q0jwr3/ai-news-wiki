@@ -1,0 +1,11 @@
+{
+ "id": "b29d74bc6243",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "ArkType 3.0 is announced as generally available, billed as TypeScript's smallest and fastest validator with precompiled definitions that keep inferred types unchanged while cutting speed and startup costs. The post says it measured speed, size and startup against Valibot and Typia. The comparisons are the maintainers' own.",
+ "highlights": [
+  "ArkType 3.0 is generally available.",
+  "It claims to be the smallest, fastest and quickest-starting TypeScript validator.",
+  "Comparisons with Valibot and Typia are the maintainers' own."
+ ]
+}

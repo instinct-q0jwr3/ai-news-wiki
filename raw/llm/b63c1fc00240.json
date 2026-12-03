@@ -1,0 +1,11 @@
+{
+ "id": "b63c1fc00240",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Google releases MedGemma 2, an open model for health AI developers built on Gemma 4 with native medical tool calling and grounding, in 26B mixture-of-experts and compact E4B sizes. Google says developers can build clinician-overseen tools that query records and cite guidelines while running offline. Benchmark gains and clinical suitability are Google's claims and were not tested; it is a developer model, not an approved clinical product.",
+ "highlights": [
+  "MedGemma 2 is an open health model built on Gemma 4 in 26B MoE and E4B sizes.",
+  "It adds medical tool calling and guideline grounding and can run offline.",
+  "Benchmark and clinical claims are Google's; it is not a clinical product."
+ ]
+}
