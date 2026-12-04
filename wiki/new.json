@@ -1,143 +1,125 @@
 {
- "generated_at": "2026-12-04T16:44:07+00:00",
+ "generated_at": "2026-12-04T22:58:06+00:00",
  "stories": [
   {
-   "id": "c8aac169f875",
-   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "id": "543743bb05b2",
+   "title": "Claude still falls for old jailbreak exploits",
    "source": "Hacker News",
-   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security"
   },
   {
-   "id": "c513083679f4",
-   "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-   "source": "Hacker News",
-   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
-  },
-  {
-   "id": "5b509fafd11c",
-   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "source": "Hacker News",
-   "url": "https://an.dywa.ng/ecc.html"
-  },
-  {
-   "id": "cf3479767c1b",
-   "title": "Black-forest-labs/flung-8B language flow transformer",
-   "source": "Hacker News",
-   "url": "https://huggingface.co/black-forest-labs/flung-8b"
-  },
-  {
-   "id": "41ec270bddb6",
-   "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
-   "source": "TLDR AI",
-   "url": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756?st=TREZ5G&reflink=desktopwebshare_permalink"
-  },
-  {
-   "id": "d8e96e4a7684",
-   "title": "Introducing mid-conversation instructions in the Gemini API",
-   "source": "TLDR AI",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
-  },
-  {
-   "id": "e9847af67cd6",
-   "title": "Try Pillowfort, an experimental game creation tool built with game creators",
-   "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
-  },
-  {
-   "id": "640141682e98",
-   "title": "Ultra Plans Worth More Than $10,000 a Month",
-   "source": "TLDR AI",
-   "url": "https://x.com/SemiAnalysis_/status/2128294227326926985"
-  },
-  {
-   "id": "f2fa7bf94422",
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "source": "TLDR AI",
-   "url": "https://huggingface.co/blog/qwen4"
-  },
-  {
-   "id": "b63c1fc00240",
-   "title": "Google releases MedGemma 2, an open model for health AI developers, built on Gemma 4 with native medical tool calling and grounding, in 26B MoE and E4B sizes",
+   "id": "0218331206db",
+   "title": "Responding to OpenAI releasing its models' \"perplexity\", Anthropic shares its pretraining loss curve and discusses three disadvantages of loss-based AI pacing",
    "source": "Techmeme",
-   "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
   },
   {
-   "id": "d3dba777ed1d",
-   "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-   "source": "TLDR AI",
-   "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+   "id": "a75c41c88686",
+   "title": "C64 3D first person game written in assembly by an LLM",
+   "source": "Hacker News",
+   "url": "https://github.com/needlestack/lest-c64"
   },
   {
-   "id": "76b092978eb0",
-   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-   "source": "TLDR AI",
-   "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+   "id": "984e5735bda2",
+   "title": "Ask HN: What non-AI products are you working on?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50760079"
   },
   {
-   "id": "2227821e7a54",
-   "title": "King Charles and AI leaders unveil the Dumfries House Principles for AI, a set of 10 non-binding guiding principles for responsible AI development",
+   "id": "b4afe3056131",
+   "title": "Who Is Accountable for the Acts of AI Systems?",
+   "source": "Hacker News",
+   "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility"
+  },
+  {
+   "id": "19bf86df3051",
+   "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+   "source": "Hacker News",
+   "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+  },
+  {
+   "id": "15358e48a494",
+   "title": "Minimax M4 Benchmarks on Artificial Analysis",
+   "source": "Hacker News",
+   "url": "https://artificialanalysis.ai/models/minimax-m4"
+  },
+  {
+   "id": "fb8ec23411c3",
+   "title": "Show HN: Plastic disk force chain simulator",
+   "source": "Hacker News",
+   "url": "https://forcechains.jkool.dev/"
+  },
+  {
+   "id": "935ad0578b35",
+   "title": "AI may not be a bubble. But the way we're financing it might be",
+   "source": "Hacker News",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html"
+  },
+  {
+   "id": "feec9c124537",
+   "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+   "source": "Hacker News",
+   "url": "https://offlaneai.com/"
+  },
+  {
+   "id": "a57b5b7ecf6b",
+   "title": "OpenAI solved a problem in computer science and didn't even notice",
+   "source": "Hacker News",
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
+  },
+  {
+   "id": "0b8303eceebd",
+   "title": "YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of \"low-effort music\" that is pulling \"money away from human artists\"",
    "source": "Techmeme",
-   "url": "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/"
+   "url": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2"
   },
   {
-   "id": "8dfc146c3c69",
-   "title": "Introducing Arcus, a new frontier model for customer conversations, and adherence-bench",
-   "source": "TLDR AI",
-   "url": "https://decagon.ai/blog/arcus-and-adherence-bench"
+   "id": "974f0cbbbf5b",
+   "title": "November sponsors-only newsletter",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/4/november/"
   },
   {
-   "id": "31b70264ac96",
-   "title": "Chinese AI startups StepFun and Infinigence halted Hong Kong IPO plans as China reviews tech investments linked to Shanghai party chief Chen Jining",
+   "id": "31a53875f4d0",
+   "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+   "source": "Latent.Space",
+   "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/"
+  },
+  {
+   "id": "62035991d6e0",
+   "title": "China-affiliated hackers using AI tool Artex are most likely responsible for some recent hacks of government systems, including at the CIA and the FBI",
    "source": "Techmeme",
-   "url": "https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/"
+   "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html?unlocked_article_code=1.VVE.F9A1.uDTis9Mj9gtK&smid=url-share"
   },
   {
-   "id": "8f448e53b986",
-   "title": "new US chip export rules prompt tighter bank scrutiny of AI data center financing in Asia, as lenders worry clients may not get the required licenses",
+   "id": "6a199446cb6f",
+   "title": "An Anthropic co-founder says people overestimate Claude's training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold",
    "source": "Techmeme",
-   "url": "https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04/"
+   "url": "https://x.com/sam_mccandlish"
   },
   {
-   "id": "12f1af18bb57",
-   "title": "Prelude 9B: the first open model from OpenEuroLLM",
-   "source": "TLDR AI",
-   "url": "https://openeurollm.eu/blog/prelude-announcement"
+   "id": "feac39d44644",
+   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+   "source": "Latent.Space",
+   "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
   },
   {
-   "id": "59ca4f788bd1",
-   "title": "Containing AI agents with honeytokens",
-   "source": "TLDR AI",
-   "url": "https://www.anthropic.com/research/honeytokens"
+   "id": "e519b92f8d5f",
+   "title": "TSMC announces another $100B investment at the groundbreaking ceremony for the fifth phase of its Phoenix campus, where it began producing chips for AI in 2024",
+   "source": "Techmeme",
+   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
   },
   {
-   "id": "36bfd4b7c998",
-   "title": "Interpretability team priorities update",
-   "source": "TLDR AI",
-   "url": "https://transformer-circuits.pub/2026/priorities-update/index.html"
+   "id": "30bd7134ed03",
+   "title": "Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" as its north star ahead of its IPO, asks staff to focus on growing revenue",
+   "source": "Techmeme",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjQxMjE1MiwiZXhwIjoxNzk3MDE2OTUyLCJhcnRpY2xlSWQiOiJUUEhYQ0JSMjRVODMwMCIsImJjb25uZWN0SWQiOiJFODA3NUYyRkZGMjA0NUI2QTlEQzA5M0EyQTdEQTE4NiJ9.koR15TdIOISc4hHkIkmHhjaFKX0GrnKdaW6HOq-aE28"
   },
   {
-   "id": "5727a7207f76",
-   "title": "MiniMax M4",
-   "source": "TLDR AI",
-   "url": "https://minimax.io/blog/m4"
-  },
-  {
-   "id": "a560fad57d77",
-   "title": "Premium: The Applied Digital Files",
-   "source": "Ed Zitron",
-   "url": "https://www.wheresyoured.at/premium-the-applied-digital-files/"
-  },
-  {
-   "id": "326b2cb127e7",
-   "title": "New AWS research shows that AI systems are the fastest-growing target for threat actors",
-   "source": "TLDR AI",
-   "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence"
-  },
-  {
-   "id": "37c110c6dfcb",
-   "title": "Pluralistic: Regulating, fast and slow (04 Dec 2026)",
-   "source": "Pluralistic",
-   "url": "https://pluralistic.net/2026/12/04/quick-fixes/"
+   "id": "5158cd3b0bd6",
+   "title": "Nvidia didn't file 10-Q after identifying \"material weaknesses in its internal control over financial reporting\"; it is investigating Ajay Puri's relationship",
+   "source": "Techmeme",
+   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?st=WcNT8a"
   }
  ]
 }

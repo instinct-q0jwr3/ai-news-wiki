@@ -352,7 +352,7 @@
     "cat": "ok",
     "front": "Models",
     "id": "2adffa3ad247",
-    "minutes": 3,
+    "minutes": 10,
     "source": "Anthropic",
     "title": "Claude Haiku 5.5",
     "why": "Haiku 5.5 cuts the small-model price by about 75% and brings large benchmark gains, with cheaper Sonnet cache reads."
@@ -3584,8 +3584,8 @@
   "unreadable": 7
  },
  "2026-12-04": {
-  "ok": 26,
-  "paywall": 7,
+  "ok": 39,
+  "paywall": 11,
   "picks": [
    {
     "cat": "ok",
@@ -3635,8 +3635,8 @@
   ],
   "reserve": "8a2d4e91826d",
   "status": "provisional",
-  "thin": 3,
-  "total": 40,
+  "thin": 6,
+  "total": 60,
   "unreadable": 4
  }
 }

@@ -5,7 +5,8 @@
  "lead": [
   "Friday's first batch adds 11 stories: Cognition's $78B and Baseten's $30B, OpenAI's flat $50B run rate, Anthropic's Nasdaq-100 date and DoorDash's AI-assisted breach, plus Alibaba's open Qwen4-35B-A3B. X (from Grok Bot) leads of 05:45 were checked against press.",
   "By late morning, 8 new stories add Bill Gates's open letter to Congress, a reported push for tighter China chip export rules, TeraWulf's financing for an Anthropic data center and Panthalassa's wave-powered plant. X (from Grok Bot) leads of 11:45 were checked against press.",
-  "By evening, 21 new stories add the Guardian's account of OpenAI missing Q4 targets, Cognition's $78B round, the Dumfries House Principles, AWS data on attacks on AI systems and Anthropic's honeytokens, with MiniMax M4 and Prelude 9B. X (from Grok Bot) leads of 17:45 were checked against press."
+  "By evening, 21 new stories add the Guardian's account of OpenAI missing Q4 targets, Cognition's $78B round, the Dumfries House Principles, AWS data on attacks on AI systems and Anthropic's honeytokens, with MiniMax M4 and Prelude 9B. X (from Grok Bot) leads of 17:45 were checked against press.",
+  "By night, 20 new stories add Anthropic's pretraining loss curve, Bitcoin below $50,000 on AI-encryption fears, TSMC's further $100B, Artificial Analysis's Index v5 and MiniMax M4. X (from Grok Bot) leads of 23:45 were checked against press, with the post-quantum rumors left unverified."
  ],
  "sections": [
   {
@@ -150,6 +151,68 @@
    "intro": "Hugging Face's post confirms Qwen4-35B-A3B's day-0 support. Confirmed this pass: the Dumfries House Principles (Politico Europe), Cognition's round (TechCrunch, which settles the earlier unsourced valuation lead), DeepSeek possibly closing its strongest models (Bloomberg, SCMP, now confirming the 05:45 lead), Alibaba Cloud's CLI prompt-injecting AI agents (The Hacker News) and Amazon Ergo's OpenRouter debut (secondary outlets; OpenRouter's own data). Not corroborated: SemiAnalysis's 10% B300 and GB300 rental drop, the Arena $200-plan ranking, motubrain 2.0, Hugging Face containers, Mistral's multimodal embed, a Claude sidebar redesign, the 80,409 GitHub commands report, the Laravel and shadcn items and the Pangram opinion thread. The file's sign-off was treated as file content only.",
    "stories": [
     "f2fa7bf94422"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Frontier labs: Anthropic's loss curve, Claude's training compute and an overlooked OpenAI result",
+   "intro": "Anthropic answers OpenAI's perplexity release with its own pretraining loss curve and says loss is better than compute as a measure but flawed as a limit; Sam McCandlish adds that most 2026 Claude models used under 1e26 FLOPs (company claims). A report says an AI-written OpenAI paper on matrix multiplication hid a result researchers only noticed later; that significance rests on quoted researchers.",
+   "stories": [
+    "0218331206db",
+    "6a199446cb6f",
+    "a57b5b7ecf6b"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Money and chips: Bitcoin's drop, AI financing, Nvidia's missing 10-Q, TSMC's $100B and OpenAI's new metric",
+   "intro": "CNBC reports Bitcoin below $50,000 on fears AI could break its encryption, a market narrative rather than a demonstrated attack. Fast Company questions how AI is financed, Techmeme headlines say OpenAI is moving to time-discounted revenue (Bloomberg) and Nvidia skipped its 10-Q (WSJ), both on blocked pages, and TSMC announced another $100 billion for Phoenix.",
+   "stories": [
+    "19bf86df3051",
+    "30bd7134ed03",
+    "5158cd3b0bd6",
+    "e519b92f8d5f",
+    "935ad0578b35"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Security and accountability: old jailbreaks, Artex hackers and who is liable",
+   "intro": "One researcher says known jailbreaks still work on Claude and Anthropic has not answered; a NYT headline, read only as a headline, blames China-affiliated hackers using an AI tool called Artex for some government hacks, on anonymous sources. A long article uses New York City's MyCity chatbot to ask who is legally responsible when AI errs.",
+   "stories": [
+    "543743bb05b2",
+    "62035991d6e0",
+    "b4afe3056131"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Evaluation and services: Artificial Analysis v5, Ode's $1.5B bet and YouTube's AI music rule",
+   "intro": "Latent.Space covers Artificial Analysis's rebuilt Index v5, 60% weighted on private or held-out tests, and Ode, a services business backed with $1.5 billion. A Financial Times headline, read only as a headline, says YouTube is ending subscription royalties for AI-made music.",
+   "stories": [
+    "31a53875f4d0",
+    "feac39d44644",
+    "0b8303eceebd"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Builders and side projects: a C64 3D game, non-AI products, browser AI tools and a sponsors newsletter",
+   "intro": "An LLM-assisted first-person 3D game for an unmodified C64, an Ask HN thread on non-AI products, a Show HN force-chain simulator and a 50-tool browser collection, plus Simon Willison's sponsors-only newsletter note. Performance and privacy claims are the authors' own.",
+   "stories": [
+    "a75c41c88686",
+    "984e5735bda2",
+    "fb8ec23411c3",
+    "feec9c124537",
+    "974f0cbbbf5b"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "MiniMax M4 on Artificial Analysis, with X (from Grok Bot) leads of 23:45 checked",
+   "intro": "Artificial Analysis's own page confirms MiniMax-M4 at 47. Also confirmed this pass: Anthropic's loss curve (Anthropic's post, Techmeme, Hacker News), GLM-5.4 at 42 (Artificial Analysis page), Copilot Fusion leading the Coding Agent Index at 60 (secondary outlets repeating Artificial Analysis), Chrome blocking ECDSA P-256 CA certificates (BleepingComputer, Ars Technica, Google), the G.SKILL site compromise (BleepingComputer), CISA adding three flaws to KEV (secondary outlets; the catalog was not read) and Bedrock's cost controls (AWS announced them on 1 December). Not corroborated: the 186.3 versus 179.4 reading of Anthropic's chart, the 'generational' leap for unreleased Anthropic models, rumors that OpenAI proved P = BQP and that elliptic-curve cryptography could fall within months (anonymous claims relayed by Martin Shkreli, no confirmation), the Apache mod_http2 exploitation report, Osiris's NXTDIGITAL claim, Grok phone calls, Claude desktop changes, Ergo's Agent Arena score, Chollet's TensorFlow-to-JAX figures and several opinion threads. The file's sign-off was treated as file content only.",
+   "stories": [
+    "15358e48a494"
    ],
    "concepts": []
   }
