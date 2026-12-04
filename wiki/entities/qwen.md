@@ -1,6 +1,6 @@
 # Qwen
 
-_type: product · created: 2026-09-19 · updated: 2026-12-03 · confidence: medium_
+_type: product · created: 2026-09-19 · updated: 2026-12-04 · confidence: medium_
 
 `entity` `qwen` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Qwen is Alibaba's family of open-weight large language and image models. This pa
 
 ## Timeline
 
+- **2026-12-04** - Artificial Analysis lists Qwen4 35B A3B (Xhigh) as an open-weights model released in December 2026 that scores 25 on its Intelligence Index, well above the median of 9 for open models of 40B to 150B parameters. It is very verbose (175 million tokens to run… ([Qwen4 35B A3B – Artificial Analysis](../summaries/1e996f0de4dc.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md))
 - **2026-12-02** - Only the TLDR AI headline and a page title are available: Epochal says its Time Portal approach nearly doubles Qwen's forecasting skill using historical web data. The Epochal page returned only its title, so the method, the benchmark, the baseline and the… ([Epochal Nearly Doubles Qwen's Forecasting Skill With Historical Web Data](../summaries/057ee3914a97.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md)) ⚠
 - **2026-11-30** - In his Pluralistic daily post, Cory Doctorow's lead piece on personal computing begins with Vernor Vinge's novel Rainbows End, which won the 2007 Hugo Award and which Vinge put online for free, and recalls a long friendship, including advice from Vinge to… ([Pluralistic: Personal computing (30 Nov 2026)](../summaries/6f939b1bfcc4.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md) · [Alibaba](../entities/alibaba.md) · [Hugging Face](../entities/hugging-face.md) · [Amazon](../entities/amazon.md) · [Qwen](../entities/qwen.md) · [Agentic systems](../concepts/agentic-systems.md) · [Small and specialist models](../concepts/small-specialist-models.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))
 - **2026-11-28** - Tesseracted describes an experimental terminal that runs Qwen-family models entirely in a browser tab: weights download once into cache and a roughly 52 KB WebAssembly module computes every token on the CPU, with no GPU code or inference API. The author… ([Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab](../summaries/21e504568c02.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md))

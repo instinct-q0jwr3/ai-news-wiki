@@ -1,6 +1,6 @@
 # Claude projects now in beta on Team and Enterprise plans
 
-_type: news-summary · created: 2026-12-01 · updated: 2026-12-03 · confidence: high_
+_type: news-summary · created: 2026-12-01 · updated: 2026-12-04 · confidence: high_
 
 `tldr-ai` `anthropic`
 

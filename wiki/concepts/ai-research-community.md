@@ -1,6 +1,6 @@
 # Concept: The AI research community
 
-_type: concept · created: 2026-12-03 · updated: 2026-12-03 · confidence: medium_
+_type: concept · created: 2026-12-04 · updated: 2026-12-04 · confidence: medium_
 
 `concept` `ai-research-community`
 

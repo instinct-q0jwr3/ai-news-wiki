@@ -1,6 +1,6 @@
 # The Preference Cascade Is Only Getting Started
 
-_type: news-summary · created: 2026-09-21 · updated: 2026-12-03 · confidence: high_
+_type: news-summary · created: 2026-09-21 · updated: 2026-12-04 · confidence: high_
 
 `tldr-ai`
 

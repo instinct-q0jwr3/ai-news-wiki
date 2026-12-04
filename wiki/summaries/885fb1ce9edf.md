@@ -1,6 +1,6 @@
 # OpenAI frontier model cracks UK's most sophisticated cyber-test in five hours
 
-_type: news-summary · created: 2026-12-02 · updated: 2026-12-03 · confidence: high_
+_type: news-summary · created: 2026-12-02 · updated: 2026-12-04 · confidence: high_
 
 `hacker-news` `openai`
 

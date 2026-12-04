@@ -1,0 +1,11 @@
+{
+ "id": "52681fb5bb01",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Sean Goedecke argues that AI mathematics does not rely on brute force: AI models do not generate millions of candidates for a verifier like Lean to check, but produce proofs in a human-like way and verify them afterwards. He grants that approaches such as DeepMind's AlphaProof and Harmonic's Aristotle use formal search, and says evidence is limited because most work happens inside labs. It is a personal essay, not a study.",
+ "highlights": [
+  "Goedecke argues AI proofs come from human-like reasoning, not brute-force search against Lean.",
+  "He notes AlphaProof and Aristotle do use formal search and that lab evidence is limited.",
+  "It is a personal essay, not a study."
+ ]
+}

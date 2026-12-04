@@ -3578,9 +3578,65 @@
    }
   ],
   "reserve": "3a2c3a601dca",
-  "status": "provisional",
+  "status": "final",
   "thin": 1,
   "total": 68,
   "unreadable": 7
+ },
+ "2026-12-04": {
+  "ok": 7,
+  "paywall": 3,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Policy",
+    "id": "8a6c5ca525e8",
+    "minutes": 2,
+    "source": "semafor.com",
+    "title": "the White House's AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors",
+    "why": "Semafor on the White House AI task force and frontier labs agreeing to a December 31 deadline for safety teams and external auditors; the details come from one administration official and the accord stays nonbinding."
+   },
+   {
+    "cat": "ok",
+    "front": "Products",
+    "id": "1e996f0de4dc",
+    "minutes": 9,
+    "source": "artificialanalysis.ai",
+    "title": "Qwen4 35B A3B – Artificial Analysis",
+    "why": "Artificial Analysis's page for Alibaba's open Qwen4 35B A3B, scoring 25 on its index against a class median of 9; the page was read in full, and the scores are the benchmarker's own."
+   },
+   {
+    "cat": "ok",
+    "front": "Business",
+    "id": "dc731ebad13c",
+    "minutes": 3,
+    "source": "futurism.com",
+    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+    "why": "Futurism, citing the FT, on OpenAI struggling to close a $20 billion round after cutting its target; secondhand reporting with anonymous investors, not checked against the FT."
+   },
+   {
+    "cat": "ok",
+    "front": "Science",
+    "id": "52681fb5bb01",
+    "minutes": 5,
+    "source": "seangoedecke.com",
+    "title": "AI mathematics does not rely on brute force",
+    "why": "Sean Goedecke's essay arguing AI mathematics is not brute-force search against Lean; read in full, it is a personal argument with limited lab evidence, not a study."
+   },
+   {
+    "cat": "ok",
+    "front": "Work",
+    "id": "d002f2646ea0",
+    "minutes": 9,
+    "source": "drawsolve.com",
+    "title": "I quit big tech to build with AI",
+    "why": "A designer's first-person account of leaving big tech to build a 300,000-line product with coding agents in five months; read in full, it is the maker's own account and the product was not tried."
+   }
+  ],
+  "reserve": "8a2d4e91826d",
+  "status": "provisional",
+  "thin": 1,
+  "total": 11,
+  "unreadable": 0
  }
 }

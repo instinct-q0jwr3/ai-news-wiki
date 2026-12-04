@@ -1,6 +1,6 @@
 # Nvidia announces an AI infrastructure buildout in Israel, working with Crusoe, Highrise AI, Nebius, and SDS AI to deploy 200,000+ advanced chips by 2030
 
-_type: news-summary · created: 2026-11-30 · updated: 2026-12-03 · confidence: high_
+_type: news-summary · created: 2026-11-30 · updated: 2026-12-04 · confidence: high_
 
 `techmeme` `nvidia` `compute-buildout`
 

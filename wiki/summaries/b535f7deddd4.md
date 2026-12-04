@@ -1,6 +1,6 @@
 # AI will be massively deflationary
 
-_type: news-summary · created: 2026-09-25 · updated: 2026-12-03 · confidence: high_
+_type: news-summary · created: 2026-09-25 · updated: 2026-12-04 · confidence: high_
 
 `geohot` `anthropic`
 

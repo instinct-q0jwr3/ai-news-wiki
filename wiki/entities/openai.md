@@ -1,6 +1,6 @@
 # OpenAI
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-03 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-04 · confidence: medium_
 
 `entity` `openai` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,8 @@ OpenAI develops frontier AI models and products, including the GPT, ChatGPT and 
 
 ## Timeline
 
+- **2026-12-04** - Futurism, citing the Financial Times, says OpenAI is struggling to close a $20 billion round after cutting its target from $30 billion at a valuation above $1.4 trillion. Investors are reported to be frustrated by opaque financials and cash burn, with… ([OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"](../summaries/dc731ebad13c.md) · [OpenAI](../entities/openai.md))
+- **2026-12-04** - The Techmeme headline, citing the Wall Street Journal, says OpenAI ended November with $50 billion in annualized revenue, about where it was two months earlier and roughly 20% below its internal outlook for the quarter. The WSJ page blocked access, but… ([OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter](../summaries/5c6b587e5910.md) · [OpenAI](../entities/openai.md)) 🔒
 - **2026-12-03** - The Techmeme headline, citing the Financial Times, says OpenAI and Anthropic breakthroughs, not Anthropic's published papers, prompted the NSA's encryption alert, and that the findings did not compromise RSA-2048. The FT page blocked access, but Decrypt… ([OpenAI and Anthropic breakthroughs, not Anthropic's published papers, prompted the NSA's encryption alert; the findings did not compromise RSA-2048](../summaries/655d43ece7c2.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md)) 🔒
 - **2026-12-03** - The Techmeme headline, citing the New York Times, says the NSA recently asked OpenAI and Anthropic to pause cryptography research and limit further work to a small team coordinating closely with the agency. The Times page blocked access, but MACCUS,… ([the NSA recently asked OpenAI and Anthropic to pause cryptography research and limit further work to a small team coordinating closely with the agency](../summaries/c245d01da209.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md)) 🔒
 - **2026-12-03** - Icecat, an Amsterdam company that sells product data to online stores, says it is suing OpenAI in the Amsterdam District Court for 155 million euros, an estimate of license fees it says it lost over four years. It says OpenAI's crawler took its product… ([Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT](../summaries/b073ce50e7b6.md) · [OpenAI](../entities/openai.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))

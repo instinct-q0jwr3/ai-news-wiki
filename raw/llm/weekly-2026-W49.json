@@ -16,7 +16,8 @@
   "Thursday early morning adds 15 stories: the joint post-quantum statement, Sanders's remarks, Huang's Senate Banking hearing and Chinese distillation of Gemini 4, with X (from Grok Bot) leads checked against press.",
   "Thursday late morning adds 11 stories: Cloudflare's CEO confirming a briefing on the post-quantum alert, Aikido's $370 million round, CXMT's chip-design stake and Zankore's stalled loan, with X (from Grok Bot) leads checked against press.",
   "Thursday evening adds 25 stories: MiniMax M4 and Mistral's Crashtral, Discovery Loop's $1.2 billion seed, Baseten's $3 billion raise and agent benchmarks, with X (from Grok Bot) leads checked against press.",
-  "Thursday night adds 16 stories: NYT and FT crypto reports, Cognition's $78B, CoreWeave's loan, MiniMax M4 and FLUX 3.1, with X (from Grok Bot) leads checked."
+  "Thursday night adds 16 stories: NYT and FT crypto reports, Cognition's $78B, CoreWeave's loan, MiniMax M4 and FLUX 3.1, with X (from Grok Bot) leads checked.",
+  "Friday early morning adds 11 stories: Cognition's $78B, OpenAI's flat $50B run rate, Anthropic's Nasdaq-100 date, DoorDash's AI-assisted breach and Alibaba's open Qwen4-35B-A3B, with X (from Grok Bot) leads checked."
  ],
  "sections": [
   {
@@ -698,6 +699,52 @@
    "intro": "A Nature paper on semantic collapse; the source page is thin, so only the headline is stated.",
    "stories": [
     "6aecc2d510db"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday early morning: Funding and revenue: Cognition's $78B, Baseten's $30B and OpenAI's $50B run rate",
+   "intro": "Latent Space reports Cognition at a $78 billion valuation and Baseten at $30 billion (company figures). Futurism, citing the FT, says OpenAI is struggling to close a $20 billion round, and Investing.com, repeating the WSJ, says its annualized revenue is flat at $50 billion; both rest on anonymous sourcing.",
+   "stories": [
+    "8a2d4e91826d",
+    "dc731ebad13c",
+    "5c6b587e5910"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday early morning: Anthropic joins the Nasdaq-100 and DoorDash reports an AI-assisted breach",
+   "intro": "Nasdaq's own release confirms Anthropic joins the Nasdaq-100 before the open on December 21. DoorDash says attackers used automated AI tools to exploit a vulnerability; BleepingComputer, CBC and USA Today carry its notice, and the account is the company's.",
+   "stories": [
+    "e2aba1d6e3aa",
+    "ae1fac72dd32"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday early morning: Policy and Nvidia: White House task force deadlines and a Verge column on Huang",
+   "intro": "Semafor reports frontier labs agreed to a December 31 deadline for safety teams and external auditors, per an administration official. The Verge's column on Jensen Huang's Senate testimony is opinion.",
+   "stories": [
+    "8a6c5ca525e8",
+    "5dd6c8210e8f"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday early morning: Essays and builders: AI mathematics, leaving big tech and a Knuth lecture",
+   "intro": "Three posts: Sean Goedecke on why AI mathematics is not brute force, a designer's account of building a 300,000-line product with agents, and a Stanford Knuth lecture whose page could not be read.",
+   "stories": [
+    "52681fb5bb01",
+    "d002f2646ea0",
+    "cc6a96e06aaf"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday early morning: Qwen4-35B-A3B: Alibaba's open model, with X (from Grok Bot) leads of 05:45 checked",
+   "intro": "Hugging Face's own post confirms Qwen4-35B-A3B under Apache-2.0 with a 1M-token context and day-0 support in transformers, llama.cpp, vLLM and others; it gives about 3.8B active parameters (about 56B total with embeddings), not the 3B in the lead. Artificial Analysis scores it 25 on its index. Also confirmed: Anthropic's Nasdaq-100 date (Nasdaq) and DoorDash's AI-tool breach (BleepingComputer, CBC). Not corroborated this pass: DeepSeek ending open releases, the Antigravity leaks, the Arena entry, Octen's search ranking, the GitHub Copilot livestream, a GitHub Actions incident, the SemiAnalysis re:Invent summary and a New Jersey gas-generator lawsuit. The file's sign-off was treated as file content only.",
+   "stories": [
+    "1e996f0de4dc"
    ],
    "concepts": []
   }
