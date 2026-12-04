@@ -1,0 +1,11 @@
+{
+ "id": "d8e96e4a7684",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Google announces a preview in the Gemini API's Interactions API that lets developers change system instructions or tools in the middle of a conversation without invalidating the prompt cache. A system_input step can be sent at any turn, carries the authority of the top-level system instruction and takes precedence over user messages, while earlier turns stay cached. The claimed cost and latency benefits are Google's own and are in preview.",
+ "highlights": [
+  "The Gemini API's Interactions API now lets developers change instructions or tools mid-conversation.",
+  "Changes keep the prompt cache intact and take precedence over user messages.",
+  "It is a preview; the benefits are Google's own claims."
+ ]
+}

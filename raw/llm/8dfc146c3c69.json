@@ -1,0 +1,11 @@
+{
+ "id": "8dfc146c3c69",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Decagon introduces Arcus, an orchestration model for customer conversations that it says executes business procedures as reliably as GPT-6.2 Sol and Claude Opus 5.5 at high effort while responding 2 to 3 times faster. On adherence-bench, an open benchmark it releases alongside, Arcus passes 76% of tasks against 74% for Sol and 69% for Opus, with a median response of 1.5 seconds. The benchmark is the vendor's own and the comparison was not independently run.",
+ "highlights": [
+  "Decagon's Arcus is a model for following business procedures in customer conversations.",
+  "On its own adherence-bench it passes 76% of tasks versus 74% for GPT-6.2 Sol and 69% for Opus.",
+  "Benchmark and comparison are the vendor's own."
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "59ca4f788bd1",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Anthropic describes using honeytokens, small decoy data placed near sensitive workloads, as refusal strings: when a model reads one, the serving layer immediately aborts the response, so an agent trying to widen its scope or escape a sandbox is stopped, not just detected. Claude Enterprise users can set up custom refusal strings through inference hooks, and Anthropic releases a small open-source Rust implementation. The effectiveness claims are Anthropic's own and were not tested.",
+ "highlights": [
+  "Anthropic uses honeytokens as refusal strings that abort a model's response when read.",
+  "Claude Enterprise users can deploy them through inference hooks; an open-source Rust version is released.",
+  "Effectiveness claims are Anthropic's own."
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "f2fa7bf94422",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Hugging Face's release post describes Qwen4-35B-A3B from Alibaba's Qwen team: a natively multimodal mixture-of-experts model with about 35B main parameters, about 3.8B active per token and about 56B in total with per-layer n-gram embeddings, a 1M-token context and an Apache-2.0 license. Hugging Face says it shipped day-0 support across transformers, llama.cpp, vLLM, SGLang, MLX and its inference services. The architecture details are as published by Hugging Face and Qwen.",
+ "highlights": [
+  "Qwen4-35B-A3B is a multimodal MoE with about 3.8B active parameters, a 1M-token context and an Apache-2.0 license.",
+  "Hugging Face shipped day-0 support in transformers, llama.cpp, vLLM, SGLang and MLX.",
+  "Details are as published by Hugging Face and Qwen."
+ ]
+}

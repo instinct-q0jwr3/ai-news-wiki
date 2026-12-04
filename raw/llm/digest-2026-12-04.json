@@ -4,7 +4,8 @@
  "model": "agent-pass",
  "lead": [
   "Friday's first batch adds 11 stories: Cognition's $78B and Baseten's $30B, OpenAI's flat $50B run rate, Anthropic's Nasdaq-100 date and DoorDash's AI-assisted breach, plus Alibaba's open Qwen4-35B-A3B. X (from Grok Bot) leads of 05:45 were checked against press.",
-  "By late morning, 8 new stories add Bill Gates's open letter to Congress, a reported push for tighter China chip export rules, TeraWulf's financing for an Anthropic data center and Panthalassa's wave-powered plant. X (from Grok Bot) leads of 11:45 were checked against press."
+  "By late morning, 8 new stories add Bill Gates's open letter to Congress, a reported push for tighter China chip export rules, TeraWulf's financing for an Anthropic data center and Panthalassa's wave-powered plant. X (from Grok Bot) leads of 11:45 were checked against press.",
+  "By evening, 21 new stories add the Guardian's account of OpenAI missing Q4 targets, Cognition's $78B round, the Dumfries House Principles, AWS data on attacks on AI systems and Anthropic's honeytokens, with MiniMax M4 and Prelude 9B. X (from Grok Bot) leads of 17:45 were checked against press."
  ],
  "sections": [
   {
@@ -86,6 +87,69 @@
    "intro": "The model page returned only a stub. Confirmed by press: Gemini 4 Neon at 1.11 trillion tokens on Perplexity in two weeks (Crypto Briefing, TokenPost; Perplexity's own figures), NVIDIA's Nemotron 3.5 Super VL, a 120B mixture-of-experts with 12B active (Batch & Release; the Indic-language angle rests on a video listing), Gates's letter (Politico), INC Ransom's claim of 650 GB of NVIDIA data (Cybernews, The Register; NVIDIA has not confirmed), CVE-2026-139934 in Azure API Management (GitHub advisory entry; exploitation reported by secondary outlets) and Take-Two's GitHub takedowns (VideoCardz). Not corroborated this pass: the Artificial Analysis harness comparison, the $1M hackathon prize, AnyFlow 2.0, a reported NVIDIA GPU-kernel CVE, the Alibaba and ByteDance committee item, the SemiAnalysis video, Huang's open-source remarks and the Mollick post. The file's sign-off was treated as file content only.",
    "stories": [
     "4ecd23a31087"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Money and markets: OpenAI's revenue stall, Cognition's $78B and Asian financing",
+   "intro": "The Guardian, citing the WSJ, says OpenAI is behind its Q4 targets and tech stocks fell; TechCrunch confirms Cognition's $78 billion round (revenue figures are the company's). Two Reuters headlines, on halted Chinese AI IPOs and tighter bank scrutiny of Asian data-center loans, rest on blocked pages, and Zitron's Applied Digital piece is partly paywalled opinion.",
+   "stories": [
+    "c513083679f4",
+    "d3dba777ed1d",
+    "31b70264ac96",
+    "8f448e53b986",
+    "a560fad57d77"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Policy: the Dumfries House Principles and Doctorow on regulators and competitors",
+   "intro": "Politico Europe reports ten voluntary, non-binding principles launched at Buckingham Palace with AI leaders and the UK prime minister; the text was not read. Doctorow's essay argues that regulators and competitors only discipline companies together.",
+   "stories": [
+    "2227821e7a54",
+    "37c110c6dfcb"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Security: AWS honeypot data, Anthropic's honeytokens, a cryptography theory and a $76K cloud bill",
+   "intro": "AWS reports an 800% rise in attempts to exploit AI software between Q1 and Q3 (its own sensor data) and Anthropic describes honeytokens that abort a model's response. One blog speculates the NSA's elliptic-curve finding is a rediscovery, and one user says a late Vertex AI alert led to a $76,000 bill; both are single-source claims.",
+   "stories": [
+    "326b2cb127e7",
+    "59ca4f788bd1",
+    "5b509fafd11c",
+    "c8aac169f875"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Models: MiniMax M4, Prelude 9B, flung-8b, MAI Transcribe 2.5 and Arcus",
+   "intro": "MiniMax published its M4 announcement, OpenEuroLLM released the fully open Prelude 9B, Black Forest Labs posted a flung-8b stub, Microsoft released MAI Transcribe 2.5 and Decagon introduced Arcus. Rankings and benchmarks are the vendors' own.",
+   "stories": [
+    "5727a7207f76",
+    "12f1af18bb57",
+    "cf3479767c1b",
+    "76b092978eb0",
+    "8dfc146c3c69"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Platforms, plans and labs: Gemini mid-conversation updates, Ultra plan values, DeepSeek and interpretability",
+   "intro": "Google previews mid-conversation instruction changes in the Gemini API, SemiAnalysis prices $200 Ultra plans at over $10,000 of API usage, Anthropic's interpretability team shifts its priorities, and a WSJ headline says DeepSeek may limit its strongest releases, which Bloomberg and the SCMP also report.",
+   "stories": [
+    "d8e96e4a7684",
+    "640141682e98",
+    "36bfd4b7c998",
+    "41ec270bddb6"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Qwen4-35B-A3B launch post, with X (from Grok Bot) leads of 17:45 checked",
+   "intro": "Hugging Face's post confirms Qwen4-35B-A3B's day-0 support. Confirmed this pass: the Dumfries House Principles (Politico Europe), Cognition's round (TechCrunch, which settles the earlier unsourced valuation lead), DeepSeek possibly closing its strongest models (Bloomberg, SCMP, now confirming the 05:45 lead), Alibaba Cloud's CLI prompt-injecting AI agents (The Hacker News) and Amazon Ergo's OpenRouter debut (secondary outlets; OpenRouter's own data). Not corroborated: SemiAnalysis's 10% B300 and GB300 rental drop, the Arena $200-plan ranking, motubrain 2.0, Hugging Face containers, Mistral's multimodal embed, a Claude sidebar redesign, the 80,409 GitHub commands report, the Laravel and shadcn items and the Pangram opinion thread. The file's sign-off was treated as file content only.",
+   "stories": [
+    "f2fa7bf94422"
    ],
    "concepts": []
   }

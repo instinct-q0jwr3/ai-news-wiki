@@ -1,0 +1,11 @@
+{
+ "id": "5b509fafd11c",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A personal blog post argues the NSA's announced recent cryptographic discovery affecting elliptic curves may be a rediscovery of a weakness the agency has known about since about 2015, now forced into the open because language models can reproduce it. It points to NSA's CNSA 1.0 list favoring RSA over smaller curves as circumstantial evidence. This is the author's speculation, not an established finding, and nothing was independently checked.",
+ "highlights": [
+  "The post speculates that the NSA's elliptic-curve discovery is a rediscovery of a weakness known since about 2015.",
+  "It reads the NSA's CNSA 1.0 choices as circumstantial evidence.",
+  "It is speculation by one author; nothing was verified."
+ ]
+}
