@@ -1,0 +1,11 @@
+{
+ "id": "4ecd23a31087",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The Hacker News item links the Hugging Face model page for Qwen4-35B-A3B, which returned only a short stub (two items, updated about nine hours earlier, 197 likes). Hugging Face's own release post, read separately, describes a natively multimodal mixture-of-experts model under Apache-2.0 with a 1M-token context and day-0 support in transformers, llama.cpp and vLLM. The model card itself was not read.",
+ "highlights": [
+  "The item links Alibaba's Qwen4-35B-A3B model page on Hugging Face.",
+  "The page returned only a stub; Hugging Face's release post describes an Apache-2.0 multimodal MoE.",
+  "The model card was not read."
+ ]
+}

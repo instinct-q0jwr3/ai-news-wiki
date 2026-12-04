@@ -1,0 +1,11 @@
+{
+ "id": "0251ce48e873",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Datadog describes Ephyra, an open-source library in which coding agents write and improve input generators for property-based testing. Across 26 well-tested open-source systems it reports 535 previously unknown bugs, 313 already fixed by maintainers, including a 24-year-old OCaml memory-safety bug, a 21-year-old PostgreSQL parsing bug and a 13-year-old SQLite corruption. The results are Datadog's own and were not independently reproduced.",
+ "highlights": [
+  "Datadog's Ephyra uses coding agents to write property-based test generators.",
+  "It reports 535 new bugs in 26 open-source systems, 313 already fixed.",
+  "The results are Datadog's own and were not reproduced."
+ ]
+}

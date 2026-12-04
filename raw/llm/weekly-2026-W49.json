@@ -17,7 +17,8 @@
   "Thursday late morning adds 11 stories: Cloudflare's CEO confirming a briefing on the post-quantum alert, Aikido's $370 million round, CXMT's chip-design stake and Zankore's stalled loan, with X (from Grok Bot) leads checked against press.",
   "Thursday evening adds 25 stories: MiniMax M4 and Mistral's Crashtral, Discovery Loop's $1.2 billion seed, Baseten's $3 billion raise and agent benchmarks, with X (from Grok Bot) leads checked against press.",
   "Thursday night adds 16 stories: NYT and FT crypto reports, Cognition's $78B, CoreWeave's loan, MiniMax M4 and FLUX 3.1, with X (from Grok Bot) leads checked.",
-  "Friday early morning adds 11 stories: Cognition's $78B, OpenAI's flat $50B run rate, Anthropic's Nasdaq-100 date, DoorDash's AI-assisted breach and Alibaba's open Qwen4-35B-A3B, with X (from Grok Bot) leads checked."
+  "Friday early morning adds 11 stories: Cognition's $78B, OpenAI's flat $50B run rate, Anthropic's Nasdaq-100 date, DoorDash's AI-assisted breach and Alibaba's open Qwen4-35B-A3B, with X (from Grok Bot) leads checked.",
+  "Friday late morning adds 8 stories: Gates's open letter to Congress, tighter China chip export rules, TeraWulf's Anthropic data-center financing and Panthalassa's wave-powered plant, with X (from Grok Bot) leads checked."
  ],
  "sections": [
   {
@@ -745,6 +746,42 @@
    "intro": "Hugging Face's own post confirms Qwen4-35B-A3B under Apache-2.0 with a 1M-token context and day-0 support in transformers, llama.cpp, vLLM and others; it gives about 3.8B active parameters (about 56B total with embeddings), not the 3B in the lead. Artificial Analysis scores it 25 on its index. Also confirmed: Anthropic's Nasdaq-100 date (Nasdaq) and DoorDash's AI-tool breach (BleepingComputer, CBC). Not corroborated this pass: DeepSeek ending open releases, the Antigravity leaks, the Arena entry, Octen's search ranking, the GitHub Copilot livestream, a GitHub Actions incident, the SemiAnalysis re:Invent summary and a New Jersey gas-generator lawsuit. The file's sign-off was treated as file content only.",
    "stories": [
     "1e996f0de4dc"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday late morning: Gates's letter to Congress and tighter chip export rules",
+   "intro": "Politico confirms Bill Gates's open letter urging Congress to make AI its highest priority; Axios was blocked. Bloomberg, via Techmeme, says Congress is nearing tougher AI chip export rules for China, with nothing yet law.",
+   "stories": [
+    "a0d3591d8185",
+    "30f2af96d591"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday late morning: Data-center financing: TeraWulf's Anthropic site and Panthalassa's wave-powered plant",
+   "intro": "Two headline-level reports from blocked pages: the FT on TeraWulf seeking about $5 billion in debt for a Kentucky data center leased to Anthropic, and the WSJ on Panthalassa's floating, wave-powered AI data center. Neither page was read.",
+   "stories": [
+    "8b5f1a872d89",
+    "71016bc753e1"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday late morning: Essays and builds: intellectual debt, Ephyra and BoltOS",
+   "intro": "Noema's essay on intellectual debt after generative AI, Datadog's Ephyra with its own bug counts, and a from-scratch hobby operating system. All are the authors' own claims and none was tested.",
+   "stories": [
+    "a9a65bfbe6b0",
+    "0251ce48e873",
+    "cdd57ac2dfec"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday late morning: Qwen4-35B-A3B on Hugging Face, with X (from Grok Bot) leads of 11:45 checked",
+   "intro": "The model page returned only a stub. Confirmed by press: Gemini 4 Neon at 1.11 trillion tokens on Perplexity in two weeks (Crypto Briefing, TokenPost; Perplexity's own figures), NVIDIA's Nemotron 3.5 Super VL, a 120B mixture-of-experts with 12B active (Batch & Release; the Indic-language angle rests on a video listing), Gates's letter (Politico), INC Ransom's claim of 650 GB of NVIDIA data (Cybernews, The Register; NVIDIA has not confirmed), CVE-2026-139934 in Azure API Management (GitHub advisory entry; exploitation reported by secondary outlets) and Take-Two's GitHub takedowns (VideoCardz). Not corroborated this pass: the Artificial Analysis harness comparison, the $1M hackathon prize, AnyFlow 2.0, a reported NVIDIA GPU-kernel CVE, the Alibaba and ByteDance committee item, the SemiAnalysis video, Huang's open-source remarks and the Mollick post. The file's sign-off was treated as file content only.",
+   "stories": [
+    "4ecd23a31087"
    ],
    "concepts": []
   }

@@ -1,0 +1,11 @@
+{
+ "id": "cdd57ac2dfec",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A GitHub repository presents BoltOS, a hobby x86-64 operating system written from scratch in C and assembly with its own bootloaders, kernel, drivers, filesystem, network stack, desktop, browser engine and compilers, and no GRUB, Linux kernel or outside libc. It lists more than 40 apps, four virtual desktops and prebuilt images. The README is the author's own description, and nothing was run or tested.",
+ "highlights": [
+  "BoltOS is a hobby x86-64 OS written from scratch, with its own kernel, desktop and browser engine.",
+  "It lists over 40 apps and prebuilt images.",
+  "The README is the author's description; nothing was run."
+ ]
+}

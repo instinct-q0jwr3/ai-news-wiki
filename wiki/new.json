@@ -1,77 +1,53 @@
 {
- "generated_at": "2026-12-04T04:49:33+00:00",
+ "generated_at": "2026-12-04T10:41:38+00:00",
  "stories": [
   {
-   "id": "dd97f21ec1b8",
-   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+   "id": "4ecd23a31087",
+   "title": "Qwen4-35B-A3B",
    "source": "Hacker News",
-   "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   },
   {
-   "id": "d002f2646ea0",
-   "title": "I quit big tech to build with AI",
+   "id": "a9a65bfbe6b0",
+   "title": "Intellectual Debt After Generative AI",
    "source": "Hacker News",
-   "url": "https://drawsolve.com/blog/building-with-ai"
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
   },
   {
-   "id": "cc6a96e06aaf",
-   "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+   "id": "cdd57ac2dfec",
+   "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
    "source": "Hacker News",
-   "url": "https://www.youtube.com/watch?v=-1AajkwngqM"
+   "url": "https://github.com/adriantips/boltossource"
   },
   {
-   "id": "dc731ebad13c",
-   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-   "source": "Hacker News",
-   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
-  },
-  {
-   "id": "1e996f0de4dc",
-   "title": "Qwen4 35B A3B – Artificial Analysis",
-   "source": "Hacker News",
-   "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
-  },
-  {
-   "id": "5dd6c8210e8f",
-   "title": "Silicon Valley, is this your king?",
-   "source": "Hacker News",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
-  },
-  {
-   "id": "8a2d4e91826d",
-   "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
-   "source": "Latent.Space",
-   "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
-  },
-  {
-   "id": "e2aba1d6e3aa",
-   "title": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion after new rules in May",
+   "id": "30f2af96d591",
+   "title": "US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-pass defense package",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
   },
   {
-   "id": "ae1fac72dd32",
-   "title": "DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed",
+   "id": "71016bc753e1",
+   "title": "A profile of Oregon-based Panthalassa, which is building a wave-powered, floating power plant and AI data center and recently raised $250M at a $1.95B valuation",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia"
+   "url": "https://www.wsj.com/tech/ai/a-wave-powered-data-center-will-soon-be-bobbing-around-in-the-pacific-ocean-38a9c62d?st=9beQqw"
   },
   {
-   "id": "5c6b587e5910",
-   "title": "OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter",
+   "id": "0251ce48e873",
+   "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+   "source": "Lobsters",
+   "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/"
+  },
+  {
+   "id": "a0d3591d8185",
+   "title": "In an open letter, Bill Gates asks Congress to regulate AI, calling for a law to incentivize hiring humans, an executive branch office for AI policy, and more",
    "source": "Techmeme",
-   "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=2gzGWv"
+   "url": "https://www.axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation"
   },
   {
-   "id": "52681fb5bb01",
-   "title": "AI mathematics does not rely on brute force",
-   "source": "seangoedecke",
-   "url": "https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/"
-  },
-  {
-   "id": "8a6c5ca525e8",
-   "title": "the White House's AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors",
+   "id": "8b5f1a872d89",
+   "title": "TeraWulf seeks ~$5B in debt led by Morgan Stanley and will commit ~$1B in equity to fund a 401MW Kentucky data center leased to Anthropic for 20 years",
    "source": "Techmeme",
-   "url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs"
+   "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56"
   }
  ]
 }
