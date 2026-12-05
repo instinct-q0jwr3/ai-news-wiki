@@ -1,7 +1,7 @@
 <!-- en-sha: b1f3b0fddc -->
 # YouTube corta las regalías por suscripción a la música hecha con IA y habla de un «alud de música de poco esfuerzo» que quita dinero a los artistas humanos (Financial Times)
 
-_type: news-summary · created: 2026-12-04 · updated: 2026-12-04 · confidence: high_
+_type: news-summary · created: 2026-12-04 · updated: 2026-12-05 · confidence: high_
 
 `techmeme`
 

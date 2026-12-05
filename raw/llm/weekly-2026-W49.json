@@ -20,8 +20,9 @@
   "Friday early morning adds 11 stories: Cognition's $78B, OpenAI's flat $50B run rate, Anthropic's Nasdaq-100 date, DoorDash's AI-assisted breach and Alibaba's open Qwen4-35B-A3B, with X (from Grok Bot) leads checked.",
   "Friday late morning adds 8 stories: Gates's open letter to Congress, tighter China chip export rules, TeraWulf's Anthropic data-center financing and Panthalassa's wave-powered plant, with X (from Grok Bot) leads checked.",
   "Friday evening adds 21 stories: OpenAI's missed Q4 targets, Cognition's $78B, the Dumfries House Principles, AWS attack data and Anthropic's honeytokens, MiniMax M4 and Prelude 9B, with X (from Grok Bot) leads checked.",
-  "Friday night adds 20 stories: Anthropic's loss curve, Bitcoin's drop on AI-encryption fears, TSMC's $100B, Artificial Analysis Index v5 and MiniMax M4, with X (from Grok Bot) leads checked.",
-  "Saturday early morning adds 11 stories: OpenAI's reported stall, the toothpaste rally, Huang's transcript, an unchecked Poincaré preprint and Anthropic's loss curve, with X (from Grok Bot) leads checked."
+  "Friday night adds 20 stories: Anthropic's loss curve, Bitcoin's drop on AI-encryption fears, TSMC's disputed $100B, Artificial Analysis Index v5 and MiniMax M4, with X (from Grok Bot) leads checked.",
+  "Saturday early morning adds 11 stories: OpenAI's reported stall, the toothpaste rally, Huang's transcript, an unchecked Poincaré preprint and Anthropic's loss curve, with X (from Grok Bot) leads checked.",
+  "Saturday morning adds 4 stories: OpenAI's P = BQP denial, Nvidia's Taiwan shipment review, Ibiden's $12.5B plan and a Lessig quote, with X (from Grok Bot) leads checked and TSMC's disputed $100B noted."
  ],
  "sections": [
   {
@@ -862,8 +863,8 @@
    "concepts": []
   },
   {
-   "title": "Friday night: Money and chips: Bitcoin's drop, AI financing, Nvidia's missing 10-Q, TSMC's $100B and OpenAI's new metric",
-   "intro": "CNBC reports Bitcoin below $50,000 on fears AI could break its encryption, a market narrative rather than a demonstrated attack. Fast Company questions how AI is financed, Techmeme headlines say OpenAI is moving to time-discounted revenue (Bloomberg) and Nvidia skipped its 10-Q (WSJ), both on blocked pages, and TSMC announced another $100 billion for Phoenix.",
+   "title": "Friday night: Money and chips: Bitcoin's drop, AI financing, Nvidia's missing 10-Q, TSMC's disputed $100B and OpenAI's new metric",
+   "intro": "CNBC reports Bitcoin below $50,000 on fears AI could break its encryption, a market narrative rather than a demonstrated attack. Fast Company questions how AI is financed, Techmeme headlines say OpenAI is moving to time-discounted revenue (Bloomberg) and Nvidia skipped its 10-Q (WSJ), both on blocked pages, and CNBC reported another $100 billion from TSMC for Phoenix, which TSMC said on December 5 was not an increase (its US commitment stays at $265 billion, per Reuters).",
    "stories": [
     "19bf86df3051",
     "30bd7134ed03",
@@ -949,6 +950,24 @@
    "intro": "Latent.Space's AINews covers Anthropic's pretraining-loss curve and the Qwen4-35B-A3B launch. Confirmed this pass: OpenAI's Dan Roberts denying the P = BQP rumor (secondary outlets TokenPost and CoinScreamer; his post was not read), Nvidia's late 10-Q with material weaknesses (Axios and the SEC filing), the NYT attribution of the government hacks to China-linked hackers using Artex (The Verge, Fox News), the easyDNS breach (Channel Insider), AWS Credential Daemon (AWS Security Blog), Mozilla's post-quantum transition (Mozilla blog, The Register) and NVIDIA's NIM tuning on 37 open models (NVIDIA blog, which reports up to 2x; one outlet reports a 1.39x average). Not corroborated: the Poincaré disproof and the report that the P = BQP rumor began as a false positive, Alibaba's Wan 4.0 on Higgsfield Arena, Arena's weekly index numbers, Theo's T3 Code token figures, the iPhone 18 Pro benchmark, Amazon's Trainium3 1.8x claim, Datasette Lite and Mollick's Muse Charm impressions. The file's sign-off was treated as file content only.",
    "stories": [
     "2b2d42e81435"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday morning: Denials and chips: OpenAI on P = BQP, Nvidia's Taiwan shipments and Ibiden's $12.5B plan",
+   "intro": "Mark Chen of OpenAI says the company has not proved P = BQP and asks that the rumor not drown out post-quantum guidance; the rumor itself rested on unnamed sources. A Bloomberg headline says Nvidia is reevaluating some Taiwan shipments for compliance with US law (page blocked), and Nikkei reports that Ibiden plans four new substrate factories, about $12.5 billion, from 2030.",
+   "stories": [
+    "5aee78753b9d",
+    "091a3278cc49",
+    "bdf3868371f5"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday morning: Lessig on AI and ghostwriting, with X (from Grok Bot) leads of 11:40 checked",
+   "intro": "Simon Willison quotes Lawrence Lessig on why ordinary people are shamed for using AI while the powerful use staff. Confirmed this pass: TSMC said its US investment stays at $265 billion and has not increased (Reuters, Focus Taiwan), which disputes the $100 billion reported on December 4; Bloomberg's report that the European Commission is preparing formal AI Act proceedings against OpenAI and Anthropic (Bloomberg newsletter, Mint, Tech in Asia; anonymous sources, no Commission confirmation); Pipedream's disclosure of compromised API keys (reported by Hotfix and i10X); Woolworths' breach of about 14 million member records (Woolworths statement, Reuters, ABC); NRG Energy's 8-K breach disclosure; the Tinsel Alpha stealth model on OpenRouter (aggregator reports; its maker is unknown) and Anthropic's new Claude changelog. Greg Brockman's post calling the exotic four-sphere result a proactive Dot discovery was not read at its primary source, and the OpenAI repository's own claims are at different stages of verification per a secondary report. Not corroborated: departures over recursive self-improvement, the CAIS researcher's two-month estimate, Theo on Antigravity bans, the EwokOS and KUDA claims and Rakuten Securities' breach. The file's sign-off was treated as file content only.",
+   "stories": [
+    "31b0ee9400a7"
    ],
    "concepts": []
   }

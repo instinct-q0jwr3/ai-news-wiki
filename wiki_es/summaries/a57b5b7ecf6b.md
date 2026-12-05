@@ -1,7 +1,7 @@
 <!-- en-sha: 846a330500 -->
 # OpenAI resolvió un problema de informática y ni se dio cuenta
 
-_type: news-summary · created: 2026-12-04 · updated: 2026-12-04 · confidence: high_
+_type: news-summary · created: 2026-12-04 · updated: 2026-12-05 · confidence: high_
 
 `hacker-news` `openai` `compute-buildout`
 

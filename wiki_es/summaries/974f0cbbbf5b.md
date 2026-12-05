@@ -1,7 +1,7 @@
 <!-- en-sha: 83891efef6 -->
 # Boletín de noviembre solo para patrocinadores
 
-_type: news-summary · created: 2026-12-04 · updated: 2026-12-04 · confidence: high_
+_type: news-summary · created: 2026-12-04 · updated: 2026-12-05 · confidence: high_
 
 `simon-willison` `anthropic` `agentic-systems` `ai-coding-agents`
 
