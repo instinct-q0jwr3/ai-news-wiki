@@ -1,0 +1,11 @@
+{
+ "id": "223bef8f3e9a",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Ibex is a C++ engine for Polars and a standalone DSL. Its page claims it beats h2o groupby in 42 of 50 cases on eight cores and 45 of 50 on one core. The page text was thin, so the benchmark setup and hardware were not examined.",
+ "highlights": [
+  "Ibex is a C++ engine for Polars and a standalone DSL.",
+  "It claims wins over h2o groupby in most of 50 cases.",
+  "Page text was thin; setup not examined."
+ ]
+}

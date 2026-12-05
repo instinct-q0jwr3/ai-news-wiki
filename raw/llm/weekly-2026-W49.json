@@ -23,7 +23,8 @@
   "Friday night adds 20 stories: Anthropic's loss curve, Bitcoin's drop on AI-encryption fears, TSMC's disputed $100B, Artificial Analysis Index v5 and MiniMax M4, with X (from Grok Bot) leads checked.",
   "Saturday early morning adds 11 stories: OpenAI's reported stall, the toothpaste rally, Huang's transcript, an unchecked Poincaré preprint and Anthropic's loss curve, with X (from Grok Bot) leads checked.",
   "Saturday morning adds 4 stories: OpenAI's P = BQP denial, Nvidia's Taiwan shipment review, Ibiden's $12.5B plan and a Lessig quote, with X (from Grok Bot) leads checked and TSMC's disputed $100B noted.",
-  "Saturday afternoon adds 14 stories: OpenAI's revenue stall, the Canada attack and the MI6 warning, Mistral Vibe and the chatbot-bypass right, with X (from Grok Bot) leads checked and the FBI alert and firmware CVE confirmed."
+  "Saturday afternoon adds 14 stories: OpenAI's revenue stall, the Canada attack and the MI6 warning, Mistral Vibe and the chatbot-bypass right, with X (from Grok Bot) leads checked and the FBI alert and firmware CVE confirmed.",
+  "Saturday evening adds 18 stories: the joint cryptography statement and its fallout, local-AI tooling from Qe to 206 builds, DeepMind's Lean formalizations and the proof-economy debate, and ChatGPT Classic's retirement, with X (from Grok Bot) leads of 23:41 checked."
  ],
  "sections": [
   {
@@ -1018,6 +1019,52 @@
    "stories": [
     "f014ce3cf886",
     "5afa80806176"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday evening: The joint cryptography statement: what OpenAI and Anthropic confirmed",
+   "intro": "The joint statement from Anthropic and OpenAI says researchers at both companies, while testing unreleased models, found weaknesses in some of the cryptography that protects the internet: mathematical, old and not an immediate threat, with both labs planning post-quantum migration (Techmeme carries it; Simon Willison quotes it). XDA reports that on December 2 the NSA, CISA and the Office of the National Cyber Director said frontier AI companies had privately disclosed the discoveries, and Wired's Kernel Panic argues the week fused Anthropic's haphazard post-quantum rollout with rumors into vagueposting.",
+   "stories": [
+    "057a68bedb7d",
+    "f984e94878b8",
+    "54519001dab5",
+    "b045414894c3"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday evening: Tools and local AI: Qe's self-written engine, sieve-df, Ibex and 206 local builds",
+   "intro": "The Qe repository describes a CPU-only inference engine for Qwen3.8-Flash-Next, hand-tuned to one Intel Core Ultra 7 265 machine with 128 GB of DDR5. Sieve-df is a coverage-guided differential fuzzer for structured-output engines such as llguidance and outlines, checking every decoding step. Ibex is a C++ engine for Polars claiming to beat h2o groupby in 42 of 50 cases on eight cores (thin source), and a page collects 206 real local AI setups with measured speeds and how-tos, filterable by hardware.",
+   "stories": [
+    "3f169c303eae",
+    "2e0d90ca178a",
+    "223bef8f3e9a",
+    "50b3f307337f"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday evening: Research and its discontents: DeepMind's Lean papers, the All-Attention Transformer, mass profiling and the proof economy",
+   "intro": "Google DeepMind published Formal Papers on GitHub, an open collection of AI-generated, machine-checked Lean 4 formalizations of mathematics and computer science. The All-Attention Transformer proposes a model made solely of attention layers augmented with persistent memory vectors, a paper builds an AI agent that writes a dossier on a person from publicly queryable sources and reports it matches professional investigators, a blog post extends Thore Husfeldt's talk 'The Collapse of the Proof Economy' comparing AI's effect on research to the tractor's on farming, and a long post traces covert channels from the 1834 Blanc brothers' Chappe telegraph scheme to action-channel steganography in LLMs.",
+   "stories": [
+    "811a833cd24a",
+    "87b8690a67b1",
+    "c467c3b42238",
+    "0d7fbcaa5598",
+    "2a05f91198cc"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday evening: OpenAI's Classic retirement, NASA's Prithvi in orbit and the bond-market read, with X (from Grok Bot) leads of 23:41 checked",
+   "intro": "OpenAI is retiring the ChatGPT Classic app on January 30, 2027, with chat history carried over, and NASA deployed its Prithvi geospatial foundation model to orbit, trained on 13 years of Landsat and Sentinel data. Citigroup sees hyperscaler dollar bond issuance down more than 10% in 2027 (Techmeme headline), and two headline-only items stay unverified: Brazil sending Google the bill for YouTube's fake AI doctors, and sources saying SoftBank acquired and then divested SkyVault AI's US arm (pages returned errors). Confirmed from the X (from Grok Bot) leads of 23:41: the joint OpenAI-Anthropic cryptography statement (OpenAI, The Verge, AP, BBC); Anthropic's reported ~$400M purchase of Coefficient Bio (The Information, Newcomer, TechCrunch, FierceBiotech; unconfirmed by Anthropic); DeepMind's ~28k Lean 4 formalizations (github.com/google-deepmind/formal-papers); GitHub's 8-hour expiring user tokens for new apps from January 5, 2027 (GitHub changelog); Antigravity at 5M weekly users with a quota reset and China's open-weight lead narrowing from ~250 to ~90 points (Crypto Briefing, ai-tracker); Copilot Code preview for Windows Insiders (Windows Insider Blog, Thurrott); GitHub's multi-agent Copilot code review post; and SemiAnalysis's foundry revenue analysis (its own post). Not corroborated: Mollick's OpenRouter GPT-4 relabeling claim, the Brockman/skominers 'Mira' Dot anecdote, Chollet's 'ECC broken' reading, the 1Password notification completion and the Nginx Proxy Manager 0-day sale. The file's sign-off was treated as file content only.",
+   "stories": [
+    "da9dd192731b",
+    "3feffea9a2bb",
+    "4dd73197268c",
+    "8a9f9a8a450e",
+    "fa778dae5d36"
    ],
    "concepts": []
   }

@@ -1,0 +1,11 @@
+{
+ "id": "c467c3b42238",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A paper builds an AI agent that writes a dossier on a person using only publicly queryable sources, and reports it matches professional investigators at 18 times lower cost when answering intrusive questions about consenting volunteers. Participants rated the dossiers highly accurate, estimating a median of 30 hours of human work; the agent sometimes recovered evidence of affairs, hidden relatives and home addresses, using methods like subdomain brute-forcing and time-zone inference from Git commits. The authors warn AI erodes the privacy that cost once protected.",
+ "highlights": [
+  "An AI agent matched professional investigators at 18x lower cost.",
+  "Volunteers rated the dossiers highly accurate, worth a median 30 hours of work.",
+  "The authors warn privacy-by-cost is eroding."
+ ]
+}

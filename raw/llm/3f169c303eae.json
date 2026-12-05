@@ -1,0 +1,11 @@
+{
+ "id": "3f169c303eae",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The Qe repository describes a CPU-only inference engine for Qwen3.8-Flash-Next, hand-tuned to one Intel Core Ultra 7 265 machine with 128 GB of DDR5 and no GPU, and says the model wrote it itself. It is not a llama.cpp fork: the GGUF reader, quantized kernels, router, attention indexer, draft-head loop, vision tower and HTTP server are all in-tree. The README reports generation moving from 10.9 to 15.6 tokens per second in one optimization cycle; all numbers are its own measurements on one host.",
+ "highlights": [
+  "Qe is a CPU-only inference engine its model reportedly wrote itself.",
+  "Everything is in-tree, no llama.cpp fork.",
+  "It reports 10.9 to 15.6 tok/s on its own host; self-measured."
+ ]
+}

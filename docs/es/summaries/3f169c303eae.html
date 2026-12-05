@@ -1,0 +1,18 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Qe: Qwen3.8-Flash-Next escribió su propio motor de inferencia, el doble de rápido que llama.cpp · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1796512302"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><h1>Qe: Qwen3.8-Flash-Next escribió su propio motor de inferencia, el doble de rápido que llama.cpp</h1>
+<p class="meta">Titular original: <i>Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp</i></p>
+<p class="meta">tipo: resumen de noticia · creado: 2026-12-05 · actualizado: 2026-12-05 · confianza: alta</p>
+<h2 id="resumen">Resumen</h2>
+<p>El repositorio Qe describe un motor de inferencia solo para CPU para Qwen3.8-Flash-Next, ajustado a mano a una única máquina Intel Core Ultra 7 265 con 128 GB de DDR5 y sin GPU, y dice que el propio modelo lo escribió. No es un fork de llama.cpp: el lector GGUF, los núcleos cuantizados, el enrutador, el indexador de atención, el bucle de cabeza de borrador, la torre de visión y el servidor HTTP están todos en el árbol. El README reporta que la generación pasó de 10,9 a 15,6 tokens por segundo en un ciclo de optimización; todas las cifras son mediciones propias en un solo equipo.</p>
+<h2 id="puntos-clave">Puntos clave</h2>
+<ul>
+<li>Qe es un motor de inferencia solo-CPU que su modelo habría escrito él mismo.</li>
+<li>Todo está en el árbol; no es un fork de llama.cpp.</li>
+<li>Reporta de 10,9 a 15,6 tok/s en su propio equipo; medición propia.</li>
+</ul>
+<h2 id="fuente">Fuente</h2>
+<p><a href="https://github.com/haschka/qe">Leer la historia original</a></p>
+<h2 id="p-ginas-relacionadas">Páginas relacionadas</h2>
+<p><a href="../entities/meta.html">Meta</a> · <a href="../entities/alibaba.html">Alibaba</a> · <a href="../entities/qwen.html">Qwen</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

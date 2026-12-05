@@ -3640,8 +3640,8 @@
   "unreadable": 4
  },
  "2026-12-05": {
-  "ok": 17,
-  "paywall": 6,
+  "ok": 31,
+  "paywall": 8,
   "picks": [
    {
     "cat": "ok",
@@ -3690,9 +3690,65 @@
    }
   ],
   "reserve": "b3774ee028c3",
+  "status": "final",
+  "thin": 3,
+  "total": 47,
+  "unreadable": 5
+ },
+ "2026-12-06": {
+  "ok": 0,
+  "paywall": 0,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Policy",
+    "id": "54519001dab5",
+    "minutes": 17,
+    "source": "xda-developers.com",
+    "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+    "why": "XDA on the December 2 statement by the NSA, CISA and the ONCD that frontier AI companies privately disclosed cryptographic weaknesses found while testing unreleased models; read in full, it relays the agencies' characterization, not the technical details."
+   },
+   {
+    "cat": "ok",
+    "front": "Science",
+    "id": "811a833cd24a",
+    "minutes": 4,
+    "source": "github.com",
+    "title": "Collection of AI-checked math and CS formalizations in Lean 4",
+    "why": "Google DeepMind's Formal Papers repository of AI-generated, machine-checked Lean 4 formalizations of mathematics and computer science; read in full, the checks are machine-verified and the generation pipeline is the lab's own."
+   },
+   {
+    "cat": "ok",
+    "front": "Society",
+    "id": "c467c3b42238",
+    "minutes": 1,
+    "source": "arxiv.org",
+    "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
+    "why": "The mass-profiling paper whose agent matches professional investigators at 18 times lower cost using only publicly queryable sources; read in full, the cost figure is the authors' own comparison on consenting volunteers."
+   },
+   {
+    "cat": "ok",
+    "front": "Models",
+    "id": "87b8690a67b1",
+    "minutes": 1,
+    "source": "arxiv.org",
+    "title": "All-Attention Transformer",
+    "why": "The All-Attention Transformer proposal, a model built solely of attention layers augmented with persistent memory vectors; read in full, it is a preprint and the comparisons are the authors'."
+   },
+   {
+    "cat": "ok",
+    "front": "Models",
+    "id": "3f169c303eae",
+    "minutes": 8,
+    "source": "github.com",
+    "title": "Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
+    "why": "The Qe repository's CPU-only inference engine for Qwen3.8-Flash-Next, hand-tuned to one Intel Core Ultra 7 265 with 128 GB of DDR5; read in full, the speed claims are the author's own measurements."
+   }
+  ],
+  "reserve": "3feffea9a2bb",
   "status": "provisional",
-  "thin": 2,
-  "total": 29,
-  "unreadable": 4
+  "thin": 0,
+  "total": 0,
+  "unreadable": 0
  }
 }

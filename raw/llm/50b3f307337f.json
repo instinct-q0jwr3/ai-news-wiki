@@ -1,0 +1,11 @@
+{
+ "id": "50b3f307337f",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A page collects 206 real local AI setups with measured speeds and how-tos, filterable by hardware. Examples include Qwen4-35B-A3B on an RTX 3060 at about 71 tokens per second, an offline coding agent on llama3.1:8b and Gemma 4 E2B on a laptop's integrated Radeon at about 32 tokens per second. The numbers are the contributors' own measurements.",
+ "highlights": [
+  "A site catalogs 206 real local AI setups with measured speeds.",
+  "Examples cover Ollama, LM Studio and llama.cpp builds.",
+  "All numbers are contributors' own measurements."
+ ]
+}

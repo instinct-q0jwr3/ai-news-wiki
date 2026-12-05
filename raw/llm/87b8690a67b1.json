@@ -1,0 +1,11 @@
+{
+ "id": "87b8690a67b1",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The All-Attention Transformer paper proposes a model made solely of attention layers, augmenting self-attention with persistent memory vectors that play a similar role to the feed-forward layer. The authors say this lets them remove the feed-forward layer without degrading performance, and report benefits on standard character and word-level language modeling benchmarks.",
+ "highlights": [
+  "A paper removes the feed-forward layer using persistent memory vectors.",
+  "The model consists solely of attention layers.",
+  "It reports benefits on character and word-level benchmarks."
+ ]
+}

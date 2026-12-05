@@ -1,47 +1,17 @@
 {
- "generated_at": "2026-12-05T17:00:53+00:00",
+ "generated_at": "2026-12-05T23:01:09+00:00",
  "stories": [
   {
-   "id": "df022766e46f",
-   "title": "Claude refuses to share information on Dario Amodei's wife",
-   "source": "Hacker News",
-   "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/"
+   "id": "057a68bedb7d",
+   "title": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC",
+   "source": "Techmeme",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography"
   },
   {
-   "id": "ed35f610d71a",
-   "title": "OpenAI's mcpfs",
-   "source": "TLDR AI",
-   "url": "https://github.com/openai/mcpfs"
-  },
-  {
-   "id": "f93e35d5140e",
-   "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+   "id": "8a9f9a8a450e",
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
    "source": "Hacker News",
-   "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/"
-  },
-  {
-   "id": "3a15224337b1",
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "source": "Hacker News",
-   "url": "https://mistral.ai/products/vibe/"
-  },
-  {
-   "id": "8b958b94cb3e",
-   "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
-   "source": "Hacker News",
-   "url": "https://github.com/jiaminres/drop-the-ffn"
-  },
-  {
-   "id": "075f3a66a1bb",
-   "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50773852"
-  },
-  {
-   "id": "263bf8e9193c",
-   "title": "AI data centers are paying up to 20x more than homebuilders for land",
-   "source": "Hacker News",
-   "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo"
+   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
   },
   {
    "id": "5afa80806176",
@@ -50,46 +20,100 @@
    "url": "https://kidger.site/thoughts/just-know-stuff/"
   },
   {
-   "id": "5f2912b44213",
-   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "id": "54519001dab5",
+   "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
    "source": "Hacker News",
-   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442"
+   "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/"
   },
   {
-   "id": "3979f40252df",
-   "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+   "id": "b045414894c3",
+   "title": "Vagueposting Is Fueling Encryption Panic",
    "source": "Hacker News",
-   "url": "https://gitvolt.com/"
+   "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
   },
   {
-   "id": "5fc210a2f107",
-   "title": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady",
+   "id": "3f169c303eae",
+   "title": "Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
+   "source": "Hacker News",
+   "url": "https://github.com/haschka/qe"
+  },
+  {
+   "id": "223bef8f3e9a",
+   "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+   "source": "Hacker News",
+   "url": "https://ibexlang.org/polars.html"
+  },
+  {
+   "id": "87b8690a67b1",
+   "title": "All-Attention Transformer",
+   "source": "Hacker News",
+   "url": "https://arxiv.org/abs/1907.01470"
+  },
+  {
+   "id": "3feffea9a2bb",
+   "title": "13 Years' Data Fuels NASA's Prithvi AI Model",
+   "source": "Hacker News",
+   "url": "https://quantumzeitgeist.com/nasa-prithvi-ai-years-data/"
+  },
+  {
+   "id": "0d7fbcaa5598",
+   "title": "AI is to academic research what the tractor was to farming",
+   "source": "Hacker News",
+   "url": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/"
+  },
+  {
+   "id": "c467c3b42238",
+   "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
+   "source": "Hacker News",
+   "url": "https://arxiv.org/abs/2612.02638"
+  },
+  {
+   "id": "811a833cd24a",
+   "title": "Collection of AI-checked math and CS formalizations in Lean 4",
+   "source": "Hacker News",
+   "url": "https://github.com/google-deepmind/formal-papers"
+  },
+  {
+   "id": "50b3f307337f",
+   "title": "What local AI setups run on your hardware? (206 real builds)",
+   "source": "Hacker News",
+   "url": "https://localusecases.com/"
+  },
+  {
+   "id": "2a05f91198cc",
+   "title": "Agentic Action-Channel Steganography",
+   "source": "Hacker News",
+   "url": "https://glthr.com/agentic-action-channel-steganography"
+  },
+  {
+   "id": "2e0d90ca178a",
+   "title": "Sieve-df: a Rust fuzzer for LLM structured-output engines (llguidance, outlines)",
+   "source": "Hacker News",
+   "url": "https://github.com/Flotrpy/sieve-df"
+  },
+  {
+   "id": "4dd73197268c",
+   "title": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12%",
    "source": "Techmeme",
-   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly"
   },
   {
-   "id": "e0fbe3b03e6f",
-   "title": "Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)",
-   "source": "Pluralistic",
-   "url": "https://pluralistic.net/2026/12/05/thank-you-come-again/"
+   "id": "f984e94878b8",
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
   },
   {
-   "id": "f014ce3cf886",
-   "title": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally",
+   "id": "da9dd192731b",
+   "title": "OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement",
+   "source": "Daring Fireball",
+   "url": "https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/"
+  },
+  {
+   "id": "fa778dae5d36",
+   "title": "this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjM4NDUxNSwiZXhwIjoxNzk2OTg5MzE1LCJhcnRpY2xlSWQiOiJUUEhYR0xLSVAzSUMwMCIsImJjb25uZWN0SWQiOiIzODVFNEE2NEJBNTU0QzA5OTAyRTE3QzM2MjM4OTBBRSJ9.AqEElLXzBPvlfc1C2c8706o5Hf6wJGw3lHG3O6pHw7g"
-  },
-  {
-   "id": "205fc078f3e5",
-   "title": "As the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps",
-   "source": "Techmeme",
-   "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html?unlocked_article_code=1.VlE.CoXB.UEmyowqsKF1V&smid=url-share"
-  },
-  {
-   "id": "d27875c10362",
-   "title": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\"",
-   "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger"
+   "url": "https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm"
   }
  ]
 }

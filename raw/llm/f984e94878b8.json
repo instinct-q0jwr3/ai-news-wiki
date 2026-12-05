@@ -1,0 +1,11 @@
+{
+ "id": "f984e94878b8",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Simon Willison quotes the joint statement from OpenAI and Anthropic on recent advances in cryptography: while testing unreleased models, researchers at both companies separately found weaknesses in some of the cryptography that protects the internet. The quoted text says the weaknesses are in the underlying mathematics and have always existed, do not affect NIST's post-quantum standards and are not an immediate threat.",
+ "highlights": [
+  "Willison quotes the joint cryptography statement.",
+  "Both labs found the weaknesses separately in unreleased models.",
+  "The statement says NIST post-quantum standards are unaffected."
+ ]
+}

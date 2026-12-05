@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-06",
+ "date": "2026-12-06",
+ "status": "provisional",
+ "reserve": "3feffea9a2bb",
+ "picks": [
+  {
+   "id": "54519001dab5",
+   "front": "Policy",
+   "source": "xda-developers.com",
+   "why": "XDA on the December 2 statement by the NSA, CISA and the ONCD that frontier AI companies privately disclosed cryptographic weaknesses found while testing unreleased models; read in full, it relays the agencies' characterization, not the technical details."
+  },
+  {
+   "id": "811a833cd24a",
+   "front": "Science",
+   "source": "github.com",
+   "why": "Google DeepMind's Formal Papers repository of AI-generated, machine-checked Lean 4 formalizations of mathematics and computer science; read in full, the checks are machine-verified and the generation pipeline is the lab's own."
+  },
+  {
+   "id": "c467c3b42238",
+   "front": "Society",
+   "source": "arxiv.org",
+   "why": "The mass-profiling paper whose agent matches professional investigators at 18 times lower cost using only publicly queryable sources; read in full, the cost figure is the authors' own comparison on consenting volunteers."
+  },
+  {
+   "id": "87b8690a67b1",
+   "front": "Models",
+   "source": "arxiv.org",
+   "why": "The All-Attention Transformer proposal, a model built solely of attention layers augmented with persistent memory vectors; read in full, it is a preprint and the comparisons are the authors'."
+  },
+  {
+   "id": "3f169c303eae",
+   "front": "Models",
+   "source": "github.com",
+   "why": "The Qe repository's CPU-only inference engine for Qwen3.8-Flash-Next, hand-tuned to one Intel Core Ultra 7 265 with 128 GB of DDR5; read in full, the speed claims are the author's own measurements."
+  }
+ ]
+}
