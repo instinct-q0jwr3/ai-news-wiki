@@ -1,0 +1,11 @@
+{
+ "id": "3a15224337b1",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Mistral's product page presents Vibe, a coding agent aimed at long-horizon tasks on large codebases, with downloads for macOS, Windows and mobile. Its showcased example answers a red-team report about an SSRF chain against an EC2 document-preview service, walking through the instance-metadata credential theft, the CloudTrail query to confirm it and the fix order. The capabilities shown are Mistral's own demo.",
+ "highlights": [
+  "Mistral presents Vibe, a coding agent for long-horizon tasks on large codebases.",
+  "The demo walks through an SSRF-to-metadata credential theft and its CloudTrail confirmation.",
+  "The example and capabilities are Mistral's own."
+ ]
+}

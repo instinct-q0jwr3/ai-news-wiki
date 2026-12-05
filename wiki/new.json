@@ -1,29 +1,95 @@
 {
- "generated_at": "2026-12-05T10:59:32+00:00",
+ "generated_at": "2026-12-05T17:00:53+00:00",
  "stories": [
   {
-   "id": "5aee78753b9d",
-   "title": "OpenAI hasn't proved P=BQP",
+   "id": "df022766e46f",
+   "title": "Claude refuses to share information on Dario Amodei's wife",
    "source": "Hacker News",
-   "url": "https://twitter.com/markchen90/status/2129032404861907422"
+   "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/"
   },
   {
-   "id": "31b0ee9400a7",
-   "title": "Quoting Lawrence Lessig",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
+   "id": "ed35f610d71a",
+   "title": "OpenAI's mcpfs",
+   "source": "TLDR AI",
+   "url": "https://github.com/openai/mcpfs"
   },
   {
-   "id": "bdf3868371f5",
-   "title": "Japanese chip substrate maker and Nvidia supplier Ibiden plans to set up four new factories, expected to begin operating from 2030, with a ~$12.5B investment",
+   "id": "f93e35d5140e",
+   "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+   "source": "Hacker News",
+   "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/"
+  },
+  {
+   "id": "3a15224337b1",
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "source": "Hacker News",
+   "url": "https://mistral.ai/products/vibe/"
+  },
+  {
+   "id": "8b958b94cb3e",
+   "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+   "source": "Hacker News",
+   "url": "https://github.com/jiaminres/drop-the-ffn"
+  },
+  {
+   "id": "075f3a66a1bb",
+   "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50773852"
+  },
+  {
+   "id": "263bf8e9193c",
+   "title": "AI data centers are paying up to 20x more than homebuilders for land",
+   "source": "Hacker News",
+   "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo"
+  },
+  {
+   "id": "5afa80806176",
+   "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+   "source": "Hacker News",
+   "url": "https://kidger.site/thoughts/just-know-stuff/"
+  },
+  {
+   "id": "5f2912b44213",
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "source": "Hacker News",
+   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442"
+  },
+  {
+   "id": "3979f40252df",
+   "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+   "source": "Hacker News",
+   "url": "https://gitvolt.com/"
+  },
+  {
+   "id": "5fc210a2f107",
+   "title": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady",
    "source": "Techmeme",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity"
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
   },
   {
-   "id": "091a3278cc49",
-   "title": "Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China",
+   "id": "e0fbe3b03e6f",
+   "title": "Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)",
+   "source": "Pluralistic",
+   "url": "https://pluralistic.net/2026/12/05/thank-you-come-again/"
+  },
+  {
+   "id": "f014ce3cf886",
+   "title": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review"
+   "url": "https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjM4NDUxNSwiZXhwIjoxNzk2OTg5MzE1LCJhcnRpY2xlSWQiOiJUUEhYR0xLSVAzSUMwMCIsImJjb25uZWN0SWQiOiIzODVFNEE2NEJBNTU0QzA5OTAyRTE3QzM2MjM4OTBBRSJ9.AqEElLXzBPvlfc1C2c8706o5Hf6wJGw3lHG3O6pHw7g"
+  },
+  {
+   "id": "205fc078f3e5",
+   "title": "As the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps",
+   "source": "Techmeme",
+   "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html?unlocked_article_code=1.VlE.CoXB.UEmyowqsKF1V&smid=url-share"
+  },
+  {
+   "id": "d27875c10362",
+   "title": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\"",
+   "source": "Techmeme",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger"
   }
  ]
 }

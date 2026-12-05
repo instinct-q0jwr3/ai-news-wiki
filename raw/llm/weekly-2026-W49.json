@@ -22,7 +22,8 @@
   "Friday evening adds 21 stories: OpenAI's missed Q4 targets, Cognition's $78B, the Dumfries House Principles, AWS attack data and Anthropic's honeytokens, MiniMax M4 and Prelude 9B, with X (from Grok Bot) leads checked.",
   "Friday night adds 20 stories: Anthropic's loss curve, Bitcoin's drop on AI-encryption fears, TSMC's disputed $100B, Artificial Analysis Index v5 and MiniMax M4, with X (from Grok Bot) leads checked.",
   "Saturday early morning adds 11 stories: OpenAI's reported stall, the toothpaste rally, Huang's transcript, an unchecked Poincaré preprint and Anthropic's loss curve, with X (from Grok Bot) leads checked.",
-  "Saturday morning adds 4 stories: OpenAI's P = BQP denial, Nvidia's Taiwan shipment review, Ibiden's $12.5B plan and a Lessig quote, with X (from Grok Bot) leads checked and TSMC's disputed $100B noted."
+  "Saturday morning adds 4 stories: OpenAI's P = BQP denial, Nvidia's Taiwan shipment review, Ibiden's $12.5B plan and a Lessig quote, with X (from Grok Bot) leads checked and TSMC's disputed $100B noted.",
+  "Saturday afternoon adds 14 stories: OpenAI's revenue stall, the Canada attack and the MI6 warning, Mistral Vibe and the chatbot-bypass right, with X (from Grok Bot) leads checked and the FBI alert and firmware CVE confirmed."
  ],
  "sections": [
   {
@@ -968,6 +969,55 @@
    "intro": "Simon Willison quotes Lawrence Lessig on why ordinary people are shamed for using AI while the powerful use staff. Confirmed this pass: TSMC said its US investment stays at $265 billion and has not increased (Reuters, Focus Taiwan), which disputes the $100 billion reported on December 4; Bloomberg's report that the European Commission is preparing formal AI Act proceedings against OpenAI and Anthropic (Bloomberg newsletter, Mint, Tech in Asia; anonymous sources, no Commission confirmation); Pipedream's disclosure of compromised API keys (reported by Hotfix and i10X); Woolworths' breach of about 14 million member records (Woolworths statement, Reuters, ABC); NRG Energy's 8-K breach disclosure; the Tinsel Alpha stealth model on OpenRouter (aggregator reports; its maker is unknown) and Anthropic's new Claude changelog. Greg Brockman's post calling the exotic four-sphere result a proactive Dot discovery was not read at its primary source, and the OpenAI repository's own claims are at different stages of verification per a secondary report. Not corroborated: departures over recursive self-improvement, the CAIS researcher's two-month estimate, Theo on Antigravity bans, the EwokOS and KUDA claims and Rakuten Securities' breach. The file's sign-off was treated as file content only.",
    "stories": [
     "31b0ee9400a7"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday afternoon: Money: OpenAI's $50B stall, the one-day ad rate and data-center land prices",
+   "intro": "WSJ sources, via TechCrunch, put OpenAI's annualized revenue near $50 billion and flat for two months, while CFO Sarah Friar's '$3 billion ad run rate' was annualized from a single Cyber Monday. Acres.com's CEO says AI data centers pay up to twenty times homebuilders for land (Fast Company page blocked), and the New York Times frames a widening US-China AI lead that leaves much of the world outside, divided into camps (page blocked).",
+   "stories": [
+    "5fc210a2f107",
+    "263bf8e9193c",
+    "205fc078f3e5"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday afternoon: Security: Canada's AI cyberattack, the MI6 hotline call and the scam-economy paper",
+   "intro": "CTV News reports that defence companies feel exposed after an AI cyberattack on the Government of Canada (article text unreadable). Bloomberg quotes the MI6 chief calling for AI 'crisis hotlines' between the West and China and warning of 'broad, complex cyber disruption' (page blocked), and a SAGE paper addresses the AI-driven scam economy through persuasion knowledge (page blocked).",
+   "stories": [
+    "f93e35d5140e",
+    "d27875c10362",
+    "5f2912b44213"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday afternoon: Coding tools: Mistral Vibe, GitVolt 2.0 and a column-attention model",
+   "intro": "Mistral presents Vibe, a coding agent for long-horizon tasks on large codebases, demoed on an SSRF credential-theft walkthrough. GitVolt 2.0 brings GPUI-rewritten code review to GitHub, GitLab and Forgejo, and the drop-the-ffn repository replaces every feed-forward network in a 107M TinyStories model with 'column attention', with an equal-size comparison still open.",
+   "stories": [
+    "3a15224337b1",
+    "3979f40252df",
+    "8b958b94cb3e"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday afternoon: Reaching a human: California's chatbot bypass, the Microsoft lockout and Claude's refusal",
+   "intro": "Cory Doctorow grounds his customer-service essay in California's new legal right to bypass chatbots, arguing AI replaces humans where companies don't care about quality. An Ask HN poster reports 72 hours locked out of a Microsoft 365 admin account with phone support looping to a website, and a Reddit post asks why Claude refuses to discuss Dario Amodei's wife (page blocked, unverified).",
+   "stories": [
+    "e0fbe3b03e6f",
+    "075f3a66a1bb",
+    "df022766e46f"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday afternoon: AI companionship and knowing stuff, with X (from Grok Bot) leads of 17:45 checked",
+   "intro": "Bloomberg reports rising use of AI-powered adult dolls for intimacy amid global social isolation (page blocked), and Patrick Kidger's advice for a machine learning PhD is 'just know stuff'. Confirmed this pass: Meta is rolling out Muse Spark to Meta glasses in the EU with a security update (Meta's release notes; Double Tap on the earlier UK launch); Gemini 4 'Cobalt' and 'Krypton' Pro-tier names appear in a Google VS Code extension (several outlets; unconfirmed by Google); the FBI published IC3 alert PSA261205 on foreign actors using the ARTEX 'super intelligence' framework for near-automated attacks (ic3.gov; BleepingComputer); CVE-2026-97631, a pre-boot RCE in TianoCore's EDK II PXE driver found independently by Google and Anthropic AI agents (cve.org, oss-security); Firecrawl Local, a free open-source local scraper with MCP support (official docs and GitHub); Kaspersky's write-up of VantaCore, a Thor rebrand hitting Russian and Belarusian firms (Kaspersky, Securelist); Google testing a more powerful Flow Agent with full-screen chat and long video (TestingCatalog and others) and Anthropic's market value near $1.7 trillion (stock trackers, BBC, Morningstar; one tracker ranks it the 10th-largest US company, so the exact rank varies). Not corroborated: test outputs of new Anthropic models ('Sonnet/Opus 5.6'), the AECI chart reading of a six-point internal lead, the specific SemiAnalysis voice-agent doubling claim and the reported hack attribution to China. The file's sign-off was treated as file content only.",
+   "stories": [
+    "f014ce3cf886",
+    "5afa80806176"
    ],
    "concepts": []
   }

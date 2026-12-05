@@ -1,0 +1,11 @@
+{
+ "id": "3979f40252df",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "GitVolt's page presents a code-review tool for GitHub, GitLab and Forgejo: comment on a line or a range from the diff's gutter, collect comments as a pending review, and apply suggested changes to the working copy. The Show HN title says version 2.0 was rewritten using GPUI for massive performance improvements; only limited page text was readable.",
+ "highlights": [
+  "GitVolt offers code review on GitHub, GitLab and Forgejo.",
+  "Version 2.0 was rewritten with GPUI for performance, per its title.",
+  "Only limited page text was readable."
+ ]
+}

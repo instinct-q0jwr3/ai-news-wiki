@@ -1,0 +1,11 @@
+{
+ "id": "8b958b94cb3e",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The drop-the-ffn repository describes a 107M-parameter language model that replaces the static feed-forward network in all eight Transformer blocks with 'column attention', where each token uses its own activations to mix its 512 channels. At step 62,500 the model had seen about 819 million next-token targets, and the README compares its perplexity with the official TinyStories checkpoint closest in parameter count, while noting its model has 36.2% more parameters and differs in depth and training history. Weights and a CPU generation script are included; an equal-size comparison is still open.",
+ "highlights": [
+  "A 107M model replaces every FFN with 'column attention'.",
+  "The README compares perplexity with the closest TinyStories checkpoint.",
+  "The author notes a 36.2% parameter edge; equal-size comparison is open."
+ ]
+}
