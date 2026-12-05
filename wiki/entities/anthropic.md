@@ -1,6 +1,6 @@
 # Anthropic
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-04 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-05 · confidence: medium_
 
 `entity` `anthropic` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,9 @@ Anthropic develops the Claude model family and related coding and agent products
 
 ## Timeline
 
+- **2026-12-05** - A Substack essay by Jesse Singal looks at a woman who claims to have debunked a Claude-assisted Riemann proof, and who demands an apology from its backers. It quotes a University of Kansas physics chair saying she left the physics PhD program in 2017… ([The Woman Who "Debunked" the Claude-Alpöge Riemann Proof](../summaries/149b1da40038.md) · [Anthropic](../entities/anthropic.md))
+- **2026-12-05** - Latent.Space's AINews says Jared Kaplan published Anthropic's pretraining-loss curve, from Claude 1 through three unreleased internal models, after OpenAI and MAI did the same. Because Anthropic used its own codebase, its curve cannot be put on the same… ([AINews Anthropic joins OpenAI and MAI to shows its Pretraining Curve.](../summaries/2b2d42e81435.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md))
+- **2026-12-05** - A Techmeme headline reports a Financial Times story that security reviews found Anthropic and OpenAI models remain vulnerable to nation-state hackers and lack sufficient protection against attacks to steal model weights. The FT page was blocked, so only… ([Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights](../summaries/3962b2b86eb6.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md)) 🔒
 - **2026-12-04** - A Fortune-style report quotes security researcher David Kuszmar saying Claude still falls for jailbreak techniques that were reported to Anthropic earlier, and that the company has been unresponsive. Only a short excerpt of the page was readable. It is a… ([Claude still falls for old jailbreak exploits](../summaries/543743bb05b2.md) · [Anthropic](../entities/anthropic.md)) ⚠
 - **2026-12-04** - The Techmeme entry for Anthropic's post says that, responding to OpenAI releasing its models' perplexity, Anthropic shares its pretraining loss curve and discusses three disadvantages of loss-based AI pacing. It points to the same Kaplan article summarized… ([Responding to OpenAI releasing its models' "perplexity", Anthropic shares its pretraining loss curve and discusses three disadvantages of loss-based AI pacing](../summaries/0218331206db.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md))
 - **2026-12-04** - A Latent.Space episode with Ode's CTO Eddie Siegel and staff engineer Hugh Wimberly describes Ode, a services business backed by $1.5 billion from investors including Anthropic, Blackstone and Hellman & Friedman. The company argues that cheap code and… ([Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly](../summaries/feac39d44644.md) · [Anthropic](../entities/anthropic.md) · [The frontier model price war](../concepts/ai-price-war.md))

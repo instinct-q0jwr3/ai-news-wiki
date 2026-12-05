@@ -20,7 +20,8 @@
   "Friday early morning adds 11 stories: Cognition's $78B, OpenAI's flat $50B run rate, Anthropic's Nasdaq-100 date, DoorDash's AI-assisted breach and Alibaba's open Qwen4-35B-A3B, with X (from Grok Bot) leads checked.",
   "Friday late morning adds 8 stories: Gates's open letter to Congress, tighter China chip export rules, TeraWulf's Anthropic data-center financing and Panthalassa's wave-powered plant, with X (from Grok Bot) leads checked.",
   "Friday evening adds 21 stories: OpenAI's missed Q4 targets, Cognition's $78B, the Dumfries House Principles, AWS attack data and Anthropic's honeytokens, MiniMax M4 and Prelude 9B, with X (from Grok Bot) leads checked.",
-  "Friday night adds 20 stories: Anthropic's loss curve, Bitcoin's drop on AI-encryption fears, TSMC's $100B, Artificial Analysis Index v5 and MiniMax M4, with X (from Grok Bot) leads checked."
+  "Friday night adds 20 stories: Anthropic's loss curve, Bitcoin's drop on AI-encryption fears, TSMC's $100B, Artificial Analysis Index v5 and MiniMax M4, with X (from Grok Bot) leads checked.",
+  "Saturday early morning adds 11 stories: OpenAI's reported stall, the toothpaste rally, Huang's transcript, an unchecked Poincaré preprint and Anthropic's loss curve, with X (from Grok Bot) leads checked."
  ],
  "sections": [
   {
@@ -909,6 +910,45 @@
    "intro": "Artificial Analysis's own page confirms MiniMax-M4 at 47. Also confirmed this pass: Anthropic's loss curve (Anthropic's post, Techmeme, Hacker News), GLM-5.4 at 42 (Artificial Analysis page), Copilot Fusion leading the Coding Agent Index at 60 (secondary outlets repeating Artificial Analysis), Chrome blocking ECDSA P-256 CA certificates (BleepingComputer, Ars Technica, Google), the G.SKILL site compromise (BleepingComputer), CISA adding three flaws to KEV (secondary outlets; the catalog was not read) and Bedrock's cost controls (AWS announced them on 1 December). Not corroborated: the 186.3 versus 179.4 reading of Anthropic's chart, the 'generational' leap for unreleased Anthropic models, rumors that OpenAI proved P = BQP and that elliptic-curve cryptography could fall within months (anonymous claims relayed by Martin Shkreli, no confirmation), the Apache mod_http2 exploitation report, Osiris's NXTDIGITAL claim, Grok phone calls, Claude desktop changes, Ergo's Agent Arena score, Chollet's TensorFlow-to-JAX figures and several opinion threads. The file's sign-off was treated as file content only.",
    "stories": [
     "15358e48a494"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday early morning: Math and discovery: OpenAI's Poincaré preprint, a constant-weight code and a Riemann claim",
+   "intro": "A Hacker News item points to a December 4 OpenAI preprint on exotic four-spheres that its title says disproves the smooth four-dimensional Poincaré conjecture; the PDF was not readable and the claim is unchecked. An OpenAI Dot reportedly found a 633-word constant-weight code, a lower bound the author says was fully checked, and Jesse Singal covers a woman who claims to have debunked a Claude-assisted Riemann proof.",
+   "stories": [
+    "11be5fea46fe",
+    "c767b1a76a5a",
+    "149b1da40038"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday early morning: Money and markets: OpenAI's stall, the toothpaste rally and Bitcoin's slide",
+   "intro": "The Los Angeles Times, running Bloomberg, says OpenAI is about 20% behind its Q4 revenue target at $50 billion annualized (WSJ, unnamed sources), and Fortune names the investor rotation into consumer staples the toothpaste rally. A Bloomberg headline puts Bitcoin below $42,000 on AI-encryption fears; the page was blocked and the figure is unchecked.",
+   "stories": [
+    "13a1ac0a052d",
+    "b3774ee028c3",
+    "f4514e838840"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday early morning: Nvidia, security reviews and AI politics: Huang's transcript, frontier-lab security and free will",
+   "intro": "NBC News reports the House committee's release of Jensen Huang's 253-page closed-door transcript, with the committee's characterizations of his answers. A Financial Times headline says security reviews found Anthropic and OpenAI vulnerable to nation-state theft of model weights, and an Axios headline covers a clash over human free will; both pages were blocked. A LessWrong post uses the Huang case to discuss how Twitter spreads claims.",
+   "stories": [
+    "a823618b39b5",
+    "3962b2b86eb6",
+    "ae4a503592df",
+    "dcdf973be2e7"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday early morning: Anthropic's loss curve in AINews, with X (from Grok Bot) leads of 05:45 checked",
+   "intro": "Latent.Space's AINews covers Anthropic's pretraining-loss curve and the Qwen4-35B-A3B launch. Confirmed this pass: OpenAI's Dan Roberts denying the P = BQP rumor (secondary outlets TokenPost and CoinScreamer; his post was not read), Nvidia's late 10-Q with material weaknesses (Axios and the SEC filing), the NYT attribution of the government hacks to China-linked hackers using Artex (The Verge, Fox News), the easyDNS breach (Channel Insider), AWS Credential Daemon (AWS Security Blog), Mozilla's post-quantum transition (Mozilla blog, The Register) and NVIDIA's NIM tuning on 37 open models (NVIDIA blog, which reports up to 2x; one outlet reports a 1.39x average). Not corroborated: the Poincaré disproof and the report that the P = BQP rumor began as a false positive, Alibaba's Wan 4.0 on Higgsfield Arena, Arena's weekly index numbers, Theo's T3 Code token figures, the iPhone 18 Pro benchmark, Amazon's Trainium3 1.8x claim, Datasette Lite and Mollick's Muse Charm impressions. The file's sign-off was treated as file content only.",
+   "stories": [
+    "2b2d42e81435"
    ],
    "concepts": []
   }

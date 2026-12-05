@@ -1,65 +1,17 @@
 {
- "generated_at": "2026-12-04T22:58:06+00:00",
+ "generated_at": "2026-12-05T04:58:31+00:00",
  "stories": [
   {
-   "id": "543743bb05b2",
-   "title": "Claude still falls for old jailbreak exploits",
+   "id": "c767b1a76a5a",
+   "title": "My OpenAI Dot made a discovery without me asking",
    "source": "Hacker News",
-   "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+   "url": "https://echo.ls/dots-cwc/"
   },
   {
-   "id": "0218331206db",
-   "title": "Responding to OpenAI releasing its models' \"perplexity\", Anthropic shares its pretraining loss curve and discusses three disadvantages of loss-based AI pacing",
-   "source": "Techmeme",
-   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
-  },
-  {
-   "id": "a75c41c88686",
-   "title": "C64 3D first person game written in assembly by an LLM",
+   "id": "11be5fea46fe",
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
    "source": "Hacker News",
-   "url": "https://github.com/needlestack/lest-c64"
-  },
-  {
-   "id": "984e5735bda2",
-   "title": "Ask HN: What non-AI products are you working on?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50760079"
-  },
-  {
-   "id": "b4afe3056131",
-   "title": "Who Is Accountable for the Acts of AI Systems?",
-   "source": "Hacker News",
-   "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility"
-  },
-  {
-   "id": "19bf86df3051",
-   "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
-   "source": "Hacker News",
-   "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
-  },
-  {
-   "id": "15358e48a494",
-   "title": "Minimax M4 Benchmarks on Artificial Analysis",
-   "source": "Hacker News",
-   "url": "https://artificialanalysis.ai/models/minimax-m4"
-  },
-  {
-   "id": "fb8ec23411c3",
-   "title": "Show HN: Plastic disk force chain simulator",
-   "source": "Hacker News",
-   "url": "https://forcechains.jkool.dev/"
-  },
-  {
-   "id": "935ad0578b35",
-   "title": "AI may not be a bubble. But the way we're financing it might be",
-   "source": "Hacker News",
-   "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html"
-  },
-  {
-   "id": "feec9c124537",
-   "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-   "source": "Hacker News",
-   "url": "https://offlaneai.com/"
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
   },
   {
    "id": "a57b5b7ecf6b",
@@ -68,58 +20,58 @@
    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
   },
   {
-   "id": "0b8303eceebd",
-   "title": "YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of \"low-effort music\" that is pulling \"money away from human artists\"",
+   "id": "149b1da40038",
+   "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
+   "source": "Hacker News",
+   "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman"
+  },
+  {
+   "id": "ae4a503592df",
+   "title": "AI leaders clash over surrendering human free will",
+   "source": "Hacker News",
+   "url": "https://www.axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will"
+  },
+  {
+   "id": "13a1ac0a052d",
+   "title": "OpenAI growth stalls, reigniting fears about the AI boom",
+   "source": "Hacker News",
+   "url": "https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom"
+  },
+  {
+   "id": "b3774ee028c3",
+   "title": "Wall St has new name for dotcom-bubble-bursting playbook: 'The toothpaste rally'",
+   "source": "Hacker News",
+   "url": "https://fortune.com/2026/12/04/toothpaste-rally-consumer-staples-ai-selloff-buffett-indicator/"
+  },
+  {
+   "id": "dcdf973be2e7",
+   "title": "The human centipede that is AI Twitter",
+   "source": "Hacker News",
+   "url": "https://www.lesswrong.com/posts/Ctia6zyXF69N3tzhv/the-vast-human-centipede-that-is-ai-twitter"
+  },
+  {
+   "id": "f4514e838840",
+   "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+   "source": "Hacker News",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears"
+  },
+  {
+   "id": "a823618b39b5",
+   "title": "The House Foreign Affairs Committee says Jensen Huang \"claims to lack basic knowledge of Megaspeed\" and refuses to repeat previous denials of AI chip smuggling",
    "source": "Techmeme",
-   "url": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2"
+   "url": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897"
   },
   {
-   "id": "974f0cbbbf5b",
-   "title": "November sponsors-only newsletter",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/4/november/"
-  },
-  {
-   "id": "31a53875f4d0",
-   "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+   "id": "2b2d42e81435",
+   "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
    "source": "Latent.Space",
-   "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/"
+   "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
   },
   {
-   "id": "62035991d6e0",
-   "title": "China-affiliated hackers using AI tool Artex are most likely responsible for some recent hacks of government systems, including at the CIA and the FBI",
+   "id": "3962b2b86eb6",
+   "title": "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights",
    "source": "Techmeme",
-   "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html?unlocked_article_code=1.VVE.F9A1.uDTis9Mj9gtK&smid=url-share"
-  },
-  {
-   "id": "6a199446cb6f",
-   "title": "An Anthropic co-founder says people overestimate Claude's training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold",
-   "source": "Techmeme",
-   "url": "https://x.com/sam_mccandlish"
-  },
-  {
-   "id": "feac39d44644",
-   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-   "source": "Latent.Space",
-   "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
-  },
-  {
-   "id": "e519b92f8d5f",
-   "title": "TSMC announces another $100B investment at the groundbreaking ceremony for the fifth phase of its Phoenix campus, where it began producing chips for AI in 2024",
-   "source": "Techmeme",
-   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
-  },
-  {
-   "id": "30bd7134ed03",
-   "title": "Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" as its north star ahead of its IPO, asks staff to focus on growing revenue",
-   "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjQxMjE1MiwiZXhwIjoxNzk3MDE2OTUyLCJhcnRpY2xlSWQiOiJUUEhYQ0JSMjRVODMwMCIsImJjb25uZWN0SWQiOiJFODA3NUYyRkZGMjA0NUI2QTlEQzA5M0EyQTdEQTE4NiJ9.koR15TdIOISc4hHkIkmHhjaFKX0GrnKdaW6HOq-aE28"
-  },
-  {
-   "id": "5158cd3b0bd6",
-   "title": "Nvidia didn't file 10-Q after identifying \"material weaknesses in its internal control over financial reporting\"; it is investigating Ajay Puri's relationship",
-   "source": "Techmeme",
-   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?st=WcNT8a"
+   "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3"
   }
  ]
 }

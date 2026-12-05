@@ -1,6 +1,6 @@
 # NVIDIA
 
-_type: organization · created: 2026-09-20 · updated: 2026-12-04 · confidence: medium_
+_type: organization · created: 2026-09-20 · updated: 2026-12-05 · confidence: medium_
 
 `entity` `nvidia` `agentic-systems` `ai-policy-regulation` `ai-price-war` `ai-safety-incidents`
 
@@ -10,6 +10,7 @@ NVIDIA supplies the GPUs, networking and software behind most frontier AI traini
 
 ## Timeline
 
+- **2026-12-05** - NBC News reports that the House Foreign Affairs Committee released the 253-page transcript of Nvidia CEO Jensen Huang's closed-door testimony, which lawmakers called not satisfactory. The committee says Huang said he did not recall or did not know 122… ([The House Foreign Affairs Committee says Jensen Huang "claims to lack basic knowledge of Megaspeed" and refuses to repeat previous denials of AI chip smuggling](../summaries/a823618b39b5.md) · [NVIDIA](../entities/nvidia.md) · [Small and specialist models](../concepts/small-specialist-models.md))
 - **2026-12-04** - A Techmeme headline reports a Wall Street Journal story that Nvidia did not file its 10-Q after identifying material weaknesses in its internal control over financial reporting, and is investigating Ajay Puri's relationship. The WSJ page was blocked, so… ([Nvidia didn't file 10-Q after identifying "material weaknesses in its internal control over financial reporting"; it is investigating Ajay Puri's relationship](../summaries/5158cd3b0bd6.md) · [NVIDIA](../entities/nvidia.md)) 🔒
 - **2026-12-04** - The Techmeme headline, citing Bloomberg, says Congress is nearing tighter AI chip and chipmaking tool export rules for China, with Sen. Tim Scott backing adding three bills to a must-pass defense package. Bloomberg blocked access; an Investing.com… ([US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-pass defense package](../summaries/30f2af96d591.md) · [NVIDIA](../entities/nvidia.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md)) 🔒
 - **2026-12-03** - The Techmeme headline, citing Forbes, says Jensen Huang blamed a complicated supply chain for Nvidia chips reaching China, saying leakages happen down the road from customers' customer's customer. Forbes blocked access, but TechCrunch, DW and the BBC… ([Jensen Huang blames a "complicated supply chain" for Nvidia chips reaching China, says "leakages" happen "down the road from our customers' customer's customer"](../summaries/69da894830e7.md) · [NVIDIA](../entities/nvidia.md)) ⚠

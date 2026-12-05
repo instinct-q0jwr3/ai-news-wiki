@@ -1,6 +1,6 @@
 # Jensen Huang is set to testify about Alice Huang and Nvidia's China sales at closed-door House hearings on Tuesday and a public Senate hearing on Thursday
 
-_type: news-summary · created: 2026-11-30 · updated: 2026-12-04 · confidence: high_
+_type: news-summary · created: 2026-11-30 · updated: 2026-12-05 · confidence: high_
 
 `techmeme` `nvidia` `ai-policy-regulation`
 

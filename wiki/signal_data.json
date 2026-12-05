@@ -3634,9 +3634,65 @@
    }
   ],
   "reserve": "8a2d4e91826d",
-  "status": "provisional",
+  "status": "final",
   "thin": 6,
   "total": 60,
   "unreadable": 4
+ },
+ "2026-12-05": {
+  "ok": 8,
+  "paywall": 2,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Policy",
+    "id": "a823618b39b5",
+    "minutes": 8,
+    "source": "nbcnews.com",
+    "title": "The House Foreign Affairs Committee says Jensen Huang \"claims to lack basic knowledge of Megaspeed\" and refuses to repeat previous denials of AI chip smuggling",
+    "why": "NBC News on the House committee's release of Jensen Huang's 253-page closed-door transcript; read in full, the characterizations of his answers are the committee's, and the transcript itself was not read."
+   },
+   {
+    "cat": "ok",
+    "front": "Business",
+    "id": "13a1ac0a052d",
+    "minutes": 5,
+    "source": "latimes.com",
+    "title": "OpenAI growth stalls, reigniting fears about the AI boom",
+    "why": "The Los Angeles Times, running Bloomberg, on OpenAI trailing its Q4 revenue goal at about $50 billion annualized after a sluggish GPT-6.2 debut; read in full, it rests on the WSJ's unnamed sources."
+   },
+   {
+    "cat": "ok",
+    "front": "Science",
+    "id": "c767b1a76a5a",
+    "minutes": 4,
+    "source": "echo.ls",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "why": "A dialogue post saying an OpenAI Dot found a 633-word constant-weight code above the listed 630; read in full, it is the author's own account of a lower bound, not a proof or an independent check."
+   },
+   {
+    "cat": "ok",
+    "front": "Models",
+    "id": "2b2d42e81435",
+    "minutes": 35,
+    "source": "latent.space",
+    "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+    "why": "Latent.Space's AINews on Anthropic publishing its pretraining-loss curve after OpenAI and MAI; read in full, the curves use different test sets and the comparisons are the newsletter's reading."
+   },
+   {
+    "cat": "ok",
+    "front": "Society",
+    "id": "149b1da40038",
+    "minutes": 20,
+    "source": "jessesingal.substack.com",
+    "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
+    "why": "Jesse Singal's essay on a woman who claims to have debunked a Claude-assisted Riemann proof; read in full, it relays her claims and a university's reply, and the mathematics was not checked."
+   }
+  ],
+  "reserve": "b3774ee028c3",
+  "status": "provisional",
+  "thin": 0,
+  "total": 11,
+  "unreadable": 1
  }
 }

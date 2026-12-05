@@ -1,0 +1,11 @@
+{
+  "id": "2b2d42e81435",
+  "schema": 1,
+  "model": "agent-pass",
+  "prose": "Latent.Space's AINews says Jared Kaplan published Anthropic's pretraining-loss curve, from Claude 1 through three unreleased internal models, after OpenAI and MAI did the same. Because Anthropic used its own codebase, its curve cannot be put on the same scale as OpenAI's. Anthropic notes Sonnet 3.5, 3.6 and 3.7 had near-identical loss while its capability index rose 130, 133, 140, and the issue also covers the Qwen4-35B-A3B launch.",
+  "highlights": [
+    "Anthropic published its pretraining-loss curve, including three unreleased models.",
+    "Its curve is on a different test set from OpenAI's, so they are not directly comparable.",
+    "The issue also covers the Qwen4-35B-A3B open-weight launch."
+  ]
+}

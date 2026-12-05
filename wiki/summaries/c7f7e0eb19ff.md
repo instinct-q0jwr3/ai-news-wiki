@@ -1,6 +1,6 @@
 # Hut 8 signs an 18-year, $7.2B lease with an unnamed frontier AI lab, expecting to earn an average of $400M per year in net operating income; HUT jumps 13%+
 
-_type: news-summary · created: 2026-12-01 · updated: 2026-12-04 · confidence: high_
+_type: news-summary · created: 2026-12-01 · updated: 2026-12-05 · confidence: high_
 
 `techmeme` `compute-buildout`
 

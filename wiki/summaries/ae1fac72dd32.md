@@ -1,6 +1,6 @@
 # DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed
 
-_type: news-summary · created: 2026-12-04 · updated: 2026-12-04 · confidence: high_
+_type: news-summary · created: 2026-12-04 · updated: 2026-12-05 · confidence: high_
 
 `techmeme` `ai-safety-incidents`
 
