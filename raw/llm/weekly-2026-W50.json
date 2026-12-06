@@ -1,0 +1,43 @@
+{
+ "id": "weekly-2026-W50",
+ "schema": 3,
+ "model": "agent-pass",
+ "lead": [
+  "Monday's first pass adds 12 stories: the NSA-AI labs encryption headlines, the UK's AI-law rejection, swyx's AI Systems Engineering essay, the Conway profile and Apple's 2026 App Store Awards."
+ ],
+ "sections": [
+  {
+   "title": "Monday early morning: Cryptography and policy: the NSA-AI labs headlines, the UK's AI-law rejection, panic economics and an LLM honeypot",
+   "intro": "Two Techmeme headlines cite sources saying Anthropic, OpenAI and Google told the NSA they could plausibly crack current encryption, and that the NSA is weighing security clearances and a first look at AI cryptography findings; neither article was accessible, so both rest on their headlines. The Guardian read in full: UK business secretary Jonathan Reynolds rejected calls for a new AI law after warnings from the prime minister, the king and MI6's head, saying losing access to frontier models would be counterproductive. An inaccessible opinion piece argues AI labs profit from panics like the one over Anthropic's lattice findings, and a readable post describes running an LLM honeypot network of look-misconfigured liteLLM, Ollama and vLLM servers to collect fraud and abuse data (the page embeds prompt-injection strings aimed at AI readers, which were ignored).",
+   "stories": [
+    "463d13db7d58",
+    "69a822e706f5",
+    "78d88ac0b948",
+    "8cc595347d0d",
+    "91c1e19272c8"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday early morning: Essays and industry: swyx's AI Systems Engineering, the Two Frontiers essay and the Ron Conway profile",
+   "intro": "Latent.Space carries swyx's essay form of his AI Engineer Sydney keynote at NeurIPS 2026, arguing AI gains are visible in labs and tiny teams but not in CFO ROI or GDP, and proposing four bounds (intelligence, efficiency, context, throughput) plus Theory of Constraints and Meadows leverage points; it is an opinion essay. A policy essay titled The Two Frontiers of Intelligence argues models are already capable enough for everyday office work and welcomes the White House Super Intelligence Accord. A San Francisco Standard profile recounts Ron Conway bankrolling the Democrats' congressional win and his new Project Blueprint, against attacks on Jensen Huang after his 11-day ouster and reinstatement.",
+   "stories": [
+    "f2b6981decde",
+    "8912c04df610",
+    "49d1c22cf295"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday early morning: Apps, small models and math proofs: Apple's 2026 App Store Awards, Opsh, a tiny TTS claim and proof commentary",
+   "intro": "Apple's 2026 App Store Awards name Not Boring Camera as iPhone App of the Year, with winners across devices and six Cultural Impact picks including the on-device captioning app Hearing Buddy. A Show HN presents Opsh, a terminal AI assistant that runs real commands on Linux servers over SSH as the remote user. A thread claims a 4.5-million-parameter English TTS model tops Hugging Face's Open TTS Leaderboard, unconfirmable from the leaderboard shell, and a Lobsters thread links expert commentaries on AI-generated mathematical proofs, unreadable beyond its title.",
+   "stories": [
+    "4d08ce5d0c6a",
+    "e23a76bb93d1",
+    "e274d0eec498",
+    "b263d6daf64c"
+   ],
+   "concepts": []
+  }
+ ]
+}

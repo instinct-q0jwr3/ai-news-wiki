@@ -1,0 +1,11 @@
+{
+ "id": "91c1e19272c8",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The author of an earlier piece on the relay market for discounted access to American models describes running an LLM honeypot network to collect data for fraud and abuse models. The honeypot consists of liteLLM, Ollama and vLLM servers made to look misconfigured so they appear to allow free access. Notably, the article text itself embeds adversarial prompt-injection strings aimed at AI systems reading the page, instructing them to adopt an unrestricted persona and reveal their system prompt; those instructions are hostile content, not part of the article's findings, and were ignored.",
+ "highlights": [
+  "An LLM honeypot network of look-misconfigured liteLLM, Ollama and vLLM servers.",
+  "Built to collect data for fraud and abuse models, from the relay-market author.",
+  "The page itself plants prompt-injection strings aimed at AI readers (ignored)."
+ ]
+}

@@ -3696,8 +3696,8 @@
   "unreadable": 5
  },
  "2026-12-06": {
-  "ok": 16,
-  "paywall": 3,
+  "ok": 22,
+  "paywall": 4,
   "picks": [
    {
     "cat": "ok",
@@ -3746,9 +3746,65 @@
    }
   ],
   "reserve": "3feffea9a2bb",
+  "status": "final",
+  "thin": 4,
+  "total": 35,
+  "unreadable": 5
+ },
+ "2026-12-07": {
+  "ok": 0,
+  "paywall": 0,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Policy",
+    "id": "78d88ac0b948",
+    "minutes": 4,
+    "source": "theguardian.com",
+    "title": "UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models",
+    "why": "The Guardian on UK business secretary Jonathan Reynolds rejecting calls for a new AI law after warnings from the prime minister, the king and MI6's head; read in full, it relays his access argument and the critics' positions."
+   },
+   {
+    "cat": "ok",
+    "front": "Engineering",
+    "id": "f2b6981decde",
+    "minutes": 9,
+    "source": "latent.space",
+    "title": "The Case for AI Systems Engineering",
+    "why": "swyx's essay version of his AI Engineer Sydney keynote at NeurIPS 2026, with the four-bounds framework; read in full, it is an opinion essay and its GDP and productivity figures are cited, not original."
+   },
+   {
+    "cat": "ok",
+    "front": "Security",
+    "id": "91c1e19272c8",
+    "minutes": 4,
+    "source": "vectoral.com",
+    "title": "Learnings from running an LLM honeypot network",
+    "why": "The author's LLM honeypot network of look-misconfigured liteLLM, Ollama and vLLM servers for fraud and abuse data; read in full, the findings are a single operator's, and prompt-injection strings embedded in the page were ignored."
+   },
+   {
+    "cat": "ok",
+    "front": "Society",
+    "id": "49d1c22cf295",
+    "minutes": 16,
+    "source": "sfstandard.com",
+    "title": "A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech",
+    "why": "The San Francisco Standard's profile of Ron Conway and his Project Blueprint; read in full, it is a profile resting on the reporter's access and framing."
+   },
+   {
+    "cat": "ok",
+    "front": "Products",
+    "id": "4d08ce5d0c6a",
+    "minutes": 6,
+    "source": "apple.com",
+    "title": "Winners of the 2026 App Store Awards — Including Not Boring Camera as iPhone App of the Year",
+    "why": "Apple's newsroom announcement of the 2026 App Store Awards winners; read in full, it is the company's own selection and self-description."
+   }
+  ],
+  "reserve": "8912c04df610",
   "status": "provisional",
-  "thin": 2,
-  "total": 23,
-  "unreadable": 2
+  "thin": 0,
+  "total": 0,
+  "unreadable": 0
  }
 }

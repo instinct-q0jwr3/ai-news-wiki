@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-07",
+ "date": "2026-12-07",
+ "status": "provisional",
+ "reserve": "8912c04df610",
+ "picks": [
+  {
+   "id": "78d88ac0b948",
+   "front": "Policy",
+   "source": "theguardian.com",
+   "why": "The Guardian on UK business secretary Jonathan Reynolds rejecting calls for a new AI law after warnings from the prime minister, the king and MI6's head; read in full, it relays his access argument and the critics' positions."
+  },
+  {
+   "id": "f2b6981decde",
+   "front": "Engineering",
+   "source": "latent.space",
+   "why": "swyx's essay version of his AI Engineer Sydney keynote at NeurIPS 2026, with the four-bounds framework; read in full, it is an opinion essay and its GDP and productivity figures are cited, not original."
+  },
+  {
+   "id": "91c1e19272c8",
+   "front": "Security",
+   "source": "vectoral.com",
+   "why": "The author's LLM honeypot network of look-misconfigured liteLLM, Ollama and vLLM servers for fraud and abuse data; read in full, the findings are a single operator's, and prompt-injection strings embedded in the page were ignored."
+  },
+  {
+   "id": "49d1c22cf295",
+   "front": "Society",
+   "source": "sfstandard.com",
+   "why": "The San Francisco Standard's profile of Ron Conway and his Project Blueprint; read in full, it is a profile resting on the reporter's access and framing."
+  },
+  {
+   "id": "4d08ce5d0c6a",
+   "front": "Products",
+   "source": "apple.com",
+   "why": "Apple's newsroom announcement of the 2026 App Store Awards winners; read in full, it is the company's own selection and self-description."
+  }
+ ]
+}

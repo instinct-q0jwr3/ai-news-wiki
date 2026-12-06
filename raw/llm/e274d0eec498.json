@@ -1,0 +1,11 @@
+{
+ "id": "e274d0eec498",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A Hacker News thread reports that a 4.5-million-parameter English text-to-speech model reached the top of Hugging Face's Open TTS Leaderboard. Only the leaderboard space could be retrieved, and it showed only loading metadata, so the model's name, authors and evaluation details could not be confirmed beyond the thread title.",
+ "highlights": [
+  "A 4.5M-parameter English TTS model reportedly tops the Open TTS Leaderboard.",
+  "Only the leaderboard shell loaded; details unconfirmed.",
+  "Claim rests on the thread title."
+ ]
+}
