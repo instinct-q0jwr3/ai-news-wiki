@@ -1,0 +1,11 @@
+{
+ "id": "c3b64ee790cc",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "An Ask HN thread asks whether pull requests are still the right way to review AI-written code, noting PRs assume the opener wrote and understands the code. Early replies argue that if the submitter does not understand what they submit, either it does not matter and needs no review, or it does and skipping review sets the team up to fail.",
+ "highlights": [
+  "An Ask HN asks if PRs still fit AI-written code.",
+  "The premise: PRs assume the opener understands the code.",
+  "Replies split on whether review can be skipped."
+ ]
+}

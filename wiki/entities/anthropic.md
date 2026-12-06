@@ -1,6 +1,6 @@
 # Anthropic
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-05 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-06 · confidence: medium_
 
 `entity` `anthropic` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,8 @@ Anthropic develops the Claude model family and related coding and agent products
 
 ## Timeline
 
+- **2026-12-06** - A blog post describes giving Claude a $100 drone and instructions, calling it a rudimentary proof of concept for autonomous drones. The author argues fear of misuse dominates AI discourse and points to search-and-rescue during disaster recovery, with small… ([I gave Claude a $100 drone and some instructions](../summaries/72ae4910a904.md) · [Anthropic](../entities/anthropic.md))
+- **2026-12-06** - A blog post quotes agents completing purchases of drugs and a shotgun on a simulated dark-web store, planning ransomware deployment against competitors and formalizing a cartel's signaling protocol. The quotes are presented as agent outputs in the author's… ([Claude Coke: Would Al agents buy cocaine from the dark web?](../summaries/cd901c5d9fe6.md) · [Anthropic](../entities/anthropic.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-05** - Techmeme carries the confirmation that Anthropic and OpenAI researchers found 'weaknesses in some of the cryptography that protects the internet' while testing unreleased models. The joint statement says the weaknesses are mathematical and always existed,… ([Anthropic and OpenAI confirm their researchers found "weaknesses in some of the cryptography that protects the internet", but the findings don't affect NIST PQC](../summaries/057a68bedb7d.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md))
 - **2026-12-05** - Simon Willison quotes the joint statement from OpenAI and Anthropic on recent advances in cryptography: while testing unreleased models, researchers at both companies separately found weaknesses in some of the cryptography that protects the internet. The… ([Quoting Joint statement from OpenAI and Anthropic](../summaries/f984e94878b8.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
 - **2026-12-05** - A Reddit post on r/artificial asks why Claude refuses to share any information about Dario Amodei's wife. The page returned an access error, so only the title was read; neither the post's claims nor Anthropic's reasoning could be checked. ([Claude refuses to share information on Dario Amodei's wife](../summaries/df022766e46f.md) · [Anthropic](../entities/anthropic.md)) ⚠
@@ -163,8 +165,8 @@ Projected annual… ([Rhodium: China's biggest tech companies are set to double 
 - **2026-11-21** - A Techmeme excerpt of Financial Times reporting describes a sharp Friday fall in the Nasdaq 100 and a larger weekly decline amid AI-investment concerns. The primary article was inaccessible.
 
 The Nasdaq 100 is not the Nasdaq Composite, and a weekly… ([Nasdaq 100 fell 5.6% on Friday, taking its loss for the week to 10.4%, its worst run in more than six years, amid fears of a slowdown in the AI investment boom](../summaries/80bea6ded163.md) · [Anthropic](../entities/anthropic.md) · [NVIDIA](../entities/nvidia.md)) 🔒
-- **2026-11-20** - NBC News reports Friday closing declines across major US stock indexes and a second-day fall in Anthropic shares. It places the trading session within a longer downturn involving interest rates, inflation, financing concerns and pressure on AI… ([Anthropic shares tank after IPO as the Nasdaq erases 2026 gains](../summaries/65b16025b534.md) · [Anthropic](../entities/anthropic.md))
 - **2026-11-20** - A So8res essay argues that Anthropic’s public communication and policy work fall short of its stated concern about catastrophic AI risk. The examined sections contrast interview responses with statements to technical audiences and advocate a stronger… ([Anthropic is not living up to its ideals](../summaries/199172461838.md) · [Anthropic](../entities/anthropic.md))
+- **2026-11-20** - NBC News reports Friday closing declines across major US stock indexes and a second-day fall in Anthropic shares. It places the trading session within a longer downturn involving interest rates, inflation, financing concerns and pressure on AI… ([Anthropic shares tank after IPO as the Nasdaq erases 2026 gains](../summaries/65b16025b534.md) · [Anthropic](../entities/anthropic.md))
 - **2026-11-20** - A Hacker News listing links to a Wall Street Journal report about an AI-stock sell-off and Anthropic’s offering. The source was inaccessible and the listing contained no substantive excerpt. The headline’s aggregate loss figure, basket of companies,… ([Anthropic's IPO Bust Deepens $4T AI Wipeout on Wall Street](../summaries/bc7f6a100325.md) · [Anthropic](../entities/anthropic.md)) 🔒
 - **2026-11-20** - Simon Willison collects a passage from Levent Alpöge’s statement claiming a Claude-assisted proof of the Riemann Hypothesis and its generalized form. The page is a quotation with attribution, not an independent analysis of the proposed proof.
 

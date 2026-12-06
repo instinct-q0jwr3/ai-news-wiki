@@ -1,6 +1,6 @@
 # Life on Claude Nine
 
-_type: news-summary · created: 2026-11-10 · updated: 2026-12-05 · confidence: high_
+_type: news-summary · created: 2026-11-10 · updated: 2026-12-06 · confidence: high_
 
 `hacker-news` `anthropic`
 

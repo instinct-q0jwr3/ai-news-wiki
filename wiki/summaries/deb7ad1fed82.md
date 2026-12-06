@@ -1,6 +1,6 @@
 # Show HN: Sophon-Realtime-4B – open full-duplex voice model for a 24 GB GPU
 
-_type: news-summary · created: 2026-11-29 · updated: 2026-12-05 · confidence: high_
+_type: news-summary · created: 2026-11-29 · updated: 2026-12-06 · confidence: high_
 
 `hacker-news` `compute-buildout`
 

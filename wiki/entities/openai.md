@@ -1,6 +1,6 @@
 # OpenAI
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-05 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-06 · confidence: medium_
 
 `entity` `openai` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ OpenAI develops frontier AI models and products, including the GPT, ChatGPT and 
 
 ## Timeline
 
+- **2026-12-06** - Simon Willison announces datasette-llm 0.2a0, which adds a 'datasette llm' sub-command exposing the standard LLM commands inside Datasette. Installing Datasette Agent pulls datasette-llm, which pulls LLM; the change means API keys can be configured via… ([datasette-llm 0.2a0](../summaries/92345db2c1a5.md) · [OpenAI](../entities/openai.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-05** - Techmeme carries the confirmation that Anthropic and OpenAI researchers found 'weaknesses in some of the cryptography that protects the internet' while testing unreleased models. The joint statement says the weaknesses are mathematical and always existed,… ([Anthropic and OpenAI confirm their researchers found "weaknesses in some of the cryptography that protects the internet", but the findings don't affect NIST PQC](../summaries/057a68bedb7d.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md))
 - **2026-12-05** - An article reports that OpenAI is retiring the ChatGPT Classic app on January 30, 2027, telling users their full chat history carries over to the new ChatGPT app. It recounts that OpenAI merged ChatGPT, Work and Codex into one desktop interface months ago,… ([OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement](../summaries/da9dd192731b.md) · [OpenAI](../entities/openai.md) · [Apple](../entities/apple.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))
 - **2026-12-05** - Simon Willison quotes the joint statement from OpenAI and Anthropic on recent advances in cryptography: while testing unreleased models, researchers at both companies separately found weaknesses in some of the cryptography that protects the internet. The… ([Quoting Joint statement from OpenAI and Anthropic](../summaries/f984e94878b8.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))

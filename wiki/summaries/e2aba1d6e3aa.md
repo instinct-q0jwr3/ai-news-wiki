@@ -1,6 +1,6 @@
 # Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion after new rules in May
 
-_type: news-summary · created: 2026-12-04 · updated: 2026-12-05 · confidence: high_
+_type: news-summary · created: 2026-12-04 · updated: 2026-12-06 · confidence: high_
 
 `techmeme` `anthropic`
 

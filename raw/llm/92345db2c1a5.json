@@ -1,0 +1,11 @@
+{
+ "id": "92345db2c1a5",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Simon Willison announces datasette-llm 0.2a0, which adds a 'datasette llm' sub-command exposing the standard LLM commands inside Datasette. Installing Datasette Agent pulls datasette-llm, which pulls LLM; the change means API keys can be configured via 'datasette llm keys set' even when LLM itself is not on the PATH, as with Homebrew or uv installs.",
+ "highlights": [
+  "datasette-llm 0.2a0 adds a 'datasette llm' sub-command.",
+  "It fixes key setup when LLM is not on the PATH.",
+  "Datasette Agent installs pull datasette-llm and LLM."
+ ]
+}

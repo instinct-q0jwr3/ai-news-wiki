@@ -1,0 +1,11 @@
+{
+ "id": "7e15584acbf0",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Simon Willison's link blog introduces Datasette Agent, an AI assistant for analyzing data in SQLite, as day 4 of the Datasette advent calendar. A video demo shows the agent's integration with Datasette Charts, including asking it to annotate a chart to explain a gap, and the preview instance at agent.datasette.io accepts GitHub sign-in to try it.",
+ "highlights": [
+  "Datasette Agent is an AI assistant for data analysis in SQLite.",
+  "A video demo shows chart annotation through Datasette Charts.",
+  "A preview instance is open with GitHub sign-in."
+ ]
+}

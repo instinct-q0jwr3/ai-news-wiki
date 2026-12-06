@@ -1,6 +1,6 @@
 # Google updates Antigravity terms to prevent account bans, allow ‘supported interfaces'
 
-_type: news-summary · created: 2026-12-02 · updated: 2026-12-05 · confidence: high_
+_type: news-summary · created: 2026-12-02 · updated: 2026-12-06 · confidence: high_
 
 `tldr-ai` `google`
 
