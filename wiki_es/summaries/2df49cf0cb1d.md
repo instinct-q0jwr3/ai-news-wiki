@@ -1,4 +1,4 @@
-<!-- en-sha: b28450f5bd -->
+<!-- en-sha: 2c23fed61c -->
 # Encontrar errores lógicos sin oráculos de errores de propósito general
 
 _type: news-summary · created: 2026-12-02 · updated: 2026-12-02 · confidence: high_

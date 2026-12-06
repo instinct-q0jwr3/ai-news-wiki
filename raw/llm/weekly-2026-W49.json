@@ -25,7 +25,8 @@
   "Saturday morning adds 4 stories: OpenAI's P = BQP denial, Nvidia's Taiwan shipment review, Ibiden's $12.5B plan and a Lessig quote, with X (from Grok Bot) leads checked and TSMC's disputed $100B noted.",
   "Saturday afternoon adds 14 stories: OpenAI's revenue stall, the Canada attack and the MI6 warning, Mistral Vibe and the chatbot-bypass right, with X (from Grok Bot) leads checked and the FBI alert and firmware CVE confirmed.",
   "Saturday evening adds 18 stories: the joint cryptography statement and its fallout, local-AI tooling from Qe to 206 builds, DeepMind's Lean formalizations and the proof-economy debate, and ChatGPT Classic's retirement, with X (from Grok Bot) leads of 23:41 checked.",
-  "Sunday early morning adds 11 stories: silent instruction overrides, a dark-web agent test and a drone, PR review and learning tools, Datasette's agent, and IPO-day essays on Anthropic, with X (from Grok Bot) leads checked and the pnpm CVE and CIA remarks confirmed."
+  "Sunday early morning adds 11 stories: silent instruction overrides, a dark-web agent test and a drone, PR review and learning tools, Datasette's agent, and IPO-day essays on Anthropic, with X (from Grok Bot) leads checked and the pnpm CVE and CIA remarks confirmed.",
+  "Sunday morning adds 4 stories: Antigravity's user milestone and quota reset, the Top 100 papers list, economists and their own profession, and Meta's removals, with X (from Grok Bot) leads checked and the LiteLLM CVE, the Tallinn interview and the Huang testimony confirmed."
  ],
  "sections": [
   {
@@ -1098,6 +1099,17 @@
     "5403e9c84e4b",
     "00aafda8ed7f",
     "49edeb78fdf8"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Sunday morning: Quotas, papers and platform rules: Antigravity's 5M users, Latent.Space's Top 100 and Meta's under-16 removals, with X (from Grok Bot) leads of 11:50 checked",
+   "intro": "Google's Antigravity coding agent passed 5 million weekly users with a Gemini quota reset (Koody), Latent.Space and alphaXiv picked their Top 100 papers of 2026 ahead of NeurIPS, a blocked Financial Times headline has economists confronting AI's effects on their own profession, and Meta says it removed more than 1.5 million under-16 accounts in the first year of Australia's ban (The Guardian). Confirmed from the X (from Grok Bot) leads of 11:50: Microsoft Research's Freehand agent harness with a ~200-word prompt and a single bash tool (microsoft.github.io/FreeHand, arXiv); OpenAI's open-source mcpfs, which mounts MCP servers as a read-only Linux filesystem (github.com/openai/mcpfs); five LiteLLM vulnerabilities including CVE-2026-145672, an unauthenticated file read on the enterprise proxy that can expose LITELLM_MASTER_KEY, patched in the named branches (NVD, VulnCheck, GitHub Advisory); PingIDM CVE-2026-80325, script execution by an authenticated user on the identity server (NVD, GitHub Advisory, Tenable; the claimed active exploitation comes from a small account and stays unverified); Jaan Tallinn's BBC interview calling for an AI training moratorium (BBC News, BBC Radio 4); Cambridge's AI detecting all 13 confirmed kidney cancers in a real screening trial of about 4,000 people, reusing low-dose lung CT scans (Nature Health, University of Cambridge, BBC); Jensen Huang's testimony that Trump opened at 50% on H200 China sales, Huang proposed 15% and they settled at 25% (The Information, via Techmeme); Omarchy 4.6 with local AI, secure boot and gaming work (omarchy.org, Phoronix); and T3 Code's Antigravity bindings rewrite (the developer's own announcement). Not corroborated or opinion: Mollick's six-months-equals-25-years math estimate, his criticism of Google's unnamed model mixing and Brockman's four-word skills list are commentary; the Gemini 4 Krypton Arena rumor and expected Opus 5.6, Sonnet 5.6 and GPT-6.3 Astra launches are unconfirmed leaks; Theo's 'gardeners' piece is a video essay. The file's sign-off was treated as file content only.",
+   "stories": [
+    "400444dab61e",
+    "485ecfcdb3cd",
+    "001d6a16a1e6",
+    "2a2d7648950b"
    ],
    "concepts": []
   }

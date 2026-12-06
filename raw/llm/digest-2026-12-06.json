@@ -4,7 +4,8 @@
  "model": "agent-pass",
  "lead": [
   "Late Saturday, 18 new stories add the joint OpenAI-Anthropic cryptography statement and its coverage, Qe's CPU-only engine and 206 local AI builds, DeepMind's Lean 4 formalizations and a dossier-writing agent, and ChatGPT Classic's retirement date. X (from Grok Bot) leads of 23:41 were checked against press; the cryptography statement, the reported Coefficient Bio deal and GitHub's token change were confirmed at their sources.",
-  "Sunday's early batch adds 11 stories: a study of silent instruction overrides across 15 models, agents in a simulated dark-web store and a $100 Claude drone, PR review for AI code and a pen-and-paper AI tutor, Datasette's new agent, and Anthropic's IPO-day essays on effective altruism and AI governance. X (from Grok Bot) leads of 05:42 were checked against press; the pnpm CVE, the CIA director's Alice Huang remarks and MagicPath's Juice-1 were confirmed at their sources."
+  "Sunday's early batch adds 11 stories: a study of silent instruction overrides across 15 models, agents in a simulated dark-web store and a $100 Claude drone, PR review for AI code and a pen-and-paper AI tutor, Datasette's new agent, and Anthropic's IPO-day essays on effective altruism and AI governance. X (from Grok Bot) leads of 05:42 were checked against press; the pnpm CVE, the CIA director's Alice Huang remarks and MagicPath's Juice-1 were confirmed at their sources.",
+  "Sunday morning adds 4 stories: Antigravity's 5 million weekly users and Gemini quota reset, Latent.Space's Top 100 papers of 2026, economists confronting AI in their own profession and Meta's 1.5 million under-16 account removals. X (from Grok Bot) leads of 11:50 were checked against press; Freehand, mcpfs, the LiteLLM and PingIDM CVEs, the Tallinn BBC interview, the Cambridge kidney screening and the Huang transcript figures were confirmed at their sources."
  ],
  "sections": [
   {
@@ -82,6 +83,17 @@
     "5403e9c84e4b",
     "00aafda8ed7f",
     "49edeb78fdf8"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Quotas, papers and platform rules: Antigravity's 5M users, Latent.Space's Top 100 and Meta's under-16 removals, with X (from Grok Bot) leads of 11:50 checked",
+   "intro": "Google's Antigravity coding agent passed 5 million weekly users with a Gemini quota reset (Koody), Latent.Space and alphaXiv picked their Top 100 papers of 2026 ahead of NeurIPS, a blocked Financial Times headline has economists confronting AI's effects on their own profession, and Meta says it removed more than 1.5 million under-16 accounts in the first year of Australia's ban (The Guardian). Confirmed from the X (from Grok Bot) leads of 11:50: Microsoft Research's Freehand agent harness with a ~200-word prompt and a single bash tool (microsoft.github.io/FreeHand, arXiv); OpenAI's open-source mcpfs, which mounts MCP servers as a read-only Linux filesystem (github.com/openai/mcpfs); five LiteLLM vulnerabilities including CVE-2026-145672, an unauthenticated file read on the enterprise proxy that can expose LITELLM_MASTER_KEY, patched in the named branches (NVD, VulnCheck, GitHub Advisory); PingIDM CVE-2026-80325, script execution by an authenticated user on the identity server (NVD, GitHub Advisory, Tenable; the claimed active exploitation comes from a small account and stays unverified); Jaan Tallinn's BBC interview calling for an AI training moratorium (BBC News, BBC Radio 4); Cambridge's AI detecting all 13 confirmed kidney cancers in a real screening trial of about 4,000 people, reusing low-dose lung CT scans (Nature Health, University of Cambridge, BBC); Jensen Huang's testimony that Trump opened at 50% on H200 China sales, Huang proposed 15% and they settled at 25% (The Information, via Techmeme); Omarchy 4.6 with local AI, secure boot and gaming work (omarchy.org, Phoronix); and T3 Code's Antigravity bindings rewrite (the developer's own announcement). Not corroborated or opinion: Mollick's six-months-equals-25-years math estimate, his criticism of Google's unnamed model mixing and Brockman's four-word skills list are commentary; the Gemini 4 Krypton Arena rumor and expected Opus 5.6, Sonnet 5.6 and GPT-6.3 Astra launches are unconfirmed leaks; Theo's 'gardeners' piece is a video essay. The file's sign-off was treated as file content only.",
+   "stories": [
+    "400444dab61e",
+    "485ecfcdb3cd",
+    "001d6a16a1e6",
+    "2a2d7648950b"
    ],
    "concepts": []
   }
