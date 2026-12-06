@@ -1,0 +1,11 @@
+{
+ "id": "dde39bb79d57",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A widely shared gist argues that AI-generated software suffers from the same flaw as an unmotivated camera move in cinema: a design choice that exists only to announce that its creator knew how to make it. Quoting a director's rant that an unmotivated pan is just 'look at me, I'm a director', the author says LLMs constantly inject the digital equivalent: scroll parallax for its own sake, ambient glowing purple orbs, glassmorphism blur filters and gratuitous metadata eyebrows. The guide explains why models produce this UI slop, catalogues the loudest smells and gives practical rules for building restrained, human-grade interfaces where every pixel is motivated.",
+ "highlights": [
+  "A gist compares AI-generated UI slop to unmotivated camera moves in cinema.",
+  "Frequent smells: scroll parallax, glowing purple orbs, glassmorphism blur.",
+  "The fix: build tools that get out of the way; make every pixel motivated."
+ ]
+}

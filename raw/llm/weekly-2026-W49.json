@@ -26,7 +26,8 @@
   "Saturday afternoon adds 14 stories: OpenAI's revenue stall, the Canada attack and the MI6 warning, Mistral Vibe and the chatbot-bypass right, with X (from Grok Bot) leads checked and the FBI alert and firmware CVE confirmed.",
   "Saturday evening adds 18 stories: the joint cryptography statement and its fallout, local-AI tooling from Qe to 206 builds, DeepMind's Lean formalizations and the proof-economy debate, and ChatGPT Classic's retirement, with X (from Grok Bot) leads of 23:41 checked.",
   "Sunday early morning adds 11 stories: silent instruction overrides, a dark-web agent test and a drone, PR review and learning tools, Datasette's agent, and IPO-day essays on Anthropic, with X (from Grok Bot) leads checked and the pnpm CVE and CIA remarks confirmed.",
-  "Sunday morning adds 4 stories: Antigravity's user milestone and quota reset, the Top 100 papers list, economists and their own profession, and Meta's removals, with X (from Grok Bot) leads checked and the LiteLLM CVE, the Tallinn interview and the Huang testimony confirmed."
+  "Sunday morning adds 4 stories: Antigravity's user milestone and quota reset, the Top 100 papers list, economists and their own profession, and Meta's removals, with X (from Grok Bot) leads checked and the LiteLLM CVE, the Tallinn interview and the Huang testimony confirmed.",
+  "Sunday afternoon adds 7 stories: the UI-slop guide, Tencent's math claims, the OpenAI ad-rate claim, Munger on AI manuscripts, the outage theory, Apple's AI-era iOS plans and the Float case."
  ],
  "sections": [
   {
@@ -1110,6 +1111,20 @@
     "485ecfcdb3cd",
     "001d6a16a1e6",
     "2a2d7648950b"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Sunday afternoon: Interfaces, peer review and infrastructure: LLM UI slop, Tencent's 65 math claims, Munger on AI manuscripts, an outage theory, Apple's AI-era iOS and the Float codebase plot",
+   "intro": "A widely shared gist catalogues the 'unmotivated camera moves' of AI-generated interfaces and how to avoid them, a Hacker News headline says Tencent solved 65 previously unsolved math problems with open-weight models (page unread), an X post claims OpenAI's reported $3B ad run rate was annualized from a single Cyber Monday (unverified), Kevin Munger argues editors should reject bad AI-written manuscripts simply for being bad after three AI-generated submissions in two months, an HN thread speculates that November's infrastructure outages were insiders quietly updating cryptography (commenters skeptical), Bloomberg reports Apple is weighing an App Store for AI agents and a material called TechWoven for an AI-era iOS (paywalled), and another Bloomberg headline says Float's fired CTO used Claude in a plot to steal the Danish startup's codebase (paywalled).",
+   "stories": [
+    "dde39bb79d57",
+    "576bd76ffbbb",
+    "5c93fd71be8c",
+    "3fb50e99e020",
+    "c6a0043de20d",
+    "920a5d473d8e",
+    "1dea7407cb5a"
    ],
    "concepts": []
   }
