@@ -1,0 +1,11 @@
+{
+ "id": "aa15236dc9e6",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Show HN presents Meta, a Rust tool for multi-repo workspaces: a .meta.yaml config declares repositories so one command clones a workspace, runs git across it and queries state, while parallel worktree sets let an agent change a field used in four repos in one isolated set. The README frames it as solving the working problem rather than just cloning, with an AGENTS.md instruction driving autonomous use. It is project documentation and a demo; no independent evaluation.",
+ "highlights": [
+  "Show HN: Meta, multi-repo workspaces and parallel git worktree sets in Rust.",
+  "A config declares repos; agents operate across them in worktree sets.",
+  "Project documentation, not independently evaluated."
+ ]
+}

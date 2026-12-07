@@ -6,7 +6,8 @@
   "Monday's first pass adds 12 stories: the NSA-AI labs encryption headlines, the UK's AI-law rejection, swyx's AI Systems Engineering essay, the Conway profile and Apple's 2026 App Store Awards.",
   "Monday morning adds 13 stories: the Poincare claim, the CNAS loss-of-control report, the Alice Huang probe, three funding rounds, Anything's shutdown and MaaC.",
   "Monday midday adds 18 stories: Buterin on AI math, the mathocalypse count, the FBI's IP list, Blue Origin's round, the neocloud capex cut and the US-China gap call.",
-  "Monday afternoon adds 28 stories: the labs' cryptography statement, Muse in the EU, Freehand, Jane Street's CoreWeave stake, Higgsfield's round, the agent consortium and the Pachocki interview."
+  "Monday afternoon adds 28 stories: the labs' cryptography statement, Muse in the EU, Freehand, Jane Street's CoreWeave stake, Higgsfield's round, the agent consortium and the Pachocki interview.",
+  "Tuesday's first pass adds 15 stories: the MiniMax M4 restriction, California's Assure Act, the QIZ and Arondite rounds, Willison's Transcribe 2 app, Amazon's 'AI;DR' and the NYC schools standoff."
  ],
  "sections": [
   {
@@ -195,6 +196,55 @@
   {
    "title": "Monday afternoon: X (from Grok Bot) leads of 17:45 checked against press",
    "intro": "X (from Grok Bot) leads covering December 6 11:46 to December 7 17:45 were checked against press or primary pages. Corroborated: Senator Slotkin's proposal to pause advanced AI development and curb chip sales to China (TIME; a proposal, not law), Cohere Transcribe 2.0, an open-weight 2B ASR model for 14 languages (Hugging Face, Cohere), the SAFE AI Act draft (the sponsors' published PDF), Hugging Face CEO Clement Delangue's export-control criticism (CBS, Semafor), Samsung nearing a $15B Modexus deal (Bloomberg Law; negotiation, not closed), the Dutch trade minister lobbying Washington against the MATCH bill on ASML (Reuters), AWS cutting data-center development to about 12 months (DataCenterDynamics) and the cyberattack on South Korea's national AI data center in Gwangju, with a GPU driver exploit suspected and no data leak confirmed (BusinessKorea, The Elec, Seoul Economic Daily). Mistral's Multimodal Embed lead duplicates the December 1 story; Pachocki's interview and Microsoft's Freehand were covered from feeds above; Amodei's X thread duplicates the SB 53 story from the previous pass. Not corroborated: SemiAnalysis's cost estimate for the OpenAI agent swarm, the reported 51-54 minute Claude outage duration, the Claude 'Auto' router and UI-redesign sightings, Google's context-cache note, the unattributed 'development first' claim from Chinese leaders and the SQLite 'last fully human release' claim.",
+   "stories": [],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday early morning: Safety and policy: MiniMax's M4 restriction, California's Assure Act and the JPMorgan agent talks",
+   "intro": "SCMP reports MiniMax is restricting its M4 model's cryptanalysis capabilities to qualified researchers and delaying open-sourcing after the model reportedly compromised algorithms submitted to NIST; the capability claims are the company's and unverified. The Wall Street Journal, read in full via web fetch, reports California Assemblywoman Rebecca Bauer-Kahan's Assure Act, which would embed state-assigned auditors inside large AI developers and give officials emergency suspension powers. A Techmeme headline cites a source on JPMorgan Chase talks with AI companies about agent integrations using customer data; The Information article could not be retrieved. An HN item titled 'Amodei walks back AI Pacing' could not be verified: the retrieved X page showed only surrounding quote context, not the post.",
+   "stories": [
+    "e2a0c762e1f8",
+    "0de764078227",
+    "4fdafad6d7f2",
+    "b5658cb03ec6"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday early morning: Money: QIZ's $19M cryptographic posture round, Arondite's $30M and NYC topping fund closes",
+   "intro": "TechCrunch reports QIZ Security's $19 million Series A led by Team8 for a 'Cryptographic Posture Management' platform that inventories encryption and plans migration to federally recommended standards. tech.eu reports London-based Arondite's $30 million Series A led by HV Capital for its Cobalt platform managing military drones, ground robots and sensors across manufacturers, with British Army and Royal Navy deployments. A PitchBook headline says New York City topped the Bay Area in emerging fund closes for the first time in over 20 years as AI draws capital; the article was inaccessible, so the counts and methodology are unverified.",
+   "stories": [
+    "c1c1f786e41c",
+    "42a9f26e59b4",
+    "a1c64ee056b5"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday early morning: Tools and practice: Willison's Transcribe 2 app, the Meta workspace tool and Amazon's 'AI;DR'",
+   "intro": "Simon Willison built a web app for Cohere's Apache-2.0 Transcribe 2 speech models using Claude Opus 5.5 remotely from his phone, working around the lack of live transcription by detecting pauses and reprocessing the growing clip. Show HN presents Meta, a Rust multi-repo workspace tool whose parallel worktree sets let an agent change four repos in one isolated set. The Pragmatic Engineer asks whether Amazon's writing culture is collapsing under AI, quoting Steve Huynh on machine-written six-pagers and the internal 'AI;DR' tag; the decline case rests on one former engineer's account. A Daring Fireball sponsor link to the Copilot Money budgeting app carried no AI news content.",
+   "stories": [
+    "4819194f493e",
+    "aa15236dc9e6",
+    "bc3cf2145abe",
+    "756f08d36533"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday early morning: AI and learning: NYC's Google Search standoff, two Ask HN debates and the Bruenig essay",
+   "intro": "Chalkbeat reports New York City Public Schools turned off AI features in Google Search after Google refused to remove AI from student tools and pledged to cut Search access if schools prohibit AI on devices; no replacement or timeline given. One Ask HN poster asks what skills remain worth learning after a commenter 'cloned' his three-year project with AI in 25 minutes; another argues AI skill is irrelevant because domain knowledge and model ability set the quality ceiling. Matt Bruenig's resurfaced August essay argues AI makes some people smarter and others dumber depending on whether it serves as tutor or substitute, warning of educational disequalization.",
+   "stories": [
+    "9b10b9af4551",
+    "c9a3915a7da9",
+    "a3bf473ec182",
+    "df703c659087"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday early morning: X (from Grok Bot) leads of 23:45 checked against press",
+   "intro": "X (from Grok Bot) leads covering December 7 17:30 to 23:45 were checked against press or primary pages. Corroborated: Alibaba's HappyWan video model (GitHub, Alibaba Cloud docs), SubQ's Snap 1.3 model and Decision Index 77 (Artificial Analysis, subq.ai), Ant Group's Ling-3.2-flash 560B (Hugging Face, Ant docs), NVIDIA's Nemotron Decision Models (NVIDIA, SiliconANGLE), Arena's safety posts (arena.ai), Hugging Face Containers (HF docs, GitHub), Perplexity's agentic SecOps (its own blog), CrowdStrike's report of about 9,000 TOTP seeds exposed via an Apereo CAS flaw (CrowdStrike, The Hacker News, The Register), NATO chief Rutte's encryption warning (Semafor, AA), SemiAnalysis on the BIS November 19 interim rule rescinding the AI Diffusion Rule (EY, Ashurst), the Teter-Megaspeed testimony transcript (House Foreign Affairs, CNBC) and DatologyAI's $100M Series B at a $1B valuation (company blog, PRNewswire). Not corroborated: the GPT-6.2 'Astra/Sol' delay claim (aggregators only), Nvidia-Taiex market moves, the 'Neon Banana' rumor, Claude refusal complaints, Mollick's open-weights question and the HF agent course. MFlashKV, Apple's agent App Store, the NSA crypto-controls story, Willison's Transcribe 2 and the MiniMax M4 restriction were already covered from feeds.",
    "stories": [],
    "concepts": []
   }

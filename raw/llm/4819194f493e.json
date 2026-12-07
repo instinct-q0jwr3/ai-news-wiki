@@ -1,0 +1,11 @@
+{
+ "id": "4819194f493e",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Simon Willison built a web app for Cohere's new Transcribe 2 speech-to-text family - a full model and a Nano variant, both Apache 2.0 - using Claude Opus 5.5 remotely from his phone. Since the models lack live transcription, the app detects pauses and reprocesses the growing clip up to a 20-second cap; he notes occasional word-replacement glitches. The code is at simonw/cohere-transcribe-ui; he reports the models score well on the Hugging Face OpenASR leaderboard. One developer's same-day experiment, not a review.",
+ "highlights": [
+  "Willison built a live-transcription web app for Cohere Transcribe 2.",
+  "Claude Opus 5.5 did the implementation remotely from his phone.",
+  "A same-day experiment; leaderboard scores cited, not tested."
+ ]
+}

@@ -1,0 +1,17 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Diario · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1796685738"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html" class="active" aria-current="page">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><div class="page-title"><span class="eyebrow">Biblioteca</span><h1>Diario</h1><p>Página 3 de 3 · 81 páginas mantenidas a partir del corpus.</p></div><ul class="row-list"><li class="row" data-tags="techmeme hacker-news lobsters latent-space stratechery tldr-ai"><a class="row-title" href="2026-09-19.html">AI in the news - 2026-09-19</a><span class="row-meta">act. 2026-09-19<span class="row-pend" title="Traducción pendiente: se muestra en inglés">EN</span></span></li></ul><nav class="pager"><a href="index.html">1</a><a href="page-2.html">2</a><b>3</b></nav><script>
+document.querySelectorAll('.filter-bar').forEach(function(bar){
+  var list=bar.parentElement.querySelector('.row-list'); if(!list) return;
+  bar.addEventListener('click',function(e){
+    var b=e.target.closest('.chip'); if(!b) return;
+    if(b.classList.contains('chip-more')){var ex=bar.classList.toggle('expanded');b.textContent=ex?'Show less':('+'+bar.dataset.more+' more');return;}
+    bar.querySelectorAll('.chip').forEach(function(c){c.classList.toggle('active',c===b)});
+    var t=b.dataset.tag;
+    list.querySelectorAll('.row').forEach(function(r){
+      r.style.display=(!t||r.dataset.tags.split(' ').indexOf(t)>=0)?'':'none';
+    });
+  });
+});
+</script></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>
