@@ -1,24 +1,6 @@
 {
- "generated_at": "2026-12-07T05:05:32+00:00",
+ "generated_at": "2026-12-07T11:06:54+00:00",
  "stories": [
-  {
-   "id": "1686c9fc9d7f",
-   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-   "source": "Hacker News",
-   "url": "https://twitter.com/game00dev/status/2129709935953076495"
-  },
-  {
-   "id": "69a822e706f5",
-   "title": "the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research",
-   "source": "Techmeme",
-   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
-  },
-  {
-   "id": "39fb9818ede5",
-   "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-   "source": "Hacker News",
-   "url": "https://www.cnas.org/publications/reports/sovereign-agents"
-  },
   {
    "id": "eee79a75ae55",
    "title": "Startup Loaned Its CEO $4.6M for a House. Co-Founder Who Questioned Fired",
@@ -26,64 +8,112 @@
    "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246"
   },
   {
-   "id": "d30ff6afdc85",
-   "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
+   "id": "fc8d35a26c6c",
+   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
    "source": "Hacker News",
-   "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/"
+   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
   },
   {
-   "id": "7c5d39d37f6a",
-   "title": "Show HN: MaaC – Text Music Language and AI-Native Rust DAW with VST3/Clap",
+   "id": "742ebe165b4e",
+   "title": "Apple could build an App Store for AI agents",
    "source": "Hacker News",
-   "url": "https://github.com/tksuns12/maac"
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
   },
   {
-   "id": "15d9c77e62ef",
-   "title": "Vibe coding startup Anything says it is winding down its AI-powered app builder by January 4; Anything had raised funding at a $100M valuation in September 2025",
-   "source": "Techmeme",
-   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+   "id": "885b7f2c50c5",
+   "title": "FBI Publishes 102 IP Addresses Tied to AI-Automated Cyberattacks",
+   "source": "Hacker News",
+   "url": "https://unbiasedheadlines.com/article/fbi-publishes-102-ip-addresses-tied-to-ai-automated-cyberattacks-on-government"
   },
   {
-   "id": "f0cf454569b6",
-   "title": "Filing: China's Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster is powered on",
+   "id": "14417c63f0a7",
+   "title": "Dario Amodei defends Anthropic's AI regulation push, rejecting claims it settled for a \"watered-down law\" in SB 53, arguing it \"tried to get the strongest bill\"",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster"
+   "url": "https://x.com/darioamodei"
   },
   {
-   "id": "92d16a7cdd20",
-   "title": "OpenAI claims to have refuted the smooth 4D Poincaré conjecture, a longstanding topology problem; Anthropic's Levent Alpöge reportedly obtained similar results",
+   "id": "07311a3300fc",
+   "title": "Healthcare's adoption of AI raises questions about clinical accountability and the potential deskilling of doctors and nurses who increasingly rely on AI",
    "source": "Techmeme",
-   "url": "https://www.nature.com/articles/d41586-026-03994-0"
+   "url": "https://www.ft.com/content/bbf248ce-bf89-4242-b67f-9ff09f9eb90a"
   },
   {
-   "id": "d6222a02c4c8",
-   "title": "Augment, which develops AI agents for logistics workflows, raised a $100M Series B led by Generation Investment Management, taking its total funding to $210M",
+   "id": "000a95defbd3",
+   "title": "Blue Origin raised $10B+ from Amazon, Coatue, Accel, OpenAI, and Nvidia in its first external round at a $140B+ valuation; sources say Jeff Bezos invested $2B",
    "source": "Techmeme",
-   "url": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution"
+   "url": "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3"
   },
   {
-   "id": "1bd3775d63a5",
-   "title": "Slovenia-based Sunrise Robotics, which builds AI-powered robotic work cells to help factories in Europe automate tasks, raised a $40M Series A led by Atomico",
-   "source": "Techmeme",
-   "url": "https://tech.eu/2026/12/01/sunrise-robotics-raises-40m/"
+   "id": "09b8fdd03cee",
+   "title": "LLM UI Smells & How to Avoid Them",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
   },
   {
-   "id": "a2115286a9a3",
-   "title": "OpenAI says it will open its first pop-up store in Seoul from December 17 to 20, offering hands-on experience of using ChatGPT's Dots agent in everyday life",
+   "id": "5de1a6949e09",
+   "title": "Asset managers are hiring specialists to revamp their websites, in an attempt to improve the chances of AI tools recommending their investment products to users",
    "source": "Techmeme",
-   "url": "https://biz.chosun.com/"
+   "url": "https://www.ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1"
   },
   {
-   "id": "3625a339c88a",
-   "title": "Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners at an $800M valuation",
-   "source": "Techmeme",
-   "url": "https://fortune.com/2026/12/02/aaron-cannon-outset-ai-interviews-customer-research/"
+   "id": "fa8714383abe",
+   "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+   "source": "Stratechery",
+   "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/"
   },
   {
-   "id": "9fc4039f01d0",
-   "title": "the DOJ is investigating Alice Huang for possibly violating the Foreign Agents Registration Act or acting as an undisclosed foreign government agent",
+   "id": "6f7104fb551c",
+   "title": "Bloomberg Intelligence revises neoclouds' capex forecast for 2027 to 2030 down from $1.27T to $754.8B amid financing, permitting, and construction challenges",
    "source": "Techmeme",
-   "url": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes"
+  },
+  {
+   "id": "f3cc47de6388",
+   "title": "Bankers resent paying frontier AI labs to patch AI-exposed vulnerabilities; BCG estimates global banks face a $25B cybersecurity overhaul sooner than expected",
+   "source": "Techmeme",
+   "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1"
+  },
+  {
+   "id": "1ec274d1bb89",
+   "title": "Pluralistic: Ben Hatke's \"Home/World\" (07 Dec 2026)",
+   "source": "Pluralistic",
+   "url": "https://pluralistic.net/2026/12/07/phineas-fogged/"
+  },
+  {
+   "id": "aed776c8f731",
+   "title": "Analysis: 32 of the 100 most-studied open math problems were resolved since May, more than in 1992-2025 combined; a typical AI solution cost ~$100 in compute",
+   "source": "Techmeme",
+   "url": "https://defensesindepth.bio/quantifying-the-mathocalypse/"
+  },
+  {
+   "id": "5383b68f5eff",
+   "title": "The mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery from existing mines",
+   "source": "Techmeme",
+   "url": "https://www.ft.com/content/629c6fa6-1a4b-4bce-a7bd-680f0094156a"
+  },
+  {
+   "id": "f2a838d7b86d",
+   "title": "Nvidia's AI chip dominance highlights the need for the US to reduce its reliance on the company via regulation or competition, not shield it from its mistakes",
+   "source": "Techmeme",
+   "url": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?st=QvREC2&reflink=desktopwebshare_permalink"
+  },
+  {
+   "id": "c3efca12a6ee",
+   "title": "Latin America is seeing a rapid data center build-out, with 80+ facilities planned or being built in Brazil, where ~90% of power comes from renewable sources",
+   "source": "Techmeme",
+   "url": "https://www.wsj.com/tech/ai/eager-latin-america-is-a-world-away-from-the-data-center-backlash-d2f50308?st=WX56Tein"
+  },
+  {
+   "id": "aa9fe40bad82",
+   "title": "European carmakers are turning to AI agents and other tools to increase productivity and shorten vehicle development cycles to keep pace with Chinese rivals",
+   "source": "Techmeme",
+   "url": "https://www.ft.com/content/57d4a85d-7438-4264-bef8-76f1f81ae5e5"
+  },
+  {
+   "id": "af50100a7dd9",
+   "title": "Analysts: US AI labs may widen their lead over Chinese rivals in 2027, as Chinese labs face new chip access restrictions and domestic supply constraints",
+   "source": "Techmeme",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says"
   }
  ]
 }

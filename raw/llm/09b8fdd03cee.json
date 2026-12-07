@@ -1,0 +1,11 @@
+{
+ "id": "09b8fdd03cee",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Simon Willison links Taylor Finley's gist of 'LLM UI smells' - the interface-design tells of LLM-generated front ends, analogous to known LLM text tells - designed to be pasted into an agent to run an audit pass. Willison tried it on one of his own projects and it spotted something he had not stamped out. A short link post pointing at the already-covered gist.",
+ "highlights": [
+  "Willison links a gist of LLM UI design tells.",
+  "The gist is meant to be pasted into an agent for an audit pass.",
+  "A short link post; the gist itself was already covered."
+ ]
+}

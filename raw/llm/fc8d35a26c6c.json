@@ -1,0 +1,11 @@
+{
+ "id": "fc8d35a26c6c",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Vitalik Buterin explains how the AI-discovered sub-n-log-n integer multiplication algorithm works, using it to examine the wave of recent AI mathematical results: matrix multiplication in O(n^9/4), a disproof of the exponential time hypothesis, a quantum quasi-polynomial attack on lattices and a rumored O(n^1/3) attack on elliptic curves that would move some deployed cryptography into very expensive practical attackability. He notes most results look 'galactic' - strong asymptotics with impractical constant factors - and aims to illuminate deeper questions the results raise. It is one researcher's explanatory essay; the rumored attacks remain unconfirmed.",
+ "highlights": [
+  "Vitalik Buterin explains the AI-found sub-n-log-n multiplication algorithm.",
+  "Surveys recent AI math results, including rumored elliptic-curve attacks.",
+  "Most results are 'galactic'; rumored attacks unconfirmed."
+ ]
+}

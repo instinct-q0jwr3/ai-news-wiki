@@ -4,7 +4,8 @@
  "model": "agent-pass",
  "lead": [
   "Very early Monday, 12 new stories add reports that Anthropic, OpenAI and Google told the NSA they could plausibly crack current encryption, the UK business secretary's rejection of a new AI law, swyx's AI Systems Engineering essay, a profile of Ron Conway and Apple's 2026 App Store Awards.",
-  "Monday morning adds 13 stories: OpenAI's claim to have disproved the smooth 4D Poincare conjecture (pending verification), the CNAS sovereign-agents report, the DOJ's reported Alice Huang probe, funding rounds for Augment, Outset and Sunrise Robotics, Anything's shutdown and a text-music DAW."
+  "Monday morning adds 13 stories: OpenAI's claim to have disproved the smooth 4D Poincare conjecture (pending verification), the CNAS sovereign-agents report, the DOJ's reported Alice Huang probe, funding rounds for Augment, Outset and Sunrise Robotics, Anything's shutdown and a text-music DAW.",
+  "Monday midday adds 18 stories: Vitalik Buterin on what AI math looks like, an analysis counting 32 of the 100 most-studied open problems resolved since May, the FBI's 102 AI-attack IPs, Blue Origin's reported $10B+ round, a 40% neocloud capex cut and a Bloomberg Intelligence call that US labs will widen their lead over China in 2027."
  ],
  "sections": [
   {
@@ -78,6 +79,52 @@
     "15d9c77e62ef",
     "a2115286a9a3",
     "1686c9fc9d7f"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Mathematics and cryptography: Buterin on AI math, the mathocalypse measured, Stratechery on the NSA and the FBI's IP list",
+   "intro": "Vitalik Buterin explains the AI-discovered sub-n-log-n multiplication algorithm and surveys the recent wave of AI math results, including rumored elliptic-curve attacks he flags as unconfirmed. A quantitative analysis finds 32 of the 100 most-studied open math problems resolved since May, more than in 1992-2025 combined. Stratechery's encryption piece is paywalled beyond its teaser, and a report relays the FBI's publication of 102 IP addresses tied to AI-automated cyberattacks since at least October.",
+   "stories": [
+    "fc8d35a26c6c",
+    "aed776c8f731",
+    "fa8714383abe",
+    "885b7f2c50c5"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Money and forecasts: Blue Origin's round, the neocloud capex cut, the US-China gap call, banks' overhaul and Nvidia reliance",
+   "intro": "The FT reports Blue Origin raised $10B+ at a $140B+ valuation including Amazon, OpenAI and Nvidia (article inaccessible). Bloomberg Intelligence cut neocloud 2027-2030 capex forecasts about 40% to $754.8B and separately projected US labs widening their lead over China in 2027 on new chip curbs. An FT headline says bankers resent paying AI labs to patch AI-exposed vulnerabilities, with BCG estimating a $25B bank cybersecurity overhaul, and a WSJ opinion argues the US should reduce reliance on Nvidia.",
+   "stories": [
+    "000a95defbd3",
+    "6f7104fb551c",
+    "af50100a7dd9",
+    "f3cc47de6388",
+    "f2a838d7b86d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Industry adoption: carmakers, healthcare, mining, Latin American data centers and AI-friendly websites",
+   "intro": "FT headlines report European carmakers turning to AI agents to shorten development cycles, healthcare's AI adoption raising accountability and deskilling questions, and mining using AI to find lithium and rare earths; all three articles were inaccessible. A WSJ headline counts 80+ data centers planned or under construction in Brazil, and an FT headline says asset managers are revamping websites so AI tools recommend their products.",
+   "stories": [
+    "aa9fe40bad82",
+    "07311a3300fc",
+    "5383b68f5eff",
+    "c3efca12a6ee",
+    "5de1a6949e09"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Platforms and debate: Apple's reported agent App Store, Amodei's SB 53 defense, the UI-smells link and a graphic memoir",
+   "intro": "9to5Mac relays Gurman reporting that Apple could bundle apps with their own AI agents for Siri. Dario Amodei defends Anthropic's regulation push on X, rejecting the 'watered-down law' claim about SB 53. Simon Willison links the already-covered LLM UI-smells gist as an agent audit pass, and Cory Doctorow reviews Ben Hatke's graphic memoir Home/World, an entry without AI news.",
+   "stories": [
+    "742ebe165b4e",
+    "14417c63f0a7",
+    "09b8fdd03cee",
+    "1ec274d1bb89"
    ],
    "concepts": []
   }
