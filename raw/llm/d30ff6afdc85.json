@@ -1,0 +1,11 @@
+{
+ "id": "d30ff6afdc85",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A Reuters headline reports bitcoin hovering at its lowest in almost three years, hurt by the AI threat to encryption. The article was inaccessible (HTTP 401), so only the headline was read. The price level, the specific encryption concern and any analyst attribution could not be verified; the headline alone links a market move to a causal claim that remains unexamined.",
+ "highlights": [
+  "Headline: bitcoin at a near-three-year low on AI encryption fears.",
+  "The Reuters article returned 401; only the headline was read.",
+  "The causal link in the headline is unexamined."
+ ]
+}

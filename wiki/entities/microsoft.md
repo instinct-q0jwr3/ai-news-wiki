@@ -1,6 +1,6 @@
 # Microsoft
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-06 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-07 · confidence: medium_
 
 `entity` `microsoft` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Microsoft develops and distributes AI through Azure, Copilot, research and major
 
 ## Timeline
 
+- **2026-12-07** - Fortune exclusively reports Outset, whose AI agents conduct customer interviews for companies like Microsoft, Uber and Nestle, is raising $80 million at an $800 million valuation in a Series C led by Scale Venture Partners, with customers Figma, Dropbox… ([Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners at an $800M valuation](../summaries/3625a339c88a.md) · [Microsoft](../entities/microsoft.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-05** - An Ask HN poster says they have been locked out of their Microsoft 365 tenant admin account for over 72 hours after misconfiguring MFA, and that phone support only refers them to a website and hangs up. After filing a ticket from another tenant, they… ([Ask HN: How do I reach a human being at Microsoft to fix a problem?](../summaries/075f3a66a1bb.md) · [Microsoft](../entities/microsoft.md))
 - **2026-12-03** - Latent Space's AINews issue says the NSA told owners and vendors of US national security systems to accelerate their move to post-quantum cryptography immediately, citing discoveries that frontier AI labs disclosed privately about cryptography in use… ([AINews NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now](../summaries/86eaae124a11.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Microsoft](../entities/microsoft.md) · [Apple](../entities/apple.md))
 - **2026-12-03** - Simon Willison quotes Cloudflare CEO Matthew Prince, reacting to the joint post-quantum statement: do not ignore or underestimate it, Cloudflare was briefed on something, it is a big deal, details cannot be given yet, and it is urgent to move encrypted… ([Quoting Matthew Prince](../summaries/a0bd57678220.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Microsoft](../entities/microsoft.md) · [Apple](../entities/apple.md) · [Amazon](../entities/amazon.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))

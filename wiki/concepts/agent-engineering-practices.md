@@ -1,6 +1,6 @@
 # Concept: Agent engineering practices
 
-_type: concept · created: 2026-12-06 · updated: 2026-12-06 · confidence: medium_
+_type: concept · created: 2026-12-07 · updated: 2026-12-07 · confidence: medium_
 
 `concept` `agent-engineering-practices`
 

@@ -1,6 +1,6 @@
 # Cryptanalytic result from Anthropic: paper title leaked
 
-_type: news-summary · created: 2026-11-30 · updated: 2026-12-06 · confidence: high_
+_type: news-summary · created: 2026-11-30 · updated: 2026-12-07 · confidence: high_
 
 `hacker-news` `anthropic`
 

@@ -1,6 +1,6 @@
 # The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs
 
-_type: news-summary · created: 2026-11-29 · updated: 2026-12-06 · confidence: high_
+_type: news-summary · created: 2026-11-29 · updated: 2026-12-07 · confidence: high_
 
 `techmeme` `labor-displacement`
 

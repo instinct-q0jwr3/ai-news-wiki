@@ -1,0 +1,11 @@
+{
+ "id": "7c5d39d37f6a",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A Show HN presents MaaC, a text language for music with a Rust command-line engine and an AI-native desktop workstation, MaaC Studio. Scores, instruments and mixes are written as plain .maac source, checked, compiled to an inspectable performance plan and rendered to WAV; built-in instruments synthesize from code with zero downloads, and VST3, CLAP and AUv2 plugins, MIDI files, SoundFonts and WAV clips can be imported, with plugin tracks frozen back to deterministic, byte-identical offline renders. The repository's tour shows co-production with an AI agent and objective measurement via maac analyze. These are the project's own claims, not an independent review of audio quality or agent behavior.",
+ "highlights": [
+  "MaaC: text music language, Rust engine and AI-native DAW.",
+  "Plain-text scores render to WAV; VST3/CLAP/AUv2 and MIDI import.",
+  "Project's own claims, not an independent review."
+ ]
+}

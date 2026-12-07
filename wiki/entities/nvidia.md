@@ -1,6 +1,6 @@
 # NVIDIA
 
-_type: organization · created: 2026-09-20 · updated: 2026-12-06 · confidence: medium_
+_type: organization · created: 2026-09-20 · updated: 2026-12-07 · confidence: medium_
 
 `entity` `nvidia` `agentic-systems` `ai-policy-regulation` `ai-price-war` `ai-safety-incidents`
 
@@ -10,6 +10,7 @@ NVIDIA supplies the GPUs, networking and software behind most frontier AI traini
 
 ## Timeline
 
+- **2026-12-07** - CBS News reports, citing sources familiar with the matter, that the Department of Justice is investigating Alice Huang - the former Megaspeed executive at the center of the Nvidia national-security controversy - for possibly violating the Foreign Agents… ([the DOJ is investigating Alice Huang for possibly violating the Foreign Agents Registration Act or acting as an undisclosed foreign government agent](../summaries/9fc4039f01d0.md) · [NVIDIA](../entities/nvidia.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
 - **2026-12-06** - A profile of Ron Conway describes the venture capitalist and Democratic megadonor at a crossroads after helping bankroll the Democrats' congressional win, and introduces his new Project Blueprint to reconcile AI companies with political concerns. The piece… ([A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech](../summaries/49d1c22cf295.md) · [NVIDIA](../entities/nvidia.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))
 - **2026-12-05** - A Techmeme headline reports a Bloomberg story that, per a filing, Nvidia is reevaluating some Taiwan product shipments for compliance with US law as scrutiny grows over how its most advanced AI chips reached China. The Bloomberg page was blocked, so only… ([Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China](../summaries/091a3278cc49.md) · [NVIDIA](../entities/nvidia.md) · [External AI evaluation](../concepts/external-evaluation.md)) 🔒
 - **2026-12-05** - Nikkei Asia reports that Ibiden, a Japanese maker of chip substrates and Nvidia supplier, plans four new factory buildings in Gifu prefecture to raise output of integrated circuit package substrates. The headline puts the investment at about $12.5 billion… ([Japanese chip substrate maker and Nvidia supplier Ibiden plans to set up four new factories, expected to begin operating from 2030, with a ~$12.5B investment](../summaries/bdf3868371f5.md) · [NVIDIA](../entities/nvidia.md))
