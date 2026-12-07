@@ -1,0 +1,11 @@
+{
+ "id": "75b0763636d8",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Kodus, which maintains the open Code Review Bench benchmark, added Amazon's open-weight Ergo 1.0 to its code-review comparison against Claude Opus 5.5 and Sonnet 5.5. On 30 real merged pull requests with 236 validated bugs, Ergo found almost as many bugs as Opus with higher precision, but each review cost nearly three times as much despite cheaper tokens. Adding nine specialist agents lifted Ergo's recall 48%, the largest gain among 14 models tested. The benchmark is run by a code-review tooling vendor; results were not independently reproduced.",
+ "highlights": [
+  "Kodus benchmarked Amazon Ergo against Claude on 30 real pull requests.",
+  "Ergo matched Opus on bugs found but cost ~3x per review.",
+  "Vendor-run benchmark; not independently reproduced."
+ ]
+}

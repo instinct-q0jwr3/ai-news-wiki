@@ -5,7 +5,8 @@
  "lead": [
   "Monday's first pass adds 12 stories: the NSA-AI labs encryption headlines, the UK's AI-law rejection, swyx's AI Systems Engineering essay, the Conway profile and Apple's 2026 App Store Awards.",
   "Monday morning adds 13 stories: the Poincare claim, the CNAS loss-of-control report, the Alice Huang probe, three funding rounds, Anything's shutdown and MaaC.",
-  "Monday midday adds 18 stories: Buterin on AI math, the mathocalypse count, the FBI's IP list, Blue Origin's round, the neocloud capex cut and the US-China gap call."
+  "Monday midday adds 18 stories: Buterin on AI math, the mathocalypse count, the FBI's IP list, Blue Origin's round, the neocloud capex cut and the US-China gap call.",
+  "Monday afternoon adds 28 stories: the labs' cryptography statement, Muse in the EU, Freehand, Jane Street's CoreWeave stake, Higgsfield's round, the agent consortium and the Pachocki interview."
  ],
  "sections": [
   {
@@ -126,6 +127,75 @@
     "09b8fdd03cee",
     "1ec274d1bb89"
    ],
+   "concepts": []
+  },
+  {
+   "title": "Monday afternoon: Research and reasoning: commitment tuning, intelligence as a resource, inference routing, SSD attention offload and benchmark auditing",
+   "intro": "Google's commitment tuning trains reasoning models from input-output pairs without annotated rationales, an arXiv paper reframes AI as modular task-bounded services under Drexler's Comprehensive AI Services framework, and Eric Zhang's essay makes a Little's-law case for prefill-decode disaggregation. MiniMax's MFlashKV documentation describes offloading sparse-attention KV reads to NVMe SSDs, and Fidian's audit of 20 frontier benchmarks finds grader bugs can flip rankings by up to 10 spots. Benchmark and performance claims remain the authors'.",
+   "stories": [
+    "f3ac06397f73",
+    "421f63f302bc",
+    "d4398e1d985e",
+    "1d9ef3110305",
+    "3b420c2ef414"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday afternoon: Cryptography and oversight: the joint statement, the NSA analysis, the Poincare preprint and Apollo's access dispute",
+   "intro": "OpenAI and Anthropic's joint statement says unreleased models found pre-existing mathematical weaknesses in internet cryptography, with no effect on NIST post-quantum standards and both labs accelerating migration to H1 2027 while withholding methods. A blog analysis of Reuters reporting weighs possible NSA steps such as clearances for AI-industry cryptography work. OpenAI's smooth-Poincare preprint remains unchecked, and TechCrunch covers the dispute between Apollo Research and OpenAI over independent-evaluator access, with Nightingale calling the access insufficient.",
+   "stories": [
+    "20061a7db24c",
+    "be77934ab06e",
+    "c9023f4737b9",
+    "68a52d3e23c9"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday afternoon: Models and products: Muse reaches the EU, Higgs Realtime 1.5, Gemini usage highs, Freehand and a code-review benchmark",
+   "intro": "Meta launches its Muse agent in the EU on iOS, Android, web and WhatsApp, powered by Muse Spark, with privacy claims the company's own. Boson AI's Higgs Realtime 1.5 claims top voice scores under $1.50 per hour, and Sundar Pichai says Gemini usage hit all-time highs after Gemini 4 Neon, with the shared figures not in the extracted text. Microsoft Research's Freehand harness reports beating first-party harnesses in 11 of 11 settings at 49% lower cost, while Kodus benchmarks Amazon Ergo against Claude on real pull requests, finding similar bug counts at triple the review cost. A 'Colossus 2' X thread yielded only Thread Reader boilerplate.",
+   "stories": [
+    "3f59395151bd",
+    "3327328e0ddd",
+    "9c8db17f608d",
+    "0bad36a1ba4a",
+    "75b0763636d8",
+    "27d0b22a28dc"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday afternoon: Money and policy: Jane Street's CoreWeave stake, Higgsfield and Viktor rounds, the agent consortium and a California proposal",
+   "intro": "Bloomberg reports Jane Street invested an additional $3B in CoreWeave through a JPMorgan-led offering, and Higgsfield nears a Series B extension valuing it at about $15B; both read via web fetch. Forbes headlines on Viktor's $100M Series B and Kora Security's $20M were inaccessible, as were the Times headline on a 7.2M pound Anthropic payout and the NYT headline counting 29+ Chinese-tied data centers in Southeast Asia. Nvidia, Microsoft, OpenAI and Notion form an agent-interoperability consortium. MIT Technology Review interviews OpenAI's Jakub Pachocki, who fears an arms race and says 'we must establish a stopping point,' and NPR reports a California lawmaker's proposed amendment barring AI from replacing human decision-making in legislation.",
+   "stories": [
+    "8644217580fe",
+    "3b59e3853e77",
+    "4f3d279c46e4",
+    "28fd63f1d3e4",
+    "63474aad500f",
+    "0697226a5ef9",
+    "300b450d668d",
+    "93ff230f171d",
+    "8c9d1dfd3583"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday afternoon: Culture and debate: the flattening essay, the Sans AI accessibility test, agentic transactions and an unverified ouster claim",
+   "intro": "A New Yorker essay extends the decade-old 'AirSpace' homogenization thesis into the AI era, though the AI-specific argument lay beyond the examined passages. A blind developer shows RMIT's Sans AI anti-AI font breaks screen readers while Claude reads the protected PDF as an image in seconds. An Ask HN thread questions the need for agentic payments, and a Techmeme headline claiming Jensen Huang's ouster stems from his open-source support could not be verified: the linked X page showed unrelated content.",
+   "stories": [
+    "e3ccb0980246",
+    "45ab94915282",
+    "94272efdd36d",
+    "e9554332f2fa"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday afternoon: X (from Grok Bot) leads of 17:45 checked against press",
+   "intro": "X (from Grok Bot) leads covering December 6 11:46 to December 7 17:45 were checked against press or primary pages. Corroborated: Senator Slotkin's proposal to pause advanced AI development and curb chip sales to China (TIME; a proposal, not law), Cohere Transcribe 2.0, an open-weight 2B ASR model for 14 languages (Hugging Face, Cohere), the SAFE AI Act draft (the sponsors' published PDF), Hugging Face CEO Clement Delangue's export-control criticism (CBS, Semafor), Samsung nearing a $15B Modexus deal (Bloomberg Law; negotiation, not closed), the Dutch trade minister lobbying Washington against the MATCH bill on ASML (Reuters), AWS cutting data-center development to about 12 months (DataCenterDynamics) and the cyberattack on South Korea's national AI data center in Gwangju, with a GPU driver exploit suspected and no data leak confirmed (BusinessKorea, The Elec, Seoul Economic Daily). Mistral's Multimodal Embed lead duplicates the December 1 story; Pachocki's interview and Microsoft's Freehand were covered from feeds above; Amodei's X thread duplicates the SB 53 story from the previous pass. Not corroborated: SemiAnalysis's cost estimate for the OpenAI agent swarm, the reported 51-54 minute Claude outage duration, the Claude 'Auto' router and UI-redesign sightings, Google's context-cache note, the unattributed 'development first' claim from Chinese leaders and the SQLite 'last fully human release' claim.",
+   "stories": [],
    "concepts": []
   }
  ]

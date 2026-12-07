@@ -1,0 +1,11 @@
+{
+ "id": "c9023f4737b9",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "OpenAI's math repository hosts a December 4 preprint claiming to construct smooth homotopy four-spheres that disprove the smooth four-dimensional Poincare conjecture, using framed Khovanov homology: parallel torus copies give linearly independent classes in the rational skein lasagna module, forcing one- and three-handles in every handle decomposition, yielding an exotic four-ball that cannot embed smoothly in the standard sphere. The README describes the construction; the claim remains unchecked by outside mathematicians here, as in previous coverage of this preprint.",
+ "highlights": [
+  "OpenAI preprint claims a smooth 4D Poincare disproof via Khovanov homology.",
+  "The repository README describes the construction.",
+  "The claim remains unchecked by outside mathematicians."
+ ]
+}

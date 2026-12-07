@@ -1,0 +1,11 @@
+{
+ "id": "20061a7db24c",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "In a joint statement, OpenAI and Anthropic say researchers testing unreleased models separately found weaknesses in some internet-protecting cryptography - in the underlying mathematics, pre-existing, and not affecting NIST's post-quantum standards or posing an immediate public threat. Both reported the findings to the US government, support accelerating post-quantum migration, and moved their own migrations to the first half of 2027, with critical systems earlier. They restricted access to the findings, tightened model security and are withholding methods and timelines, quoting Shafi Goldwasser that slowing legitimate research will not stop adversaries. The statement is the labs' own account.",
+ "highlights": [
+  "OpenAI and Anthropic: models found pre-existing math weaknesses in cryptography.",
+  "No effect on NIST post-quantum standards; no immediate public threat.",
+  "Both accelerate their own PQC migrations to H1 2027; methods withheld."
+ ]
+}

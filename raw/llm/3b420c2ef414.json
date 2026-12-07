@@ -1,0 +1,11 @@
+{
+ "id": "3b420c2ef414",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Fidian's 'Benchmarking the benchmarks' study audits 20 frontier benchmarks against audited ground truth across 30,058 comparable rollouts, treating each verifier as a binary classifier. It finds grader bugs can flip model rankings by up to 10 spots and uses paired confidence-interval Kendall tau across 66 model pairs of 12 frontier models to test whether official leaderboards preserve true model separations without hard flips or mirage wins. Optimizing against a broken verifier can inflate scores while real quality stays flat. The audit is the authors' own; its findings were not independently replicated.",
+ "highlights": [
+  "Study: grader bugs can flip benchmark rankings by up to 10 spots.",
+  "Audits 20 benchmarks against ground truth over 30,058 rollouts.",
+  "The authors' own audit; not independently replicated."
+ ]
+}

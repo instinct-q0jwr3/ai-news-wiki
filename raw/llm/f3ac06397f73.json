@@ -1,0 +1,11 @@
+{
+ "id": "f3ac06397f73",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Google researchers introduce commitment tuning, a family of post-training losses for reasoning models whose single commitment parameter interpolates between reinforcement learning and maximum likelihood. By dynamically amplifying training signals on difficult examples, it aims to teach complex reasoning from input-output pairs alone - without annotated rationales - while resisting noisy labels, addressing the cold-start problem where RLVR stalls and no reasoning traces exist to bootstrap from. It is a research blog post; results are the authors'.",
+ "highlights": [
+  "Google's commitment tuning trains reasoning without annotated rationales.",
+  "One parameter interpolates between RL and maximum likelihood.",
+  "Research blog post; results are the authors'."
+ ]
+}

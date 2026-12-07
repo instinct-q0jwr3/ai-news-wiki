@@ -1,0 +1,11 @@
+{
+ "id": "68a52d3e23c9",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "TechCrunch reports Apollo Research's head of research Alex Meinke says OpenAI restricted its independent-evaluator pilot to 'one part of one model's training,' leaving Apollo unable to credibly assess alignment. OpenAI research head Mark Chen called that a mischaracterization, saying evaluators had access to the company's highest-compute RL run, checkpoints, transcripts, monitors and staff, and can request more; safety group Nightingale says the access remains insufficient for the scoped assessment. The dispute matters because OpenAI favors hosted third-party evaluation over public regulation. All positions are attributed statements.",
+ "highlights": [
+  "Apollo says OpenAI limited its evaluation to one part of one model's training.",
+  "OpenAI disputes the claim; Nightingale calls the access insufficient.",
+  "A dispute of attributed statements about evaluator access."
+ ]
+}

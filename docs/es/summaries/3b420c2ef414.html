@@ -1,0 +1,18 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Auditando los benchmarks: los fallos de los evaluadores pueden invertir las clasificaciones · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1796663751"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><h1>Auditando los benchmarks: los fallos de los evaluadores pueden invertir las clasificaciones</h1>
+<p class="meta">Titular original: <i>Benchmarking the benchmarks</i></p>
+<p class="meta">tipo: resumen de noticia · creado: 2026-12-07 · actualizado: 2026-12-07 · confianza: alta</p>
+<h2 id="resumen">Resumen</h2>
+<p>El estudio «Benchmarking the benchmarks» de Fidian audita 20 benchmarks de frontera contra una verdad de referencia auditada en 30.058 ejecuciones comparables, tratando cada verificador como un clasificador binario. Encuentra que los fallos de los evaluadores pueden mover las clasificaciones de modelos hasta 10 posiciones y usa la tau de Kendall con intervalos de confianza emparejados en 66 pares de modelos de 12 modelos de frontera para comprobar si las clasificaciones oficiales preservan las separaciones reales sin inversiones duras ni victorias espejismo. Optimizar contra un verificador roto puede inflar las puntuaciones mientras la calidad real se mantiene plana. La auditoría es de los propios autores; sus hallazgos no fueron replicados independientemente.</p>
+<h2 id="puntos-clave">Puntos clave</h2>
+<ul>
+<li>Estudio: los fallos de los evaluadores pueden mover clasificaciones hasta 10 posiciones.</li>
+<li>Audita 20 benchmarks contra verdad de referencia en 30.058 ejecuciones.</li>
+<li>Auditoría de los autores; no replicada independientemente.</li>
+</ul>
+<h2 id="fuente">Fuente</h2>
+<p><a href="https://fidian.ai/blog/benchmarking-the-benchmarks/">Leer la historia original</a> · <a href="https://tldr.tech/ai/2026-12-07">TLDR AI issue</a></p>
+<h2 id="p-ginas-relacionadas">Páginas relacionadas</h2>
+<p><a href="../concepts/external-evaluation.html">External AI evaluation</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

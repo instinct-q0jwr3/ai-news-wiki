@@ -1,119 +1,179 @@
 {
- "generated_at": "2026-12-07T11:06:54+00:00",
+ "generated_at": "2026-12-07T17:07:50+00:00",
  "stories": [
   {
-   "id": "eee79a75ae55",
-   "title": "Startup Loaned Its CEO $4.6M for a House. Co-Founder Who Questioned Fired",
+   "id": "e3ccb0980246",
+   "title": "The Flattening of Culture Enters the A.I. Era",
    "source": "Hacker News",
-   "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246"
+   "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era"
   },
   {
-   "id": "fc8d35a26c6c",
-   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+   "id": "be77934ab06e",
+   "title": "Eavesdropping on the NSA – What Are They Telling the AI Labs?",
    "source": "Hacker News",
-   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+   "url": "https://www.oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs/"
   },
   {
-   "id": "742ebe165b4e",
-   "title": "Apple could build an App Store for AI agents",
+   "id": "1d9ef3110305",
+   "title": "Sparse attention offload to SSD from MiniMax",
    "source": "Hacker News",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+   "url": "https://github.com/MiniMax-AI/MFlashKV"
   },
   {
-   "id": "885b7f2c50c5",
-   "title": "FBI Publishes 102 IP Addresses Tied to AI-Automated Cyberattacks",
+   "id": "63474aad500f",
+   "title": "Harry Potter publisher gets £7.2M payout from Anthropic",
    "source": "Hacker News",
-   "url": "https://unbiasedheadlines.com/article/fbi-publishes-102-ip-addresses-tied-to-ai-automated-cyberattacks-on-government"
+   "url": "https://www.thetimes.com/business/companies-markets/article/harry-potter-publisher-bloomsbury-first-payout-anthropic-claude-7n8rcz73d"
   },
   {
-   "id": "14417c63f0a7",
-   "title": "Dario Amodei defends Anthropic's AI regulation push, rejecting claims it settled for a \"watered-down law\" in SB 53, arguing it \"tried to get the strongest bill\"",
+   "id": "8c9d1dfd3583",
+   "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+   "source": "Hacker News",
+   "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban"
+  },
+  {
+   "id": "75b0763636d8",
+   "title": "Amazon Ergo vs. Claude: A Code Review Benchmark",
+   "source": "Hacker News",
+   "url": "https://kodus.io/en/amazon-ergo-vs-claude/"
+  },
+  {
+   "id": "94272efdd36d",
+   "title": "Ask HN: Is there a real need for agentic transactions?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50796130"
+  },
+  {
+   "id": "3327328e0ddd",
+   "title": "Higgs Realtime 1.5: smarter, faster, cheaper",
+   "source": "TLDR AI",
+   "url": "https://www.boson.ai/blog/higgs-realtime-1-5"
+  },
+  {
+   "id": "300b450d668d",
+   "title": "Nvidia, OpenAI, Microsoft, and Notion form a new consortium to expand support for standards that allow for data and context to be shared across different agents",
    "source": "Techmeme",
-   "url": "https://x.com/darioamodei"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful"
   },
   {
-   "id": "07311a3300fc",
-   "title": "Healthcare's adoption of AI raises questions about clinical accountability and the potential deskilling of doctors and nurses who increasingly rely on AI",
+   "id": "3b420c2ef414",
+   "title": "Benchmarking the benchmarks",
+   "source": "TLDR AI",
+   "url": "https://fidian.ai/blog/benchmarking-the-benchmarks/"
+  },
+  {
+   "id": "20061a7db24c",
+   "title": "OpenAI and Anthropic Joint Statement on Cryptography",
+   "source": "TLDR AI",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+  },
+  {
+   "id": "421f63f302bc",
+   "title": "Intelligence as a Resource",
+   "source": "TLDR AI",
+   "url": "https://arxiv.org/abs/2612.04545"
+  },
+  {
+   "id": "3b59e3853e77",
+   "title": "AI video startup Higgsfield nears an extension to its $400M Series B that takes the round to $1.5B+ and values it at ~$15B, up from $5.4B in August",
    "source": "Techmeme",
-   "url": "https://www.ft.com/content/bbf248ce-bf89-4242-b67f-9ff09f9eb90a"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation"
   },
   {
-   "id": "000a95defbd3",
-   "title": "Blue Origin raised $10B+ from Amazon, Coatue, Accel, OpenAI, and Nvidia in its first external round at a $140B+ valuation; sources say Jeff Bezos invested $2B",
+   "id": "28fd63f1d3e4",
+   "title": "Kora Security, which builds security AI agents for customers using pre-built integrations, emerges from stealth with a $20M seed led by Team8 and Striker",
    "source": "Techmeme",
-   "url": "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3"
+   "url": "https://www.forbes.com/sites/timkeary/2026/12/07/kora-security-raises-20-million-for-forward-deployed-ai-engineers/"
   },
   {
-   "id": "09b8fdd03cee",
-   "title": "LLM UI Smells & How to Avoid Them",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
-  },
-  {
-   "id": "5de1a6949e09",
-   "title": "Asset managers are hiring specialists to revamp their websites, in an attempt to improve the chances of AI tools recommending their investment products to users",
+   "id": "93ff230f171d",
+   "title": "An interview with OpenAI's Jakub Pachocki on enforcing a slowdown using \"perplexity\" scores, RSI progress, Anthropic sharing its perplexity scores, and more",
    "source": "Techmeme",
-   "url": "https://www.ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1"
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
   },
   {
-   "id": "fa8714383abe",
-   "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
-   "source": "Stratechery",
-   "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/"
-  },
-  {
-   "id": "6f7104fb551c",
-   "title": "Bloomberg Intelligence revises neoclouds' capex forecast for 2027 to 2030 down from $1.27T to $754.8B amid financing, permitting, and construction challenges",
+   "id": "8644217580fe",
+   "title": "Jane Street invests an additional $3B in CoreWeave to fund its backlog of operations through 2027-end, after investing $1B in April; CoreWeave also raises $650M",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave"
   },
   {
-   "id": "f3cc47de6388",
-   "title": "Bankers resent paying frontier AI labs to patch AI-exposed vulnerabilities; BCG estimates global banks face a $25B cybersecurity overhaul sooner than expected",
+   "id": "27d0b22a28dc",
+   "title": "Colossus 2",
+   "source": "TLDR AI",
+   "url": "https://threadreaderapp.com/thread/2129507934644396418.html"
+  },
+  {
+   "id": "3f59395151bd",
+   "title": "Meta launches Muse in the EU across iOS, Android, and muse.ai for users aged over 18, and plans to expand availability to Meta's AI glasses in the coming months",
    "source": "Techmeme",
-   "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1"
+   "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
   },
   {
-   "id": "1ec274d1bb89",
-   "title": "Pluralistic: Ben Hatke's \"Home/World\" (07 Dec 2026)",
-   "source": "Pluralistic",
-   "url": "https://pluralistic.net/2026/12/07/phineas-fogged/"
+   "id": "9c8db17f608d",
+   "title": "Gemini 4 Neon pushes usage to ‘all-time highs,' Sundar Pichai says",
+   "source": "TLDR AI",
+   "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/"
   },
   {
-   "id": "aed776c8f731",
-   "title": "Analysis: 32 of the 100 most-studied open math problems were resolved since May, more than in 1992-2025 combined; a typical AI solution cost ~$100 in compute",
+   "id": "e9554332f2fa",
+   "title": "Jensen Huang's ouster stems from his support for open-source AI, which threatens AI labs; Anthropic and the EA movement \"did the dirty work by spreading rumors\"",
    "source": "Techmeme",
-   "url": "https://defensesindepth.bio/quantifying-the-mathocalypse/"
+   "url": "https://x.com/esrtweet"
   },
   {
-   "id": "5383b68f5eff",
-   "title": "The mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery from existing mines",
+   "id": "4f3d279c46e4",
+   "title": "Poland-based Viktor, which builds an AI agent that operates like a virtual coworker, raised a $100M Series B led by DST at a $2B valuation, up from $450M in May",
    "source": "Techmeme",
-   "url": "https://www.ft.com/content/629c6fa6-1a4b-4bce-a7bd-680f0094156a"
+   "url": "https://www.forbes.com/sites/iainmartin/2026/12/07/this-2-billion-polish-ai-startup-wants-to-run-your-business/"
   },
   {
-   "id": "f2a838d7b86d",
-   "title": "Nvidia's AI chip dominance highlights the need for the US to reduce its reliance on the company via regulation or competition, not shield it from its mistakes",
-   "source": "Techmeme",
-   "url": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?st=QvREC2&reflink=desktopwebshare_permalink"
+   "id": "68a52d3e23c9",
+   "title": "OpenAI Is Restricting Independent Evaluators, Apollo Says",
+   "source": "TLDR AI",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
   },
   {
-   "id": "c3efca12a6ee",
-   "title": "Latin America is seeing a rapid data center build-out, with 80+ facilities planned or being built in Brazil, where ~90% of power comes from renewable sources",
-   "source": "Techmeme",
-   "url": "https://www.wsj.com/tech/ai/eager-latin-america-is-a-world-away-from-the-data-center-backlash-d2f50308?st=WX56Tein"
+   "id": "c9023f4737b9",
+   "title": "OpenAI Preprint Claims to Disprove Smooth Poincaré Conjecture",
+   "source": "TLDR AI",
+   "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
   },
   {
-   "id": "aa9fe40bad82",
-   "title": "European carmakers are turning to AI agents and other tools to increase productivity and shorten vehicle development cycles to keep pace with Chinese rivals",
-   "source": "Techmeme",
-   "url": "https://www.ft.com/content/57d4a85d-7438-4264-bef8-76f1f81ae5e5"
+   "id": "d4398e1d985e",
+   "title": "Inference Routing",
+   "source": "TLDR AI",
+   "url": "https://ss.ekzhang.com/p/inference-routing"
   },
   {
-   "id": "af50100a7dd9",
-   "title": "Analysts: US AI labs may widen their lead over Chinese rivals in 2027, as Chinese labs face new chip access restrictions and domestic supply constraints",
+   "id": "45ab94915282",
+   "title": "Sans AI reads fine to AI. It doesn't read at all to me",
+   "source": "Lobsters",
+   "url": "https://xogium.me/sans-ai-reads-fine-to-ai"
+  },
+  {
+   "id": "811a833cd24a",
+   "title": "Collection of AI-checked math and CS formalizations in Lean 4",
+   "source": "Hacker News",
+   "url": "https://github.com/google-deepmind/formal-papers"
+  },
+  {
+   "id": "0bad36a1ba4a",
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "source": "TLDR AI",
+   "url": "https://microsoft.github.io/FreeHand/"
+  },
+  {
+   "id": "0697226a5ef9",
+   "title": "Southeast Asia is now a major AI computing hub for Chinese tech giants like ByteDance, with 29+ of 85 large data centers tied to Chinese ownership or clients",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says"
+   "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html?unlocked_article_code=1.WFE.6aXr.DdMidT3O2bVm&smid=url-share"
+  },
+  {
+   "id": "f3ac06397f73",
+   "title": "Training reasoning models without annotated rationales",
+   "source": "TLDR AI",
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
   }
  ]
 }

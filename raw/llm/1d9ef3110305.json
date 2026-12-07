@@ -1,0 +1,11 @@
+{
+ "id": "1d9ef3110305",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "MiniMax's MFlashKV repository describes offloading sparse-attention key-value reads to NVMe SSDs: accelerator kernels read and write 4 KiB blocks, each IoLink owns one NVMe queue pair, and a Linux kernel module takes exclusive control of the SSD controller, exposing queues at a device path. CUDA and Ascend APIs share a descriptor layout. The documentation warns that taking over the controller removes Linux block-device access to its namespaces, though data is preserved. This is project documentation with a linked paper; throughput claims were not independently tested.",
+ "highlights": [
+  "MiniMax's MFlashKV offloads sparse-attention KV reads to NVMe SSDs.",
+  "A kernel module takes exclusive control of the SSD controller.",
+  "Project documentation; performance not independently tested."
+ ]
+}
