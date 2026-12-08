@@ -1,0 +1,11 @@
+{
+ "id": "b2dd8a379ebd",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Meta releases Muse Ember 1.1, an update to its efficiency-frontier model, saying it is smarter across agents, coding and multimodal work at about half the cost per task, with 256K tokens of context costing about what 48K did in version 1.0. Meta cut cached-input prices 50% and new input and output prices 30%, removed the long-context premium, and says the model fell below the high-risk thresholds of its Superintelligence Scaling Framework in chemical-biological, cyber and loss-of-control evaluations. It is free on the Meta Model API and Muse Code through December 15. Claims are Meta's own, with Artificial Analysis charts cited in the post.",
+ "highlights": [
+  "Meta's Muse Ember 1.1: better at agents, coding and multimodal at about half the cost per task.",
+  "256K context at the old 48K cost; 30% token price cut, 50% on cached input.",
+  "Meta's own claims; free through December 15."
+ ]
+}

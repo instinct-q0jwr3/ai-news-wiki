@@ -1,0 +1,11 @@
+{
+ "id": "d9870e0cb7cc",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Meta's facebookresearch releases Mini-Frontier-Lab, an MIT-licensed benchmark of LLM training work for AI agents: 29 tasks from pretraining to serving, or a five-stage chain carrying one model from random weights to a finished assistant, each a Harbor task running in Daytona or Modal sandboxes. A grader compares results against each task's Frontier level, the reproduced result of a strong reference recipe, reporting Frontier rate and a 0-1 Frontier score. The citation lists authors including Tri Dao, Matei Zaharia and Luke Zettlemoyer.",
+ "highlights": [
+  "Meta's Mini-Frontier-Lab: 29 agent tasks covering LLM training end to end.",
+  "Grading against a 'Frontier level' reference recipe; MIT-licensed.",
+  "Vendor benchmark; agent results not included in the retrieved text."
+ ]
+}

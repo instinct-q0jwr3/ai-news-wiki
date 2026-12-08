@@ -1,0 +1,11 @@
+{
+ "id": "f0f13606aae1",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Cohere releases Transcribe 2, an open-weights speech-recognition model under Apache 2.0 with automatic language detection and clean-versus-verbatim output modes, plus a 450M-parameter Nano variant aimed at laptop dictation. The announcement page is built around testimonials from dictation-app makers praising multilingual accuracy, especially in Arabic and European languages, with one saying it made about a third of the errors of other open models on voice memos in ten languages. The accuracy claims come from Cohere and the quoted partners' own testing.",
+ "highlights": [
+  "Cohere Transcribe 2: open-weights ASR under Apache 2.0, with a 450M Nano variant.",
+  "Partner testimonials claim near-closed-model accuracy in ten languages.",
+  "Vendor and partner claims, not independent benchmarks."
+ ]
+}

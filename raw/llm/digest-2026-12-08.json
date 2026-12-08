@@ -5,7 +5,8 @@
  "lead": [
   "Tuesday's first pass adds 15 stories: MiniMax restricting M4's cryptanalysis capabilities, California's Assure Act with embedded state auditors, QIZ Security's $19M round, Arondite's $30M for military robot control, Willison's Transcribe 2 app, the 'AI;DR' tag inside Amazon and New York City's Google Search standoff. X (from Grok Bot) leads of 23:45 were checked against press, with CrowdStrike's Apereo CAS findings, Rutte's encryption warning and DatologyAI's round corroborated.",
   "Tuesday morning adds 10 stories: a reported elliptic-curve cryptography weakness found by Anthropic and largely replicated by OpenAI, Levent Alpöge's unverified abc-conjecture claim released with placeholder Lean proofs, David Bessis's 'theorem economy' essay, Cohere's Transcribe 2 and Nano, Suno's human-involvement label, Willison's LLM CLI year review and a headline tech selloff on Nvidia's delayed 10-Q. X (from Grok Bot) leads of 05:37 were checked against press, with Devin Red Teaming, OpenAI's Codex Capture plugin, the RAGFlow sandbox RCE and the State Department SHIFTS outage corroborated.",
-  "Tuesday midday adds 16 stories: Bloomberg on AI and quantum compressing encryption-migration timelines, FT headlines on behind-the-meter data-center power and Nvidia chip smuggling routes, the NYT suing SpaceX's AI unit, the Tumbler Ridge ChatGPT messages headline, White Circle's $60M supervisory layer, Pew's chatbot-news survey, Gwern's resurfaced arms-race essay and Amazon's stair-climbing delivery robots. X (from Grok Bot) leads of 11:45 were checked against press, with the TermiX breach, AMD's Robotec.ai acquisition, the Woolworths and Australia Post breaches and Amodei's pause position corroborated."
+  "Tuesday midday adds 16 stories: Bloomberg on AI and quantum compressing encryption-migration timelines, FT headlines on behind-the-meter data-center power and Nvidia chip smuggling routes, the NYT suing SpaceX's AI unit, the Tumbler Ridge ChatGPT messages headline, White Circle's $60M supervisory layer, Pew's chatbot-news survey, Gwern's resurfaced arms-race essay and Amazon's stair-climbing delivery robots. X (from Grok Bot) leads of 11:45 were checked against press, with the TermiX breach, AMD's Robotec.ai acquisition, the Woolworths and Australia Post breaches and Amodei's pause position corroborated.",
+  "Tuesday evening adds 27 stories: Google's official Nano Banana 3 launch, Meta's Muse Ember 1.1 at half the cost per task, Cohere's open Transcribe 2, GitHub's Copilot Fusion GA, ITV's report that Amazon is favored for the UK's largest data center in Teesside, vLLM's 3 MiB sleep, Mini-Frontier-Lab, Cursor's multiplayer agents, the Ceres and Inco rounds, and the Grok 4.8 teaser plus GPT-6.3 routing rumors. X (from Grok Bot) leads of 17:45 were checked against press, with QuickBooks in Claude, Brad Smith's AI safety law call, the CISA KEV deadline, the SAP patch day and Shopify's Rust rewrite corroborated."
  ],
  "sections": [
   {
@@ -155,6 +156,81 @@
   {
    "title": "X (from Grok Bot) leads of 11:45 checked against press",
    "intro": "X (from Grok Bot) leads covering 05:30 to 11:50 were checked against press or primary pages. Corroborated: the binding AFT-UFT-Anthropic AI safety and privacy agreement for schools (AFT, signed PDF; from November), Amodei opposing a unilateral US pause without China while backing a verifiable global one (Bloomberg, Reuters), HiDream-O1-Video-1.1 taking fourth place in image-to-video (Artificial Analysis), Artificial Analysis open-sourcing its browser office-work benchmark after top models reached 98% (its own article), BLIP-3D's open text-and-image-to-3D recipe (project page, Salesforce AI Research), GlycoGen for glycan structure prediction (arXiv, GitHub; an immunologist's endorsement), the TermiX agent-marketplace breach with drained wallets and a poisoned skills release (incident report citing TermiX's own disclosures), Teleport's CVE-2026-144489 (NVD), the on-premises Exchange vulnerability CVE-2026-145693 (Microsoft's advisory; the 'permanently vulnerable' framing is the poster's), llm.asm running Qwen4-35B-A3B on a bare-metal RTX 3090 from UEFI (GitHub), AMD's acquisition of Robotec.ai (AMD newsroom), the NHN Payco breach affecting about 6 million users (CNA, company notice), Woolworths shutting online shopping after a second cyber incident (ABC, BBC, Guardian), Latitude.sh telling customers to rotate credentials (its status page), the UNHCR breach affecting 660,000 people (UNHCR, The Record), Australia Post's breach (its incident page, ABC), MISP 2.5.54 fixing 41 flaws including CVE-2026-146998 (GitHub), the CIA director comparing frontier AI to nuclear weapons (France24, Bloomberg; from June, recirculating), SoftBank's credit risk at 2009 levels over its OpenAI bet (Japan Times), Intersolve's gift-card breach (NL Times) and Friar's first-ten-billion-dollar-quarter figures (her own post, from November). Not corroborated: a Nano Banana 3 launch today, silent GPT-6.3 routing, the TSMC 'no more wafers' quote and the Voice Use repository. Mollick's math-singularity posts are his own opinion. The circulating ECC details and the Tumbler Ridge court-filing account match inaccessible articles and stay unverified.",
+   "stories": [],
+   "concepts": []
+  },
+  {
+   "title": "Launch day: Nano Banana 3, Muse Ember 1.1, Transcribe 2 and Copilot Fusion",
+   "intro": "Google officially launched Nano Banana 3 with object-level editing, layers and transparent backgrounds, rolling out in Gemini, AI Studio, Adobe and Figma, alongside a redesigned image experience in the Gemini app - confirming the morning's unverified leaks. Meta released Muse Ember 1.1, claiming better agent, coding and multimodal performance at about half the cost per task, with 256K context at the old 48K cost and token prices cut 30%. Cohere shipped the open-weights Transcribe 2 under Apache 2.0, and GitHub made Copilot Fusion generally available, citing first place on the Artificial Analysis Coding Agent Index at a third of Claude Code's cost. Capability claims are the vendors' own.",
+   "stories": [
+    "2e24cba906f7",
+    "23551eab6bba",
+    "b2dd8a379ebd",
+    "f0f13606aae1",
+    "a2b7523aa3f2"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Unannounced models: the Grok 4.8 teaser and the GPT-6.3 routing reports",
+   "intro": "TestingCatalog read a faint 9 in a Grok 4.8 teaser image as a December 9 release date; SpaceXSI has confirmed nothing, and the official record is Musk's posts about a rewritten C/C++ stack and a soft Bot rollout. The same site collected tester reports that Codex is silently routing some GPT-6.2 Astra users to an unannounced model dubbed 'Astra Next' - a tester's label, not an OpenAI announcement. Both stories are rumor-grade and presented as such.",
+   "stories": [
+    "2ff81cee29c8",
+    "e8bbb16cc401"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Agent plumbing: Cursor's multiplayer agents, the interoperable-context letter and Apify's agent payments",
+   "intro": "Cursor's changelog makes Cloud Agents multiplayer by default under team-owned service accounts, dropping personal secrets from shared sessions. An open letter argues agent context should be portable across tools while keeping memories private, without a visible spec or signatories. A Latent Space interview with Apify's CEO covers agents paying for scraping tools via x402, with creator payouts quadrupling to $2 million in October.",
+   "stories": [
+    "6d2c2b895983",
+    "706c2c95a030",
+    "39d466d9424f"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Research and infrastructure: Mini-Frontier-Lab, vLLM sleep, web time travel, Qwen4's oddities and verified ZDR",
+   "intro": "Meta's Mini-Frontier-Lab benchmark scores agents on 29 LLM-training tasks against a reproduced reference recipe. The vLLM team cut its sleeping GPU footprint from 16,730 MiB to 3 MiB so colocated trainers get the memory back. Latent Space surveyed point-in-time web search as a verifiable RL environment for forecasting. One engineer's $22 day with Qwen4 found temperature-0 nondeterminism on long prompts, tied to sparse attention. And Daniel Kang's Confine proposes formally verified zero-data-retention inference, citing recent Dragos, Fireworks, MiniMax and Phala incidents as evidence contracts are not enough.",
+   "stories": [
+    "d9870e0cb7cc",
+    "fa238242ee41",
+    "b209d9bf6e73",
+    "a65c485d513e",
+    "5f70fe6bbf67"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Money and industry: photonics, inference optimization, pool safety, biotech and the Teesside decision",
+   "intro": "Ceres Compute raised $65 million for silicon photonic inference chips claiming up to 100x energy efficiency; Inco AI raised $45 million to tune inference with agents; Lynxight raised $15 million for pool-safety vision. Headlines only: Epana's $118 million Series A (WSJ inaccessible), Blackstone and Coatue passing on Lambda's pre-IPO round (The Information yielded headline and byline), and Anthropic's first payment in the 1.1-billion-pound settlement with 7.2 million going to Bloomsbury (headlines only). ITV reports Amazon is the expected choice for the UK's largest data center in Teesside after Anthropic's talks collapsed, with no decision announced.",
+   "stories": [
+    "c576a98ef87f",
+    "75579753b067",
+    "23e0032e72fa",
+    "30aa838ecce1",
+    "3864671e6726",
+    "370d64ad3a72",
+    "ddd35fe535b5"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Society and essays: agentic burnout, persuasion worries, verifiable tasks and Roblox Build",
+   "intro": "An Ask HN thread pairs excitement about agentic coding with career-worst burnout and advice to separate identity from work. Forethought argues superhuman AI persuasion is underweighted; Benjamin Todd argues 'unverifiable' tasks will not stop progress. The Verge reports Roblox's Build rolling out in the US for age-verified players 9+, with 1.3 million players having published 300,000 games. A linked Live Imitation robot-learning page yielded only its title.",
+   "stories": [
+    "78e9dfc16aa1",
+    "f398c9ea20a2",
+    "7e79a2a86074",
+    "5a5dc4f08d07",
+    "dc00d84a5cc8"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot) leads of 17:45 checked against press",
+   "intro": "X (from Grok Bot) leads covering 11:30 to 17:45 were checked against press or primary pages. Corroborated: QuickBooks in Claude (Anthropic and Intuit, today), Brad Smith's call for a US AI safety law in the first half of 2027 with pre-release government evaluation (Microsoft blog, CNBC, GeekWire, NBC), Meta's Muse Ember 1.1 with Artificial Analysis's evaluation (Meta, The Verge, AA), CISA adding the Exchange zero-day CVE-2026-145693 to KEV with a Thursday mitigation deadline (CISA, Microsoft), SAP's December patch day with two CVSS 10.0 flaws (SAP, Onapsis), F5's Zenity acquisition for about $700 million (F5, SecurityWeek; announced December 3), the nine-year Linux TCP port-hijack flaw CVE-2026-143532 (oss-security, kernel announce list), Crusoe's 10-26% on-demand GPU price rises (SemiAnalysis, confirmed by pricing trackers), Shopify's 90-day AI-assisted rewrite of its Storefront Renderer in Rust (Shopify engineering blog; Orosz's 'app Rails' framing overstates the scope) and the Alpoge compendium behind the Riemann discussion (alpo.ge, arXiv; the 'greatest advance in number theory' line is a model's valuation quoted by DotCSV). Real but not from today: Google's Stitch Loop (November 18) and AWS Amplify's new free tier (November 30). Not corroborated: a GPT-6.3 launch today with the 'got-saffron' and 'gpt-marigold' codenames, Anthropic's Claude Opus 5.6 timing, Google's 'deepagent' and 'review-agent' for Antigravity, and an official Nano Banana 3 announcement at the time of the posts - Google confirmed it later in the day. Theo's Antigravity-over-Codex usage claim is his own product data; Mollick's 'Pre-Obsoleted Report' is his own announcement; Orosz's AI-native and Rails posts are opinion.",
    "stories": [],
    "concepts": []
   }

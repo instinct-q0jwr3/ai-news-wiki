@@ -1,0 +1,11 @@
+{
+ "id": "6d2c2b895983",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A Cursor changelog dated December 7 makes Cloud Agents multiplayer by default: mentioning @Build in a Slack or Microsoft Teams channel, or @cursor on GitHub PRs, lets teammates add context or steer the agent as it works. Agents started on shared surfaces run under team-owned service accounts rather than the creator's account, use the steering teammate's auth, attribution and billing, and no longer load personal secrets, files or skills. It is the vendor's own changelog.",
+ "highlights": [
+  "Cursor changelog: multiplayer Cloud Agents via @Build in Slack and Teams.",
+  "Team-owned service accounts; per-teammate auth, attribution and billing.",
+  "Vendor changelog; personal secrets no longer loaded."
+ ]
+}

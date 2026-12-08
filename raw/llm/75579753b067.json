@@ -1,0 +1,11 @@
+{
+ "id": "75579753b067",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "TechCrunch reports Inco AI raised a $45 million seed led by B Capital, E14 and Tectonic to optimize customers' AI workloads as a service, processing 4 trillion tokens per day. Founded about six months ago by MIT alumni Lucas Liebenwein and Zhijian Liu, Inco builds on Liu's UC San Diego lab's open-source DFlash speculative-decoding framework, and says its agents continuously analyze each workload to tune how models are served between chip and model layers. Funding and token volume are the company's account via TechCrunch.",
+ "highlights": [
+  "Inco AI: $45M seed to optimize inference with agents, 4T tokens a day.",
+  "Built on the open-source DFlash speculative-decoding framework.",
+  "Company figures via TechCrunch."
+ ]
+}

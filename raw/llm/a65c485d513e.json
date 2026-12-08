@@ -1,0 +1,11 @@
+{
+ "id": "a65c485d513e",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Siddhant Khare rented one RTX PRO 6000 for $22 and ran five experiments on Qwen4-35B-A3B, the open model Qwen released December 3 under Apache 2.0, documenting nine strange behaviors. The headline finding: the same 131,072-token summarization prompt at temperature 0 produced five different answers - matching token-for-token at 1K tokens, diverging from 4K up - which he ties to the model's sparse-attention indexer, and none of the five could count the seven-plus articles in the stack. It is one engineer's documented day of testing with code and data published.",
+ "highlights": [
+  "Temperature 0 still gives five different answers on long prompts.",
+  "Divergence starts between 1K and 4K tokens; sparse attention implicated.",
+  "One engineer's experiments; code and data published."
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "5f70fe6bbf67",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Daniel Kang presents Confine, work on formally verified zero-data-retention inference: verifying both correctness and privacy in a purpose-built service, and establishing privacy guarantees for an existing inference engine without modifying it. The post argues contractual ZDR promises are unverifiable, citing November's Dragos canary investigation, OpenRouter removing 125 endpoints from ZDR eligibility, Notion's disclosure that Fireworks AI retained data, MiniMax acknowledging its security system opened links from ZDR-flagged prompts, and a Phala TEE incident where requests were readable despite working hardware. It is a research announcement on the author's own Substack.",
+ "highlights": [
+  "Confine: formally verified zero-data-retention inference, two designs.",
+  "Argues contractual ZDR failed in recent Dragos, Fireworks, MiniMax and Phala incidents.",
+  "The author's own research announcement."
+ ]
+}

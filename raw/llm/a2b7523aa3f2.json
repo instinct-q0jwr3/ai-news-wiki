@@ -1,0 +1,11 @@
+{
+ "id": "a2b7523aa3f2",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "GitHub says Copilot Fusion is now generally available on all Copilot plans: for each turn of an agentic coding task it picks a plan - workflow pattern, models and reasoning effort - across Standard, High and Max levels, growing out of the Project HydraFusion research preview. GitHub reports Fusion Max ranked first on the Artificial Analysis Coding Agent Index at about a third of the cost per task of Claude Code with Opus 5.5, and hit 71.2% on Terminal-Bench 4.1, 5.4 points ahead of Opus 5.5 and Fable 5.2 while costing 88% less than Fable 5.2. The benchmark positions are GitHub's account citing Artificial Analysis.",
+ "highlights": [
+  "GitHub Copilot Fusion GA: per-turn model, workflow and effort selection.",
+  "GitHub cites first place on the AA Coding Agent Index at a third of Claude Code's cost.",
+  "Vendor claims citing an external index."
+ ]
+}

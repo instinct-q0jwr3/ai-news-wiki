@@ -1,0 +1,11 @@
+{
+ "id": "b209d9bf6e73",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Latent Space surveys four companies selling 'web time travel' for model post-training: Parallel's new Lookback API for point-in-time search, Perplexity's Time Machine, Exa and Epochal. Agents answer time-bound questions against archived pages under a date cutoff, a grader scores the answer against what actually happened, and the scores feed RL training for forecasting. Parallel's product lead says controlling reward hacking is a key motivation, since live search lets agents find answers online. It is a market overview built on vendor interviews.",
+ "highlights": [
+  "Latent Space: web time travel as a verifiable RL environment for forecasting.",
+  "Parallel Lookback, Perplexity Time Machine, Exa and Epochal compared.",
+  "Vendor-driven overview, not independent evaluation."
+ ]
+}

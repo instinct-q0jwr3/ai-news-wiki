@@ -1,0 +1,11 @@
+{
+ "id": "fa238242ee41",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The vLLM team, with NVIDIA and Alibaba Cloud, shows sleep mode freeing nearly all GPU memory for the trainer in colocated RL: DeepSeek-V4.1-Flash on a GB300 node went from 16,730 MiB on the busiest GPU during a level-1 sleep down to 3 MiB, with sleep taking 3-6 seconds and wake 4-7 after the first cycle and no accuracy change. Some pieces are merged on main, others sit in the team's fork and open NCCL PRs. Waking keeps 118 CUDA graphs that a restart would rebuild in 79-118 seconds. It is the project's own engineering report.",
+ "highlights": [
+  "vLLM sleep now leaves 3 MiB on the GPU, from 16,730 MiB before.",
+  "Wake in 2-7 s keeps CUDA graphs a restart would rebuild.",
+  "Project's own report; some fixes still in a fork."
+ ]
+}
