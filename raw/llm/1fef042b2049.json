@@ -1,0 +1,11 @@
+{
+ "id": "1fef042b2049",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Perplexity's BrowseSafe++ leaderboard scores prompt-injection detectors on a 9,175-pair test split with private labels: submitters run their detector on their own hardware and a Hugging Face Space scores the predictions, with accounts required to be 60 days old and one submission per week. The linked discussion highlights a 4-billion-parameter classifier beating Claude Opus 5.5 on the benchmark. Leaderboard mechanics could be read; individual scores and the training split's cleanliness were not independently audited.",
+ "highlights": [
+  "Perplexity's BrowseSafe++: a 9,175-pair prompt-injection benchmark with private labels.",
+  "A 4B classifier reportedly beats Opus 5.5 on detection.",
+  "Self-scored submissions; results not independently audited."
+ ]
+}

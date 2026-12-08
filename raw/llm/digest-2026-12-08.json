@@ -4,7 +4,8 @@
  "model": "agent-pass",
  "lead": [
   "Tuesday's first pass adds 15 stories: MiniMax restricting M4's cryptanalysis capabilities, California's Assure Act with embedded state auditors, QIZ Security's $19M round, Arondite's $30M for military robot control, Willison's Transcribe 2 app, the 'AI;DR' tag inside Amazon and New York City's Google Search standoff. X (from Grok Bot) leads of 23:45 were checked against press, with CrowdStrike's Apereo CAS findings, Rutte's encryption warning and DatologyAI's round corroborated.",
-  "Tuesday morning adds 10 stories: a reported elliptic-curve cryptography weakness found by Anthropic and largely replicated by OpenAI, Levent Alpöge's unverified abc-conjecture claim released with placeholder Lean proofs, David Bessis's 'theorem economy' essay, Cohere's Transcribe 2 and Nano, Suno's human-involvement label, Willison's LLM CLI year review and a headline tech selloff on Nvidia's delayed 10-Q. X (from Grok Bot) leads of 05:37 were checked against press, with Devin Red Teaming, OpenAI's Codex Capture plugin, the RAGFlow sandbox RCE and the State Department SHIFTS outage corroborated."
+  "Tuesday morning adds 10 stories: a reported elliptic-curve cryptography weakness found by Anthropic and largely replicated by OpenAI, Levent Alpöge's unverified abc-conjecture claim released with placeholder Lean proofs, David Bessis's 'theorem economy' essay, Cohere's Transcribe 2 and Nano, Suno's human-involvement label, Willison's LLM CLI year review and a headline tech selloff on Nvidia's delayed 10-Q. X (from Grok Bot) leads of 05:37 were checked against press, with Devin Red Teaming, OpenAI's Codex Capture plugin, the RAGFlow sandbox RCE and the State Department SHIFTS outage corroborated.",
+  "Tuesday midday adds 16 stories: Bloomberg on AI and quantum compressing encryption-migration timelines, FT headlines on behind-the-meter data-center power and Nvidia chip smuggling routes, the NYT suing SpaceX's AI unit, the Tumbler Ridge ChatGPT messages headline, White Circle's $60M supervisory layer, Pew's chatbot-news survey, Gwern's resurfaced arms-race essay and Amazon's stair-climbing delivery robots. X (from Grok Bot) leads of 11:45 were checked against press, with the TermiX breach, AMD's Robotec.ai acquisition, the Woolworths and Australia Post breaches and Amodei's pause position corroborated."
  ],
  "sections": [
   {
@@ -97,6 +98,63 @@
   {
    "title": "X (from Grok Bot) leads of 05:37 checked against press",
    "intro": "X (from Grok Bot) leads covering December 7 23:30 to December 8 05:37 were checked against press or primary pages. Corroborated: Cognition's Devin Red Teaming, agent swarms that probe production systems and propose fixes by pull request (devin.ai, The New Stack), OpenAI's Capture plugin for Codex, recording running apps as video walkthroughs attached to pull requests (OpenAI Help Center), looped transformers reaching production in Inkling 2 Mini and GLM-5.4 (Thinking Machines, Turing Post, heise), Ethan Mollick's drowned-city gallery comparing 86 models on one shader prompt (his gallery site), the unauthenticated RCE in RAGFlow's sandbox executor, ZDI-26-1200 (the ZDI advisory), T3 Code 0.1.15 (GitHub), the New York Times detail that Nvidia general counsel Tim Teter told lawmakers he wonders whether an affair colored Jensen Huang's decisions (NYT via DNYUZ, Wired, CNBC), the State Department's SHIFTS payment system outage after a confirmed breach (NBC, CNBC, Fox), Standard Chartered's multi-day online-banking outage (its own press release, Zaobao), SAP Commerce Cloud's CVE-2026-120171 (NVD), a public exploit for ONLYOFFICE Workspace's CVE-2026-142119 (GitHub), Wockhardt's disclosed ransomware attack (BSE filing, CNBC-TV18), Principal Financial's ongoing outage (CNBC, BleepingComputer), Avant's breach notification covering SSNs and bank data via stolen vendor credentials (PRNewswire) and Nestlé investigating the Emperador group's claimed theft and $80M demand, unconfirmed by the company (Insurance Business, crypto.news). SemiAnalysis's Indiana transformer thread matches independent reporting on heavy-transformer transport bottlenecks (Hoodline). Alpöge's abc claim, carried by Techmeme above, published statements with placeholder proofs and is unverified. Partially corroborated: Google's Neon Banana tease, reported by TestingCatalog and aggregators, with launch timing unconfirmed. Not corroborated: the WhiteArmor claim of 164 GB of ExxonMobil data, a public PoC for Microsoft's CVE-2026-118148 and the ChatGPT name-behavior fix. Mollick's productivity-study post and Orosz's FDE analysis are the authors' own opinion posts. MFlashKV, the Interoperable Context consortium and Willison's LLM CLI video were already covered from feeds.",
+   "stories": [],
+   "concepts": []
+  },
+  {
+   "title": "Safety and liability: the Tumbler Ridge messages, White Circle's $60M layer and BrowseSafe++",
+   "intro": "A Techmeme headline describes 28,000 messages between the Tumbler Ridge shooting suspect and ChatGPT, with the suspect pushing past guardrails; the Wall Street Journal article was inaccessible, so the messages' contents and OpenAI's response are unverified. Wired profiles White Circle, founded by an ex-Anthropic safety tester, which raised $60 million to red-team models with models and train guardrails on the synthetic data. Perplexity's BrowseSafe++ leaderboard scores prompt-injection detectors on a 9,175-pair private-label split, where a 4-billion-parameter classifier reportedly beats Claude Opus 5.5; results are self-scored.",
+   "stories": [
+    "9475798d3352",
+    "e9935359434d",
+    "1fef042b2049"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Cryptography and trade: the encryption-migration warning and the Nvidia smuggling routes",
+   "intro": "Bloomberg reports AI models and quantum computing are compressing encryption-migration timelines, citing a US-China commission warning that Chinese hacking groups are stockpiling encrypted Western files to decrypt later; only the article's opening was retrievable, and the headline's claim that officials urged the labs to route math discoveries through the government could not be verified. An FT headline cites sources saying Chinese smugglers now buy Nvidia AI chips in the UK, France, Germany and Denmark; the article was inaccessible.",
+   "stories": [
+    "0d8e04dc9b14",
+    "8fef0f1f2f18"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Courts, power and robots: the NYT suit against SpaceXSI, behind-the-meter data centers, Utopai and Amazon's Rivr",
+   "intro": "A headline reports The New York Times is suing SpaceX's AI unit SpaceXSI over unauthorized use of its articles; the Times' own piece was inaccessible. Another reports US data center developers turning to behind-the-meter power; the FT piece was inaccessible. Variety's Partner Content profiles Utopai Studios, $60 million raised at a $1 billion valuation, as paid placement. GeekWire reports Amazon confirmed Austin tests of stair-climbing Rivr delivery robots under 'Safety Ambassador' supervision, with one sighting showing remote human control.",
+   "stories": [
+    "98339bba7a96",
+    "245ae7586474",
+    "542ce99cb717",
+    "ed26f622308c"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Essays and engineering: Gwern's arms-race question, Harness Engineering and why Arm is cheap",
+   "intro": "Gwern's resurfaced 2024 essay asks arms-race proponents what follows a one or two-year AGI lead, arguing a public win hands rivals the proof of concept. deepsense.ai's 'Harness Engineering' playbook lists nine patterns for building the system around coding agents, from the team behind a Codex-hackathon winner. CostGraph traces Arm's cheapness to the 1983 BBC Micro RISC design and compares current cloud pricing. All three are their authors' arguments.",
+   "stories": [
+    "672b148530e5",
+    "87b0930ddbe9",
+    "f45e7e8c2e7f"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Society and miscellany: Pew's chatbot-news survey, a ten-year HN follow-up and two thin pages",
+   "intro": "Pew finds 15% of US adults get news from AI chatbots at least sometimes, up from 9% in 2025, in a representative August panel; 65% never do. A Hacker News user returns ten years after a desperate career post to report taking the advice, finding work and eventually seeking help for depression. The Jeveration page shows only a small ablation table, and a linked Google pricing document yielded only its title.",
+   "stories": [
+    "6234947ca8d8",
+    "1e4324474300",
+    "fcdbd7b35680",
+    "8e1cdd280cfa"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot) leads of 11:45 checked against press",
+   "intro": "X (from Grok Bot) leads covering 05:30 to 11:50 were checked against press or primary pages. Corroborated: the binding AFT-UFT-Anthropic AI safety and privacy agreement for schools (AFT, signed PDF; from November), Amodei opposing a unilateral US pause without China while backing a verifiable global one (Bloomberg, Reuters), HiDream-O1-Video-1.1 taking fourth place in image-to-video (Artificial Analysis), Artificial Analysis open-sourcing its browser office-work benchmark after top models reached 98% (its own article), BLIP-3D's open text-and-image-to-3D recipe (project page, Salesforce AI Research), GlycoGen for glycan structure prediction (arXiv, GitHub; an immunologist's endorsement), the TermiX agent-marketplace breach with drained wallets and a poisoned skills release (incident report citing TermiX's own disclosures), Teleport's CVE-2026-144489 (NVD), the on-premises Exchange vulnerability CVE-2026-145693 (Microsoft's advisory; the 'permanently vulnerable' framing is the poster's), llm.asm running Qwen4-35B-A3B on a bare-metal RTX 3090 from UEFI (GitHub), AMD's acquisition of Robotec.ai (AMD newsroom), the NHN Payco breach affecting about 6 million users (CNA, company notice), Woolworths shutting online shopping after a second cyber incident (ABC, BBC, Guardian), Latitude.sh telling customers to rotate credentials (its status page), the UNHCR breach affecting 660,000 people (UNHCR, The Record), Australia Post's breach (its incident page, ABC), MISP 2.5.54 fixing 41 flaws including CVE-2026-146998 (GitHub), the CIA director comparing frontier AI to nuclear weapons (France24, Bloomberg; from June, recirculating), SoftBank's credit risk at 2009 levels over its OpenAI bet (Japan Times), Intersolve's gift-card breach (NL Times) and Friar's first-ten-billion-dollar-quarter figures (her own post, from November). Not corroborated: a Nano Banana 3 launch today, silent GPT-6.3 routing, the TSMC 'no more wafers' quote and the Voice Use repository. Mollick's math-singularity posts are his own opinion. The circulating ECC details and the Tumbler Ridge court-filing account match inaccessible articles and stay unverified.",
    "stories": [],
    "concepts": []
   }

@@ -1,71 +1,101 @@
 {
- "generated_at": "2026-12-08T05:09:43+00:00",
+ "generated_at": "2026-12-08T11:10:48+00:00",
  "stories": [
   {
-   "id": "0b2a0b7a1af6",
-   "title": "Beyond the Theorem Economy",
+   "id": "1e4324474300",
+   "title": "Ten years ago I asked HN for help",
    "source": "Hacker News",
-   "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy"
+   "url": "https://news.ycombinator.com/item?id=50805617"
   },
   {
-   "id": "b63f0e3e68ee",
-   "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+   "id": "fcdbd7b35680",
+   "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
    "source": "Hacker News",
-   "url": "https://getfrostbyte.dev/?via=hn"
+   "url": "https://carol-lyh.github.io/Jeveration/"
   },
   {
-   "id": "92d16a7cdd20",
-   "title": "OpenAI claims to have refuted the smooth 4D Poincaré conjecture, a longstanding topology problem; Anthropic's Levent Alpöge reportedly obtained similar results",
+   "id": "8e1cdd280cfa",
+   "title": "Google doubles API prices for Gemini coding models",
+   "source": "Hacker News",
+   "url": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "id": "87b0930ddbe9",
+   "title": "Asked coding agents to record the problems while working, they recorded nothing",
+   "source": "Hacker News",
+   "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/"
+  },
+  {
+   "id": "672b148530e5",
+   "title": "'Winning' AI Arms Races: Then What? (2024)",
+   "source": "Hacker News",
+   "url": "https://gwern.net/blog/2024/winning-arms-races"
+  },
+  {
+   "id": "1fef042b2049",
+   "title": "4B Prompt Injection Classifier beats Opus 5.5 on Browsersafe++",
+   "source": "Hacker News",
+   "url": "https://browsesafe.perplexity.ai/leaderboard/"
+  },
+  {
+   "id": "245ae7586474",
+   "title": "Leading US data center developers are increasingly turning to \"behind-the-meter\" power supplies, requiring complex negotiations that create lucrative legal work",
    "source": "Techmeme",
-   "url": "https://www.nature.com/articles/d41586-026-03994-0"
+   "url": "https://www.ft.com/content/4065e1bf-9a55-4370-a3b1-74a0191481a9"
   },
   {
-   "id": "1bf37fbf9602",
-   "title": "datasette-llm 0.3a0",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/"
-  },
-  {
-   "id": "5595f068ece1",
-   "title": "Suno says it agrees \"with the spirit\" of YouTube's move to demonetize AI tracks and plans a \"human-authored\" badge for songs with \"verifiable\" human creativity",
+   "id": "8fef0f1f2f18",
+   "title": "Chinese smugglers have turned to the UK, France, Germany, and Denmark to purchase Nvidia AI chips after a US crackdown on illegal trading via SE Asia",
    "source": "Techmeme",
-   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+   "url": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?accessToken=zwAAAaLruQAZk88o4wGGsw1DttO7B8A2Ebo5stPnQ2AOwjxOENOWC0IdaJ-PoNO8hCR4-otFxNOyd3riaJjPLwE.MEUCIQDxjaoTdMWBHXk8ZDtaHoOthQCmQCFMziN0eEN44fLPpAIgMImvCYfLZuMDYgWhoQ6PELynIA1APvCZgQ8Bsw5-E9E&segmentId=7d4bcc2e-e664-92ba-62e3-5590579f1902"
   },
   {
-   "id": "fe2831eb755e",
-   "title": "Anthropic's Levent Alpöge claims he and an unnamed colleague, using Claude, have proven the abc conjecture, effective Mordell, Vojta's conjecture, and more",
+   "id": "f45e7e8c2e7f",
+   "title": "How is ARM so cheap??",
+   "source": "Lobsters",
+   "url": "https://blog.costgraph.ai/how-is-arm-so-cheap/"
+  },
+  {
+   "id": "6234947ca8d8",
+   "title": "Survey: 15% of Americans report getting news from AI chatbots at least sometimes, up from 9% in 2025; only 1% identify chatbots as their preferred news source",
    "source": "Techmeme",
-   "url": "https://x.com/__alpoge__"
+   "url": "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/"
   },
   {
-   "id": "f7ae759fbb9d",
-   "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
-   "source": "Latent.Space",
-   "url": "https://latent.space/p/multiply/"
-  },
-  {
-   "id": "9a42d69d5344",
-   "title": "Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA",
+   "id": "542ce99cb717",
+   "title": "A look at Utopai Studios, which raised $60M at a $1B valuation in October and combines its Utopai X AI video generation model with human creatives to make films",
    "source": "Techmeme",
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ"
+   "url": "https://variety.com/2026/biz/news/utopai-studios-inside-billion-dollar-studio-betting-on-more-movies-more-hollywood-jobs-1236963668/"
   },
   {
-   "id": "53fd4a3bc9dd",
-   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/7/llm/"
-  },
-  {
-   "id": "bf0a0d517630",
-   "title": "Cohere debuts Transcribe 2, a 2B-parameter transcription model it says tops Hugging Face's Open ASR Leaderboard among open models, plus a 450M-parameter version",
+   "id": "ed26f622308c",
+   "title": "Amazon says it is testing stair-climbing, four-wheeled delivery robots in Austin from Rivr, a Zurich-based autonomous robotics startup it acquired in March",
    "source": "Techmeme",
-   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+   "url": "https://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/"
   },
   {
-   "id": "75ab7f7e0fdd",
-   "title": "Nvidia falls 6% after delaying its 10-Q, Anthropic drops 8%, CoreWeave 6%, and the Philadelphia Semiconductor index 4%; the Nasdaq is 13%+ below its October ATH",
+   "id": "e9935359434d",
+   "title": "White Circle, which is developing an independent AI supervisory layer to red-team target models, raised a $60M Series A led by DST Global at a $500M valuation",
    "source": "Techmeme",
-   "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942"
+   "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"
+  },
+  {
+   "id": "98339bba7a96",
+   "title": "The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging unauthorized use of its news articles to develop and deploy generative AI powering Grok",
+   "source": "Techmeme",
+   "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html?unlocked_article_code=1.WVE.18y3.J0d3qjQR3Ayj&smid=url-share"
+  },
+  {
+   "id": "0d8e04dc9b14",
+   "title": "US officials have urged OpenAI and Anthropic to route their AI-driven mathematical discoveries that could affect cryptography through the US government",
+   "source": "Techmeme",
+   "url": "https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets"
+  },
+  {
+   "id": "9475798d3352",
+   "title": "An analysis of 28K messages between the Tumbler Ridge shooting suspect and ChatGPT: the suspect pushed past ChatGPT's refusals hundreds of times to plan attacks",
+   "source": "Techmeme",
+   "url": "https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f?st=o7Trmh&reflink=desktopwebshare_permalink"
   }
  ]
 }
