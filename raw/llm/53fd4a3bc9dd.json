@@ -1,0 +1,11 @@
+{
+ "id": "53fd4a3bc9dd",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Simon Willison's advent video tours this year's two biggest features in his LLM command-line tool: reasoning support, which displays reasoning tokens as grey text on standard error and logs them for the Python API, and 'llm openai endpoint', which runs prompts against any OpenAI-compatible API endpoint in one command - with uvx, without installing LLM first. He demonstrates a local Qwen4-35B-A3B via llama-server describing a photograph. It is the author's own tool summary.",
+ "highlights": [
+  "Willison's LLM CLI year review: visible reasoning tokens, any OpenAI-compatible endpoint.",
+  "uvx runs prompts with no install; local-model demo included.",
+  "The author's own tool and demo."
+ ]
+}

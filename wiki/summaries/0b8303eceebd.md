@@ -1,6 +1,6 @@
 # YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of "low-effort music" that is pulling "money away from human artists"
 
-_type: news-summary · created: 2026-12-04 · updated: 2026-12-07 · confidence: high_
+_type: news-summary · created: 2026-12-04 · updated: 2026-12-08 · confidence: high_
 
 `techmeme`
 

@@ -1,6 +1,6 @@
 # Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents
 
-_type: news-summary · created: 2026-12-01 · updated: 2026-12-07 · confidence: high_
+_type: news-summary · created: 2026-12-01 · updated: 2026-12-08 · confidence: high_
 
 `hacker-news` `agentic-systems`
 

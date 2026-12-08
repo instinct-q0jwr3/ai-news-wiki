@@ -1,6 +1,6 @@
 # 13 Years' Data Fuels NASA's Prithvi AI Model
 
-_type: news-summary · created: 2026-12-05 · updated: 2026-12-07 · confidence: high_
+_type: news-summary · created: 2026-12-05 · updated: 2026-12-08 · confidence: high_
 
 `hacker-news`
 

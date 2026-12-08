@@ -1,6 +1,6 @@
 # Google
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-07 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-08 · confidence: medium_
 
 `entity` `google` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Google builds AI across Google DeepMind, Gemini and its consumer and cloud produ
 
 ## Timeline
 
+- **2026-12-08** - Show HN presents Frostbyte, a lightweight Linear alternative 'for you and Claude Code'. The retrieved page is a sparse v1.16 changelog from October 27: a Quick Edit feature and Chat Connections that link a Claude or ChatGPT chat by signing in, plus… ([Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code](../summaries/b63f0e3e68ee.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md)) ⚠
 - **2026-12-07** - Chalkbeat reports New York City Public Schools, the largest US district, has turned off AI features in Google Search amid a standoff over AI in education. Chancellor Kamar Samuels says Google refused to remove AI from student search tools and pledged to… ([NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'](../summaries/9b10b9af4551.md) · [Google](../entities/google.md))
 - **2026-12-07** - An Ask HN thread by a fintech worker questions the need for agentic transactions, calling autonomous-purchase demos performative. The poster groups real use cases into two buckets: agents that assemble a cart where manual payment confirmation is fine, and… ([Ask HN: Is there a real need for agentic transactions?](../summaries/94272efdd36d.md) · [OpenAI](../entities/openai.md) · [Google](../entities/google.md) · [Amazon](../entities/amazon.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-07** - 9to5Google relays a post by Sundar Pichai saying Gemini app usage hit all-time highs on 'amazing momentum' from Gemini 4 Neon, which launched last month. Pichai shared several metrics, though the specific figures were not present in the extracted text. The… ([Gemini 4 Neon pushes usage to ‘all-time highs,' Sundar Pichai says](../summaries/9c8db17f608d.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))

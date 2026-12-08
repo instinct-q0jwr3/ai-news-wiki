@@ -1,6 +1,6 @@
 # Meta
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-07 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-08 · confidence: medium_
 
 `entity` `meta` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,7 @@ Meta develops open-weight Llama models and deploys AI across its social products
 
 ## Timeline
 
+- **2026-12-08** - Simon Willison's advent video tours this year's two biggest features in his LLM command-line tool: reasoning support, which displays reasoning tokens as grey text on standard error and logs them for the Python API, and 'llm openai endpoint', which runs… ([The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette](../summaries/53fd4a3bc9dd.md) · [OpenAI](../entities/openai.md) · [Meta](../entities/meta.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-07** - Show HN presents Meta, a Rust tool for multi-repo workspaces: a .meta.yaml config declares repositories so one command clones a workspace, runs git across it and queries state, while parallel worktree sets let an agent change a field used in four repos in… ([Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust](../summaries/aa15236dc9e6.md) · [Meta](../entities/meta.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
 - **2026-12-07** - Meta announces Muse, its personal AI agent, is now available in the EU across iOS, Android, muse.ai and WhatsApp for users over 18. Powered by Muse Spark, the first model from Meta Superintelligence Labs, Muse turns requests into plans and works across… ([Meta launches Muse in the EU across iOS, Android, and muse.ai for users aged over 18, and plans to expand availability to Meta's AI glasses in the coming months](../summaries/3f59395151bd.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-07** - Cory Doctorow reviews Ben Hatke's graphic memoir Home/World, about walking out of his Virginia home and traveling around the world to return through its western door. Doctorow, a longtime fan of Hatke's Zita the Spacegirl books, describes the journey and… ([Pluralistic: Ben Hatke's "Home/World" (07 Dec 2026)](../summaries/1ec274d1bb89.md) · [Meta](../entities/meta.md) · [SoftBank](../entities/softbank.md) · [Agentic systems](../concepts/agentic-systems.md) · [Small and specialist models](../concepts/small-specialist-models.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))

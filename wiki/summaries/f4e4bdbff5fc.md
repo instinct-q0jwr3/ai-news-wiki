@@ -1,6 +1,6 @@
 # Google Tabletop Creates Shared Interactive Planning Spaces
 
-_type: news-summary · created: 2026-11-12 · updated: 2026-12-07 · confidence: high_
+_type: news-summary · created: 2026-11-12 · updated: 2026-12-08 · confidence: high_
 
 `tldr-ai` `google`
 

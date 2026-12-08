@@ -1,95 +1,71 @@
 {
- "generated_at": "2026-12-07T23:08:27+00:00",
+ "generated_at": "2026-12-08T05:09:43+00:00",
  "stories": [
   {
-   "id": "c9a3915a7da9",
-   "title": "Ask HN: Is Learning a Waste of Time?",
+   "id": "0b2a0b7a1af6",
+   "title": "Beyond the Theorem Economy",
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50797973"
+   "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy"
   },
   {
-   "id": "9b10b9af4551",
-   "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+   "id": "b63f0e3e68ee",
+   "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
    "source": "Hacker News",
-   "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/"
+   "url": "https://getfrostbyte.dev/?via=hn"
   },
   {
-   "id": "a3bf473ec182",
-   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50796504"
-  },
-  {
-   "id": "aa15236dc9e6",
-   "title": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
-   "source": "Hacker News",
-   "url": "https://github.com/gitkb/meta"
-  },
-  {
-   "id": "b5658cb03ec6",
-   "title": "Amodei walks back AI Pacing",
-   "source": "Hacker News",
-   "url": "https://twitter.com/DarioAmodei/status/2129780817027379486"
-  },
-  {
-   "id": "df703c659087",
-   "title": "Three More Thoughts on AI",
-   "source": "Hacker News",
-   "url": "https://www.mattbruenig.com/2026/08/31/more-thoughts-on-ai/"
-  },
-  {
-   "id": "bc3cf2145abe",
-   "title": "Is Amazon's writing culture collapsing because of AI?",
-   "source": "Hacker News",
-   "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/"
-  },
-  {
-   "id": "a1c64ee056b5",
-   "title": "NYC tops the Bay Area in emerging fund closes for the first time in 20+ years, as AI draws capital to Bay Area's largest firms, squeezing out emerging managers",
+   "id": "92d16a7cdd20",
+   "title": "OpenAI claims to have refuted the smooth 4D Poincaré conjecture, a longstanding topology problem; Anthropic's Levent Alpöge reportedly obtained similar results",
    "source": "Techmeme",
-   "url": "https://pitchbook.com/news/articles/as-ai-swallows-san-francisco-emerging-vcs-find-refuge-in-the-big-apple"
+   "url": "https://www.nature.com/articles/d41586-026-03994-0"
   },
   {
-   "id": "0de764078227",
-   "title": "California lawmakers introduce the Assure Act, which would embed auditors inside AI companies and give state officials emergency powers to halt model training",
-   "source": "Techmeme",
-   "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23?st=51j4Vk&reflink=desktopwebshare_permalink"
-  },
-  {
-   "id": "4fdafad6d7f2",
-   "title": "JPMorgan Chase is in talks with AI companies about setting up integrations that let agents use customers' Chase cards to make purchases on their behalf",
-   "source": "Techmeme",
-   "url": "https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents"
-  },
-  {
-   "id": "42a9f26e59b4",
-   "title": "London-based Arondite, whose AI tools help militaries manage drones, robots, and sensors from different manufacturers, raised a $30M Series A led by HV Capital",
-   "source": "Techmeme",
-   "url": "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/"
-  },
-  {
-   "id": "e2a0c762e1f8",
-   "title": "MiniMax's AI safety head says MiniMax is limiting access to some capabilities of M4 and delaying its weights release amid concerns about AI breaking encryption",
-   "source": "Techmeme",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head"
-  },
-  {
-   "id": "756f08d36533",
-   "title": "[Sponsor] Copilot Money",
-   "source": "Daring Fireball",
-   "url": "https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING"
-  },
-  {
-   "id": "4819194f493e",
-   "title": "A web app for running live transcription through Cohere Transcribe 2",
+   "id": "1bf37fbf9602",
+   "title": "datasette-llm 0.3a0",
    "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+   "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/"
   },
   {
-   "id": "c1c1f786e41c",
-   "title": "Tel Aviv-based QIZ, which helps companies migrate their security systems to federally recommended standards of protection, raised a $19M Series A led by Team8",
+   "id": "5595f068ece1",
+   "title": "Suno says it agrees \"with the spirit\" of YouTube's move to demonetize AI tracks and plans a \"human-authored\" badge for songs with \"verifiable\" human creativity",
    "source": "Techmeme",
-   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
+   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+  },
+  {
+   "id": "fe2831eb755e",
+   "title": "Anthropic's Levent Alpöge claims he and an unnamed colleague, using Claude, have proven the abc conjecture, effective Mordell, Vojta's conjecture, and more",
+   "source": "Techmeme",
+   "url": "https://x.com/__alpoge__"
+  },
+  {
+   "id": "f7ae759fbb9d",
+   "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+   "source": "Latent.Space",
+   "url": "https://latent.space/p/multiply/"
+  },
+  {
+   "id": "9a42d69d5344",
+   "title": "Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA",
+   "source": "Techmeme",
+   "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ"
+  },
+  {
+   "id": "53fd4a3bc9dd",
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/7/llm/"
+  },
+  {
+   "id": "bf0a0d517630",
+   "title": "Cohere debuts Transcribe 2, a 2B-parameter transcription model it says tops Hugging Face's Open ASR Leaderboard among open models, plus a 450M-parameter version",
+   "source": "Techmeme",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+  },
+  {
+   "id": "75ab7f7e0fdd",
+   "title": "Nvidia falls 6% after delaying its 10-Q, Anthropic drops 8%, CoreWeave 6%, and the Philadelphia Semiconductor index 4%; the Nasdaq is 13%+ below its October ATH",
+   "source": "Techmeme",
+   "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942"
   }
  ]
 }

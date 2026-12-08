@@ -1,0 +1,11 @@
+{
+ "id": "bf0a0d517630",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "TechCrunch reports Cohere launched Transcribe 2, a 2-billion-parameter transcription model with a lower word error rate than its predecessor, word-level timestamps and automatic language detection, plus verbatim and clean modes, alongside a 450-million-parameter Nano version that runs on consumer devices. Cohere says Transcribe 2 is the highest-ranked open model on Hugging Face's OpenASR leaderboard and beats closed models like ElevenLabs' Scribe v3 - the company's claims. The models support 14 languages and are pitched against Nvidia's and Google's open speech offerings.",
+ "highlights": [
+  "Cohere launches Transcribe 2 (2B) and a 450M Nano for consumer devices.",
+  "Claims top open spot on Hugging Face OpenASR; company's numbers.",
+  "14 languages, word-level timestamps, verbatim and clean modes."
+ ]
+}

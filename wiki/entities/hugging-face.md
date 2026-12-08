@@ -1,6 +1,6 @@
 # Hugging Face
 
-_type: organization · created: 2026-09-20 · updated: 2026-12-07 · confidence: medium_
+_type: organization · created: 2026-09-20 · updated: 2026-12-08 · confidence: medium_
 
 `entity` `hugging-face` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Hugging Face operates a major platform for models, datasets and open AI tooling.
 
 ## Timeline
 
+- **2026-12-08** - TechCrunch reports Cohere launched Transcribe 2, a 2-billion-parameter transcription model with a lower word error rate than its predecessor, word-level timestamps and automatic language detection, plus verbatim and clean modes, alongside a… ([Cohere debuts Transcribe 2, a 2B-parameter transcription model it says tops Hugging Face's Open ASR Leaderboard among open models, plus a 450M-parameter version](../summaries/bf0a0d517630.md) · [Hugging Face](../entities/hugging-face.md))
 - **2026-12-07** - Simon Willison built a web app for Cohere's new Transcribe 2 speech-to-text family - a full model and a Nano variant, both Apache 2.0 - using Claude Opus 5.5 remotely from his phone. Since the models lack live transcription, the app detects pauses and… ([A web app for running live transcription through Cohere Transcribe 2](../summaries/4819194f493e.md) · [Anthropic](../entities/anthropic.md) · [Hugging Face](../entities/hugging-face.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))
 - **2026-12-06** - A Hacker News thread reports that a 4.5-million-parameter English text-to-speech model reached the top of Hugging Face's Open TTS Leaderboard. Only the leaderboard space could be retrieved, and it showed only loading metadata, so the model's name, authors… ([4.5M-Parameter English TTS Model Hits #1 on Hugging Face](../summaries/e274d0eec498.md) · [Hugging Face](../entities/hugging-face.md)) ⚠
 - **2026-11-30** - In his Pluralistic daily post, Cory Doctorow's lead piece on personal computing begins with Vernor Vinge's novel Rainbows End, which won the 2007 Hugo Award and which Vinge put online for free, and recalls a long friendship, including advice from Vinge to… ([Pluralistic: Personal computing (30 Nov 2026)](../summaries/6f939b1bfcc4.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md) · [Alibaba](../entities/alibaba.md) · [Hugging Face](../entities/hugging-face.md) · [Amazon](../entities/amazon.md) · [Qwen](../entities/qwen.md) · [Agentic systems](../concepts/agentic-systems.md) · [Small and specialist models](../concepts/small-specialist-models.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))

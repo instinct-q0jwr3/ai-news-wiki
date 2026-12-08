@@ -3,7 +3,8 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
-  "Tuesday's first pass adds 15 stories: MiniMax restricting M4's cryptanalysis capabilities, California's Assure Act with embedded state auditors, QIZ Security's $19M round, Arondite's $30M for military robot control, Willison's Transcribe 2 app, the 'AI;DR' tag inside Amazon and New York City's Google Search standoff. X (from Grok Bot) leads of 23:45 were checked against press, with CrowdStrike's Apereo CAS findings, Rutte's encryption warning and DatologyAI's round corroborated."
+  "Tuesday's first pass adds 15 stories: MiniMax restricting M4's cryptanalysis capabilities, California's Assure Act with embedded state auditors, QIZ Security's $19M round, Arondite's $30M for military robot control, Willison's Transcribe 2 app, the 'AI;DR' tag inside Amazon and New York City's Google Search standoff. X (from Grok Bot) leads of 23:45 were checked against press, with CrowdStrike's Apereo CAS findings, Rutte's encryption warning and DatologyAI's round corroborated.",
+  "Tuesday morning adds 10 stories: a reported elliptic-curve cryptography weakness found by Anthropic and largely replicated by OpenAI, Levent Alpöge's unverified abc-conjecture claim released with placeholder Lean proofs, David Bessis's 'theorem economy' essay, Cohere's Transcribe 2 and Nano, Suno's human-involvement label, Willison's LLM CLI year review and a headline tech selloff on Nvidia's delayed 10-Q. X (from Grok Bot) leads of 05:37 were checked against press, with Devin Red Teaming, OpenAI's Codex Capture plugin, the RAGFlow sandbox RCE and the State Department SHIFTS outage corroborated."
  ],
  "sections": [
   {
@@ -52,6 +53,50 @@
   {
    "title": "X (from Grok Bot) leads of 23:45 checked against press",
    "intro": "X (from Grok Bot) leads covering December 7 17:30 to 23:45 were checked against press or primary pages. Corroborated: Alibaba's HappyWan video model (GitHub, Alibaba Cloud docs), SubQ's Snap 1.3 model and Decision Index 77 (Artificial Analysis, subq.ai), Ant Group's Ling-3.2-flash 560B (Hugging Face, Ant docs), NVIDIA's Nemotron Decision Models (NVIDIA, SiliconANGLE), Arena's safety posts (arena.ai), Hugging Face Containers (HF docs, GitHub), Perplexity's agentic SecOps (its own blog), CrowdStrike's report of about 9,000 TOTP seeds exposed via an Apereo CAS flaw (CrowdStrike, The Hacker News, The Register), NATO chief Rutte's encryption warning (Semafor, AA), SemiAnalysis on the BIS November 19 interim rule rescinding the AI Diffusion Rule (EY, Ashurst), the Teter-Megaspeed testimony transcript (House Foreign Affairs, CNBC) and DatologyAI's $100M Series B at a $1B valuation (company blog, PRNewswire). Not corroborated: the GPT-6.2 'Astra/Sol' delay claim (aggregators only), Nvidia-Taiex market moves, the 'Neon Banana' rumor, Claude refusal complaints, Mollick's open-weights question and the HF agent course. MFlashKV, Apple's agent App Store, the NSA crypto-controls story, Willison's Transcribe 2 and the MiniMax M4 restriction were already covered from feeds.",
+   "stories": [],
+   "concepts": []
+  },
+  {
+   "title": "Cryptography and markets: a reported elliptic-curve weakness and a 10-Q selloff",
+   "intro": "A Techmeme headline cites sources saying Anthropic found a weakness in elliptic curve cryptography in October and that OpenAI largely replicated it; the New York Times article was inaccessible, so the affected curves and any link to the labs' joint cryptography statement could not be verified. Another headline reports Nvidia fell 6% after delaying its 10-Q filing, with Anthropic down 8% and CoreWeave 6%; the Wall Street Journal piece was inaccessible after two attempts, so the delay's cause and closing figures are unverified.",
+   "stories": [
+    "9a42d69d5344",
+    "75ab7f7e0fdd"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Math and machines: the Alpöge abc claim and Bessis's theorem-economy warning",
+   "intro": "A Techmeme headline reports Anthropic's Levent Alpöge claiming proofs of the abc conjecture over number fields, effective Roth and Mordell, and Vojta's conjecture 'using Claude'; independent checks found a release of 41 Lean statement files with placeholder proofs and no community verification, so it stands as an unverified claim. David Bessis's essay 'Beyond the Theorem Economy' urges mathematicians to coordinate before an AI lab's secret multi-million-line Lean proof discredits the field, arguing mathematics produces clarity, not theorems.",
+   "stories": [
+    "fe2831eb755e",
+    "0b2a0b7a1af6"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Models and products: Cohere's Transcribe 2 and Nano, Suno's human-involvement label and Multiply's batch-of-one robots",
+   "intro": "TechCrunch reports Cohere's Transcribe 2, a 2B-parameter transcription model claiming the top open spot on Hugging Face's OpenASR leaderboard, plus a 450M Nano for consumer devices; the scores are the company's. Suno tells TechCrunch it backs YouTube's demonetization of fully AI tracks and will label human involvement, counting any multi-prompt track as human-involved even when fully AI-generated. Latent Space visits Multiply Labs, whose robots make personalized cell therapies in batches of one; founder Fred Parietti says demonstrations cover only the last 5-10% of tasks and targets a $50,000 treatment cost.",
+   "stories": [
+    "bf0a0d517630",
+    "5595f068ece1",
+    "f7ae759fbb9d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tools: Willison's LLM CLI year review, datasette-llm 0.3a0 and the Frostbyte task tracker",
+   "intro": "Simon Willison's advent video reviews his LLM CLI's year: visible reasoning tokens and a one-command runner for any OpenAI-compatible endpoint, demoed against a local Qwen4-35B-A3B. His datasette-llm 0.3a0 adds permission-gated model management with per-purpose defaults and allow/block lists. Show HN's Frostbyte offers a lightweight Linear alternative aimed at Claude Code users, though only a sparse changelog was readable.",
+   "stories": [
+    "53fd4a3bc9dd",
+    "1bf37fbf9602",
+    "b63f0e3e68ee"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot) leads of 05:37 checked against press",
+   "intro": "X (from Grok Bot) leads covering December 7 23:30 to December 8 05:37 were checked against press or primary pages. Corroborated: Cognition's Devin Red Teaming, agent swarms that probe production systems and propose fixes by pull request (devin.ai, The New Stack), OpenAI's Capture plugin for Codex, recording running apps as video walkthroughs attached to pull requests (OpenAI Help Center), looped transformers reaching production in Inkling 2 Mini and GLM-5.4 (Thinking Machines, Turing Post, heise), Ethan Mollick's drowned-city gallery comparing 86 models on one shader prompt (his gallery site), the unauthenticated RCE in RAGFlow's sandbox executor, ZDI-26-1200 (the ZDI advisory), T3 Code 0.1.15 (GitHub), the New York Times detail that Nvidia general counsel Tim Teter told lawmakers he wonders whether an affair colored Jensen Huang's decisions (NYT via DNYUZ, Wired, CNBC), the State Department's SHIFTS payment system outage after a confirmed breach (NBC, CNBC, Fox), Standard Chartered's multi-day online-banking outage (its own press release, Zaobao), SAP Commerce Cloud's CVE-2026-120171 (NVD), a public exploit for ONLYOFFICE Workspace's CVE-2026-142119 (GitHub), Wockhardt's disclosed ransomware attack (BSE filing, CNBC-TV18), Principal Financial's ongoing outage (CNBC, BleepingComputer), Avant's breach notification covering SSNs and bank data via stolen vendor credentials (PRNewswire) and Nestlé investigating the Emperador group's claimed theft and $80M demand, unconfirmed by the company (Insurance Business, crypto.news). SemiAnalysis's Indiana transformer thread matches independent reporting on heavy-transformer transport bottlenecks (Hoodline). Alpöge's abc claim, carried by Techmeme above, published statements with placeholder proofs and is unverified. Partially corroborated: Google's Neon Banana tease, reported by TestingCatalog and aggregators, with launch timing unconfirmed. Not corroborated: the WhiteArmor claim of 164 GB of ExxonMobil data, a public PoC for Microsoft's CVE-2026-118148 and the ChatGPT name-behavior fix. Mollick's productivity-study post and Orosz's FDE analysis are the authors' own opinion posts. MFlashKV, the Interoperable Context consortium and Willison's LLM CLI video were already covered from feeds.",
    "stories": [],
    "concepts": []
   }

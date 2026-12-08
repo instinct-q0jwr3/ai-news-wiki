@@ -1,0 +1,11 @@
+{
+ "id": "1bf37fbf9602",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Simon Willison's datasette-llm 0.3a0 adds a manage-llm-models permission: users with it can choose the default model for each purpose and which models are allowed or blocked at /-/llm, with settings in datasette.yaml taking priority and changes stored in Datasette's internal database with a history of who changed what. The release is part of his Datasette Advent series with a demo video. It is the author's own release note.",
+ "highlights": [
+  "datasette-llm 0.3a0 adds model management behind a new permission.",
+  "Defaults per purpose, allow/block lists, change history.",
+  "Author's release note, part of an advent series."
+ ]
+}

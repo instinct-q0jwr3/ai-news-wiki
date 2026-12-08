@@ -1,0 +1,11 @@
+{
+ "id": "9a42d69d5344",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A Techmeme headline cites sources saying Anthropic found a weakness in elliptic curve cryptography in October and that OpenAI largely replicated the finding. The New York Times article could not be retrieved (403), so only the indexed excerpt was read; which curves or implementations are affected, and how the finding relates to the labs' joint cryptography statement, could not be verified from the excerpt.",
+ "highlights": [
+  "Sources: Anthropic found an elliptic-curve cryptography weakness in October.",
+  "OpenAI reportedly largely replicated the finding.",
+  "NYT inaccessible; excerpt only, details unverified."
+ ]
+}

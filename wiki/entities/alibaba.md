@@ -1,6 +1,6 @@
 # Alibaba
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-07 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-08 · confidence: medium_
 
 `entity` `alibaba` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Alibaba develops the Qwen model family and AI cloud services. This page follows 
 
 ## Timeline
 
+- **2026-12-08** - Simon Willison's advent video tours this year's two biggest features in his LLM command-line tool: reasoning support, which displays reasoning tokens as grey text on standard error and logs them for the Python API, and 'llm openai endpoint', which runs… ([The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette](../summaries/53fd4a3bc9dd.md) · [OpenAI](../entities/openai.md) · [Meta](../entities/meta.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-05** - The Qe repository describes a CPU-only inference engine for Qwen3.8-Flash-Next, hand-tuned to one Intel Core Ultra 7 265 machine with 128 GB of DDR5 and no GPU, and says the model wrote it itself. It is not a llama.cpp fork: the GGUF reader, quantized… ([Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp](../summaries/3f169c303eae.md) · [Meta](../entities/meta.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md))
 - **2026-12-04** - Hugging Face's release post describes Qwen4-35B-A3B from Alibaba's Qwen team: a natively multimodal mixture-of-experts model with about 35B main parameters, about 3.8B active per token and about 56B in total with per-layer n-gram embeddings, a 1M-token… ([Welcome Qwen 4: Cutting-edge intelligence on-device](../summaries/f2fa7bf94422.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md) · [Small and specialist models](../concepts/small-specialist-models.md))
 - **2026-12-04** - The Hacker News item links the Hugging Face model page for Qwen4-35B-A3B, which returned only a short stub (two items, updated about nine hours earlier, 197 likes). Hugging Face's own release post, read separately, describes a natively multimodal… ([Qwen4-35B-A3B](../summaries/4ecd23a31087.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md)) ⚠

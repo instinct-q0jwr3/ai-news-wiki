@@ -1,6 +1,6 @@
 # NVIDIA
 
-_type: organization · created: 2026-09-20 · updated: 2026-12-07 · confidence: medium_
+_type: organization · created: 2026-09-20 · updated: 2026-12-08 · confidence: medium_
 
 `entity` `nvidia` `agentic-systems` `ai-policy-regulation` `ai-price-war` `ai-safety-incidents`
 
@@ -10,6 +10,7 @@ NVIDIA supplies the GPUs, networking and software behind most frontier AI traini
 
 ## Timeline
 
+- **2026-12-08** - A Techmeme headline reports Nvidia fell 6% after delaying its 10-Q filing, with Anthropic down 8%, CoreWeave 6% and the Philadelphia Semiconductor Index dropping. The Wall Street Journal article could not be retrieved after two attempts, so only the… ([Nvidia falls 6% after delaying its 10-Q, Anthropic drops 8%, CoreWeave 6%, and the Philadelphia Semiconductor index 4%; the Nasdaq is 13%+ below its October ATH](../summaries/75ab7f7e0fdd.md) · [Anthropic](../entities/anthropic.md) · [NVIDIA](../entities/nvidia.md)) 🔒
 - **2026-12-07** - A Techmeme headline attributes to an X post the claim that Jensen Huang's ouster stems from his support for open-source AI, which threatens AI labs. The linked X account page showed only unrelated current content when retrieved, so the post itself could… ([Jensen Huang's ouster stems from his support for open-source AI, which threatens AI labs; Anthropic and the EA movement "did the dirty work by spreading rumors"](../summaries/e9554332f2fa.md) · [Anthropic](../entities/anthropic.md) · [NVIDIA](../entities/nvidia.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
 - **2026-12-07** - Bloomberg reports Nvidia, Microsoft and OpenAI are forming a consortium, with productivity startup Notion, to expand support for standards letting data and context be shared across AI agents, aiming to make the technology easier to adopt and manage. The… ([Nvidia, OpenAI, Microsoft, and Notion form a new consortium to expand support for standards that allow for data and context to be shared across different agents](../summaries/300b450d668d.md) · [OpenAI](../entities/openai.md) · [Microsoft](../entities/microsoft.md) · [NVIDIA](../entities/nvidia.md) · [Agentic systems](../concepts/agentic-systems.md)) 🔒
 - **2026-12-07** - A Financial Times headline reports Blue Origin raised more than $10 billion in its first external round at a valuation above $140 billion, from Amazon, Coatue, Accel, OpenAI and Nvidia, with sources saying Jeff Bezos invested $2 billion. The article was… ([Blue Origin raised $10B+ from Amazon, Coatue, Accel, OpenAI, and Nvidia in its first external round at a $140B+ valuation; sources say Jeff Bezos invested $2B](../summaries/000a95defbd3.md) · [OpenAI](../entities/openai.md) · [Amazon](../entities/amazon.md) · [NVIDIA](../entities/nvidia.md)) 🔒

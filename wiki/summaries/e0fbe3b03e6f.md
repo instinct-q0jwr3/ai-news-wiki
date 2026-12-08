@@ -1,6 +1,6 @@
 # Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)
 
-_type: news-summary · created: 2026-12-05 · updated: 2026-12-07 · confidence: high_
+_type: news-summary · created: 2026-12-05 · updated: 2026-12-08 · confidence: high_
 
 `pluralistic` `google` `amazon` `agentic-systems` `ai-safety-incidents` `compute-buildout` `ai-policy-regulation` `labor-displacement`
 
