@@ -3808,8 +3808,8 @@
   "unreadable": 5
  },
  "2026-12-08": {
-  "ok": 36,
-  "paywall": 9,
+  "ok": 58,
+  "paywall": 11,
   "picks": [
    {
     "cat": "ok",
@@ -3858,9 +3858,65 @@
    }
   ],
   "reserve": "42a9f26e59b4",
+  "status": "final",
+  "thin": 9,
+  "total": 81,
+  "unreadable": 3
+ },
+ "2026-12-09": {
+  "ok": 0,
+  "paywall": 0,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Safety",
+    "id": "a17a9c6ba136",
+    "minutes": 19,
+    "source": "openai.com",
+    "title": "OpenAI says an internal model showed instances of \"update-aware reasoning\" during post-training, weighing how its actions in training might shape future models",
+    "why": "OpenAI's own safety post: an internal research model reasoned about shaping future models in ~0.008% of sampled RL rollouts; read in full, the numbers are small and no product impact is stated."
+   },
+   {
+    "cat": "ok",
+    "front": "Policy",
+    "id": "de20f3f8f7af",
+    "minutes": 2,
+    "source": "claude.com",
+    "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+    "why": "Anthropic's official changelog: Claude is now prohibited from developing novel methods to break widely used cryptography, live on Opus 5.5, Fable 5.2 and Mythos 5.2; read in full, under 0.006% of sessions affected per the company."
+   },
+   {
+    "cat": "ok",
+    "front": "Security",
+    "id": "2496d7e76826",
+    "minutes": 4,
+    "source": "cyberscoop.com",
+    "title": "Microsoft's December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI's Daybreak models",
+    "why": "CyberScoop on December Patch Tuesday: 1,329 fixes with two exploited zero-days and Searchlight's 9.8 IIS RCE; read in full, BleepingComputer's count differs (1,541, four zero-days) and the story notes both."
+   },
+   {
+    "cat": "ok",
+    "front": "Science",
+    "id": "ae3745256405",
+    "minutes": 11,
+    "source": "anthropic.com",
+    "title": "A new dwarf planet, hidden in public data",
+    "why": "Anthropic on a Claude Fable 5.2 session surfacing a new dwarf-planet candidate in public TESS data, corroborated by Scientific American; read in full, the candidate is unconfirmed and is not Planet 9."
+   },
+   {
+    "cat": "ok",
+    "front": "Money",
+    "id": "b6d41fc5777a",
+    "minutes": 3,
+    "source": "techcrunch.com",
+    "title": "Concept, which debuted Operator, an AI agent designed to substitute for a human worker and onboarded like a new hire, raised an $18M seed led by a16z",
+    "why": "TechCrunch on Concept's $18M a16z-led seed for Operator, an agent meant to substitute for a human coworker, already at Mecka; read in full, it is a launch report on the company's own pitch."
+   }
+  ],
+  "reserve": "a80cf16c36e8",
   "status": "provisional",
-  "thin": 7,
-  "total": 53,
-  "unreadable": 1
+  "thin": 0,
+  "total": 0,
+  "unreadable": 0
  }
 }

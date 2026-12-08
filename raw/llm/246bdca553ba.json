@@ -1,0 +1,11 @@
+{
+ "id": "246bdca553ba",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A developer at klabbet.com tries the newly released Qwen4 35B A3B as a local coding model inside a VS Code and Copilot harness: generation quality was fine, but the model was worse at inferring intent, landing them on a workflow of GPT for planning and Qwen4 for implementation, with the appeal of casting off hosted models for local ones. It is a personal hands-on post.",
+ "highlights": [
+  "Hands-on: Qwen4 35B A3B as a local coding model.",
+  "Verdict: GPT for planning, Qwen4 for implementation.",
+  "One developer's experience, not a benchmark."
+ ]
+}

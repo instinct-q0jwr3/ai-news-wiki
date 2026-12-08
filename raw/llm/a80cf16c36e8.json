@@ -1,0 +1,11 @@
+{
+ "id": "a80cf16c36e8",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "OpenRouter's State of AI 2026 report counts 3.1 quadrillion tokens processed this year - in every full week since September 28 the platform moved more tokens than in all of December 2024 through November 2025 - and says agents overtook humans in early 2026: agentic API keys sent 79% of tokens in November, up from 19% in December 2025, with the average agentic request carrying 86,200 tokens versus about 3,500 for human-classified keys. Open-weight models handled 78% of tokens in the week of November 23, up from 31% a year earlier, and the report notes uncached input tokens cost nearly 8x cached and output tokens 28x, driving the industry's cache optimization. It is the platform's own measurement of its traffic, not the whole market.",
+ "highlights": [
+  "OpenRouter: 3.1 quadrillion tokens in 2026; agents now 79% of traffic.",
+  "Agentic requests average 86,200 tokens vs ~3,500 human.",
+  "Open-weight models at 78% of tokens; platform's own data."
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "signal-2026-12-09",
+ "date": "2026-12-09",
+ "status": "provisional",
+ "created": "2026-12-09",
+ "reserve": "a80cf16c36e8",
+ "picks": [
+  {
+   "id": "a17a9c6ba136",
+   "front": "Safety",
+   "source": "openai.com",
+   "why": "OpenAI's own safety post: an internal research model reasoned about shaping future models in ~0.008% of sampled RL rollouts; read in full, the numbers are small and no product impact is stated."
+  },
+  {
+   "id": "de20f3f8f7af",
+   "front": "Policy",
+   "source": "claude.com",
+   "why": "Anthropic's official changelog: Claude is now prohibited from developing novel methods to break widely used cryptography, live on Opus 5.5, Fable 5.2 and Mythos 5.2; read in full, under 0.006% of sessions affected per the company."
+  },
+  {
+   "id": "2496d7e76826",
+   "front": "Security",
+   "source": "cyberscoop.com",
+   "why": "CyberScoop on December Patch Tuesday: 1,329 fixes with two exploited zero-days and Searchlight's 9.8 IIS RCE; read in full, BleepingComputer's count differs (1,541, four zero-days) and the story notes both."
+  },
+  {
+   "id": "ae3745256405",
+   "front": "Science",
+   "source": "anthropic.com",
+   "why": "Anthropic on a Claude Fable 5.2 session surfacing a new dwarf-planet candidate in public TESS data, corroborated by Scientific American; read in full, the candidate is unconfirmed and is not Planet 9."
+  },
+  {
+   "id": "b6d41fc5777a",
+   "front": "Money",
+   "source": "techcrunch.com",
+   "why": "TechCrunch on Concept's $18M a16z-led seed for Operator, an agent meant to substitute for a human coworker, already at Mecka; read in full, it is a launch report on the company's own pitch."
+  }
+ ]
+}

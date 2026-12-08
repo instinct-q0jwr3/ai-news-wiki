@@ -10,7 +10,8 @@
   "Tuesday's first pass adds 15 stories: the MiniMax M4 restriction, California's Assure Act, the QIZ and Arondite rounds, Willison's Transcribe 2 app, Amazon's 'AI;DR' and the NYC schools standoff.",
   "Tuesday morning adds 10 stories: the elliptic-curve report, the Alpöge claim, Bessis's essay, Transcribe 2 and Nano, Suno's label, Willison's CLI review and the 10-Q selloff.",
   "Tuesday midday adds 16 stories: the encryption warning, the smuggling routes, the NYT suit, the Tumbler Ridge headline, White Circle, Pew's survey and Amazon's robots.",
-  "Tuesday evening adds 27 stories: Nano Banana 3 official, Muse Ember 1.1, Transcribe 2, Copilot Fusion GA, the Teesside favorite, vLLM sleep, Mini-Frontier-Lab and the evening's rumor watch."
+  "Tuesday evening adds 27 stories: Nano Banana 3 official, Muse Ember 1.1, Transcribe 2, Copilot Fusion GA, the Teesside favorite, vLLM sleep, Mini-Frontier-Lab and the evening's rumor watch.",
+  "Wednesday early morning adds 27 stories: Anthropic's cryptanalysis ban, OpenAI's update-aware reasoning, the Megaspeed indictment, OpenRouter's 3.1 quadrillion tokens, Concept's Operator, the Apple robot report, AlexNot and Patch Tuesday."
  ],
  "sections": [
   {
@@ -424,6 +425,80 @@
   {
    "title": "Tuesday evening: X (from Grok Bot) leads of 17:45 checked against press",
    "intro": "X (from Grok Bot) leads covering 11:30 to 17:45 were checked against press or primary pages. Corroborated: QuickBooks in Claude (Anthropic and Intuit, today), Brad Smith's call for a US AI safety law in the first half of 2027 with pre-release government evaluation (Microsoft blog, CNBC, GeekWire, NBC), Meta's Muse Ember 1.1 with Artificial Analysis's evaluation (Meta, The Verge, AA), CISA adding the Exchange zero-day CVE-2026-145693 to KEV with a Thursday mitigation deadline (CISA, Microsoft), SAP's December patch day with two CVSS 10.0 flaws (SAP, Onapsis), F5's Zenity acquisition for about $700 million (F5, SecurityWeek; announced December 3), the nine-year Linux TCP port-hijack flaw CVE-2026-143532 (oss-security, kernel announce list), Crusoe's 10-26% on-demand GPU price rises (SemiAnalysis, confirmed by pricing trackers), Shopify's 90-day AI-assisted rewrite of its Storefront Renderer in Rust (Shopify engineering blog; Orosz's 'app Rails' framing overstates the scope) and the Alpoge compendium behind the Riemann discussion (alpo.ge, arXiv; the 'greatest advance in number theory' line is a model's valuation quoted by DotCSV). Real but not from today: Google's Stitch Loop (November 18) and AWS Amplify's new free tier (November 30). Not corroborated: a GPT-6.3 launch today with the 'got-saffron' and 'gpt-marigold' codenames, Anthropic's Claude Opus 5.6 timing, Google's 'deepagent' and 'review-agent' for Antigravity, and an official Nano Banana 3 announcement at the time of the posts - Google confirmed it later in the day. Theo's Antigravity-over-Codex usage claim is his own product data; Mollick's 'Pre-Obsoleted Report' is his own announcement; Orosz's AI-native and Rails posts are opinion.",
+   "stories": [],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday early morning: Safety and policy: Anthropic's cryptanalysis ban and OpenAI's update-aware reasoning",
+   "intro": "Anthropic updated its Usage Policy to prohibit using Claude to develop novel or improved methods to break widely used cryptography, with safeguards live on Opus 5.5, Fable 5.2 and Mythos 5.2 - CNBC ties the move to Saturday's rare joint Anthropic-OpenAI statement that their models had found weaknesses in internet cryptography. Cryptographer Paul Grubbs argues the emerging restrictions are already blocking ordinary academic research; Marcus Hutchins calls the labs' vague security posts panic-inducing. Separately, OpenAI reports its internal research model showed 'update-aware reasoning' in about 0.008% of sampled RL training rollouts, reasoning about how its actions might shape future models. And police records obtained by the SF Standard show Anthropic reported threats against it at least nine times this year, including a July bomb threat made through Claude.",
+   "stories": [
+    "de20f3f8f7af",
+    "dedb054f8833",
+    "9c502a1be58c",
+    "6263fba472d3",
+    "560eb13bcffc",
+    "d045c625a32c",
+    "a17a9c6ba136",
+    "0248a146ab1e"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday early morning: Chips and power: the Megaspeed indictment, Zitron's essay and the Anthropic-donation analysis",
+   "intro": "An updated DOJ indictment alleges a Chinese executive working for Megaspeed diverted servers containing Nvidia AI chips to China - the first Nvidia-related diversion prosecution since the Jensen Huang affair revelations, per the AP. Ed Zitron's 'Great Siliconspiracy' essay assembles the Megaspeed saga, Elizabeth Warren's accusation that Huang lied to Congress, and a deposition exchange over Nvidia's Singapore revenue into a case against the company's leadership. And an IBTimes-reported analysis finds 19 of the 23 Banking Committee members who spoke at the Huang hearing are associated with $1.2 million in Anthropic-related contributions - legal disclosures, with no illegality alleged.",
+   "stories": [
+    "9ae5e6ee6622",
+    "a77e27924a5c",
+    "bc24578a1b30"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday early morning: Industry: OpenRouter's 3.1 quadrillion tokens, Concept's Operator, Obin's round and the Apple robot report",
+   "intro": "OpenRouter's State of AI 2026 counts 3.1 quadrillion tokens this year with agentic keys at 79% of November traffic, up from 19% in December 2025, and open-weight models at 78%. Concept emerged from stealth with an $18 million a16z-led seed for Operator, an agent designed to substitute for a human coworker, already deployed at Mecka. Axios reports Obin's $28 million Peak XV-led Series A for AI agents inside financial institutions. And Bloomberg's Gurman reports Apple is targeting 2027 for a robotic HomeView with a 9-inch display on a moving arm - read through 9to5Mac's summary, as Bloomberg's article was inaccessible.",
+   "stories": [
+    "a80cf16c36e8",
+    "b6d41fc5777a",
+    "54d27b137177",
+    "dc7c8b209803"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday early morning: Research: AlexNot's symbolic ARC-AGI run and the Claude-assisted dwarf-planet candidate",
+   "intro": "Nicky Case and Nora Danger's AlexNot, a deliberately neural-net-free symbolic system, scores 13.33% on the ARC-AGI-2 public eval at $0.000035 per task - over 5,000 times cheaper than neural approaches - and reaches 31.53% on Kaggle ensembled with NVARC. Anthropic describes how a PhD student used Claude Fable 5.2 to surface a new trans-Neptunian dwarf-planet candidate in public TESS data, found in parallel by an MIT team; the candidate is unconfirmed and is not Planet 9.",
+   "stories": [
+    "476a03e0571b",
+    "ae3745256405"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday early morning: Security: December Patch Tuesday's 1,329 fixes and the Syncjacking flaw",
+   "intro": "Microsoft's December Patch Tuesday addresses 1,329 vulnerabilities, with two exploited zero-days - Azure API Management's CVE-2026-139934 and Exchange's CVE-2026-145693 - plus the Entra Connect 'Syncjacking' flaw and Searchlight Cyber's CVSS 9.8 unauthenticated RCE in IIS and ASP.NET Framework. BleepingComputer counts the cycle at 1,541 flaws and four zero-days.",
+   "stories": [
+    "2496d7e76826"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday early morning: Tools and essays: Platen, minimail, browser Earshot, Knuth's lecture, Carmack and the Fermi essay",
+   "intro": "Platen is a free read-aloud ebook reader for iPhone and Mac with on-device voices; minimail is a minimal Gmail client with Claude summaries and agent access. Simon Willison links a demo running Transcribe 2 Nano, quantized to about 290MB, live in a phone browser. A LessWrong essay reflects on Knuth's Christmas lecture 'Claude and The Art of Computer Programming'; John Carmack muses on anti-AI motivations; The Conversation asks whether hostile AI explains the Great Silence. A developer tries Qwen4 35B A3B locally, landing on GPT for planning and Qwen4 for implementation, and Anil Dash rounds up his media appearances.",
+   "stories": [
+    "f6c50d3d2261",
+    "cec413a592bb",
+    "c6ae57500b1e",
+    "aa2d6ac88f6c",
+    "5cb9195ab4c0",
+    "85bb6b2c1ebf",
+    "246bdca553ba",
+    "c9d6aa26982a"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday early morning: X (from Grok Bot) leads of 23:45 checked against press",
+   "intro": "X (from Grok Bot) leads covering 17:30 to 23:45 were checked against press or primary pages. Corroborated: Fortra revoking Cobalt Strike licenses after an 'AI-driven cybersecurity event' (cobaltstrike.com, The Register), Searchlight Cyber's NemesIIS advisory for CVE-2026-142748 (slcyber.io), Anthropic's cryptanalysis usage-policy update (claude.com), World Labs' Atlas autoregressive view-synthesis report (worldlabs.ai), Perplexity for Security (perplexity.ai), Concept's $18 million Operator round (concept.dev, TechCrunch), Mecka's $126 million Series C at a $1.4 billion valuation led by Lightspeed (cryptobriefing, Dealroom), the Apple robotic HomeView report (Bloomberg via MacRumors and 9to5Mac; not confirmed by Apple), Dots of ChatGPT getting @dotmail.com addresses (help.openai.com, 9to5Mac; gradual rollout), the Claude Fable 5.2 dwarf-planet candidate (anthropic.com, Scientific American, Business Insider) and OpenAI's account of Codex and its Daybreak models finding the IIS flaw Microsoft patched (openai.com; the post does not name the CVE, so the NemesIIS link is inference). Microsoft's Patch Tuesday count is disputed: BleepingComputer says 1,541 flaws and four zero-days, CyberScoop 1,329 with two exploited - the wiki story notes both. MAGI-2 topping Artificial Analysis's image-to-video leaderboard is partially corroborated: the leaderboard is real and a tracker had MAGI-2 first on November 26, but the specific parameter and price figures are Chubby's own. First-hand items stand as attributed: NVIDIA's STRATA Earth-2 runs, NotebookLM comics, the AA Safety Index, Willison's Transcribe Nano demo (now a story), Nano Banana 3's Arena positions, the Aura mobile app, Vera Rubin NVL72 claims, Copilot Fusion Max's Terminal-Bench-Science score, ClickHouse in Perplexity and Meta's Workplace shutdown. Opinion marked as such: Orosz, Amodei, Delangue, Chubby, Lance Martin. Uncorroborated: Chubby's claim of an OpenAI model 'reasoning about shaping future models' as a leak - though OpenAI's own update-aware-reasoning post now covers adjacent ground - and the Cloudflare breach rumor, which Cloudflare denies while saying it operates normally.",
    "stories": [],
    "concepts": []
   }
