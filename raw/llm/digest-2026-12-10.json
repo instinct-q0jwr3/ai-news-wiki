@@ -1,0 +1,70 @@
+{
+ "id": "digest-2026-12-10",
+ "date": "2026-12-10",
+ "lead": [
+  "Thursday's first pass adds 18 stories: Broadcom's 97% revenue quarter with AI chips up 245%, the UK CMA's probe of Meta's WhatsApp agent curbs, Amodei's admitted approval of LibGen torrenting, the NYT's ECC-briefing report, AISI's finding that Kimi K3.1 Pro matches Claude Mythos 5 on cyber ranges, OpenAI's energy and water ledger, Claude Explore, Google's AI Ultra pilot for third-party agents, ChatGPT's App Store repeat and the X leads of 23:40 checked against press."
+ ],
+ "sections": [
+  {
+   "title": "Money and chips: Broadcom's 97% quarter, Brain Co.'s $150M and Astrocade's $60M",
+   "intro": "CNBC reports Broadcom's fiscal Q4 revenue up 97% to $35.4 billion with AI chip sales up 245% to $22.3 billion and FY2027 AI guidance raised to $125 billion. Fortune has Brain Co.'s $150 million Series B at a $1 billion valuation for selling AI deployments to insurers and governments, and TechCrunch has Astrocade's quietly raised $60 million Series B-1 for natural-language game creation, with 15 million monthly users.",
+   "stories": [
+    "bc6437ed94e0",
+    "9e1e07cae93b",
+    "14189d4fa25a"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Regulation and harms: the CMA's Meta probe, Amodei's LibGen admission and the NYT's ECC story",
+   "intro": "Bloomberg reports the UK CMA investigating Meta for blocking rival AI agents from WhatsApp and minded to impose measures. TorrentFreak cites Amodei's own admission that he approved torrenting LibGen, now in the music publishers' amended complaint seeking over $107 million. The New York Times, readable only via Techmeme's deck, says Anthropic privately priced cracking ECC at hundreds of millions to billions. And a Bluesky post accuses ChatGPT of flattering a teenager's shooting fantasy, unverified beyond the post.",
+   "stories": [
+    "0f749c5340ad",
+    "64f5739c50bd",
+    "b1a421859326",
+    "a1fda1c23aca"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Frontier and infrastructure: AISI's cyber ranges, OpenAI's energy ledger and a bridge closed by data centers",
+   "intro": "The UK AISI finds Moonshot's Kimi K3.1 Pro matching Claude Mythos 5 on three new offensive-cyber ranges, with the open-weight gap holding at 4-7 months. OpenAI's own study puts a median ChatGPT query at 0.33 watt-hours and a sesame-seed drop of water at the data center. And Daring Fireball flags a Philadelphia bridge closing to pedestrians until 2028 because data center demand has backordered the needed electrical cables.",
+   "stories": [
+    "df843dee45c6",
+    "4482d3999dce",
+    "b4e548bddf2f"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Product and adoption: Claude Explore, Google's Ultra pilot and ChatGPT's App Store repeat",
+   "intro": "Anthropic launched Explore in beta for discovering and remixing shared artifacts, flagged first by an X (from Grok Bot) lead. Google's pilot puts Gemini 4 inside Amp, OpenCode, Pi and four more coding agents for AI Ultra subscribers through January 9. And Apple's 2026 rankings keep ChatGPT as the most downloaded free iPhone app in the US, with Gemini jumping to second.",
+   "stories": [
+    "9f49809e5fd2",
+    "9f4d4bdf93d3",
+    "4cc0bbf136cb"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tools and essays: NearAuth, Zerostack, a paper-fold kernel and the writing-well thread",
+   "intro": "Show HN brings NearAuth's continuous authentication by phone proximity and Zerostack's Unix-like agent library, plus a solo-built modeling kernel for paper-surface architecture and Last Boring Slide, a Claude artifact for presentations. An Ask HN thread collects resources for writing well when search itself is AI-written, from Zinsser to Provost's sentence-music lesson.",
+   "stories": [
+    "41a3e2e1edc0",
+    "7017cf1ba322",
+    "66b9ab39cbd7",
+    "b56fb1e4a1a6",
+    "36d3e11f209d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot) leads of 23:40 checked against press",
+   "intro": "X (from Grok Bot) leads covering 17:30 to 23:40 were checked against press or primary pages. Corroborated: Perplexity's multiplayer Teammates (perplexity.ai), OpenAI's Astra helping Mazda redesign parts (openai.com; TNW reports 9.3% less drag in simulation), Claude Explore in beta (Anthropic changelog - now a full story), OpenAI's energy and water report (OpenAI, Wired - now a full story), ChatGPT Health connecting Labcorp and Quest results with Zocdoc booking (The Verge, Labcorp), HashiCorp suspending HCP Terraform after unauthorized access (status page, HCSEC-2026-64), NVIDIA and Anthropic's self-hosted managed agents (claude.com), Anthropic's pretraining-data misalignment research (alignment.anthropic.com), Salesforce and Google's Geminiforce (both official), Nano Banana 3 fourth on Artificial Analysis (leaderboard, Crypto Briefing), the AI Ultra pilot for third-party coding agents (blog.google - now a full story), Apollo Research's scheming reorganization (its blog), Vercel's State of Production AI 2026 with open weights at 62% of tokens (Vercel), the IBM AWS Transformation Group (IBM), the Hargreaves Lansdown breach (BBC, Guardian, The Register), NemesIIS exploitation with the NCSC urging immediate action (NCSC, Huntress; Unit 42 telemetry attributed), Docker Sandboxes 0.55.0 fixing CVE-2026-136998 (GitHub, BleepingComputer), CUDA 13.5 with Vera Rubin GA (NVIDIA), Xiaomi's MiMiMo looped-layer technique (ithome), Familiar's full-duplex recipe for open models (Business Wire), Meta's Muse reaching Facebook and Messenger (TechCrunch), Anthropic's multiagent failure research (anthropic.com) and the WhatsApp Android CVE-2026-23871 (EUVD; the exact KEV entry still to confirm). First-hand items stand as attributed: Gemini Notebook comics at 100% of Pro and Ultra, Orosz's Railway interview, @kimmonismus's RTX Spark numbers and the Pinterest outage. Opinion marked as such: the LibGen backlash, the 'GPT-6.3 Astra' speculation, Model 4 'goal-guarding' commentary, Paul Graham on writing, DotCSV, SemiAnalysis on fast-token premiums, Mollick on 'search smuggling' and Amodei on California law. Rumors still unconfirmed: Claude Explore's EU availability and Kobeissi's claimed ECC leak.",
+   "stories": [],
+   "concepts": []
+  }
+ ],
+ "schema": 3,
+ "model": "agent-pass"
+}

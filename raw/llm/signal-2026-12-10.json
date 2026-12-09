@@ -1,0 +1,39 @@
+{
+ "id": "signal-2026-12-10",
+ "date": "2026-12-10",
+ "status": "provisional",
+ "created": "2026-12-10",
+ "reserve": "9f4d4bdf93d3",
+ "picks": [
+  {
+   "id": "bc6437ed94e0",
+   "front": "Business",
+   "source": "cnbc.com",
+   "why": "CNBC on Broadcom's fiscal Q4: revenue up 97% to $35.4B with AI chips up 245% to $22.3B and FY2027 AI guidance raised to $125B; read in full."
+  },
+  {
+   "id": "0f749c5340ad",
+   "front": "Policy",
+   "source": "bloomberg.com",
+   "why": "Bloomberg on the UK CMA probing Meta for blocking rival AI agents from WhatsApp, minded to impose measures; only the takeaways were readable, Meta's response is not in the excerpt."
+  },
+  {
+   "id": "64f5739c50bd",
+   "front": "Accountability",
+   "source": "torrentfreak.com",
+   "why": "TorrentFreak: music publishers cite Amodei's own admission he approved torrenting LibGen, seeking over $107M across 714 works; read in full."
+  },
+  {
+   "id": "df843dee45c6",
+   "front": "Safety",
+   "source": "aisi.gov.uk",
+   "why": "UK AISI: Kimi K3.1 Pro matches Claude Mythos 5 on three new offensive-cyber ranges, open-weight gap holding at 4-7 months; read in full, neither model finished the hardest range."
+  },
+  {
+   "id": "4482d3999dce",
+   "front": "Environment",
+   "source": "openai.com",
+   "why": "OpenAI's own per-query study: median ChatGPT query at 0.33 Wh and 0.002 ml of water at the data center; read in full, averages run far above medians."
+  }
+ ]
+}

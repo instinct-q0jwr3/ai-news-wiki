@@ -3864,8 +3864,8 @@
   "unreadable": 3
  },
  "2026-12-09": {
-  "ok": 32,
-  "paywall": 14,
+  "ok": 47,
+  "paywall": 15,
   "picks": [
    {
     "cat": "ok",
@@ -3914,9 +3914,65 @@
    }
   ],
   "reserve": "a80cf16c36e8",
-  "status": "provisional",
-  "thin": 2,
-  "total": 51,
+  "status": "final",
+  "thin": 6,
+  "total": 71,
   "unreadable": 3
+ },
+ "2026-12-10": {
+  "ok": 0,
+  "paywall": 0,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Business",
+    "id": "bc6437ed94e0",
+    "minutes": 3,
+    "source": "cnbc.com",
+    "title": "Broadcom reports Q4 revenue up 97% YoY to $35.4B, vs. $34.9B est., AI chip revenue up 245% to $22.3B, vs. $21.3B est., and forecasts Q1 revenue above estimates",
+    "why": "CNBC on Broadcom's fiscal Q4: revenue up 97% to $35.4B with AI chips up 245% to $22.3B and FY2027 AI guidance raised to $125B; read in full."
+   },
+   {
+    "cat": "ok",
+    "front": "Policy",
+    "id": "0f749c5340ad",
+    "minutes": 1,
+    "source": "bloomberg.com",
+    "title": "The UK CMA opens a probe into whether Meta abused its dominance by blocking rival AI agents from WhatsApp, and proposes an interim order restoring their access",
+    "why": "Bloomberg on the UK CMA probing Meta for blocking rival AI agents from WhatsApp, minded to impose measures; only the takeaways were readable, Meta's response is not in the excerpt."
+   },
+   {
+    "cat": "ok",
+    "front": "Accountability",
+    "id": "64f5739c50bd",
+    "minutes": 5,
+    "source": "torrentfreak.com",
+    "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
+    "why": "TorrentFreak: music publishers cite Amodei's own admission he approved torrenting LibGen, seeking over $107M across 714 works; read in full."
+   },
+   {
+    "cat": "ok",
+    "front": "Safety",
+    "id": "df843dee45c6",
+    "minutes": 7,
+    "source": "aisi.gov.uk",
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "why": "UK AISI: Kimi K3.1 Pro matches Claude Mythos 5 on three new offensive-cyber ranges, open-weight gap holding at 4-7 months; read in full, neither model finished the hardest range."
+   },
+   {
+    "cat": "ok",
+    "front": "Environment",
+    "id": "4482d3999dce",
+    "minutes": 8,
+    "source": "openai.com",
+    "title": "How much water and electricity does AI use?",
+    "why": "OpenAI's own per-query study: median ChatGPT query at 0.33 Wh and 0.002 ml of water at the data center; read in full, averages run far above medians."
+   }
+  ],
+  "reserve": "9f4d4bdf93d3",
+  "status": "provisional",
+  "thin": 0,
+  "total": 0,
+  "unreadable": 0
  }
 }

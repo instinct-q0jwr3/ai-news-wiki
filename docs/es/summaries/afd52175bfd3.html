@@ -1,0 +1,24 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Theta – A foundation model trained on neural network weights directly · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1796858651"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/afd52175bfd3.html">Ver el original</a></p><h1>Theta – A foundation model trained on neural network weights directly</h1>
+<p class="meta">tipo: resumen de noticia · creado: 2026-12-09 · actualizado: 2026-12-09 · confianza: alta</p>
+<h2 id="summary">Summary</h2>
+<p>94% of the time, a model's closest neighbor in Theta's latent space is from the same domain (text, vision, audio, …), over all 50,000 training models Compress a ResNet-50 2×, decode it, refine it.</p>
+<p>67.4% ImageNet top-1 after only 10 latent-space refinement steps (original 76.3%) Train a CNN by moving through Theta's latent space.</p>
+<p>What if we could simply generate the weights of a neural network model?</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>2.8× fewer steps to 66% test accuracy than Adam on the weights Strong AI models have always needed long and expensive pretraining, post-training, or fine-tuning.</li>
+<li>Recent work on Weight Space Programming showed that a frontier LLM, GPT-6 Astra, can do exactly that.</li>
+<li>Astra edited, evaluated, and reasoned about neural networks directly in weight space.</li>
+<li>It identified which game an RL policy was trained on from its raw weights, repaired a broken car-driving policy by changing 3.5% of its weights, and synthesized MinAtar game-playing policies from scratch.</li>
+<li>But an LLM agent reads weights as text, at about two tokens per weight: repairing the 172k-weight car policy took 355k input tokens in a single turn, and one editing session on a 0.8B-parameter language model accumulated 1.5 million…</li>
+<li>Rather than using a general LLM with off-the-shelf tools, a model designed to treat weights as a data modality could change how neural networks are trained, adapted, or even used at inference.</li>
+<li>We introduce Theta, the first foundation model of neural networks.</li>
+<li>Theta is a 3B-parameter model trained on 50,000 open-weight models, curated from more than 3.2 million models on Hugging Face.</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://weightspacelabs.ai/theta/">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p class="meta">No related entity or concept page yet.</p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

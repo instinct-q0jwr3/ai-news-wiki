@@ -1,0 +1,11 @@
+{
+ "id": "df843dee45c6",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The UK AI Security Institute reports that Moonshot AI's Kimi K3.1 Pro, released in October with open weights in November, performs comparably to Anthropic's Claude Mythos 5 on three new offensive-cyber ranges, with the open-weight gap to the closed frontier broadly holding at 4-7 months. Kimi K3.1 Pro refused none of the cyber tasks and needed no jailbreak; Mythos 5 was evaluated with safeguards disabled, and neither model completed the hardest range. AISI frames the gap as advance notice of when frontier cyber capability becomes available without closed-developer protections.",
+ "highlights": [
+  "Kimi K3.1 Pro matches Claude Mythos 5 on AISI's new cyber ranges.",
+  "Open-weight gap holds at 4-7 months; Kimi refused no tasks.",
+  "Neither model completed the hardest range."
+ ]
+}

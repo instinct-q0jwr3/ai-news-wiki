@@ -2,13 +2,13 @@
  {
   "name": "Hacker News",
   "url": "https://news.ycombinator.com/",
-  "stories": 1815,
+  "stories": 1828,
   "last": "2026-12-09"
  },
  {
   "name": "Techmeme",
   "url": "https://www.techmeme.com/feed.xml",
-  "stories": 1763,
+  "stories": 1769,
   "last": "2026-12-09"
  },
  {
@@ -38,7 +38,7 @@
  {
   "name": "Daring Fireball",
   "url": "https://daringfireball.net/feeds/main",
-  "stories": 77,
+  "stories": 78,
   "last": "2026-12-09"
  },
  {
@@ -144,6 +144,12 @@
   "last": "2026-11-26"
  },
  {
+  "name": "X (from Grok Bot)",
+  "url": "",
+  "stories": 7,
+  "last": "2026-12-09"
+ },
+ {
   "name": "lcamtuf",
   "url": "https://lcamtuf.substack.com/feed",
   "stories": 4,
@@ -154,12 +160,6 @@
   "url": "https://shkspr.mobi/blog/feed/",
   "stories": 4,
   "last": "2026-11-21"
- },
- {
-  "name": "X (from Grok Bot)",
-  "url": "",
-  "stories": 4,
-  "last": "2026-12-09"
  },
  {
   "name": "Krebs on Security",
