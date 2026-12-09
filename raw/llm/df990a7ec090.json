@@ -1,0 +1,11 @@
+{
+ "id": "df990a7ec090",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The Guardian reports Anthropic is banning the use of Claude for research into cracking the encryption that protects secure communications and transactions, announcing the usage-policy change as the NSA reportedly weighed restrictions on AI-assisted cryptography research. Co-founder Sam McCandlish said AI's math and cryptography capabilities are improving rapidly and safeguards must keep pace; Anthropic also disclosed a vulnerability in elliptic-curve cryptography, per the New York Times, and Reuters reports Google and OpenAI similarly paused cryptography research at the NSA's request. The move follows last week's joint Anthropic-OpenAI statement on weaknesses in internet cryptography, the NSA's post-quantum migration advisory backed by a rare cross-industry statement, and a bitcoin slide to two-year lows amid the panic.",
+ "highlights": [
+  "Anthropic bans using Claude to crack encryption systems.",
+  "NSA reportedly weighed restrictions; Google and OpenAI paused crypto research.",
+  "Follows the joint weakness disclosure and the post-quantum migration advisory."
+ ]
+}

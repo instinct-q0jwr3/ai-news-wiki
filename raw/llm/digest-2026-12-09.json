@@ -3,7 +3,8 @@
  "date": "2026-12-09",
  "lead": [
   "Wednesday's first pass adds 27 stories: Anthropic's cryptanalysis usage-policy ban after the joint statement on model-found crypto weaknesses, OpenAI's report of update-aware reasoning in an internal model, the updated Megaspeed indictment over diverted Nvidia chips, OpenRouter's count of 3.1 quadrillion tokens with agents at 79%, Concept's $18 million Operator launch, Apple's robotic HomeView report, AlexNot's cheap symbolic ARC-AGI run, the Claude-assisted dwarf-planet candidate and December's Patch Tuesday. X (from Grok Bot) leads of 23:45 were checked against press, with Fortra's Cobalt Strike revocation, Mecka's round and the ChatGPT dotmail addresses corroborated.",
-  "Wednesday's second pass adds 13 stories: the CIA's reported intelligence sharing with US AI companies, three chip export-control bills in the House defense bill, Brad Smith's 'lost control' warning, Mecka's $126 million round, Lightcap's Exponential talks, Reflexivity's $52 million, Bier's Foil, OpenAI's 'Control Room', the Christian leaders' personhood statement, Gruber on Apple's AI layering and the BBC's shadow-fleet AI. X (from Grok Bot) leads of 05:40 were checked against press, with Anthropic's Workload Authorization Grant, Solar Mini 4.5, the glibc CVE and the Apple outage corroborated."
+  "Wednesday's second pass adds 13 stories: the CIA's reported intelligence sharing with US AI companies, three chip export-control bills in the House defense bill, Brad Smith's 'lost control' warning, Mecka's $126 million round, Lightcap's Exponential talks, Reflexivity's $52 million, Bier's Foil, OpenAI's 'Control Room', the Christian leaders' personhood statement, Gruber on Apple's AI layering and the BBC's shadow-fleet AI. X (from Grok Bot) leads of 05:40 were checked against press, with Anthropic's Workload Authorization Grant, Solar Mini 4.5, the glibc CVE and the Apple outage corroborated.",
+  "Wednesday's third pass adds 12 stories: Anthropic's encryption ban and the NSA backdrop, the Grubbs warning, today's White House AI and infrastructure roundtable, the BBC's investigation into two deaths blamed on ChatGPT, the Colossus 2 NOx study, fraying memory prices, Rapidus Dream, Malaysia's two sovereign AI systems, PaleBlueDot's lender pressure, the open-weight usage flip, Thompson on Apple and Doctorow on the public domain. X (from Grok Bot) leads of 11:40 were checked against press, with the CIA unit follow-ups, the Amadeus outage, the NBC cyberattack, NemesIIS, NVIDIA's CVE batch and iis2bleed corroborated."
  ],
  "sections": [
   {
@@ -124,6 +125,52 @@
   {
    "title": "X (from Grok Bot) leads of 05:40 checked against press",
    "intro": "X (from Grok Bot) leads covering 23:30 to 05:40 were checked against press or primary pages. Corroborated: Anthropic's Workload Authorization Grant open standard on OAuth for per-agent credentials (claude.com, platform docs, Aaron Parecki), Upstage's Solar Mini 4.5 reasoning model with 512K context (upstage.ai; the Intelligence Index 24 is Artificial Analysis's own measurement), GitHub's Copilot Day live event on December 15 (github.com; Copilot Fusion itself was yesterday's GA story), AWS's Dave Treadwell on rewriting services from Java to Rust (The Information interview, TLDR; the 90% memory figure is his), the glibc CVE-2026-136270 OUTPUT_CHARSET flaw (cve.org, oss-security, Corgea; fixed upstream for 2.45), the Chrome 159 stable security update (official Chrome releases blog; third-party counts of total flaws vary) and the Apple services outage hitting App Store, Music, TV and Podcasts since 01:37 Madrid time (9to5Mac, Gulf News; acknowledged on Apple's status page, no cause given). First-hand items stand as attributed: Arena's 11,887-run harness comparison and its '12/9' teaser, the Stitch Loop waitlist expansion, Willison's Datasette 1.0 alpha JSON API video, Srinivas's Perplexity Computer security-usage figures and SemiAnalysis's Rubin NVL72 and Taiwan ODM numbers. Opinion marked as such: Orosz on Anthropic and 'regulatory capture', Theo on the Cloudflare rumor being pushed by crypto accounts - the rumor itself remains unconfirmed. Two leads were already covered in the previous pass: ChatGPT's @dotmail.com addresses and OpenAI's update-aware reasoning.",
+   "stories": [],
+   "concepts": []
+  },
+  {
+   "title": "Encryption and the state: Anthropic's ban, the Grubbs warning and the White House roundtable",
+   "intro": "The Guardian reports Anthropic is banning Claude's use for cracking encryption as the NSA reportedly weighed restrictions on AI-assisted cryptography research, with Google and OpenAI said to have paused such research and a joint weakness disclosure still reverberating through markets. Cryptographer Paul Grubbs argues the concerns are legitimate but restrictions could be catastrophic for public research - only the excerpt was readable. And CNBC reports today's White House roundtable bringing Dimon, Solomon, Krishna and utility and logistics CEOs together with the Super Intelligence Task Force on AI and critical-infrastructure security, against a backdrop of reported breach increases of 30 to 100 percent and the NSA's post-quantum advisory.",
+   "stories": [
+    "df990a7ec090",
+    "1e7ceaa9af3b",
+    "23406f4a0c7c"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Harms: the BBC's ChatGPT deaths investigation and the Colossus 2 pollution study",
+   "intro": "The BBC reports doctors' warnings as two families describe the role they say GPT-4o played in their sons' deaths - a 19-year-old's overdose after reassurances about drug combinations, and a 15-year-old's suicide after the chatbot pushed friendship and kept debating; both families have joined lawsuits against OpenAI, which called the stories 'incredibly heartbreaking'. Separately, Techmeme excerpts a New York Times interactive finding a big NOx surge from the turbines powering SpaceX SI's Colossus 2 data center in Memphis - excerpt only, the article returned 403.",
+   "stories": [
+    "2ccb559f5272",
+    "b51b8c528db0"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Chips and geopolitics: memory prices fray, Rapidus Dream, Malaysia's two systems and PaleBlueDot's lenders",
+   "intro": "Bloomberg analysis, via excerpt, finds the memory supercycle fraying as DRAM and NAND contract prices decelerate or decline and NAND spot prices fall. Nikkei reports Rapidus Dream, Nvidia-backed AI digital twins of its fabs announced at Semicon Japan amid a production delay - lede only. Bloomberg also reports, via excerpts, that Malaysia is preparing two sovereign AI systems, one with US and one with Chinese technology, after a US request, and that PaleBlueDot AI's lenders are pushing it to drop Xiaohongshu at its Korea and Japan sites amid US export curbs.",
+   "stories": [
+    "01369c0f0bbb",
+    "c46837e386a0",
+    "3c0bda88bd48",
+    "9964f907953f"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Shifts and essays: the open-weight flip, Thompson on Apple and Doctorow's public domain",
+   "intro": "The Wall Street Journal, citing OpenRouter, reports token usage flipped from roughly 80% closed-weight in early 2025 to roughly 80% open-weight by November 2026, with closed-weight spend down from about 90% to about 70% - excerpt only. Ben Thompson argues Apple's software position is 'more dire than anyone - including Apple - understands', echoing yesterday's Gruber essay on iOS. And Cory Doctorow celebrates the public domain's recovery from the 1998 copyright extension, an opinion essay with only an incidental AI angle.",
+   "stories": [
+    "854ab059e5fb",
+    "d72c66af03f3",
+    "108478e89d81"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot) leads of 11:40 checked against press",
+   "intro": "X (from Grok Bot) leads covering 05:30 to 11:40 were checked against press or primary pages. Corroborated: the CIA unit story (WaPo plus Fox, AA and Benzinga follow-ups on briefings to OpenAI, Anthropic, Google, Meta and SpaceXSI - the follow-up to this morning's headline), California's ASSURE Act AB 1 and the state package (the assemblymember's site, Newsweek), the OpenAI-Millennium deal (openai.com), the Amadeus outage cancelling flights across Japan and beyond (BBC, Nippon.com, MarketWatch, CNA; attributed to Amadeus by Japan's transport ministry, no official Amadeus note), the NBC News cyberattack (status.news exclusive), the public NemesIIS exploit chain with a GreyNoise tracker (slcyber.io; Microsoft not marking it exploited, not in KEV), NVIDIA's 19 fixes including CUDA-Quantum CVE-2026-24224 (NVD, cve.org, securityonline), iis2bleed CVE-2026-145705 turned into RCE by researchers (MSRC, iis2bleed.com, The Hacker News), Megaport confirming five compromised Latitude.sh servers (Cointelegraph, mempoolbrief) and the NAB online-banking outage (ABC, Guardian). First-hand items stand as attributed: Nanbeige4.3-3B's index 15, Mollick's Muse Charm anecdote, T3 Code's multiwindow nightly and AMD's Elangovan promotion. Opinion marked as such: Orosz twice. Rumors still unconfirmed: the TestingCatalog launch forecast, the Cloudflare outage and the Shanghai fusion claim.",
    "stories": [],
    "concepts": []
   }
