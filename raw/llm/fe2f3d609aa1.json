@@ -1,0 +1,11 @@
+{
+ "id": "fe2f3d609aa1",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "LangChain's long-form post on building persistent agents surveys how teams keep agents working toward outcomes for days or months: Hone's Engines get assigned outcomes and KPIs tied to economic value and learn a company's systems and people; LangSmith Engine uses a chosen metric to pick production traces to investigate and fixes to recommend; and GTM-builder Actively rescoped its agents after hard lessons about taste came down to per-account judgment. It is a vendor blog mixing patterns with product examples.",
+ "highlights": [
+  "LangChain surveys patterns for persistent, goal-oriented agents.",
+  "Engines carry KPIs tied to economic value over weeks or months.",
+  "Vendor blog; patterns mixed with product examples."
+ ]
+}

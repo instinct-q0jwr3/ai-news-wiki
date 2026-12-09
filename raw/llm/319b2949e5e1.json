@@ -1,0 +1,11 @@
+{
+ "id": "319b2949e5e1",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Nous Research's Hermes Agent, out of beta this week, is a self-improving open agent with a built-in learning loop: it creates skills from experience, refines them in use, persists knowledge, searches its own past conversations and builds a model of the user across sessions. The GitHub page details native Windows support without WSL, a signed Termux APT repository for Android, and desktop apps alongside CLI, gateway and TUI. It is the project's own documentation.",
+ "highlights": [
+  "Hermes Agent: Nous Research's self-improving open agent.",
+  "Learning loop creates and refines skills across sessions.",
+  "Native Windows and Android/Termux support; project documentation."
+ ]
+}

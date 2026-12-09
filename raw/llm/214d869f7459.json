@@ -1,0 +1,11 @@
+{
+ "id": "214d869f7459",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Anthropic's claude.dev engineering blog argues harness engineering should now remove structure as models improve: instructions added to patch older models' limits - like 'double-check your work' verification rituals - became anti-patterns once Opus 5 began checking its own work. In a toy support-desk benchmark, an injected re-lookup ritual raised cost about 23% with no performance gain. The post ships harness-audit and prompt-audit commands in the claude-api skill to find such hobbles.",
+ "highlights": [
+  "Anthropic: yesterday's harness best practices are today's anti-patterns.",
+  "A verification ritual added ~23% cost with zero gain.",
+  "Ships harness-audit and prompt-audit commands."
+ ]
+}

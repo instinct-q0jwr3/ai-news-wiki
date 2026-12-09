@@ -1,0 +1,11 @@
+{
+ "id": "36e6081df9be",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Zvi Mowshowitz's 'Read The Fine Bill' examines California's AB 1 and SB 27, with AB 1 recasting the TFAIA as the AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act. The text he reproduces defines 'catastrophic risk' (death or serious injury, unauthorized access to unreleased model weights, recursive self-improvement outside evaluation), 'active and continuous human oversight', and 'embedded evaluators' assigned to frontier developers. It is a long-form close reading of the bills' language; only part of the full text was read.",
+ "highlights": [
+  "Zvi reads the fine print of California's AB 1 and SB 27.",
+  "AB 1 recasts TFAIA as the ASSURE Act with embedded evaluators.",
+  "Catastrophic risk includes weights theft and recursive self-improvement."
+ ]
+}

@@ -4,7 +4,8 @@
  "lead": [
   "Wednesday's first pass adds 27 stories: Anthropic's cryptanalysis usage-policy ban after the joint statement on model-found crypto weaknesses, OpenAI's report of update-aware reasoning in an internal model, the updated Megaspeed indictment over diverted Nvidia chips, OpenRouter's count of 3.1 quadrillion tokens with agents at 79%, Concept's $18 million Operator launch, Apple's robotic HomeView report, AlexNot's cheap symbolic ARC-AGI run, the Claude-assisted dwarf-planet candidate and December's Patch Tuesday. X (from Grok Bot) leads of 23:45 were checked against press, with Fortra's Cobalt Strike revocation, Mecka's round and the ChatGPT dotmail addresses corroborated.",
   "Wednesday's second pass adds 13 stories: the CIA's reported intelligence sharing with US AI companies, three chip export-control bills in the House defense bill, Brad Smith's 'lost control' warning, Mecka's $126 million round, Lightcap's Exponential talks, Reflexivity's $52 million, Bier's Foil, OpenAI's 'Control Room', the Christian leaders' personhood statement, Gruber on Apple's AI layering and the BBC's shadow-fleet AI. X (from Grok Bot) leads of 05:40 were checked against press, with Anthropic's Workload Authorization Grant, Solar Mini 4.5, the glibc CVE and the Apple outage corroborated.",
-  "Wednesday's third pass adds 12 stories: Anthropic's encryption ban and the NSA backdrop, the Grubbs warning, today's White House AI and infrastructure roundtable, the BBC's investigation into two deaths blamed on ChatGPT, the Colossus 2 NOx study, fraying memory prices, Rapidus Dream, Malaysia's two sovereign AI systems, PaleBlueDot's lender pressure, the open-weight usage flip, Thompson on Apple and Doctorow on the public domain. X (from Grok Bot) leads of 11:40 were checked against press, with the CIA unit follow-ups, the Amadeus outage, the NBC cyberattack, NemesIIS, NVIDIA's CVE batch and iis2bleed corroborated."
+  "Wednesday's third pass adds 12 stories: Anthropic's encryption ban and the NSA backdrop, the Grubbs warning, today's White House AI and infrastructure roundtable, the BBC's investigation into two deaths blamed on ChatGPT, the Colossus 2 NOx study, fraying memory prices, Rapidus Dream, Malaysia's two sovereign AI systems, PaleBlueDot's lender pressure, the open-weight usage flip, Thompson on Apple and Doctorow on the public domain. X (from Grok Bot) leads of 11:40 were checked against press, with the CIA unit follow-ups, the Amadeus outage, the NBC cyberattack, NemesIIS, NVIDIA's CVE batch and iis2bleed corroborated.",
+  "Wednesday's fourth pass adds 25 stories: Microsoft's demand for AI safety laws by July 2027, the BBC on Anthropic's expanded safeguards, Zvi on the ASSURE Act, Pew's twin findings of rising AI negativity and search-summary saturation, the Gemini agent's global launch with rival models, Exa's $500 million round, Stripe Vault for agents, Anthropic's WAG product page, ASML's MATCH Act warning, Google's MIT quantum deal, Hermes Agent's stable release, Theta's weight-space model and the X leads of 17:45 checked against press."
  ],
  "sections": [
   {
@@ -171,6 +172,79 @@
   {
    "title": "X (from Grok Bot) leads of 11:40 checked against press",
    "intro": "X (from Grok Bot) leads covering 05:30 to 11:40 were checked against press or primary pages. Corroborated: the CIA unit story (WaPo plus Fox, AA and Benzinga follow-ups on briefings to OpenAI, Anthropic, Google, Meta and SpaceXSI - the follow-up to this morning's headline), California's ASSURE Act AB 1 and the state package (the assemblymember's site, Newsweek), the OpenAI-Millennium deal (openai.com), the Amadeus outage cancelling flights across Japan and beyond (BBC, Nippon.com, MarketWatch, CNA; attributed to Amadeus by Japan's transport ministry, no official Amadeus note), the NBC News cyberattack (status.news exclusive), the public NemesIIS exploit chain with a GreyNoise tracker (slcyber.io; Microsoft not marking it exploited, not in KEV), NVIDIA's 19 fixes including CUDA-Quantum CVE-2026-24224 (NVD, cve.org, securityonline), iis2bleed CVE-2026-145705 turned into RCE by researchers (MSRC, iis2bleed.com, The Hacker News), Megaport confirming five compromised Latitude.sh servers (Cointelegraph, mempoolbrief) and the NAB online-banking outage (ABC, Guardian). First-hand items stand as attributed: Nanbeige4.3-3B's index 15, Mollick's Muse Charm anecdote, T3 Code's multiwindow nightly and AMD's Elangovan promotion. Opinion marked as such: Orosz twice. Rumors still unconfirmed: the TestingCatalog launch forecast, the Cloudflare outage and the Shanghai fusion claim.",
+   "stories": [],
+   "concepts": []
+  },
+  {
+   "title": "Regulation day: Microsoft's July 2027 demand, Anthropic's safeguards, the ASSURE Act fine print and the capture debate",
+   "intro": "The Guardian reports Microsoft urging Congress to pass sweeping AI safety laws by July 2027, with Brad Smith warning AI is 'evading human control' and the world is on 'borrowed time'. The BBC adds that Anthropic's new safeguards span Fable 5.2, Opus 5.5 and Mythos 5.2, and that UK minister Ian Murray says the government knows what the labs found. Zvi reads the fine print of California's AB 1 and SB 27, the ASSURE Act recast. And a 453-point Hacker News thread asks whether executive calls for regulation are really regulatory capture.",
+   "stories": [
+    "d44c42a59a46",
+    "4a80c9d70ad9",
+    "36e6081df9be",
+    "1d1d4f5e35c6"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Public mood: Pew's negativity tracking, the Reuters/Ipsos Huang poll and AI's water bill",
+   "intro": "Pew's October survey of 5,273 adults finds views of AI worsening across all ten areas measured - 52% now expect environmental harm, up from 25% in 2024 - while its August analysis finds 77% of Americans encountering AI search summaries. A Reuters/Ipsos poll, headline only after a 401, finds Americans souring on Jensen Huang. And Nature, thin-fetch, reports scientists quantifying AI's colossal water use.",
+   "stories": [
+    "38320992ce5e",
+    "68c03baac7a7",
+    "ab014fa87c1a",
+    "c3c1cf7b9640"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Agents in business: Gemini goes global with rival models, Stripe's Vault, WAG and persistent agents",
+   "intro": "Axios exclusives the Gemini business agent's global Workspace launch with OpenAI and Anthropic models selectable per task, plus Minis coworkers with corporate email addresses. Stripe launches Vault for agent payments with network-issued agentic tokens. Anthropic's Workload Authorization Grant - this morning's corroborated X lead - is now a documented product page with CVS Health as a user. And LangChain surveys patterns for persistent, KPI-carrying agents.",
+   "stories": [
+    "3430fd49d380",
+    "6993662c95cd",
+    "e47db038a051",
+    "fe2f3d609aa1"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Money and chips: Exa's $500M, Valkai's $250M, ASML's MATCH Act warning, cloud scrutiny and Google's MIT quantum deal",
+   "intro": "Fortune exclusives Exa's $500 million Series D at a $7 billion valuation for its agent search engine. Forbes, excerpt only, has Valkai raising $250 million for clinical-trial agents. Bloomberg excerpts carry ASML's warning that the MATCH Act could help China's domestic industry. Tim Culpan reports US officials examining cloud providers' role in Chinese access to Nvidia servers. And Google Quantum AI signs its first on-premises commercial deal, with MIT.",
+   "stories": [
+    "0f068058341a",
+    "f63c226d01cf",
+    "b146dd263982",
+    "a8df60fa38d4",
+    "f05e34060437"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tools and research: Hermes Agent, harness adapters, unhobbling harnesses, Ringleader and Theta",
+   "intro": "Nous Research's Hermes Agent leaves beta with a self-improving learning loop. Hugging Face shares the community recipe for harness adapters, lifting Inkling 2 Mini from 56.2% to 70.8% on Terminal-Bench 2.1. Anthropic's engineering blog argues harnesses should now remove structure, shipping audit commands. Ringleader launches an app for supervising many coding agents. And Weight Space Labs introduces Theta, a foundation model operating on neural networks in latent space.",
+   "stories": [
+    "319b2949e5e1",
+    "a4c54acea3a6",
+    "214d869f7459",
+    "0a449aa8c856",
+    "63d1ddc63530"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Essays and reporting: Dash's gacha game, AI-written MPs' speeches and the Bee Eclipse review",
+   "intro": "Anil Dash argues LLM workflows replicate the loot-box gambling loop. A CBC/IJF investigation finds 1,099 statements by 241 Canadian MPs likely part-written by AI since January 2023. And Bloomberg's excerpted review tests Amazon's $100 Bee Eclipse notetaker, which can't keep original audio by design.",
+   "stories": [
+    "5e7a60f48a2f",
+    "cc86d56bbcd5",
+    "39a25e706d08"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot) leads of 17:45 checked against press",
+   "intro": "X (from Grok Bot) leads covering 11:30 to 17:45 were checked against press or primary pages. Corroborated: Hermes Agent 1.0 'Olympus' (GitHub release, official desktop page), MiniMax Code open-sourced with its 230-task technical report (project repo, Pandaily; internal figures), the Gemini Workspace global launch and Minis (blog.google, CNBC, 9to5Google - now a full story), OpenAI and Mazda's Astra (openai.com), Nano Banana 3's layered SVG outputs (blog.google, docs), the Keras MLX backend (keras-team repos, Chollet's post), the UK's National Cyber Action Plan banning ransomware payments for the public sector and critical infrastructure (gov.uk, Cybersecurity Dive, Politico), OPM's Tech Force for up to 1,000 AI and cyber engineers (opm.gov, Axios), Erlang/OTP CVE-2026-129343 (cve.org, GitHub advisory; fixed versions out), the MongoDB Node driver CVE-2026-126837 (NVD, Snyk, advisory; update to 7.8.0), Hugging Face's post-quantum Hub SSH with host-key rotation (HF blog), Apple services restored after 5h18m (closing this morning's outage, no cause given), Brad Smith's Axios interview and Microsoft's safety plan (Axios, Microsoft blog, AP) and the NAB outage escalation - ABC now reports a cyberattack behind it with two other big banks fending off attacks. First-hand items stand as attributed: SemiAnalysis's A100-versus-H100 figures, midudev's Rust/GPUI streaming app and WSM, Jason Fried on agents breaking Basecamp's feed, Mollick on junior hiring and Delangue's CNN remarks. Opinion marked as such: Theo on GPT-6.2, the 'legal limit' critique, Shane Legg's reported raise to 70% (the over-50% figure is documented from late November; the raise comes via an aggregator). Rumors still unconfirmed: the Codex 'orbit_cca' Mac strings, the AI Studio 'Managed Agents Dashboard', Gemini Notebook 'Live Tutor' and Codex CLI 'Dots'. Grok itself denied Grok 4.8 launched today, deflating yesterday's TestingCatalog forecast.",
    "stories": [],
    "concepts": []
   }
