@@ -1,6 +1,6 @@
 # Microsoft
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-08 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-09 · confidence: medium_
 
 `entity` `microsoft` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Microsoft develops and distributes AI through Azure, Copilot, research and major
 
 ## Timeline
 
+- **2026-12-09** - The Verge reports Microsoft president Brad Smith warning a Washington crowd that 'humanity has lost control, collectively, over the AI we have created,' calling for swift, legally binding legislative action as Congress's balance of power shifts. Smith said… ([Microsoft says 'humanity has lost control' of AI](../summaries/c126f06a1aab.md) · [Microsoft](../entities/microsoft.md))
 - **2026-12-08** - Shahid Hussain releases Platen, a free ebook reader for iPhone and Mac that reads books aloud like an audiobook with each word underlined as spoken, using a natural on-device voice for English books; it handles DRM-free EPUB, Kobo EPUB, MOBI, AZW3, PDF and… ([Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac](../summaries/f6c50d3d2261.md) · [Anthropic](../entities/anthropic.md) · [Microsoft](../entities/microsoft.md) · [Apple](../entities/apple.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md) · [Small and specialist models](../concepts/small-specialist-models.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
 - **2026-12-08** - CyberScoop reports Microsoft's December Patch Tuesday addresses 1,329 vulnerabilities, including two under active exploitation - CVE-2026-139934, an elevation-of-privilege flaw in Azure API Management, and CVE-2026-145693, an Exchange Server spoofing flaw… ([Microsoft's December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI's Daybreak models](../summaries/2496d7e76826.md) · [OpenAI](../entities/openai.md) · [Microsoft](../entities/microsoft.md) · [Amazon](../entities/amazon.md))
 - **2026-12-08** - GitHub says Copilot Fusion is now generally available on all Copilot plans: for each turn of an agentic coding task it picks a plan - workflow pattern, models and reasoning effort - across Standard, High and Max levels, growing out of the Project… ([Copilot Fusion: #1 Among Coding Agents](../summaries/a2b7523aa3f2.md) · [Microsoft](../entities/microsoft.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))

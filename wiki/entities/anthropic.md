@@ -1,6 +1,6 @@
 # Anthropic
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-08 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-09 · confidence: medium_
 
 `entity` `anthropic` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Anthropic develops the Claude model family and related coding and agent products
 
 ## Timeline
 
+- **2026-12-09** - John Gruber argues Apple is repeating a mistake in reverse: in 2007 it reinvented its desktop software for the mobile era, but now, at an inflection point trading browsing and apps for proactive information and AI agents, there is little momentum to… ([★ Britches Resizing](../summaries/f7463ab8ce8c.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md))
 - **2026-12-08** - A LessWrong essay, cross-posted from Oblomovka, reflects on Donald Knuth's annual Christmas lecture - this year titled 'Claude and The Art of Computer Programming' - reading Knuth's lifelong craftsman approach to algorithms alongside Turing's 1951… ([On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](../summaries/aa2d6ac88f6c.md) · [Anthropic](../entities/anthropic.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-08** - IBTimes reports researcher Kevin Bass's analysis matching FEC campaign-finance records against lobbying disclosures: 19 of the 23 Senate Banking Committee members who spoke at last week's Jensen Huang hearing are associated with about $1.2 million in… ([Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations](../summaries/bc24578a1b30.md) · [Anthropic](../entities/anthropic.md) · [NVIDIA](../entities/nvidia.md))
 - **2026-12-08** - Shahid Hussain releases Platen, a free ebook reader for iPhone and Mac that reads books aloud like an audiobook with each word underlined as spoken, using a natural on-device voice for English books; it handles DRM-free EPUB, Kobo EPUB, MOBI, AZW3, PDF and… ([Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac](../summaries/f6c50d3d2261.md) · [Anthropic](../entities/anthropic.md) · [Microsoft](../entities/microsoft.md) · [Apple](../entities/apple.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md) · [Small and specialist models](../concepts/small-specialist-models.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))

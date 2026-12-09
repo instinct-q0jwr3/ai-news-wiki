@@ -1,6 +1,6 @@
 # Amazon Earnings, The Chip Question, About Agents
 
-_type: news-summary · created: 2026-11-23 · updated: 2026-12-08 · confidence: high_
+_type: news-summary · created: 2026-11-23 · updated: 2026-12-09 · confidence: high_
 
 `stratechery` `amazon` `agentic-systems` `compute-buildout`
 

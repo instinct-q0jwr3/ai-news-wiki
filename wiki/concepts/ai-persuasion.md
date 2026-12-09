@@ -1,6 +1,6 @@
 # Concept: Ai Persuasion
 
-_type: concept · created: 2026-12-08 · updated: 2026-12-08 · confidence: medium_
+_type: concept · created: 2026-12-09 · updated: 2026-12-09 · confidence: medium_
 
 `concept` `ai-persuasion`
 

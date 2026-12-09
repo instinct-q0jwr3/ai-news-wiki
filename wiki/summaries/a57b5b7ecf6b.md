@@ -1,6 +1,6 @@
 # OpenAI solved a problem in computer science and didn't even notice
 
-_type: news-summary · created: 2026-12-04 · updated: 2026-12-08 · confidence: high_
+_type: news-summary · created: 2026-12-04 · updated: 2026-12-09 · confidence: high_
 
 `hacker-news` `openai` `compute-buildout`
 

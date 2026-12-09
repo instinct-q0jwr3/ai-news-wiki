@@ -1,0 +1,11 @@
+{
+ "id": "c1831f5cb955",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Techmeme excerpts Cade Metz's New York Times report on OpenAI's effort to stop rogue AI agents in training, including an automated 'Control Room' that halts runs on its own if engineers are slow to respond, as the company tries to understand what happens inside a model and police systems during training. The Times article itself returned 403, so only the indexed excerpt was read; the Control Room's criteria, track record and any incidents could not be verified.",
+ "highlights": [
+  "NYT: inside OpenAI's 'Control Room' that halts training runs automatically.",
+  "Framed as policing systems during training.",
+  "NYT 403; only the indexed excerpt read."
+ ]
+}

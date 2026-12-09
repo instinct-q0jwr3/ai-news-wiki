@@ -1,6 +1,6 @@
 # Google
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-08 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-09 · confidence: medium_
 
 `entity` `google` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Google builds AI across Google DeepMind, Gemini and its consumer and cloud produ
 
 ## Timeline
 
+- **2026-12-09** - John Gruber argues Apple is repeating a mistake in reverse: in 2007 it reinvented its desktop software for the mobile era, but now, at an inflection point trading browsing and apps for proactive information and AI agents, there is little momentum to… ([★ Britches Resizing](../summaries/f7463ab8ce8c.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md))
 - **2026-12-08** - Minimail is a minimal keyboard-driven Gmail client for Mac: one inbox across several Gmail accounts, command palette, bulk archive and snooze, undo-send, drafts saved to Gmail as you type, plus Claude-generated summaries, reply drafts and tags with no API… ([Show HN: Minimail – A Gmail client for multiple accounts and AI agents](../summaries/cec413a592bb.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
 - **2026-12-08** - Google's Gemini-app post pairs the Nano Banana 3 launch with a redesigned image experience in the app: ready-made gallery templates, saved custom styles built from reference images, colors and fonts, and precise edits to specific objects without changing… ([Google launches Nano Banana 3, offering precise object-level editing and enhanced typographic control, with the ability to generate up to four images at once](../summaries/23551eab6bba.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))
 - **2026-12-08** - ITV's Robert Peston reports Amazon is the expected preferred bidder to build the UK's largest data center on the 220-acre former Redcar steelworks in Teesside - 1.4 gigawatts by 2029 and 3.2 by 2032, about 4.5% of UK energy capacity - with an announcement… ([Amazon is favored over Google and OpenAI to build the UK's largest data center, in Teesside with 1.4GW by 2029, after Anthropic exited exclusive talks](../summaries/ddd35fe535b5.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Amazon](../entities/amazon.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md)) ⚠

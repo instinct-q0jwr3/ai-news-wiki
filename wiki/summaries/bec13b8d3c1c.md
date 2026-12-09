@@ -1,6 +1,6 @@
 # Aided by AI, young Chinese launched 7M+ one-person startups in 2025
 
-_type: news-summary · created: 2026-09-21 · updated: 2026-12-08 · confidence: high_
+_type: news-summary · created: 2026-09-21 · updated: 2026-12-09 · confidence: high_
 
 `techmeme`
 

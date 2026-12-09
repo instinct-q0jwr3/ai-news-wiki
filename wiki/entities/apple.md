@@ -1,6 +1,6 @@
 # Apple
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-08 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-09 · confidence: medium_
 
 `entity` `apple` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Apple integrates AI into devices and services, with an emphasis on on-device pro
 
 ## Timeline
 
+- **2026-12-09** - John Gruber argues Apple is repeating a mistake in reverse: in 2007 it reinvented its desktop software for the mobile era, but now, at an inflection point trading browsing and apps for proactive information and AI agents, there is little momentum to… ([★ Britches Resizing](../summaries/f7463ab8ce8c.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md))
 - **2026-12-08** - Shahid Hussain releases Platen, a free ebook reader for iPhone and Mac that reads books aloud like an audiobook with each word underlined as spoken, using a natural on-device voice for English books; it handles DRM-free EPUB, Kobo EPUB, MOBI, AZW3, PDF and… ([Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac](../summaries/f6c50d3d2261.md) · [Anthropic](../entities/anthropic.md) · [Microsoft](../entities/microsoft.md) · [Apple](../entities/apple.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md) · [Small and specialist models](../concepts/small-specialist-models.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
 - **2026-12-08** - Anil Dash rounds up his recent media appearances - including a long conversation with Marc Lamont Hill on Al Jazeera's UpFront - saying he is deliberately re-engaging with journalists and broader audiences to talk in plain language about what is broken in… ([Out and About](../summaries/c9d6aa26982a.md) · [Apple](../entities/apple.md) · [NVIDIA](../entities/nvidia.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))
 - **2026-12-08** - Bloomberg's Mark Gurman reports Apple is pushing to launch a robotic version of its HomeView smart display before the end of 2027, possibly previewed at WWDC in June: a roughly 9-inch display on a thin robotic arm that moves vertically and horizontally on… ([Apple is pushing to launch a HomeView version with a robotic arm that moves the screen before the end of 2027, with a preview as early as WWDC in June](../summaries/dc7c8b209803.md) · [Apple](../entities/apple.md)) 🔒

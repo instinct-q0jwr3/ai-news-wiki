@@ -1,6 +1,6 @@
 # Jeff Dean's Discovery Loop raised a $1.2B seed led by Radical Ventures to accelerate scientific progress using AI and hired 43 staff; the startup is a PBC
 
-_type: news-summary · created: 2026-12-02 · updated: 2026-12-08 · confidence: high_
+_type: news-summary · created: 2026-12-02 · updated: 2026-12-09 · confidence: high_
 
 `techmeme`
 

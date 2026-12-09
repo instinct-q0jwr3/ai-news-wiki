@@ -1,6 +1,6 @@
 # Meta
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-08 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-09 · confidence: medium_
 
 `entity` `meta` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,7 @@ Meta develops open-weight Llama models and deploys AI across its social products
 
 ## Timeline
 
+- **2026-12-09** - John Gruber argues Apple is repeating a mistake in reverse: in 2007 it reinvented its desktop software for the mobile era, but now, at an inflection point trading browsing and apps for proactive information and AI agents, there is little momentum to… ([★ Britches Resizing](../summaries/f7463ab8ce8c.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md))
 - **2026-12-08** - Meta releases Muse Ember 1.1, an update to its efficiency-frontier model, saying it is smarter across agents, coding and multimodal work at about half the cost per task, with 256K tokens of context costing about what 48K did in version 1.0. Meta cut… ([Meta launches Muse Ember 1.1, saying it is smarter across agents, coding, and multimodal work, at $0.07/1M input and $0.35/1M output tokens, 30% below Ember 1.0](../summaries/b2dd8a379ebd.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md))
 - **2026-12-08** - Meta's facebookresearch releases Mini-Frontier-Lab, an MIT-licensed benchmark of LLM training work for AI agents: 29 tasks from pretraining to serving, or a five-stage chain carrying one model from random weights to a finished assistant, each a Harbor task… ([Meta's Mini-Frontier-Lab](../summaries/d9870e0cb7cc.md) · [Meta](../entities/meta.md))
 - **2026-12-08** - Simon Willison's advent video tours this year's two biggest features in his LLM command-line tool: reasoning support, which displays reasoning tokens as grey text on standard error and logs them for the Python API, and 'llm openai endpoint', which runs… ([The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette](../summaries/53fd4a3bc9dd.md) · [OpenAI](../entities/openai.md) · [Meta](../entities/meta.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md) · [Agentic systems](../concepts/agentic-systems.md))

@@ -1,6 +1,6 @@
 # Is Amazon's writing culture collapsing because of AI?
 
-_type: news-summary · created: 2026-12-07 · updated: 2026-12-08 · confidence: high_
+_type: news-summary · created: 2026-12-07 · updated: 2026-12-09 · confidence: high_
 
 `hacker-news` `amazon`
 

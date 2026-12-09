@@ -1,6 +1,6 @@
 # Updates to our Usage Policy and cyber safeguards for cryptanalysis
 
-_type: news-summary · created: 2026-12-08 · updated: 2026-12-08 · confidence: high_
+_type: news-summary · created: 2026-12-08 · updated: 2026-12-09 · confidence: high_
 
 `hacker-news` `ai-policy-regulation`
 

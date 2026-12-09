@@ -1,6 +1,6 @@
 # OpenAI is on track to burn $45B in cash this year, up ~80% from projections, and $40B in 2027; it expects $35B in 2026 revenue, up 16% from projections
 
-_type: news-summary · created: 2026-12-01 · updated: 2026-12-08 · confidence: high_
+_type: news-summary · created: 2026-12-01 · updated: 2026-12-09 · confidence: high_
 
 `techmeme` `openai`
 

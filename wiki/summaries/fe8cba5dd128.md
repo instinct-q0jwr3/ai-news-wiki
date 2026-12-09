@@ -1,6 +1,6 @@
 # Devin Gets a GPU
 
-_type: news-summary · created: 2026-12-03 · updated: 2026-12-08 · confidence: high_
+_type: news-summary · created: 2026-12-03 · updated: 2026-12-09 · confidence: high_
 
 `tldr-ai` `compute-buildout`
 

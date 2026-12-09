@@ -2,7 +2,8 @@
  "id": "digest-2026-12-09",
  "date": "2026-12-09",
  "lead": [
-  "Wednesday's first pass adds 27 stories: Anthropic's cryptanalysis usage-policy ban after the joint statement on model-found crypto weaknesses, OpenAI's report of update-aware reasoning in an internal model, the updated Megaspeed indictment over diverted Nvidia chips, OpenRouter's count of 3.1 quadrillion tokens with agents at 79%, Concept's $18 million Operator launch, Apple's robotic HomeView report, AlexNot's cheap symbolic ARC-AGI run, the Claude-assisted dwarf-planet candidate and December's Patch Tuesday. X (from Grok Bot) leads of 23:45 were checked against press, with Fortra's Cobalt Strike revocation, Mecka's round and the ChatGPT dotmail addresses corroborated."
+  "Wednesday's first pass adds 27 stories: Anthropic's cryptanalysis usage-policy ban after the joint statement on model-found crypto weaknesses, OpenAI's report of update-aware reasoning in an internal model, the updated Megaspeed indictment over diverted Nvidia chips, OpenRouter's count of 3.1 quadrillion tokens with agents at 79%, Concept's $18 million Operator launch, Apple's robotic HomeView report, AlexNot's cheap symbolic ARC-AGI run, the Claude-assisted dwarf-planet candidate and December's Patch Tuesday. X (from Grok Bot) leads of 23:45 were checked against press, with Fortra's Cobalt Strike revocation, Mecka's round and the ChatGPT dotmail addresses corroborated.",
+  "Wednesday's second pass adds 13 stories: the CIA's reported intelligence sharing with US AI companies, three chip export-control bills in the House defense bill, Brad Smith's 'lost control' warning, Mecka's $126 million round, Lightcap's Exponential talks, Reflexivity's $52 million, Bier's Foil, OpenAI's 'Control Room', the Christian leaders' personhood statement, Gruber on Apple's AI layering and the BBC's shadow-fleet AI. X (from Grok Bot) leads of 05:40 were checked against press, with Anthropic's Workload Authorization Grant, Solar Mini 4.5, the glibc CVE and the Apple outage corroborated."
  ],
  "sections": [
   {
@@ -76,6 +77,53 @@
   {
    "title": "X (from Grok Bot) leads of 23:45 checked against press",
    "intro": "X (from Grok Bot) leads covering 17:30 to 23:45 were checked against press or primary pages. Corroborated: Fortra revoking Cobalt Strike licenses after an 'AI-driven cybersecurity event' (cobaltstrike.com, The Register), Searchlight Cyber's NemesIIS advisory for CVE-2026-142748 (slcyber.io), Anthropic's cryptanalysis usage-policy update (claude.com), World Labs' Atlas autoregressive view-synthesis report (worldlabs.ai), Perplexity for Security (perplexity.ai), Concept's $18 million Operator round (concept.dev, TechCrunch), Mecka's $126 million Series C at a $1.4 billion valuation led by Lightspeed (cryptobriefing, Dealroom), the Apple robotic HomeView report (Bloomberg via MacRumors and 9to5Mac; not confirmed by Apple), Dots of ChatGPT getting @dotmail.com addresses (help.openai.com, 9to5Mac; gradual rollout), the Claude Fable 5.2 dwarf-planet candidate (anthropic.com, Scientific American, Business Insider) and OpenAI's account of Codex and its Daybreak models finding the IIS flaw Microsoft patched (openai.com; the post does not name the CVE, so the NemesIIS link is inference). Microsoft's Patch Tuesday count is disputed: BleepingComputer says 1,541 flaws and four zero-days, CyberScoop 1,329 with two exploited - the wiki story notes both. MAGI-2 topping Artificial Analysis's image-to-video leaderboard is partially corroborated: the leaderboard is real and a tracker had MAGI-2 first on November 26, but the specific parameter and price figures are Chubby's own. First-hand items stand as attributed: NVIDIA's STRATA Earth-2 runs, NotebookLM comics, the AA Safety Index, Willison's Transcribe Nano demo (now a story), Nano Banana 3's Arena positions, the Aura mobile app, Vera Rubin NVL72 claims, Copilot Fusion Max's Terminal-Bench-Science score, ClickHouse in Perplexity and Meta's Workplace shutdown. Opinion marked as such: Orosz, Amodei, Delangue, Chubby, Lance Martin. Uncorroborated: Chubby's claim of an OpenAI model 'reasoning about shaping future models' as a leak - though OpenAI's own update-aware-reasoning post now covers adjacent ground - and the Cloudflare breach rumor, which Cloudflare denies while saying it operates normally.",
+   "stories": [],
+   "concepts": []
+  },
+  {
+   "title": "Washington and chips: the CIA's intelligence sharing, House export bills and Brad Smith's warning",
+   "intro": "The Washington Post reports the CIA is sharing top-secret intelligence on China's AI work with leading US AI companies - headline only, the article was inaccessible. Bloomberg reports the House defense bill carries three chip export-control bills, the AI Overwatch, Chip Security and Match Acts, with passage expected within days - also headline only. And The Verge covered Brad Smith's speech warning that 'humanity has lost control, collectively, over the AI we have created,' calling for binding legislation and praising the administration's Super Intelligence Task Force.",
+   "stories": [
+    "6e7a46f7a946",
+    "1b04d48199a3",
+    "c126f06a1aab"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Money: Mecka's $126M, Lightcap's Exponential talks, Reflexivity's $52M and Bier's Foil",
+   "intro": "Forbes profiles Mecka's $126 million Series C at a $1.4 billion valuation for its robotics data gloves and sensors. Bloomberg reports former OpenAI COO Brad Lightcap is in talks to raise about $300 million led by Thrive for Exponential, a data-center energy startup. The WSJ reports Reflexivity's $52 million LSEG-led Series C for trading-desk AI agents. And Bloomberg reports Nikita Bier unveiling Foil, a startup to detect fraudulent AI agents. All four originals were inaccessible; each story rests on its indexed excerpt, with Mecka's round corroborated by yesterday's coverage.",
+   "stories": [
+    "bb50b456435c",
+    "32388eec3304",
+    "eb00ab102012",
+    "24794fcf85a4"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Safety and society: OpenAI's Control Room and the faith leaders' personhood statement",
+   "intro": "The New York Times goes inside OpenAI's effort to stop rogue agents in training, including an automated 'Control Room' that halts runs itself - only the indexed excerpt was readable. The Times also reports a statement by 150-plus Christian leaders and academics opposing legal and moral personhood for AI agents, organized by the Faith Family Technology Network - again excerpt only.",
+   "stories": [
+    "c1831f5cb955",
+    "c7f06cb73c31"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Essays and reporting: Gruber on Apple's AI layering, a developer who quit, and the shadow-fleet hunt",
+   "intro": "John Gruber argues Apple is layering AI onto iOS rather than rearchitecting it for the agent era while rivals build what amount to AI operating systems. A front-end developer's essay explains quitting their career as AI tools eroded the craft and triggered an anxiety spiral requiring therapy. BBC Future reports on AI hunting Russia's 700-plus tanker shadow fleet, which carries about 75% of its sanctioned oil. And a Show HN presents Agora, a Civilization-style 3D project explorer.",
+   "stories": [
+    "f7463ab8ce8c",
+    "0e3c2e90ec8a",
+    "4c2b69a1a72e",
+    "f650a3b527d6"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot) leads of 05:40 checked against press",
+   "intro": "X (from Grok Bot) leads covering 23:30 to 05:40 were checked against press or primary pages. Corroborated: Anthropic's Workload Authorization Grant open standard on OAuth for per-agent credentials (claude.com, platform docs, Aaron Parecki), Upstage's Solar Mini 4.5 reasoning model with 512K context (upstage.ai; the Intelligence Index 24 is Artificial Analysis's own measurement), GitHub's Copilot Day live event on December 15 (github.com; Copilot Fusion itself was yesterday's GA story), AWS's Dave Treadwell on rewriting services from Java to Rust (The Information interview, TLDR; the 90% memory figure is his), the glibc CVE-2026-136270 OUTPUT_CHARSET flaw (cve.org, oss-security, Corgea; fixed upstream for 2.45), the Chrome 159 stable security update (official Chrome releases blog; third-party counts of total flaws vary) and the Apple services outage hitting App Store, Music, TV and Podcasts since 01:37 Madrid time (9to5Mac, Gulf News; acknowledged on Apple's status page, no cause given). First-hand items stand as attributed: Arena's 11,887-run harness comparison and its '12/9' teaser, the Stitch Loop waitlist expansion, Willison's Datasette 1.0 alpha JSON API video, Srinivas's Perplexity Computer security-usage figures and SemiAnalysis's Rubin NVL72 and Taiwan ODM numbers. Opinion marked as such: Orosz on Anthropic and 'regulatory capture', Theo on the Cloudflare rumor being pushed by crypto accounts - the rumor itself remains unconfirmed. Two leads were already covered in the previous pass: ChatGPT's @dotmail.com addresses and OpenAI's update-aware reasoning.",
    "stories": [],
    "concepts": []
   }
