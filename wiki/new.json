@@ -50,22 +50,16 @@
    "url": "https://www.youtube.com/watch?v=-txeHOqo4_Y"
   },
   {
-   "id": "c58993a02531",
-   "title": "Bringing the Gemini agent to businesses everywhere",
+   "id": "36f7fa563be2",
+   "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
    "source": "TLDR AI",
-   "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+   "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
   },
   {
-   "id": "f0fb31a8bb70",
-   "title": "Meta launches a $4.99/month Plus subscription for video editing app Edits, with 200GB of storage and higher AI usage, and a free Cloud tier with 10GB of storage",
+   "id": "054b5ddae9c5",
+   "title": "Time names Dario Amodei as its Person of the Year, citing Anthropic's role in AI and $1.5T IPO, and calls him a \"perplexing paradox\" and \"reluctant businessman\"",
    "source": "Techmeme",
-   "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
-  },
-  {
-   "id": "83dfe17fb477",
-   "title": "recall-eval: Can an Agent's Memory Find the Answer?",
-   "source": "TLDR AI",
-   "url": "https://huggingface.co/blog/recall-eval"
+   "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
   },
   {
    "id": "ae3745256405",
@@ -74,58 +68,16 @@
    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
   },
   {
-   "id": "113c54477d79",
-   "title": "Tinker Serving: Public Beta",
+   "id": "83dfe17fb477",
+   "title": "recall-eval: Can an Agent's Memory Find the Answer?",
    "source": "TLDR AI",
-   "url": "https://thinkingmachines.ai/news/tinker-serving/"
+   "url": "https://huggingface.co/blog/recall-eval"
   },
   {
-   "id": "354ed688e463",
-   "title": "Anthropic launches Explore for sharing Claude creations, claim your username",
+   "id": "c58993a02531",
+   "title": "Bringing the Gemini agent to businesses everywhere",
    "source": "TLDR AI",
-   "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/"
-  },
-  {
-   "id": "5e43fb2812c0",
-   "title": "German AI developer Black Forest Labs acquires Swiss robotics startup Mimic for a \"nine-figure sum\" to form new division Black Forest Labs Robotics",
-   "source": "Techmeme",
-   "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
-  },
-  {
-   "id": "36f7fa563be2",
-   "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-   "source": "TLDR AI",
-   "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
-  },
-  {
-   "id": "5f9281c1b995",
-   "title": "Midjourney V9 Adds Live Previews and Thinking Mode",
-   "source": "TLDR AI",
-   "url": "https://x.com/midjourney/status/2130759354194518145"
-  },
-  {
-   "id": "66c33021ff13",
-   "title": "The State of AI Usage in 2026",
-   "source": "TLDR AI",
-   "url": "https://llmgateway.io/blog/state-of-ai-usage-2026"
-  },
-  {
-   "id": "1835db9280ab",
-   "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
-   "source": "Latent.Space",
-   "url": "https://latent.space/p/decision-models-security/"
-  },
-  {
-   "id": "81a5d9805348",
-   "title": "You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover",
-   "source": "Daring Fireball",
-   "url": "https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement"
-  },
-  {
-   "id": "625de285728f",
-   "title": "Scheming Assessments: Apollo's Embedded Evaluations Program",
-   "source": "TLDR AI",
-   "url": "https://www.apolloresearch.ai/blog/scheming-assessments"
+   "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
   },
   {
    "id": "73694219eaa7",
@@ -134,16 +86,100 @@
    "url": "https://x.com/ChatGPT/status/2130424190591533396"
   },
   {
-   "id": "2f46f97d9667",
-   "title": "Google Intelligent Eyewear review: good camera, battery life, design, controls, and frames, but app integration needs work and Gemini listening is overeager",
-   "source": "Techmeme",
-   "url": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+   "id": "66c33021ff13",
+   "title": "The State of AI Usage in 2026",
+   "source": "TLDR AI",
+   "url": "https://llmgateway.io/blog/state-of-ai-usage-2026"
+  },
+  {
+   "id": "5f9281c1b995",
+   "title": "Midjourney V9 Adds Live Previews and Thinking Mode",
+   "source": "TLDR AI",
+   "url": "https://x.com/midjourney/status/2130759354194518145"
+  },
+  {
+   "id": "0d15b3597082",
+   "title": "MiniMax Code",
+   "source": "TLDR AI",
+   "url": "https://github.com/MiniMax-AI/minimax-code#technical-report?utm_source=tldrai"
+  },
+  {
+   "id": "354ed688e463",
+   "title": "Anthropic launches Explore for sharing Claude creations, claim your username",
+   "source": "TLDR AI",
+   "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/"
+  },
+  {
+   "id": "8c4a412581b5",
+   "title": "FLUX 3.1 Video",
+   "source": "TLDR AI",
+   "url": "https://bfl.ai/blog/flux-3-1-video"
+  },
+  {
+   "id": "81a5d9805348",
+   "title": "You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover",
+   "source": "Daring Fireball",
+   "url": "https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement"
   },
   {
    "id": "9f4d4bdf93d3",
    "title": "Google AI Ultra plan in eligible coding agents",
    "source": "Hacker News",
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+  },
+  {
+   "id": "0a511920c2fd",
+   "title": "US national security officials warn frontier AI labs are developing potentially dangerous models in loosely secured Bay Area offices; some call them \"reckless\"",
+   "source": "Techmeme",
+   "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices"
+  },
+  {
+   "id": "f0fb31a8bb70",
+   "title": "Meta launches a $4.99/month Plus subscription for video editing app Edits, with 200GB of storage and higher AI usage, and a free Cloud tier with 10GB of storage",
+   "source": "Techmeme",
+   "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
+  },
+  {
+   "id": "96dde4454be6",
+   "title": "Nvidia B300 server prices on the Chinese black market jumped ~30% to $2.7M in early December, requiring minimum orders of 32 units, after new US curbs",
+   "source": "Techmeme",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs"
+  },
+  {
+   "id": "625de285728f",
+   "title": "Scheming Assessments: Apollo's Embedded Evaluations Program",
+   "source": "TLDR AI",
+   "url": "https://www.apolloresearch.ai/blog/scheming-assessments"
+  },
+  {
+   "id": "5e43fb2812c0",
+   "title": "German AI developer Black Forest Labs acquires Swiss robotics startup Mimic for a \"nine-figure sum\" to form new division Black Forest Labs Robotics",
+   "source": "Techmeme",
+   "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
+  },
+  {
+   "id": "2f46f97d9667",
+   "title": "Google Intelligent Eyewear review: good camera, battery life, design, controls, and frames, but app integration needs work and Gemini listening is overeager",
+   "source": "Techmeme",
+   "url": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+  },
+  {
+   "id": "acbe9eab520f",
+   "title": "The UK AISI releases drafts of its first three frontier AI best practices: monitor high-risk internal deployments, disclose R&D automation, and document risks",
+   "source": "Techmeme",
+   "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+  },
+  {
+   "id": "113c54477d79",
+   "title": "Tinker Serving: Public Beta",
+   "source": "TLDR AI",
+   "url": "https://thinkingmachines.ai/news/tinker-serving/"
+  },
+  {
+   "id": "18012f39dd7f",
+   "title": "Why Is 1M Tokens the New Ceiling?",
+   "source": "TLDR AI",
+   "url": "https://wsvincent.com/why-is-1m-tokens-the-new-ceiling/"
   },
   {
    "id": "1edee87b909a",
@@ -158,46 +194,10 @@
    "url": "https://ideogram.ai/models/4.6-dev"
   },
   {
-   "id": "96dde4454be6",
-   "title": "Nvidia B300 server prices on the Chinese black market jumped ~30% to $2.7M in early December, requiring minimum orders of 32 units, after new US curbs",
-   "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs"
-  },
-  {
-   "id": "0d15b3597082",
-   "title": "MiniMax Code",
-   "source": "TLDR AI",
-   "url": "https://github.com/MiniMax-AI/minimax-code#technical-report?utm_source=tldrai"
-  },
-  {
-   "id": "18012f39dd7f",
-   "title": "Why Is 1M Tokens the New Ceiling?",
-   "source": "TLDR AI",
-   "url": "https://wsvincent.com/why-is-1m-tokens-the-new-ceiling/"
-  },
-  {
-   "id": "0a511920c2fd",
-   "title": "US national security officials warn frontier AI labs are developing potentially dangerous models in loosely secured Bay Area offices; some call them \"reckless\"",
-   "source": "Techmeme",
-   "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices"
-  },
-  {
-   "id": "acbe9eab520f",
-   "title": "The UK AISI releases drafts of its first three frontier AI best practices: monitor high-risk internal deployments, disclose R&D automation, and document risks",
-   "source": "Techmeme",
-   "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
-  },
-  {
-   "id": "8c4a412581b5",
-   "title": "FLUX 3.1 Video",
-   "source": "TLDR AI",
-   "url": "https://bfl.ai/blog/flux-3-1-video"
-  },
-  {
-   "id": "054b5ddae9c5",
-   "title": "Time names Dario Amodei as its Person of the Year, citing Anthropic's role in AI and $1.5T IPO, and calls him a \"perplexing paradox\" and \"reluctant businessman\"",
-   "source": "Techmeme",
-   "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+   "id": "1835db9280ab",
+   "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+   "source": "Latent.Space",
+   "url": "https://latent.space/p/decision-models-security/"
   }
  ]
 }

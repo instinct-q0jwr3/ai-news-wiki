@@ -617,7 +617,7 @@ def _write_weekly(slug,week,stamp):
             cslugs=[c for c in cslugs if c in CONCEPTS]
             clinks=('Concepts: '+' · '.join(concept_link(c) for c in cslugs)) if cslugs else ''
             blurb=(sec.get('intro') or '').strip()
-            sections += [f"## {sec.get('title','Section')}",""] + ([clinks,""] if clinks else []) + ([blurb,""] if blurb else []) + [prose_links(fresh,limit=len(fresh)),'']
+            sections += [f"## {sec.get('title','Section')}",""] + ([clinks,""] if clinks else []) + ([blurb,""] if blurb else []) + ([prose_links(fresh,limit=len(fresh)),''] if fresh else [])
     else:
       for _,concept_slug,label,hits in themes[:3]:
           fresh=[x for x in hits if x.get('id') not in used]
@@ -699,7 +699,7 @@ def render_daily(day,items,generated):
             cslugs=[_concept_slug_name(c)[0] for c in (sec.get('concepts') or [])]
             cslugs=[c for c in cslugs if c in CONCEPTS]
             clinks=('Concepts: '+' · '.join(concept_link(c) for c in cslugs)) if cslugs else ''
-            block=[f"## {sec.get('title','Section')}",""] + ([clinks,""] if clinks else []) + ([blurb,""] if blurb else []) + [prose_links(fresh,limit=len(fresh)),'']
+            block=[f"## {sec.get('title','Section')}",""] + ([clinks,""] if clinks else []) + ([blurb,""] if blurb else []) + ([prose_links(fresh,limit=len(fresh)),''] if fresh else [])
             lines.extend(block)
             authored=True
     if not authored:
