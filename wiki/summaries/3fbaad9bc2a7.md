@@ -1,6 +1,6 @@
 # Berlin-based Reonic, which uses AI to help solar and heat pump installers quote, design, and manage projects, raised a €40M+ Series B led by Lazard Elaia
 
-_type: news-summary · created: 2026-12-01 · updated: 2026-12-09 · confidence: high_
+_type: news-summary · created: 2026-12-01 · updated: 2026-12-10 · confidence: high_
 
 `techmeme`
 

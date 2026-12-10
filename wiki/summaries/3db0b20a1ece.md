@@ -1,6 +1,6 @@
 # GhostScript CVE 2026-125396: "Upload2Shell"
 
-_type: news-summary · created: 2026-11-22 · updated: 2026-12-09 · confidence: high_
+_type: news-summary · created: 2026-11-22 · updated: 2026-12-10 · confidence: high_
 
 `lobsters`
 

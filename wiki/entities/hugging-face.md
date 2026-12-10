@@ -1,6 +1,6 @@
 # Hugging Face
 
-_type: organization · created: 2026-09-20 · updated: 2026-12-09 · confidence: medium_
+_type: organization · created: 2026-09-20 · updated: 2026-12-10 · confidence: medium_
 
 `entity` `hugging-face` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Hugging Face operates a major platform for models, datasets and open AI tooling.
 
 ## Timeline
 
+- **2026-12-10** - Simon Willison released datasette-llama-server, a Datasette plugin that manages a llama.cpp llama-server subprocess, serving any GGUF model from Hugging Face through an OpenAI-compatible API with endpoints for loading models and checking server status. His… ([datasette-llama-server 0.1a0](../summaries/f457618f5156.md) · [OpenAI](../entities/openai.md) · [Meta](../entities/meta.md) · [Hugging Face](../entities/hugging-face.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-08** - Simon Willison links Earshot, a demo by Robert Wittams running Cohere's Transcribe 2 Nano entirely in the browser: Wittams used Opus 5.5 to port the 933MB model to ONNX and quantize it to 4 bits, shrinking it to about 290MB, and Willison confirms the… ([Earshot: speech to text that stays on your device](../summaries/c6ae57500b1e.md) · [Anthropic](../entities/anthropic.md) · [Hugging Face](../entities/hugging-face.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-08** - TechCrunch reports Cohere launched Transcribe 2, a 2-billion-parameter transcription model with a lower word error rate than its predecessor, word-level timestamps and automatic language detection, plus verbatim and clean modes, alongside a… ([Cohere debuts Transcribe 2, a 2B-parameter transcription model it says tops Hugging Face's Open ASR Leaderboard among open models, plus a 450M-parameter version](../summaries/bf0a0d517630.md) · [Hugging Face](../entities/hugging-face.md))
 - **2026-12-07** - Simon Willison built a web app for Cohere's new Transcribe 2 speech-to-text family - a full model and a Nano variant, both Apache 2.0 - using Claude Opus 5.5 remotely from his phone. Since the models lack live transcription, the app detects pauses and… ([A web app for running live transcription through Cohere Transcribe 2](../summaries/4819194f493e.md) · [Anthropic](../entities/anthropic.md) · [Hugging Face](../entities/hugging-face.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))

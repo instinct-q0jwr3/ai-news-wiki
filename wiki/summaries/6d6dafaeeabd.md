@@ -1,6 +1,6 @@
 # I used to orchestrate agents. Now I orchestrate orchestrators
 
-_type: news-summary · created: 2026-11-24 · updated: 2026-12-09 · confidence: high_
+_type: news-summary · created: 2026-11-24 · updated: 2026-12-10 · confidence: high_
 
 `tldr-ai` `agentic-systems`
 

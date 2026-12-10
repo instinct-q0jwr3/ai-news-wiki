@@ -1,6 +1,6 @@
 # Latin America is seeing a rapid data center build-out, with 80+ facilities planned or being built in Brazil, where ~90% of power comes from renewable sources
 
-_type: news-summary · created: 2026-12-07 · updated: 2026-12-09 · confidence: high_
+_type: news-summary · created: 2026-12-07 · updated: 2026-12-10 · confidence: high_
 
 `techmeme` `compute-buildout` `labor-displacement`
 

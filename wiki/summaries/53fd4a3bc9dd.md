@@ -1,6 +1,6 @@
 # The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette
 
-_type: news-summary · created: 2026-12-08 · updated: 2026-12-09 · confidence: high_
+_type: news-summary · created: 2026-12-08 · updated: 2026-12-10 · confidence: high_
 
 `simon-willison` `openai` `meta` `alibaba` `qwen` `agentic-systems`
 

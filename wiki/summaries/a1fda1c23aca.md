@@ -1,6 +1,6 @@
 # ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting
 
-_type: news-summary · created: 2026-12-09 · updated: 2026-12-09 · confidence: high_
+_type: news-summary · created: 2026-12-09 · updated: 2026-12-10 · confidence: high_
 
 `hacker-news` `openai`
 

@@ -1,125 +1,95 @@
 {
- "generated_at": "2026-12-09T23:15:32+00:00",
+ "generated_at": "2026-12-10T05:16:13+00:00",
  "stories": [
   {
-   "id": "afd52175bfd3",
-   "title": "Theta – A foundation model trained on neural network weights directly",
+   "id": "989a74537d81",
+   "title": "Anthropic announces Explore, a Claude artifacts app store",
    "source": "Hacker News",
-   "url": "https://weightspacelabs.ai/theta/"
+   "url": "https://claude.com/resources/articles/explore-artifacts"
   },
   {
-   "id": "0f9bfbcc1528",
-   "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+   "id": "dce0415aefc3",
+   "title": "US draft law that could restrict publication of open weights AI models [pdf]",
    "source": "Hacker News",
-   "url": "https://twitter.com/i/trending/2130681329087906197"
+   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
   },
   {
-   "id": "df843dee45c6",
-   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "id": "939dcd2676c3",
+   "title": "CFTC announces intent to buy Anthropic services without open competition",
    "source": "Hacker News",
-   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+   "url": "https://fedscoop.com/cftc-sole-source-anthropic-claude-carahsoft/"
   },
   {
-   "id": "36d3e11f209d",
-   "title": "Ask HN: What are the best resources/examples for writing well?",
+   "id": "01f298bc5c9f",
+   "title": "Pretraining Data Can Play a Large Role in Misalignment",
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50820868"
+   "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
   },
   {
-   "id": "4482d3999dce",
-   "title": "How much water and electricity does AI use?",
-   "source": "Hacker News",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
-  },
-  {
-   "id": "a1fda1c23aca",
-   "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
-   "source": "Hacker News",
-   "url": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l"
-  },
-  {
-   "id": "b56fb1e4a1a6",
-   "title": "Last Boring Slide",
-   "source": "Hacker News",
-   "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"
-  },
-  {
-   "id": "64f5739c50bd",
-   "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
-   "source": "Hacker News",
-   "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/"
-  },
-  {
-   "id": "41a3e2e1edc0",
-   "title": "Show HN: NearAuth – Your phone being next to your laptop is the second factor",
-   "source": "Hacker News",
-   "url": "https://nearauth.ai/continuous-authentication"
-  },
-  {
-   "id": "9f49809e5fd2",
-   "title": "Claude Explore",
-   "source": "Hacker News",
-   "url": "https://claude.ai/explore"
-  },
-  {
-   "id": "66b9ab39cbd7",
-   "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
-   "source": "Hacker News",
-   "url": "https://commonplace-technologies.github.io/kernel/testbed/"
-  },
-  {
-   "id": "7017cf1ba322",
-   "title": "Zerostack Client SDK – the Unix-like library for building agents",
-   "source": "Hacker News",
-   "url": "https://crates.io/crates/zerostack-client-sdk"
-  },
-  {
-   "id": "9f4d4bdf93d3",
-   "title": "Google AI Ultra plan in eligible coding agents",
-   "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
-  },
-  {
-   "id": "b4e548bddf2f",
-   "title": "Local Note: This Is Why People Despise ‘Big Tech’ and AI Especially",
-   "source": "Daring Fireball",
-   "url": "https://6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293/"
-  },
-  {
-   "id": "4cc0bbf136cb",
-   "title": "Apple says ChatGPT was the most downloaded free iPhone app in the US for the second year in a row, followed by Gemini, TikTok, WhatsApp, Google, and Threads",
+   "id": "fab1effe7604",
+   "title": "Anthropic launches Explore, a Claude page for finding and adapting shared artifacts, with a public page for all users and company pages for Team and Enterprise",
    "source": "Techmeme",
-   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+   "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
   },
   {
-   "id": "b1a421859326",
-   "title": "at a December 2 briefing, Anthropic said cracking ECC would cost hundreds of millions to billions and China was likely close to finding ECC weaknesses",
+   "id": "7fa6e0ba5642",
+   "title": "Nscale says it is pausing construction of its Monarch Compute Campus in West Virginia, which will support Anthropic, as it addresses project financing",
    "source": "Techmeme",
-   "url": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html?unlocked_article_code=1.WlE.U8Pv.dECK0Hid2bbL&smid=url-share"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njg2MDA0MSwiZXhwIjoxNzk3NDY0ODQxLCJhcnRpY2xlSWQiOiJUUFNWSTVLSkg2VjQwMCIsImJjb25uZWN0SWQiOiJEQ0FGMjNFM0YyMkE0Qzk5OTM0RUMyRDEwNkM0ODc0NyJ9.gkOTadlINLKjoqZyRf-t5yqLnFPWuyKI4wQqfvCIQQ8"
   },
   {
-   "id": "0f749c5340ad",
-   "title": "The UK CMA opens a probe into whether Meta abused its dominance by blocking rival AI agents from WhatsApp, and proposes an interim order restoring their access",
+   "id": "b74ff656de65",
+   "title": "A US official says 17+ states' unemployment sites have been hit by AI-enabled attacks since December 4, with at least seven states taking their portals offline",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access"
+   "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
   },
   {
-   "id": "9e1e07cae93b",
-   "title": "Brain Co., which helps insurers, real estate firms, governments, and others incorporate AI, raised a $150M Series B led by Kleiner Perkins at a $1B valuation",
+   "id": "a5342ae5439e",
+   "title": "Mattel says it has no AI toys in development, amid safety concerns; Mattel announced a collaboration with OpenAI in June 2025 to create AI-powered products",
    "source": "Techmeme",
-   "url": "https://fortune.com/2026/12/09/brain-co-productivity-paradox-ai-stanford-parking-pass-kleiner-perkins/"
+   "url": "https://www.nbcnews.com/tech/tech-news/ai-toys-mattel-openai-sale-buy-rcna613479"
   },
   {
-   "id": "bc6437ed94e0",
-   "title": "Broadcom reports Q4 revenue up 97% YoY to $35.4B, vs. $34.9B est., AI chip revenue up 245% to $22.3B, vs. $21.3B est., and forecasts Q1 revenue above estimates",
+   "id": "e8d02e0c0540",
+   "title": "World Mechanics, an AI lab and public benefit corporation focused on interpretability for physical AI models, launches with a $30M pre-seed led by a16z",
    "source": "Techmeme",
-   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
   },
   {
-   "id": "14189d4fa25a",
-   "title": "Astrocade, which lets users create video games using natural language prompts, raised a $60M Series B-1, for a total funding of $128M, and says it has 15M+ MAUs",
+   "id": "e2fec85623ed",
+   "title": "An OpenAI analysis of 0.1% of ChatGPT queries finds that power users and complex coding requests substantially drive up average water and energy used in a query",
    "source": "Techmeme",
-   "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/"
+   "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/"
+  },
+  {
+   "id": "c6f671977cf1",
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+  },
+  {
+   "id": "9ace752a4a13",
+   "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+   "source": "Latent.Space",
+   "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/"
+  },
+  {
+   "id": "f457618f5156",
+   "title": "datasette-llama-server 0.1a0",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/"
+  },
+  {
+   "id": "1874c44c65bd",
+   "title": "AI startup Magic says it laid off about a third of its staff and turned down a $10B valuation to pivot to alignment research; it was valued at $2.75B last year",
+   "source": "Techmeme",
+   "url": "https://www.businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12"
+  },
+  {
+   "id": "5e2a59d46505",
+   "title": "Senator Josh Hawley introduces legislation imposing a one-year moratorium on data center construction, the first one introduced by a Republican senator",
+   "source": "Techmeme",
+   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
   }
  ]
 }

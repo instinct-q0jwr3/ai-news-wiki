@@ -1,6 +1,6 @@
 # Qwen
 
-_type: product · created: 2026-09-19 · updated: 2026-12-09 · confidence: medium_
+_type: product · created: 2026-09-19 · updated: 2026-12-10 · confidence: medium_
 
 `entity` `qwen` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Qwen is Alibaba's family of open-weight large language and image models. This pa
 
 ## Timeline
 
+- **2026-12-10** - Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models… ([Running local LLMs like Qwen inside Datasette to analyze data and build custom apps](../summaries/c6f671977cf1.md) · [Meta](../entities/meta.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md) · [Agentic systems](../concepts/agentic-systems.md) · [Small and specialist models](../concepts/small-specialist-models.md))
 - **2026-12-08** - Siddhant Khare rented one RTX PRO 6000 for $22 and ran five experiments on Qwen4-35B-A3B, the open model Qwen released December 3 under Apache 2.0, documenting nine strange behaviors. The headline finding: the same 131,072-token summarization prompt at… ([Nine strange things Qwen4 did on one rented GPU](../summaries/a65c485d513e.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-08** - Simon Willison's advent video tours this year's two biggest features in his LLM command-line tool: reasoning support, which displays reasoning tokens as grey text on standard error and logs them for the Python API, and 'llm openai endpoint', which runs… ([The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette](../summaries/53fd4a3bc9dd.md) · [OpenAI](../entities/openai.md) · [Meta](../entities/meta.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-05** - The Qe repository describes a CPU-only inference engine for Qwen3.8-Flash-Next, hand-tuned to one Intel Core Ultra 7 265 machine with 128 GB of DDR5 and no GPU, and says the model wrote it itself. It is not a llama.cpp fork: the GGUF reader, quantized… ([Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp](../summaries/3f169c303eae.md) · [Meta](../entities/meta.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md))

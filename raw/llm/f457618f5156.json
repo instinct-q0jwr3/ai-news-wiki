@@ -1,0 +1,11 @@
+{
+ "id": "f457618f5156",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Simon Willison released datasette-llama-server, a Datasette plugin that manages a llama.cpp llama-server subprocess, serving any GGUF model from Hugging Face through an OpenAI-compatible API with endpoints for loading models and checking server status. His Advent day-9 video demonstrates the plugin running Qwen 3.5 4B and Qwen 4 35B-A3B inside Datasette Agent to explore data, answer questions and build a custom dashboard, entirely offline once the models are installed. An X (from Grok Bot) lead flagged the release first; Willison's posts are the corroborating primary sources.",
+ "highlights": [
+  "datasette-llama-server: local GGUF models served inside Datasette.",
+  "Demo: Qwen 3.5 4B and Qwen 4 35B-A3B in Datasette Agent, offline-capable.",
+  "A Grok Bot lead flagged it; Willison's posts corroborate."
+ ]
+}

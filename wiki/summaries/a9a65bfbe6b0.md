@@ -1,6 +1,6 @@
 # Intellectual Debt After Generative AI
 
-_type: news-summary · created: 2026-12-04 · updated: 2026-12-09 · confidence: high_
+_type: news-summary · created: 2026-12-04 · updated: 2026-12-10 · confidence: high_
 
 `hacker-news`
 

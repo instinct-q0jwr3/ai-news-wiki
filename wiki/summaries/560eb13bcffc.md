@@ -1,6 +1,6 @@
 # Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad
 
-_type: news-summary · created: 2026-12-08 · updated: 2026-12-09 · confidence: high_
+_type: news-summary · created: 2026-12-08 · updated: 2026-12-10 · confidence: high_
 
 `hacker-news`
 

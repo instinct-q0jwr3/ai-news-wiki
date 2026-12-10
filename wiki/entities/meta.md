@@ -1,6 +1,6 @@
 # Meta
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-09 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-10 · confidence: medium_
 
 `entity` `meta` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,8 @@ Meta develops open-weight Llama models and deploys AI across its social products
 
 ## Timeline
 
+- **2026-12-10** - Simon Willison released datasette-llama-server, a Datasette plugin that manages a llama.cpp llama-server subprocess, serving any GGUF model from Hugging Face through an OpenAI-compatible API with endpoints for loading models and checking server status. His… ([datasette-llama-server 0.1a0](../summaries/f457618f5156.md) · [OpenAI](../entities/openai.md) · [Meta](../entities/meta.md) · [Hugging Face](../entities/hugging-face.md) · [Agentic systems](../concepts/agentic-systems.md))
+- **2026-12-10** - Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models… ([Running local LLMs like Qwen inside Datasette to analyze data and build custom apps](../summaries/c6f671977cf1.md) · [Meta](../entities/meta.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md) · [Agentic systems](../concepts/agentic-systems.md) · [Small and specialist models](../concepts/small-specialist-models.md))
 - **2026-12-09** - Show HN: a modeling kernel for architecture built on paper surfaces, made solo, with a browser testbed to inspect faces, edges and corners of folded forms. Only the testbed page could be read; the kernel's scope and implementation are unverified. ([Show HN: A modeling kernel for architecture based on paper surfaces, built solo](../summaries/66b9ab39cbd7.md) · [Meta](../entities/meta.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md)) ⚠
 - **2026-12-09** - Bloomberg reports the UK's Competition and Markets Authority is investigating Meta for allegedly abusing its dominant position by blocking rival AI assistants and agents from WhatsApp, and is 'minded to impose measures' to stop the restrictions, saying… ([The UK CMA opens a probe into whether Meta abused its dominance by blocking rival AI agents from WhatsApp, and proposes an interim order restoring their access](../summaries/0f749c5340ad.md) · [Meta](../entities/meta.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-09** - John Gruber argues Apple is repeating a mistake in reverse: in 2007 it reinvented its desktop software for the mobile era, but now, at an inflection point trading browsing and apps for proactive information and AI agents, there is little momentum to… ([★ Britches Resizing](../summaries/f7463ab8ce8c.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md))

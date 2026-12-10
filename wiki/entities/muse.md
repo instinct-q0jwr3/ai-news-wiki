@@ -1,6 +1,6 @@
 # Muse (Meta)
 
-_type: product · created: 2026-09-19 · updated: 2026-12-09 · confidence: medium_
+_type: product · created: 2026-09-19 · updated: 2026-12-10 · confidence: medium_
 
 `entity` `muse` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,7 @@ Muse is Meta's personal AI agent for consumers, built by Meta Superintelligence 
 
 ## Timeline
 
+- **2026-12-10** - Latent Space's AINews sizes up the race for the personal superintelligence, naming four personal agents it sees pulling ahead: Muse, Grok Bot, Instinct and ChatGPT Dots. Meta's Muse has the strongest public numbers: Deedy Das puts the app at 26 million… ([AINews The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews](../summaries/9ace752a4a13.md) · [OpenAI](../entities/openai.md) · [Muse (Meta)](../entities/muse.md))
 - **2026-12-08** - Meta releases Muse Ember 1.1, an update to its efficiency-frontier model, saying it is smarter across agents, coding and multimodal work at about half the cost per task, with 256K tokens of context costing about what 48K did in version 1.0. Meta cut… ([Meta launches Muse Ember 1.1, saying it is smarter across agents, coding, and multimodal work, at $0.07/1M input and $0.35/1M output tokens, 30% below Ember 1.0](../summaries/b2dd8a379ebd.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md))
 - **2026-12-07** - Meta announces Muse, its personal AI agent, is now available in the EU across iOS, Android, muse.ai and WhatsApp for users over 18. Powered by Muse Spark, the first model from Meta Superintelligence Labs, Muse turns requests into plans and works across… ([Meta launches Muse in the EU across iOS, Android, and muse.ai for users aged over 18, and plans to expand availability to Meta's AI glasses in the coming months](../summaries/3f59395151bd.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-06** - Daring Fireball links Apple's 2026 App Store Awards. Winners include Not Boring Camera as iPhone App of the Year, Mockup for iPad, Things 3 for Mac, Museas for Vision Pro, Bevel for Apple Watch and Letterboxd for Apple TV; game winners include BALL x PIT… ([Winners of the 2026 App Store Awards — Including Not Boring Camera as iPhone App of the Year](../summaries/4d08ce5d0c6a.md) · [Apple](../entities/apple.md) · [Muse (Meta)](../entities/muse.md) · [External AI evaluation](../concepts/external-evaluation.md))

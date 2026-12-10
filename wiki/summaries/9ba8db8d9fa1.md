@@ -1,6 +1,6 @@
 # UK PM Andy Burnham says a cyber attack on the Department for Work and Pensions last week was "AI-enabled" and he is "drawing a line in the sand" on AI control
 
-_type: news-summary · created: 2026-11-30 · updated: 2026-12-09 · confidence: high_
+_type: news-summary · created: 2026-11-30 · updated: 2026-12-10 · confidence: high_
 
 `techmeme`
 
