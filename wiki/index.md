@@ -2,11 +2,11 @@
 
 A cumulative, cross-linked map of AI news. Every story has its own summary and original source.
 
-_Updated: `2026-12-10T17:18:06+00:00` · 5179 unique stories._
+_Updated: `2026-12-10T23:18:55+00:00` · 5196 unique stories._
 
 ## Explore
 
-- [Daily](daily/2026-12-10.md)
+- [Daily](daily/2026-12-11.md)
 - [Weekly](weekly/2026-W50.md)
 - [Stories](summaries/000a95defbd3.md)
 - [Entities](entities/openai.md)
@@ -14,6 +14,7 @@ _Updated: `2026-12-10T17:18:06+00:00` · 5179 unique stories._
 
 ## Daily briefings
 
+- [2026-12-11](daily/2026-12-11.md)
 - [2026-12-10](daily/2026-12-10.md)
 - [2026-12-09](daily/2026-12-09.md)
 - [2026-12-08](daily/2026-12-08.md)

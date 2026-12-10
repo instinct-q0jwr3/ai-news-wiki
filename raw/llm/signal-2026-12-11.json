@@ -1,0 +1,39 @@
+{
+ "id": "signal-2026-12-11",
+ "date": "2026-12-11",
+ "created": "2026-12-11",
+ "status": "provisional",
+ "reserve": "04ef1578927c",
+ "picks": [
+  {
+   "id": "2db98872252e",
+   "front": "Products",
+   "source": "claude.com",
+   "why": "Anthropic explains where Duet is available after it leaves research preview."
+  },
+  {
+   "id": "415dafe27f00",
+   "front": "Models",
+   "source": "blog.google",
+   "why": "Google’s launch distinguishes batch audio from live transcription."
+  },
+  {
+   "id": "4af44e081aa0",
+   "front": "Business",
+   "source": "techcrunch.com",
+   "why": "TechCrunch reports a new Rogo round and attributes revenue figures to the company."
+  },
+  {
+   "id": "5adb12a7eb3c",
+   "front": "Privacy",
+   "source": "techcrunch.com",
+   "why": "The reporting describes which types of user data are included in the proposed bankruptcy sale."
+  },
+  {
+   "id": "b53c48142d44",
+   "front": "Evaluation",
+   "source": "theregister.com",
+   "why": "The Register covers a test of whether models alter instructions and includes Anthropic’s response."
+  }
+ ]
+}

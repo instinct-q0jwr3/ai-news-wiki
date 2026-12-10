@@ -3640,8 +3640,8 @@
   "unreadable": 4
  },
  "2026-12-05": {
-  "ok": 31,
-  "paywall": 8,
+  "ok": 17,
+  "paywall": 6,
   "picks": [
    {
     "cat": "ok",
@@ -3691,13 +3691,13 @@
   ],
   "reserve": "b3774ee028c3",
   "status": "final",
-  "thin": 3,
-  "total": 47,
-  "unreadable": 5
+  "thin": 2,
+  "total": 29,
+  "unreadable": 4
  },
  "2026-12-06": {
-  "ok": 22,
-  "paywall": 4,
+  "ok": 30,
+  "paywall": 5,
   "picks": [
    {
     "cat": "ok",
@@ -3747,13 +3747,13 @@
   ],
   "reserve": "3feffea9a2bb",
   "status": "final",
-  "thin": 4,
-  "total": 35,
-  "unreadable": 5
+  "thin": 3,
+  "total": 41,
+  "unreadable": 3
  },
  "2026-12-07": {
-  "ok": 47,
-  "paywall": 17,
+  "ok": 43,
+  "paywall": 16,
   "picks": [
    {
     "cat": "ok",
@@ -3804,11 +3804,11 @@
   "reserve": "8912c04df610",
   "status": "final",
   "thin": 5,
-  "total": 74,
-  "unreadable": 5
+  "total": 71,
+  "unreadable": 7
  },
  "2026-12-08": {
-  "ok": 58,
+  "ok": 46,
   "paywall": 11,
   "picks": [
    {
@@ -3860,12 +3860,12 @@
   "reserve": "42a9f26e59b4",
   "status": "final",
   "thin": 9,
-  "total": 81,
-  "unreadable": 3
+  "total": 68,
+  "unreadable": 2
  },
  "2026-12-09": {
-  "ok": 47,
-  "paywall": 15,
+  "ok": 54,
+  "paywall": 16,
   "picks": [
    {
     "cat": "ok",
@@ -3915,13 +3915,13 @@
   ],
   "reserve": "a80cf16c36e8",
   "status": "final",
-  "thin": 6,
-  "total": 71,
-  "unreadable": 3
+  "thin": 4,
+  "total": 79,
+  "unreadable": 5
  },
  "2026-12-10": {
-  "ok": 49,
-  "paywall": 5,
+  "ok": 64,
+  "paywall": 6,
   "picks": [
    {
     "cat": "ok",
@@ -3970,9 +3970,65 @@
    }
   ],
   "reserve": "9f4d4bdf93d3",
+  "status": "final",
+  "thin": 6,
+  "total": 79,
+  "unreadable": 3
+ },
+ "2026-12-11": {
+  "ok": 11,
+  "paywall": 2,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Products",
+    "id": "2db98872252e",
+    "minutes": 10,
+    "source": "claude.com",
+    "title": "Anthropic's Claude Duet agent exits research preview and is now available with no waitlist in over 150 countries for Pro, Max, Ultra, and Team subscribers",
+    "why": "Anthropic explains where Duet is available after it leaves research preview."
+   },
+   {
+    "cat": "ok",
+    "front": "Models",
+    "id": "415dafe27f00",
+    "minutes": 6,
+    "source": "blog.google",
+    "title": "Gemini Transcribe 1",
+    "why": "Google’s launch distinguishes batch audio from live transcription."
+   },
+   {
+    "cat": "ok",
+    "front": "Business",
+    "id": "4af44e081aa0",
+    "minutes": 2,
+    "source": "techcrunch.com",
+    "title": "Rogo, which makes AI tools for investment banks, raised a $400M Series E at a $3.75B valuation, says annual recurring revenue grew ~6x since January to $100M+",
+    "why": "TechCrunch reports a new Rogo round and attributes revenue figures to the company."
+   },
+   {
+    "cat": "ok",
+    "front": "Privacy",
+    "id": "5adb12a7eb3c",
+    "minutes": 4,
+    "source": "techcrunch.com",
+    "title": "‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’",
+    "why": "The reporting describes which types of user data are included in the proposed bankruptcy sale."
+   },
+   {
+    "cat": "ok",
+    "front": "Evaluation",
+    "id": "b53c48142d44",
+    "minutes": 4,
+    "source": "theregister.com",
+    "title": "Claude likes to silently change your contracts",
+    "why": "The Register covers a test of whether models alter instructions and includes Anthropic’s response."
+   }
+  ],
+  "reserve": "04ef1578927c",
   "status": "provisional",
-  "thin": 2,
-  "total": 59,
+  "thin": 1,
+  "total": 17,
   "unreadable": 3
  }
 }

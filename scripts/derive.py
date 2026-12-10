@@ -462,16 +462,16 @@ SIGNAL_START='2026-10-01'
 def build_signal(xs):
     """Daily Signal: authored picks (raw/llm/signal-<day>.json) + computed read time and accessibility counts."""
     out={}
-    created={}
+    created=first_observed_days()
     for p in (WIKI/'summaries').glob('*.md'):
         m=re.search(r'created: (\d{4}-\d{2}-\d{2})',p.read_text())
-        if m: created[p.stem]=m.group(1)
+        if m: created.setdefault(p.stem,m.group(1))
     titles={x['id']:x['title'] for x in xs}
     for f in sorted((ROOT/'raw'/'llm').glob('signal-*.json')):
         try: s=json.loads(f.read_text())
         except Exception: continue
         day=s.get('date') or f.stem.replace('signal-','')
-        ids=[i for i,dd in created.items() if dd==day]
+        ids=[i for i,dd in created.items() if dd==day and i in titles]
         cats=Counter(SOURCE_CAT.get(i,'unknown') for i in ids)
         picks=[]
         for pk in s.get('picks',[]):
@@ -494,10 +494,11 @@ def build_summaries(xs,stamp):
         src_url=SOURCES.get(x['id'],{}).get('url') or x['url']
         source=f'[Read the original story]({src_url})'
         if x.get('newsletter_url'): source+=f' · [TLDR AI issue]({x["newsletter_url"]})'
-        r=None; llm=False; lf=ROOT/'raw'/'llm'/f"{x['id']}.json"
+        r=None; llm=False; other_source_read=False; lf=ROOT/'raw'/'llm'/f"{x['id']}.json"
         if lf.exists():
             try:
                 d=json.loads(lf.read_text())
+                other_source_read=d.get('supplemental_reading') is True
                 if d.get('prose'): r={'prose':d['prose'],'highlights':d.get('highlights',[])}; llm=True
             except Exception: r=None
         if r is None: r=rich_summary(x)
@@ -516,7 +517,9 @@ def build_summaries(xs,stamp):
             elif sstat=='thin':
                 cat='thin'; summary_sec+='\n\n_Only a short excerpt of the source could be read._'
             else:
-                cat='unreadable'; summary_sec+='\n\n_The full source text could not be retrieved (blocked or unreadable page); this summary is based on the feed excerpt._'
+                cat='unreadable'
+                note='_The full source text could not be retrieved (blocked or unreadable page).'
+                summary_sec+='\n\n'+(note+'_' if other_source_read else note[:-1]+'; this summary is based on the feed excerpt._')
         elif sstat=='ok': cat='ok'
         else: cat='unknown'
         SOURCE_CAT[x['id']]=cat

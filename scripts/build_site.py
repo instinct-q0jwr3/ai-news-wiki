@@ -14,8 +14,8 @@ MONTHS_ES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','di
 ES={'Signal':'Señal','Daily':'Diario','Weekly':'Semanal','Stories':'Historias','Entities':'Entidades','Concepts':'Conceptos','Feeds':'Fuentes',
  'Search the wiki…':'Buscar en la wiki…','Search':'Buscar','AI News Wiki · Sources linked in every entry':'AI News Wiki · Fuentes enlazadas en cada entrada',
  'new':'nuevo','upd':'act.','Library':'Biblioteca','Added in the latest update':'Añadido en la última actualización','No results':'Sin resultados',
- 'Behind a paywall - summary based on the feed excerpt':'Tras muro de pago: resumen basado en el extracto del feed',
- 'Source could not be fully read - summary based on a short excerpt':'No se pudo leer la fuente completa: resumen basado en un extracto breve',
+ 'Original source is behind a paywall':'La fuente original está tras un muro de pago',
+ 'Original source could not be fully read':'No se pudo leer la fuente original completa',
  'story':'historia','entity':'entidad','concept':'concepto','organization':'organización','product':'producto','synthesis':'síntesis','daily':'diario','weekly':'semanal',
  'Previous day':'Día anterior','Next day':'Día siguiente',
  'Models':'Modelos','Research':'Investigación','Safety':'Seguridad','Security':'Ciberseguridad','Business':'Negocio','Engineering':'Ingeniería','Agents':'Agentes','Evaluation':'Evaluación','Policy':'Política','Products':'Productos','Governance':'Gobernanza','Industry':'Industria','Science':'Ciencia','Trust':'Confianza','Infrastructure':'Infraestructura','Society':'Sociedad','Hardware':'Hardware','Compute':'Cómputo','Open models':'Modelos abiertos','Culture':'Cultura','Regulation':'Regulación','Economics':'Economía','Privacy':'Privacidad','Work':'Trabajo','Tools':'Herramientas','Media':'Medios','Education':'Educación','Robotics':'Robótica','Government':'Gobierno','Health':'Salud','Labor':'Empleo','Alignment':'Alineamiento','Mathematics':'Matemáticas','Climate':'Clima','Enterprise':'Empresa','Data':'Datos','Inference':'Inferencia'}
@@ -130,8 +130,8 @@ def mark_html(i):
     global CATS
     if CATS is None: CATS=_cats()
     c=CATS.get(i)
-    if c=='paywall': return ' <span class="src-mark" title="'+T('Behind a paywall - summary based on the feed excerpt')+'">\U0001F512</span>'
-    if c in ('thin','unreadable','unknown'): return ' <span class="src-mark" title="'+T('Source could not be fully read - summary based on a short excerpt')+'">\u26A0</span>'
+    if c=='paywall': return ' <span class="src-mark" title="'+T('Original source is behind a paywall')+'">\U0001F512</span>'
+    if c in ('thin','unreadable','unknown'): return ' <span class="src-mark" title="'+T('Original source could not be fully read')+'">\u26A0</span>'
     return ''
 
 def row_html(p,link,is_new=False,kind=None,state=False):
