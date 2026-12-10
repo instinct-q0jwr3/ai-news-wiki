@@ -1,0 +1,11 @@
+{
+ "id": "0d15b3597082",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "MiniMax open-sources MiniMax Code (mcode v0.8.5), an agentic coding harness with a terminal TUI, headless CLI, TypeScript and Python SDKs, an ACP server and a multi-workline coordinator called Bunny. The linked arXiv technical report argues that harnesses are not thin wrappers: running the same M4 checkpoint across eight harnesses on 230 tasks shows per-task token cost varying nearly threefold while top scores converge. The efficiency framing and benchmark are the vendor's own; the harness engineering argument is worth independent replication.",
+ "highlights": [
+  "MiniMax open-sources its MiniMax Code agentic harness.",
+  "Technical report: token cost varies ~3x across harnesses.",
+  "Vendor benchmark; replication would strengthen the claim."
+ ]
+}

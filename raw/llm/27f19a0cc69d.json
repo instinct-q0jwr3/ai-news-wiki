@@ -1,0 +1,11 @@
+{
+ "id": "27f19a0cc69d",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The NATS .NET client repository announces version 3 with OpenTelemetry tracing and metrics, .NET 10 support, and the removal of .NET 6.0 targets. The README documents the pub/sub, JetStream, key-value and object-store APIs and lays out a rule of thumb for what belongs in core versus the Orbit ecosystem. This is a client library release for a distributed messaging system; its AI relevance is indirect, through infrastructure that agent systems may use.",
+ "highlights": [
+  "NATS .NET v3 released with OpenTelemetry and .NET 10 support.",
+  "Drops .NET 6.0 targets.",
+  "Messaging infrastructure, indirectly relevant to agent systems."
+ ]
+}

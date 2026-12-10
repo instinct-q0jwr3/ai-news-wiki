@@ -611,7 +611,7 @@ def _write_weekly(slug,week,stamp):
         by_id={x.get('id'):x for x in week}
         for sec in (wdigest.get('sections') or []):
             fresh=[by_id[i] for i in sec.get('stories',[]) if i in by_id and i not in used]
-            if not fresh: continue
+            if not fresh and not (sec.get('verified_source_notes') is True and not sec.get('stories') and (sec.get('intro') or '').strip()): continue
             for x in fresh: used.add(x.get('id'))
             cslugs=[_concept_slug_name(c)[0] for c in (sec.get('concepts') or [])]
             cslugs=[c for c in cslugs if c in CONCEPTS]
@@ -693,7 +693,7 @@ def render_daily(day,items,generated):
         used=set()
         for sec in secs:
             fresh=[by_id[i] for i in sec.get('stories',[]) if i in by_id and i not in used]
-            if not fresh: continue
+            if not fresh and not (sec.get('verified_source_notes') is True and not sec.get('stories') and (sec.get('intro') or '').strip()): continue
             for x in fresh: used.add(x.get('id'))
             blurb=(sec.get('intro') or '').strip()
             cslugs=[_concept_slug_name(c)[0] for c in (sec.get('concepts') or [])]

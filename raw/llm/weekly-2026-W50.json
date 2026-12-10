@@ -17,7 +17,8 @@
   "Wednesday evening adds 25 stories: Microsoft's safety-laws demand, Pew's negativity tracking, the Gemini agent's global launch, Exa's round, agent tooling from Anthropic, Hugging Face and Nous, and the afternoon's X leads checked.",
   "Thursday overnight adds 18 stories: Broadcom's AI-chip quarter, the CMA's Meta probe, Amodei's LibGen admission, AISI's Kimi-versus-Mythos ranges, OpenAI's energy ledger, Claude Explore and the late X leads checked.",
   "Thursday morning adds 11 stories: the SAFE AI Act, Hawley's data-center moratorium, the CFTC's sole-source Claude, the unemployment-system attacks, Anthropic's pretraining misalignment, World Mechanics, Magic's Longrun pivot and Muse's retention numbers.",
-  "Thursday midday adds 14 stories: DeepSeek's IPO target, Oolka's round, the EU's workplace AI warning, the Gaberil reasoning trace, the productivity thread and the midday X leads checked."
+  "Thursday midday adds 14 stories: DeepSeek's IPO target, Oolka's round, the EU's workplace AI warning, the Gaberil reasoning trace, the productivity thread and the midday X leads checked.",
+  "Thursday's evening pass adds 30 entries, led by AlphaFold Kinome, UK AISI draft practices, Tinker Serving and Time's selection of Dario Amodei."
  ],
  "sections": [
   {
@@ -729,7 +730,7 @@
   },
   {
    "title": "Thursday overnight: X (from Grok Bot) leads of 23:40 checked against press",
-   "intro": "X (from Grok Bot) leads covering 17:30 to 23:40 were checked against press or primary pages. Corroborated: Perplexity's multiplayer Teammates (perplexity.ai), OpenAI's Astra helping Mazda redesign parts (openai.com; TNW reports 9.3% less drag in simulation), Claude Explore in beta (Anthropic changelog - now a full story), OpenAI's energy and water report (OpenAI, Wired - now a full story), ChatGPT Health connecting Labcorp and Quest results with Zocdoc booking (The Verge, Labcorp), HashiCorp suspending HCP Terraform after unauthorized access (status page, HCSEC-2026-64), NVIDIA and Anthropic's self-hosted managed agents (claude.com), Anthropic's pretraining-data misalignment research (alignment.anthropic.com), Salesforce and Google's Geminiforce (both official), Nano Banana 3 fourth on Artificial Analysis (leaderboard, Crypto Briefing), the AI Ultra pilot for third-party coding agents (blog.google - now a full story), Apollo Research's scheming reorganization (its blog), Vercel's State of Production AI 2026 with open weights at 62% of tokens (Vercel), the IBM AWS Transformation Group (IBM), the Hargreaves Lansdown breach (BBC, Guardian, The Register), NemesIIS exploitation with the NCSC urging immediate action (NCSC, Huntress; Unit 42 telemetry attributed), Docker Sandboxes 0.55.0 fixing CVE-2026-136998 (GitHub, BleepingComputer), CUDA 13.5 with Vera Rubin GA (NVIDIA), Xiaomi's MiMiMo looped-layer technique (ithome), Familiar's full-duplex recipe for open models (Business Wire), Meta's Muse reaching Facebook and Messenger (TechCrunch), Anthropic's multiagent failure research (anthropic.com) and the WhatsApp Android CVE-2026-23871 (EUVD; the exact KEV entry still to confirm). First-hand items stand as attributed: Gemini Notebook comics at 100% of Pro and Ultra, Orosz's Railway interview, @kimmonismus's RTX Spark numbers and the Pinterest outage. Opinion marked as such: the LibGen backlash, the 'GPT-6.3 Astra' speculation, Model 4 'goal-guarding' commentary, Paul Graham on writing, DotCSV, SemiAnalysis on fast-token premiums, Mollick on 'search smuggling' and Amodei on California law. Rumors still unconfirmed: Claude Explore's EU availability and Kobeissi's claimed ECC leak.",
+   "intro": "X (from Grok Bot) leads covering 17:30 to 23:40 were checked against press or primary pages. Corroborated: Perplexity's multiplayer Teammates (perplexity.ai), OpenAI's Astra helping Mazda redesign parts (openai.com; TNW reports 9.3% less drag in simulation), Claude Explore in beta (Anthropic changelog - now a full story), OpenAI's energy and water report (OpenAI, Wired - now a full story), ChatGPT Health connecting Labcorp and Quest results with Zocdoc booking (The Verge, Labcorp), HashiCorp suspending HCP Terraform after unauthorized access (status page, HCSEC-2026-64), NVIDIA and Anthropic's self-hosted managed agents (claude.com), Anthropic's pretraining-data misalignment research (alignment.anthropic.com), Salesforce and Google's Geminiforce (both official), Nano Banana 3 fourth on Artificial Analysis (leaderboard, Crypto Briefing), the AI Ultra pilot for third-party coding agents (blog.google - now a full story), Apollo Research's scheming reorganization (its blog), Vercel's State of Production AI 2026 with open weights at 62% of tokens (Vercel), the IBM AWS Transformation Group (IBM), the Hargreaves Lansdown breach (BBC, Guardian, The Register), NemesIIS exploitation with the NCSC urging immediate action (NCSC, Huntress; Unit 42 telemetry attributed), Docker Sandboxes 0.55.0 fixing CVE-2026-136998 (GitHub, BleepingComputer), CUDA 13.5 with Vera Rubin GA (NVIDIA), Xiaomi's MiMiMo looped-layer technique (ithome), Familiar's full-duplex recipe for open models (Business Wire), Meta's Muse reaching Facebook and Messenger (TechCrunch), Anthropic's multiagent failure research (anthropic.com) and the WhatsApp Android CVE-2026-23871 (EUVD; the exact KEV entry still to confirm). First-hand items stand as attributed: Gemini Notebook comics at 100% of Pro and Ultra, Orosz's Railway interview, @kimmonismus's RTX Spark numbers and the Pinterest outage. Opinion marked as such: the LibGen backlash, the 'GPT-6.3 Astra' speculation, Model 4 'goal-guarding' commentary, Paul Graham on writing, DotCSV, SemiAnalysis on fast-token premiums, Mollick on 'search smuggling' and Amodei on California law.",
    "stories": [],
    "concepts": []
   },
@@ -767,7 +768,7 @@
   },
   {
    "title": "Thursday morning: X (from Grok Bot) leads of 05:37 checked against press",
-   "intro": "X (from Grok Bot) leads covering 23:30 to 05:37 were checked against press or primary pages. Corroborated: Amazon blocking third-party AI shopping agents like Meta's Muse (Cybernews), Senator Warren's speech proposing mandatory AI safety rules and executive liability (Time, The Guardian), Srinivas's data point of 414 multiplayer Teammates channels in 26 days (perplexity.ai; the launch was already covered), ElevenLabs' ElevenAI desktop app with Scribe v3 (elevenlabs.io), OpenAI's GPT-6.3 Astra research doubling reward on fluid, mechanics and robotics simulations (The Decoder), Brockman's account of GPT-6.2 Cyber patching his travel router (his post; Fortune on the binary-scanning service), the Qwen4-Air leak in a QwenLM pull request with OPCBench scores (the PR exists; no announcement), Artificial Analysis' safety index update for Muse Wonder and Ember 1.1 with the API layer refusing about 60% (artificialanalysis.ai), Anthropic's async tool execution beta and Managed Agents public beta (claude.com), Linear's Orbit conference with the Workbench cloud IDE and Linear Code (linear.app), the FT's profile of Greg Brockman overseeing more than half of OpenAI (FT; anonymous sources), Rosenblatt initiating Anthropic (ANT) at Buy with a $145 target (Investing.com, TipRanks), Senate Democrats' bicameral AI oversight committee proposal (Slotkin's office, Gizmodo), Arena's AI Race 2026 with Claude Fable 5.2 leading Agent Arena at 1435 (arena.ai), and Nvidia's delayed 10-Q listing investigations as risk factors (CNBC, Fortune; the $1 salary detail unconfirmed). Already full stories this pass: Magic's Longrun pivot, Willison's datasette-llama-server, the unemployment-system attacks and Anthropic's pretraining-misalignment research. Anthropic's multiagent governance research was covered in the overnight pass. Still unconfirmed: Zscaler's claimed Cairn framework campaign, the Avant breach notification and the AI attribution details beyond the AP's single official. Opinion or out of scope: SemiAnalysis on NAND versus DRAM and its VLSI 2026 recap, Canada's cyberdefense announcement and the general security items.",
+   "intro": "X (from Grok Bot) leads covering 23:30 to 05:37 were checked against press or primary pages. Corroborated: Amazon blocking third-party AI shopping agents like Meta's Muse (Cybernews), Senator Warren's speech proposing mandatory AI safety rules and executive liability (Time, The Guardian), Srinivas's data point of 414 multiplayer Teammates channels in 26 days (perplexity.ai; the launch was already covered), ElevenLabs' ElevenAI desktop app with Scribe v3 (elevenlabs.io), OpenAI's GPT-6.3 Astra research doubling reward on fluid, mechanics and robotics simulations (The Decoder), Brockman's account of GPT-6.2 Cyber patching his travel router (his post; Fortune on the binary-scanning service), the Qwen4-Air leak in a QwenLM pull request with OPCBench scores (the PR exists; no announcement), Artificial Analysis' safety index update for Muse Wonder and Ember 1.1 with the API layer refusing about 60% (artificialanalysis.ai), Anthropic's async tool execution beta and Managed Agents public beta (claude.com), Linear's Orbit conference with the Workbench cloud IDE and Linear Code (linear.app), the FT's profile of Greg Brockman overseeing more than half of OpenAI (FT; anonymous sources), Rosenblatt initiating Anthropic (ANT) at Buy with a $145 target (Investing.com, TipRanks), Senate Democrats' bicameral AI oversight committee proposal (Slotkin's office, Gizmodo), Arena's AI Race 2026 with Claude Fable 5.2 leading Agent Arena at 1435 (arena.ai), and Nvidia's delayed 10-Q listing investigations as risk factors (CNBC, Fortune; the $1 salary detail unconfirmed). Already full stories this pass: Magic's Longrun pivot, Willison's datasette-llama-server, the unemployment-system attacks and Anthropic's pretraining-misalignment research. Anthropic's multiagent governance research was covered in the overnight pass.",
    "stories": [],
    "concepts": []
   },
@@ -815,9 +816,81 @@
   },
   {
    "title": "Thursday midday: X (from Grok Bot) leads of 11:45 checked against press",
-   "intro": "X (from Grok Bot) leads covering 05:30 to 11:45 were checked against press or primary pages. Corroborated: the TRACE Act from Gottheimer and Moolenaar to make open-model platforms register downloads (his office's release, Semafor; Nadella backs the idea per India Today; Orosz's post is opinion), Claude Explore gaining community Profiles (claude.com, help center), OpenAI's partial ChatGPT web and Codex Web outage confirmed on its status page with a fix deploying by 11:25 (status.openai.com), ComfyUI v0.48 with open-weights Ideogram 4.6 and the FastPAN2 video model (the GitHub release, comfy docs) and TSMC's November revenue up 63.5% year on year, its best November ever (TSMC, CNBC, Focus Taiwan). Already covered: the AISI Kimi K3.1 Pro cyber-ranges story from the overnight pass. Still unconfirmed rumors: GPT-6.3 Astra 'Persistent' reasoning traces spotted and removed, its appearance on the Codex Enterprise page, and the unannounced claude-nougat and claude-fruitcake models in Cursor. Out of scope: the Windows SignDrop escalation, Cisco and Palo Alto actively exploited CVEs, the Exchange zero-day exposure count, the Linux kernel Use-After-Rebirth flaws and Helium's opt-in DRM.",
+   "intro": "X (from Grok Bot) leads covering 05:30 to 11:45 were checked against press or primary pages. Corroborated: the TRACE Act from Gottheimer and Moolenaar to make open-model platforms register downloads (his office's release, Semafor; Nadella backs the idea per India Today; Orosz's post is opinion), Claude Explore gaining community Profiles (claude.com, help center), OpenAI's partial ChatGPT web and Codex Web outage confirmed on its status page with a fix deploying by 11:25 (status.openai.com), ComfyUI v0.48 with open-weights Ideogram 4.6 and the FastPAN2 video model (the GitHub release, comfy docs) and TSMC's November revenue up 63.5% year on year, its best November ever (TSMC, CNBC, Focus Taiwan). Already covered: the AISI Kimi K3.1 Pro cyber-ranges story from the overnight pass.",
    "stories": [],
    "concepts": []
+  },
+  {
+   "title": "Thursday evening: Research and model evaluation",
+   "intro": "DeepMind and EMBL-EBI announce AlphaFold Kinome predictions for cellular signaling. Quanta describes partial progress on Yang-Mills, and Hugging Face introduces a coding-agent memory benchmark. Apollo Research describes a pilot with OpenAI to bring evaluations closer to development.",
+   "stories": [
+    "61feeca9693f",
+    "36f7fa563be2",
+    "83dfe17fb477",
+    "625de285728f"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Thursday evening: Deployment, workflows and agent infrastructure",
+   "intro": "Google expands its Gemini business agent, OpenAI announces email addresses for ChatGPT dots, Anthropic rolls out Explore, and Thinking Machines opens the Tinker Serving beta. A MiniMax study compares coding harness costs, while LLM Gateway reports usage from its own production traffic.",
+   "stories": [
+    "c58993a02531",
+    "73694219eaa7",
+    "354ed688e463",
+    "113c54477d79",
+    "0d15b3597082",
+    "66c33021ff13",
+    "27f19a0cc69d",
+    "18012f39dd7f",
+    "81a5d9805348"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Thursday evening: Governance, oversight and labor",
+   "intro": "The UK AISI publishes draft practices and the European Commission posts a report on manipulation risks. Axios reports officials’ concerns about frontier lab security. A Google engineer explains his resignation over autonomous-weapons policy, and Time names Dario Amodei Person of the Year.",
+   "stories": [
+    "acbe9eab520f",
+    "1edee87b909a",
+    "0a511920c2fd",
+    "4f93d0fea3ae",
+    "054b5ddae9c5",
+    "1835db9280ab",
+    "784d5038eb2a"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Thursday evening: Creative tools, devices and hardware",
+   "intro": "Black Forest Labs announces FLUX 3.1 Video and acquires Mimic, Midjourney announces V9, and Meta adds a paid Edits tier. Engadget reviews Google’s Android XR glasses. Bloomberg reports a rise in Chinese black-market prices for Nvidia B300 servers; the accessible text was limited.",
+   "stories": [
+    "8c4a412581b5",
+    "5e43fb2812c0",
+    "5f9281c1b995",
+    "f0fb31a8bb70",
+    "2f46f97d9667",
+    "96dde4454be6",
+    "8edc8b22a78d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Thursday evening: Community threads and a limited video source",
+   "intro": "Hacker News readers discuss non-AI startups and the motives behind AI-driven science. The video submission could not be checked beyond its page shell.",
+   "stories": [
+    "6ec210a216dc",
+    "361c59f9aac5",
+    "cf9c399b20fe"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Thursday evening: X (from Grok Bot) leads of 17:45 checked against sources",
+   "intro": "[Anthropic’s changelog](https://claude.com/changelog) brings Claude updates into one searchable view. [Google’s release notes](https://aistudio.google.com/docs/changelog) confirm the Managed Agents Dashboard in AI Studio. [Palantir’s announcement](https://investors.palantir.com/news-details/2026/Palantir-and-Thinking-Machines-Lab-Partner-to-Enable-Commercial-Customers-to-Train-and-Own-Their-AI-Models) confirms Inkling models in AIP and planned opt-in Tinker access. [Crypto Briefing](https://cryptobriefing.com/microsoft-mai-code-2-1-coding-agent-index/) reports that Artificial Analysis scored Microsoft MAI Code 2.1 at 53 on its Coding Agent Index under the tested setup.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
   }
  ]
 }

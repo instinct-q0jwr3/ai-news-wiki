@@ -1,0 +1,11 @@
+{
+ "id": "66c33021ff13",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "LLM Gateway's state-of-AI-usage report draws on twelve months of aggregated production traffic rather than surveys: monthly token volume grew 62x from December 2025 to November 2026 while requests grew 18x, with the average request swelling from about 5,900 to 20,000 tokens as agent contexts grew. Open-weight models went from 4% of tokens to 70% over the year. The data is one gateway's traffic, so shares reflect its customer mix rather than the whole market, but it is a rare look at production rather than benchmarks.",
+ "highlights": [
+  "LLM Gateway: token volume up 62x in a year, requests 18x.",
+  "Open-weight models reached 70% of tokens by November.",
+  "One gateway's traffic, not the whole market."
+ ]
+}

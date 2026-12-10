@@ -1,0 +1,11 @@
+{
+ "id": "1edee87b909a",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The European Commission's digital-strategy site publishes a tendered report, 'Evaluating AI Models for Harmful Manipulation', produced by CeSIA, Transluce, FAR.AI and partners. It defines ten manipulation scenarios, maps existing benchmarks to them, adds new evaluations, and reports results for GPT-6 Luna, Claude Sonnet 5.5 and Gemini 3.8 Flash. The report itself flags limitations: short conversations, narrow language coverage, and automated scoring not yet validated against user studies. Its findings are a policy-relevant assessment framework, not settled science on how models manipulate users over time.",
+ "highlights": [
+  "Commission report: evaluating AI models for harmful manipulation.",
+  "Ten scenarios; tests GPT-6 Luna, Sonnet 5.5, Gemini 3.8 Flash.",
+  "Authors flag short conversations and unvalidated scoring as limits."
+ ]
+}

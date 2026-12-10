@@ -1,0 +1,11 @@
+{
+ "id": "1835db9280ab",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A Latent.Space study benchmarks 'decision models' used as tool-call bouncers on an agent loop, testing Cloudflare's Clef, TypeSafe's Jev and Gemini guardrails on a private suite and two public leaderboards. The author reports Gemini strongest overall but prone to over-blocking when attack text is hidden, Jev fast and cheap but letting nearly half of attacks through at the default threshold, and Clef competitive only at a 2.5x cost increase. This is one author's benchmark with a stated methodology; the rankings are specific to the tested thresholds and attack sets, not universal safety ratings.",
+ "highlights": [
+  "Benchmark of decision models as agent tool-call bouncers.",
+  "Gemini best overall; Jev cheap but leaky at default threshold.",
+  "One author's test suite, not universal safety ratings."
+ ]
+}

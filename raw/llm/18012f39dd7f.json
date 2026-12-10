@@ -1,0 +1,11 @@
+{
+ "id": "18012f39dd7f",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Will Vincent asks why flagship context windows have hovered around one million tokens for nearly three years after growing roughly 2,000x between 2018 and 2024, noting Anthropic, Google and DeepSeek all list 1M, OpenAI's GPT-6.2 Astra sits at 1.05M, and Meta's advertised 10M Llama 4 Scout window is the outlier. The essay explains why agentic workloads eat context fast, so the ceiling matters practically. It is an informed practitioner's analysis of a product-spec pattern, not a technical explanation of why labs stopped scaling context.",
+ "highlights": [
+  "Why context windows sit at ~1M tokens for three years.",
+  "Agent loops consume context far faster than chat.",
+  "Practitioner analysis of a product-spec pattern."
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "8edc8b22a78d",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "An Ideogram model page shows community examples of Ideogram 4.6 editing text inside existing images: moving and resizing letters while preserving the surrounding composition, driven from ComfyUI with per-word bounding boxes and a short JSON edit prompt. The examples are user demonstrations linked from the model page; they illustrate a workflow rather than a measured capability claim.",
+ "highlights": [
+  "Ideogram 4.6 edits text inside existing images.",
+  "ComfyUI workflow with per-letter bounding boxes.",
+  "Community demos, not measured capability claims."
+ ]
+}

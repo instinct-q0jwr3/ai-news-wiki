@@ -2,20 +2,20 @@
  {
   "name": "Hacker News",
   "url": "https://news.ycombinator.com/",
-  "stories": 1838,
+  "stories": 1845,
   "last": "2026-12-10"
  },
  {
   "name": "Techmeme",
   "url": "https://www.techmeme.com/feed.xml",
-  "stories": 1782,
+  "stories": 1789,
   "last": "2026-12-10"
  },
  {
   "name": "TLDR AI",
   "url": "https://tldr.tech/ai",
-  "stories": 706,
-  "last": "2026-12-09"
+  "stories": 720,
+  "last": "2026-12-10"
  },
  {
   "name": "Simon Willison",
@@ -32,14 +32,14 @@
  {
   "name": "Latent.Space",
   "url": "https://www.latent.space/feed",
-  "stories": 96,
+  "stories": 97,
   "last": "2026-12-10"
  },
  {
   "name": "Daring Fireball",
   "url": "https://daringfireball.net/feeds/main",
-  "stories": 78,
-  "last": "2026-12-09"
+  "stories": 79,
+  "last": "2026-12-10"
  },
  {
   "name": "Pluralistic",
@@ -96,6 +96,12 @@
   "last": "2026-11-30"
  },
  {
+  "name": "X (from Grok Bot)",
+  "url": "",
+  "stories": 15,
+  "last": "2026-12-10"
+ },
+ {
   "name": "Anil Dash",
   "url": "https://www.anildash.com/feed.xml",
   "stories": 14,
@@ -112,12 +118,6 @@
   "url": "https://www.dwarkesh.com/feed",
   "stories": 11,
   "last": "2026-11-13"
- },
- {
-  "name": "X (from Grok Bot)",
-  "url": "",
-  "stories": 11,
-  "last": "2026-12-10"
  },
  {
   "name": "Gwern",

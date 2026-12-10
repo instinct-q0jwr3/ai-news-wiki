@@ -1,0 +1,11 @@
+{
+ "id": "113c54477d79",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Thinking Machines launches the public beta of Tinker Serving, letting users serve custom models trained on Tinker directly to a production API without exporting weights or managing deployments. The beta is open with no waitlist at the same price as Tinker sampling, supports OpenAI-compatible and Anthropic-compatible APIs plus a low-level streaming SDK, and targets 99.9% uptime on dedicated endpoints. The launch is limited to a set of models and features; reliability targets are the vendor's stated goals for the beta period.",
+ "highlights": [
+  "Tinker Serving public beta: training to production API in one place.",
+  "No waitlist; same price as Tinker sampling.",
+  "99.9% uptime is a stated target, not a track record."
+ ]
+}
