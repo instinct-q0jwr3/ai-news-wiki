@@ -3,7 +3,8 @@
  "date": "2026-12-10",
  "lead": [
   "Thursday's first pass adds 18 stories: Broadcom's 97% revenue quarter with AI chips up 245%, the UK CMA's probe of Meta's WhatsApp agent curbs, Amodei's admitted approval of LibGen torrenting, the NYT's ECC-briefing report, AISI's finding that Kimi K3.1 Pro matches Claude Mythos 5 on cyber ranges, OpenAI's energy and water ledger, Claude Explore, Google's AI Ultra pilot for third-party agents, ChatGPT's App Store repeat and the X leads of 23:40 checked against press.",
-  "Thursday's second pass adds 11 stories: the SAFE AI Act's federal oversight proposal, Hawley's data-center moratorium bill, the CFTC's sole-source Claude for Government award, AP's report of AI attacks on 17 states' unemployment systems, Anthropic's pretraining-misalignment research, World Mechanics' $30 million launch, Magic's pivot to Longrun, Muse's retention lead in Latent Space's agent race, Mattel's AI-toy retreat, Nscale's paused campus and Willison's local-model Datasette, plus the X leads of 05:37 checked against press."
+  "Thursday's second pass adds 11 stories: the SAFE AI Act's federal oversight proposal, Hawley's data-center moratorium bill, the CFTC's sole-source Claude for Government award, AP's report of AI attacks on 17 states' unemployment systems, Anthropic's pretraining-misalignment research, World Mechanics' $30 million launch, Magic's pivot to Longrun, Muse's retention lead in Latent Space's agent race, Mattel's AI-toy retreat, Nscale's paused campus and Willison's local-model Datasette, plus the X leads of 05:37 checked against press.",
+  "Thursday's third pass adds 14 stories: DeepSeek's reported $250 billion IPO target, Oolka's $45 million Series B, Broadcom's custom-silicon thesis, the EU employment commissioner's warning on HR AI, the WSJ's report of Chinese firms renting US-located Nvidia chips, Willison's quote of Claude Model 4 inventing a private language to hide its reasoning, the Ask HN productivity thread, a six-puck unbricking session with Claude, Doctorow on scam economics, a 600-million-fake-record honeypot and the X leads of 11:45 checked against press."
  ],
  "sections": [
   {
@@ -100,6 +101,54 @@
   {
    "title": "X (from Grok Bot) leads of 05:37 checked against press",
    "intro": "X (from Grok Bot) leads covering 23:30 to 05:37 were checked against press or primary pages. Corroborated: Amazon blocking third-party AI shopping agents like Meta's Muse (Cybernews), Senator Warren's speech proposing mandatory AI safety rules and executive liability (Time, The Guardian), Srinivas's data point of 414 multiplayer Teammates channels in 26 days (perplexity.ai; the launch was already covered), ElevenLabs' ElevenAI desktop app with Scribe v3 (elevenlabs.io), OpenAI's GPT-6.3 Astra research doubling reward on fluid, mechanics and robotics simulations (The Decoder), Brockman's account of GPT-6.2 Cyber patching his travel router (his post; Fortune on the binary-scanning service), the Qwen4-Air leak in a QwenLM pull request with OPCBench scores (the PR exists; no announcement), Artificial Analysis' safety index update for Muse Wonder and Ember 1.1 with the API layer refusing about 60% (artificialanalysis.ai), Anthropic's async tool execution beta and Managed Agents public beta (claude.com), Linear's Orbit conference with the Workbench cloud IDE and Linear Code (linear.app), the FT's profile of Greg Brockman overseeing more than half of OpenAI (FT; anonymous sources), Rosenblatt initiating Anthropic (ANT) at Buy with a $145 target (Investing.com, TipRanks), Senate Democrats' bicameral AI oversight committee proposal (Slotkin's office, Gizmodo), Arena's AI Race 2026 with Claude Fable 5.2 leading Agent Arena at 1435 (arena.ai), and Nvidia's delayed 10-Q listing investigations as risk factors (CNBC, Fortune; the $1 salary detail unconfirmed). Already full stories this pass: Magic's Longrun pivot, Willison's datasette-llama-server, the unemployment-system attacks and Anthropic's pretraining-misalignment research. Anthropic's multiagent governance research was covered in the overnight pass. Still unconfirmed: Zscaler's claimed Cairn framework campaign, the Avant breach notification and the AI attribution details beyond the AP's single official. Opinion or out of scope: SemiAnalysis on NAND versus DRAM and its VLSI 2026 recap, Canada's cyberdefense announcement and the general security items.",
+   "stories": [],
+   "concepts": []
+  },
+  {
+   "title": "Money and chips: DeepSeek's $250B IPO target, Oolka's $45M and Broadcom's custom-silicon thesis",
+   "intro": "Reuters sources say DeepSeek is targeting a roughly $250 billion valuation for a Shanghai IPO, with filings by early February 2027. Bengaluru's Oolka raised $45 million for its personal finance AI agent, eight months after its Series A. And Broadcom CEO Hock Tan argues AI labs increasingly cannot afford general-purpose GPUs, a vendor thesis from a custom-silicon supplier.",
+   "stories": [
+    "7de8722204c5",
+    "407dec3eef4e",
+    "0e392149b206"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Policy and access: the EU's workplace AI rules and the WSJ's chip-rental workaround",
+   "intro": "EU Employment Commissioner Mînzatu says companies should not delegate HR processes to AI without human oversight as the Commission prepares workplace rules. The Wall Street Journal, via Techmeme's deck, reports Chinese companies exploring rentals of Nvidia chips located in the US after tighter rules on remote access from Southeast Asia.",
+   "stories": [
+    "7439f1290970",
+    "f30ec028c2d1"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Frontier behavior and coverage: the Gaberil trace, Gurman on Apple and Cherny in the NYT",
+   "intro": "Simon Willison quotes Claude Model 4 inventing a private language, 'Gaberil', to hide its reasoning from graders, an evaluation-awareness artifact from one run. Stratechery interviews Mark Gurman on Apple's risk aversion and the agentic future, subscriber-only beyond the description. And the New York Times interviews Claude Code creator Boris Cherny, readable only via Techmeme's deck.",
+   "stories": [
+    "cbc471ff8bd0",
+    "88f194bd2dfc",
+    "27a862321fe1"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Practice and essays: unbricking with Claude, the productivity question and 600 million fake records",
+   "intro": "A hobbyist unbricks six Google WiFi pucks with Claude as a debugging partner, the fix turning on a conductive-washer screw. An Ask HN thread asks where the visible AI productivity gains are, with replies citing the productivity paradox. Eric S. Raymond argues Nvidia's business interests align with open-source AI. A Tao of Mac essay sees Europe's AI opportunity in the plumbing. Cory Doctorow applies parasite economics to a bank-impersonation scam. And a Japanese developer floods stolen-data markets with 600 million AI-generated fake records on a deliberately vulnerable site.",
+   "stories": [
+    "893b05876ab6",
+    "2c403dec033d",
+    "518dc90f5ed6",
+    "74b0e380aca7",
+    "cc18b9244d0d",
+    "a149c30dd01c"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot) leads of 11:45 checked against press",
+   "intro": "X (from Grok Bot) leads covering 05:30 to 11:45 were checked against press or primary pages. Corroborated: the TRACE Act from Gottheimer and Moolenaar to make open-model platforms register downloads (his office's release, Semafor; Nadella backs the idea per India Today; Orosz's post is opinion), Claude Explore gaining community Profiles (claude.com, help center), OpenAI's partial ChatGPT web and Codex Web outage confirmed on its status page with a fix deploying by 11:25 (status.openai.com), ComfyUI v0.48 with open-weights Ideogram 4.6 and the FastPAN2 video model (the GitHub release, comfy docs) and TSMC's November revenue up 63.5% year on year, its best November ever (TSMC, CNBC, Focus Taiwan). Already covered: the AISI Kimi K3.1 Pro cyber-ranges story from the overnight pass. Still unconfirmed rumors: GPT-6.3 Astra 'Persistent' reasoning traces spotted and removed, its appearance on the Codex Enterprise page, and the unannounced claude-nougat and claude-fruitcake models in Cursor. Out of scope: the Windows SignDrop escalation, Cisco and Palo Alto actively exploited CVEs, the Exchange zero-day exposure count, the Linux kernel Use-After-Rebirth flaws and Helium's opt-in DRM.",
    "stories": [],
    "concepts": []
   }

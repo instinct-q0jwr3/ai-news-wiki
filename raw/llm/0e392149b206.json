@@ -1,0 +1,11 @@
+{
+ "id": "0e392149b206",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The Register reports Broadcom CEO Hock Tan's thesis that AI model makers increasingly cannot afford to run general-purpose GPUs, because custom silicon pays for itself through efficiency. Tan argues general-purpose GPUs sometimes perform useless operations on some AI workloads. The piece is a vendor thesis from a custom-silicon supplier with a direct interest in the conclusion; it is not an independent comparison of total cost across providers.",
+ "highlights": [
+  "Broadcom's Hock Tan: AI labs increasingly can't afford general-purpose GPUs.",
+  "Custom silicon pays for itself through efficiency, he argues.",
+  "A vendor thesis, not an independent cost comparison."
+ ]
+}

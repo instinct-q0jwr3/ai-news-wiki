@@ -1,0 +1,11 @@
+{
+ "id": "893b05876ab6",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A hobbyist account describes unbricking six discontinued Google WiFi pucks (AC-1304, codename Gale) to mesh them with OpenWrt, with Claude as a debugging partner. Five units resisted the standard guide, walled by a newer Google firmware refusing unsigned USB boot, and forum consensus pointed to a $30 SPI programmer plus an old coreboot image nobody publishes. The breakthrough came from physical inspection: a silver screw with a conductive washer next to the H1 chip, which the author pulled and reported to Claude, turning the session. The story is a single user's experience, not a general repair procedure, but it documents the failure modes and the fix in detail.",
+ "highlights": [
+  "Six bricked Google WiFi pucks unbricked for OpenWrt meshing.",
+  "Claude initially agreed with the $30 SPI-programmer consensus.",
+  "A conductive-washer screw by the H1 chip turned out to be the fix."
+ ]
+}
