@@ -4,7 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
-  "The overnight pass adds 17 stories, including Gemini Transcribe, Claude Duet, a new round for Rogo and reporting on the Character.AI data auction."
+  "The December 11 updates include Gemini Transcribe and Claude Duet overnight, then Anthropic’s safety assessments, a Texas grid delay and comparisons of the same AI model across API providers."
  ],
  "sections": [
   {
@@ -41,6 +41,41 @@
   {
    "title": "X (from Grok Bot) leads checked from the 23:50 dispatch",
    "intro": "[AA-CalendarBench](https://artificialanalysis.ai/articles/aa-calendarbench): Artificial Analysis reports four models tied at 84.6% on scenarios passed in all five trials, at maximum effort. [Arena](https://arena.ai/blog/introducing-the-multimodal-index-and-occupational-categories): added a multimodal index and occupational categories for agent evaluations. [Perplexity](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api): announced an integrated browser for its Agent API. [Datadog](https://www.datadoghq.com/blog/introducing-dogbase/): introduced its Dogbase analytics database in private preview. [Google’s Ultra pilot](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/): gives eligible subscribers separate inference access in selected third-party coding tools through January 9, 2027. [OpenAI’s API notice](https://developers.openai.com/api/docs/deprecations): lists December 11 API retirement for the original GPT-5 variants and o3/o3-pro, including dated snapshots. This is separate from ChatGPT availability. [Anthropic’s full survey](https://institute.anthropic.com/your-thoughts-on-ai/analysis/): reports 490,074 interviews in 180 countries; 187,098 transcripts were made public with consent. The results describe participating Claude users, not the general population. [Canva](https://www.canva.com/newsroom/news/cora-ai-creative-partner/): announced Cora on December 8 for editable designs.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  },
+  {
+   "title": "Anthropic revisits catastrophic risk",
+   "intro": "The company revised its assessment of automated AI research risk. Separately, an economics paper describes simulated scenarios, and a reported evaluation incident does not establish that a model invented a secret language.",
+   "stories": [
+    "a75917cb9bdc",
+    "e707c8ce9b9a",
+    "6ec3780461d8"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "People, infrastructure and access",
+   "intro": "OpenAI names a marketing chief, a Google engineer resigns over AI safety, and a Texas data center is put on hold during a grid audit. An essay asks who can afford access to the most capable AI systems.",
+   "stories": [
+    "ef84271ed7cc",
+    "43e1a0803ef8",
+    "3b06efec7846",
+    "b08dba813512"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot): benchmarks and software updates",
+   "intro": "In [Artificial Analysis’s GLM-5.4 Max test](https://artificialanalysis.ai/models/glm-5-4/providers), estimated time per task varied about sevenfold and cost per task about sixfold across 12 endpoints. [Agnes Video 3.0 Preview](https://artificialanalysis.ai/video/leaderboard/text-to-video) placed first by point estimate for text-to-video with audio, with a rank interval of 1 to 3.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  },
+  {
+   "title": "X (from Grok Bot): SQLite and Linux desktop",
+   "intro": "[sqlite-utils 4.3](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/) adds command-line tools for recording, creating and checking database migrations. [Mistral Vibe Desktop](https://docs.mistral.ai/vibe/code/desktop/linux) is available on x86-64 Linux as a Debian package or AppImage; Mistral recommends the Debian package on Ubuntu to keep Chromium’s sandbox enabled.",
    "stories": [],
    "concepts": [],
    "verified_source_notes": true

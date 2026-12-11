@@ -1,6 +1,6 @@
 # On Donald Knuth’s lecture “Claude and The Art of Computer Programming”
 
-_type: news-summary · created: 2026-12-08 · updated: 2026-12-10 · confidence: high_
+_type: news-summary · created: 2026-12-08 · updated: 2026-12-11 · confidence: high_
 
 `hacker-news` `anthropic` `compute-buildout`
 

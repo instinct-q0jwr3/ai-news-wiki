@@ -1,6 +1,6 @@
 # Nvidia falls 6% after delaying its 10-Q, Anthropic drops 8%, CoreWeave 6%, and the Philadelphia Semiconductor index 4%; the Nasdaq is 13%+ below its October ATH
 
-_type: news-summary · created: 2026-12-08 · updated: 2026-12-10 · confidence: high_
+_type: news-summary · created: 2026-12-08 · updated: 2026-12-11 · confidence: high_
 
 `techmeme` `anthropic` `nvidia`
 

@@ -1,6 +1,6 @@
 # ‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’
 
-_type: news-summary · created: 2026-12-10 · updated: 2026-12-10 · confidence: high_
+_type: news-summary · created: 2026-12-10 · updated: 2026-12-11 · confidence: high_
 
 `daring-fireball` `openai` `anthropic` `google` `meta` `gemini`
 

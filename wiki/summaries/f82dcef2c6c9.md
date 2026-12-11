@@ -1,6 +1,6 @@
 # Flock Partnered with Nonprofit That Uses AI to Rally Public Support
 
-_type: news-summary · created: 2026-09-21 · updated: 2026-12-10 · confidence: high_
+_type: news-summary · created: 2026-09-21 · updated: 2026-12-11 · confidence: high_
 
 `hacker-news`
 

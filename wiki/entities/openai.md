@@ -1,6 +1,6 @@
 # OpenAI
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-10 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-11 · confidence: medium_
 
 `entity` `openai` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ OpenAI develops frontier AI models and products, including the GPT, ChatGPT and 
 
 ## Timeline
 
+- **2026-12-11** - Adweek reports that OpenAI named former Uber executive Georgie Jeffreys chief marketing officer. Jeffreys will lead global marketing and report to Jill Hazelbaker, whose remit includes corporate affairs and communications, according to a memo Adweek reviewed. ([OpenAI hires Georgie Jeffreys as chief marketing officer](../summaries/ef84271ed7cc.md) · [OpenAI](../entities/openai.md))
 - **2026-12-10** - TechCrunch reports that the bankrupt chatbot company is putting data from 21 million US accounts up for auction, including conversations and account metadata. The reported bid does not mean the sale has closed. ([‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’](../summaries/5adb12a7eb3c.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Meta](../entities/meta.md) · [Google Gemini](../entities/gemini.md))
 - **2026-12-10** - 9to5Mac reports that HomeView 27.3 adds support for compatible third-party conversational apps from the iPhone, including ChatGPT, Claude and Gemini. This is a report about app support, not an independent assessment of which functions each app enables. ([Apple releases HomeView 27.3, adding support for third-party "conversational apps", which include AI chatbot apps like ChatGPT, Claude, and Gemini](../summaries/570999c437f1.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Apple](../entities/apple.md) · [Google Gemini](../entities/gemini.md))
 - **2026-12-10** - John Gruber relays a 9to5Mac report that the ChatGPT Classic Mac app will retire on January 30, 2027, quoting the in-app banner promising that full chat history carries over to the new app. Gruber's own complaint is the substance: the banner obstructs… ([You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover](../summaries/81a5d9805348.md) · [OpenAI](../entities/openai.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))

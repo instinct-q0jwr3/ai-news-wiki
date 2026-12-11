@@ -7,6 +7,8 @@ from pathlib import Path
 from editorial_render import complete_excerpt, group_sources
 
 ROOT=Path(__file__).resolve().parents[1]; WIKI=ROOT/'wiki'; RAW=ROOT/'raw'/'snapshots'
+# Keep these feed receipts in snapshots without promoting them into editorial pages.
+EDITORIAL_EXCLUSIONS={'d9f9a014544b', '61c873735de6'}
 
 ENTITY_DEFS={
  'openai':('OpenAI','organization',['openai','chatgpt','gpt-','codex','sora'],'OpenAI develops frontier AI models and products, including the GPT, ChatGPT and Codex families. This page follows its model releases, agent products, partnerships, business moves, evaluations and safety record.'),
@@ -349,6 +351,7 @@ def load_stories():
     for p in sorted(RAW.glob('*.json')):
         data=json.loads(p.read_text()); seen_at=data.get('generated_at','')
         for raw in data.get('items',[]):
+            if raw.get('id') in EDITORIAL_EXCLUSIONS: continue
             x=dict(raw); key=x.get('id') or re.sub(r'\W+',' ',x.get('title','').lower()).strip()
             if key not in rows:
                 x['first_seen']=seen_at; x['last_seen']=seen_at; rows[key]=x
@@ -759,7 +762,7 @@ def build_daily():
         for raw in data.get('items',[]):
             x=dict(raw); key=x.get('id')
             if not key: continue
-            if first.get(key)!=day: continue
+            if key in EDITORIAL_EXCLUSIONS or first.get(key)!=day: continue
             rows=days.setdefault(day,{})
             if key not in rows: rows[key]=x
             else:

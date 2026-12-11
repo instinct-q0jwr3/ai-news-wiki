@@ -1,6 +1,6 @@
 # JPMorgan Chase is in talks with AI companies about setting up integrations that let agents use customers' Chase cards to make purchases on their behalf
 
-_type: news-summary · created: 2026-12-07 · updated: 2026-12-10 · confidence: high_
+_type: news-summary · created: 2026-12-07 · updated: 2026-12-11 · confidence: high_
 
 `techmeme` `agentic-systems`
 

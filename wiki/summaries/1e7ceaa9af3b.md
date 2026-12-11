@@ -1,6 +1,6 @@
 # AI lab and NSA cryptography concerns are legitimate, but restrictions could be catastrophic for public research and would let the NSA achieve a long-held goal
 
-_type: news-summary · created: 2026-12-09 · updated: 2026-12-10 · confidence: high_
+_type: news-summary · created: 2026-12-09 · updated: 2026-12-11 · confidence: high_
 
 `techmeme`
 

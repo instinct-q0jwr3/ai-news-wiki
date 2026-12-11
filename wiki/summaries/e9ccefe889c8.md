@@ -1,6 +1,6 @@
 # AWS Context is now generally available
 
-_type: news-summary · created: 2026-12-02 · updated: 2026-12-10 · confidence: high_
+_type: news-summary · created: 2026-12-02 · updated: 2026-12-11 · confidence: high_
 
 `tldr-ai` `amazon`
 

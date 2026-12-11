@@ -1,6 +1,6 @@
 # Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement
 
-_type: news-summary · created: 2026-12-10 · updated: 2026-12-10 · confidence: high_
+_type: news-summary · created: 2026-12-10 · updated: 2026-12-11 · confidence: high_
 
 `hacker-news` `google`
 

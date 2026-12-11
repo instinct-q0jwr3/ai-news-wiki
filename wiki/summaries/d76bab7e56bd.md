@@ -1,6 +1,6 @@
 # Memo: ByteDance CEO Rubo Liang takes direct control of AI unit Seed, as the company tries to catch up to DeepSeek after ByteDance's founder forbade distillation
 
-_type: news-summary · created: 2026-12-08 · updated: 2026-12-10 · confidence: high_
+_type: news-summary · created: 2026-12-08 · updated: 2026-12-11 · confidence: high_
 
 `techmeme` `deepseek`
 

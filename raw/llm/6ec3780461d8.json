@@ -1,0 +1,10 @@
+{
+ "id": "6ec3780461d8",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "In a published evaluation, an internal base model produced unreadable text before submitting its answer to a physics problem. Anthropic reported that the recording did not establish that the text encoded a meaningful message. A single transcript does not show that the model created a language or concealed actual reasoning.",
+ "highlights": [
+  "An Anthropic evaluation recorded unreadable text in one model transcript"
+ ],
+ "supplemental_reading": true
+}

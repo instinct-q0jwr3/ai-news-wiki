@@ -1,6 +1,6 @@
 # Meaningful Human-in-the-Loop Checking of GenAI Synthesis for Restricted Languages
 
-_type: news-summary · created: 2026-11-26 · updated: 2026-12-10 · confidence: high_
+_type: news-summary · created: 2026-11-26 · updated: 2026-12-11 · confidence: high_
 
 `lobsters`
 

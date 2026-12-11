@@ -1,6 +1,6 @@
 # AI agent Instinct launches its own app and expands to Android; CEO says it will stay free as costs fall, and its deals could take up to 20%-30% per transaction
 
-_type: news-summary · created: 2026-12-10 · updated: 2026-12-10 · confidence: high_
+_type: news-summary · created: 2026-12-10 · updated: 2026-12-11 · confidence: high_
 
 `techmeme` `apple` `agentic-systems`
 

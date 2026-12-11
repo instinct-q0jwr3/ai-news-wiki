@@ -1,6 +1,6 @@
 # Google
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-10 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-11 · confidence: medium_
 
 `entity` `google` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Google builds AI across Google DeepMind, Gemini and its consumer and cloud produ
 
 ## Timeline
 
+- **2026-12-11** - TechCrunch reports that Jeff Klingner resigned after 14 years at Google. In his public letter he cited the pace of frontier AI development and the company’s shift in policy on military AI. The article attributes those concerns to Klingner. ([Google engineer Jeff Klingner resigns over AI safety concerns](../summaries/43e1a0803ef8.md) · [Google](../entities/google.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
 - **2026-12-10** - Google announces Gemini Transcribe 1 for batch audio and Transcribe Live 1 for streaming, available through Gemini API and AI Studio. Google lists 88 languages for Live. X (from Grok Bot) flagged the launch; Google’s announcement confirms it. ([Gemini Transcribe 1](../summaries/415dafe27f00.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-10** - Cekura’s founder presents CK-EQ, a benchmark intended to assess how voice AI handles emotional context. The launch post is from the benchmark vendor, not an independent validation of emotional understanding. ([Show HN: Cekura – Benchmarking emotional intelligence in voice AI](../summaries/543c1ea6e8fa.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))
 - **2026-12-10** - TechCrunch reports that the bankrupt chatbot company is putting data from 21 million US accounts up for auction, including conversations and account metadata. The reported bid does not mean the sale has closed. ([‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’](../summaries/5adb12a7eb3c.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Meta](../entities/meta.md) · [Google Gemini](../entities/gemini.md))
