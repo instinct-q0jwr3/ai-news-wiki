@@ -21,7 +21,8 @@
   "Thursday's evening pass adds 30 entries, led by AlphaFold Kinome, UK AISI draft practices, Tinker Serving and Time's selection of Dario Amodei.",
   "The overnight pass adds 17 stories, including Gemini Transcribe, Claude Duet, a new round for Rogo and reporting on the Character.AI data auction.",
   "The December 11 updates include Gemini Transcribe and Claude Duet overnight, then Anthropic’s safety assessments, a Texas grid delay and comparisons of the same AI model across API providers.",
-  "The December 11 updates include Gemini Transcribe and Claude Duet overnight, Anthropic’s risk assessment in the morning, and midday reporting on OpenAI’s Shanghai subsidiary and Uber’s internal app platform."
+  "The December 11 updates include Gemini Transcribe and Claude Duet overnight, Anthropic’s risk assessment in the morning, and midday reporting on OpenAI’s Shanghai subsidiary and Uber’s internal app platform.",
+  "The December 11 coverage includes Anthropic’s risk update and OpenAI’s Shanghai subsidiary. The evening adds TensorFlow’s move to maintenance, a split in data center decisions, DeepMind’s grid simulations and GitHub’s update on its May incident."
  ],
  "sections": [
   {
@@ -999,6 +1000,61 @@
   {
    "title": "Friday midday: X (from Grok Bot): House funding text and bankruptcy context",
    "intro": "The [U.S. House amendment](https://www.congress.gov/119/bills/hres1689/BILLS-119hres1689eh.htm) puts $2 billion toward Defense Department cybersecurity and AI. [Politico](https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043) reports that lawmakers want it to support the NSA after encryption briefings; the text does not specifically earmark the money for the NSA and the measure is not law. Separately, the [North Carolina attorney general](https://ncdoj.gov/attorney-general-jeff-jackson-takes-action-to-protect-kids-data-in-character-ai-bankruptcy/) says 42 attorneys general objected to the proposed Character.AI data sale in bankruptcy court.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  },
+  {
+   "title": "Friday evening: Data centers and frameworks at a turning point",
+   "intro": "Nscale pauses construction while seeking financing, SpaceX’s Arizona site clears a zoning vote, and TensorFlow shifts to maintenance. A guest essay explores high-growth revenue scenarios, not a forecast.",
+   "stories": [
+    "fa840130003d",
+    "1db23c60a229",
+    "f019ada4bb26",
+    "295fd824b04d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday evening: Browser tools, RCS and open training data",
+   "intro": "Perplexity adds rendered-page reading, TechCrunch reports Instinct’s RCS integration, and new material covers Qwen-SVG, Nemotron datasets and verifiable badges.",
+   "stories": [
+    "9d8c3c316fa9",
+    "3df67104eb19",
+    "d31ef4c429ab",
+    "0c4edefdfc47",
+    "2f488338f0eb"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday evening: Limits, access and the work of building with AI",
+   "intro": "A [House proposal](https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use) raises questions about distributing some high-end open-weight models. An open letter calls for guarded access for cryptography researchers. Essays, community posts and project notes examine how developers and researchers work with AI.",
+   "stories": [
+    "8b3cc13f7200",
+    "3c6cbfbc9260",
+    "434b20fa08f0",
+    "7aca28a2a151",
+    "2bcb4dffb10b",
+    "7f9a5fa40c08",
+    "2847ccfc85b8",
+    "b58176bd871d",
+    "98a8a054c412",
+    "839ece376b2f",
+    "1dfbbd644d24"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday evening: X (from Grok Bot): grid experiments, podcasts and merchandise",
+   "intro": "[DeepMind](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/) reports millisecond results for relieving congestion in grid simulations, not a live deployment. Inside Anthropic debuted with [Jack Clark’s onboarding talk](https://www.anthropic.com/podcast/welcome-to-anthropic) and an [episode on AI in science](https://www.anthropic.com/podcast/what-could-ai-help-us-discover). [OpenAI’s release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) describe a US rollout for merchandise made from eligible new ChatGPT images, with Fourthwall handling checkout, production and shipping.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  },
+  {
+   "title": "Friday evening: X (from Grok Bot): agent safeguards, breach scope and model access",
+   "intro": "[Australia and partners](https://www.cyber.gov.au/news/updated-joint-guidance-on-careful-adoption-of-agentic-ai-services) updated guidance for secure adoption of AI agents. [GitHub](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) says about 4,300 of its own repositories were copied in May; some held limited customer-provided information. It found no evidence of access to customer repositories. [Axios](https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance) reports talks about tighter U.S. oversight of frontier labs, not an adopted policy. [Crypto Briefing](https://cryptobriefing.com/chinese-ai-labs-delay-open-weights-licenses/) reports on delays in releasing weights and tighter terms at several Chinese labs.",
    "stories": [],
    "concepts": [],
    "verified_source_notes": true

@@ -1,0 +1,9 @@
+{
+ "id": "f019ada4bb26",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The Register reports that new feature development is winding down. TensorFlow is not being switched off: the project says it will address critical bugs and update dependencies, and recommends alternatives such as Keras 3, JAX and TorchTPU for new work.",
+ "highlights": [
+  "TensorFlow moves to maintenance with version 2.22"
+ ]
+}

@@ -2,7 +2,7 @@
 
 _type: news-summary · created: 2026-12-11 · updated: 2026-12-11 · confidence: high_
 
-`techmeme` `google` `amazon` `compute-buildout`
+`techmeme` `google` `microsoft` `amazon` `compute-buildout`
 
 ## Summary
 
@@ -20,4 +20,4 @@ _The original source is behind a paywall._
 
 ## Related pages
 
-[Google](../entities/google.md) · [Amazon](../entities/amazon.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md)
+[Google](../entities/google.md) · [Microsoft](../entities/microsoft.md) · [Amazon](../entities/amazon.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md)

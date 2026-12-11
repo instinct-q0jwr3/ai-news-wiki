@@ -1,53 +1,155 @@
 {
- "generated_at": "2026-12-11T11:21:45+00:00",
+ "generated_at": "2026-12-11T17:25:06+00:00",
  "stories": [
   {
-   "id": "abf02e5c20c1",
-   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "id": "8b3cc13f7200",
+   "title": "A U.S. proposal to trace some open-model downloads",
    "source": "Hacker News",
-   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
   },
   {
-   "id": "ce18ae19c830",
-   "title": "A satire about running open-weight AI at home",
+   "id": "7f9a5fa40c08",
+   "title": "OpenFace describes a volunteer archive of open models",
    "source": "Hacker News",
-   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
+   "url": "https://openface.co/"
   },
   {
-   "id": "8926862d0ac0",
-   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+   "id": "2847ccfc85b8",
+   "title": "A user reports that Claude stopped a book-related task",
    "source": "Hacker News",
-   "url": "https://twitter.com/echinaceous/status/2130878499208724658"
+   "url": "https://twitter.com/jcenters/status/2131159012800626885"
   },
   {
-   "id": "144d7476ad7c",
-   "title": "Pixel art games with AI still need art direction",
+   "id": "b58176bd871d",
+   "title": "Hacker News readers suggest books for learning AI",
    "source": "Hacker News",
-   "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai"
+   "url": "https://news.ycombinator.com/item?id=50854831"
   },
   {
-   "id": "817acb9b4c66",
-   "title": "Character.ai to sell 21M chat histories in bankruptcy",
-   "source": "Hacker News",
-   "url": "https://www.techspot.com/news/114731-42-state-attorneys-general-move-block-characterai-sale.html"
+   "id": "43e1a0803ef8",
+   "title": "Google engineer Jeff Klingner resigns over AI safety concerns",
+   "source": "Techmeme",
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
   },
   {
-   "id": "7c1f3afd5bea",
-   "title": "A June analysis of Tensordyne’s logarithmic AI arithmetic",
-   "source": "Hacker News",
-   "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more"
+   "id": "7aca28a2a151",
+   "title": "An essay extends the Bitter Lesson to AI research",
+   "source": "TLDR AI",
+   "url": "https://divagr.com/blog/on-a-second-order-bitter-lesson-gemini-4-neon-and-the-inklings-of-rsi"
   },
   {
-   "id": "25486b67c371",
-   "title": "An AEI essay critiques Leopold Aschenbrenner’s vision of AI abundance",
+   "id": "415dafe27f00",
+   "title": "Gemini Transcribe 1",
    "source": "Hacker News",
-   "url": "https://www.aei.org/commentary/the-ai-futurist-who-sells-a-singularity-few-would-want/"
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
   },
   {
-   "id": "bfa9bce2f8bc",
-   "title": "Sharp Tech introduces video episodes",
-   "source": "Stratechery",
-   "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/"
+   "id": "d31ef4c429ab",
+   "title": "Qwen-SVG uses code to represent vision, text and audio",
+   "source": "TLDR AI",
+   "url": "https://github.com/QwenLM/Qwen-SVG"
+  },
+  {
+   "id": "34760e5b0bd0",
+   "title": "AI R&D Risk Update: December 2026",
+   "source": "TLDR AI",
+   "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf"
+  },
+  {
+   "id": "3df67104eb19",
+   "title": "TechCrunch reports Instinct support for RCS on Google Messages",
+   "source": "TLDR AI",
+   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+  },
+  {
+   "id": "01f298bc5c9f",
+   "title": "Pretraining data can play a large role in misalignment",
+   "source": "Hacker News",
+   "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+  },
+  {
+   "id": "3c6cbfbc9260",
+   "title": "Cryptography researchers call for guarded model access",
+   "source": "Lobsters",
+   "url": "https://cryptography-letter.ai/"
+  },
+  {
+   "id": "98a8a054c412",
+   "title": "A New York Times headline cites Australian concern about cyberattacks and AI",
+   "source": "Techmeme",
+   "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html"
+  },
+  {
+   "id": "1dfbbd644d24",
+   "title": "CTech reports Salesforce acquisition talks for Noma Security",
+   "source": "Techmeme",
+   "url": "https://www.calcalistech.com/ctechnews/article/ankmtuatz"
+  },
+  {
+   "id": "1db23c60a229",
+   "title": "SpaceX’s Arizona data center advances past a zoning vote",
+   "source": "TLDR AI",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife"
+  },
+  {
+   "id": "839ece376b2f",
+   "title": "Business Insider reports backlash to the Perfect shopping app",
+   "source": "Techmeme",
+   "url": "https://www.businessinsider.com/ai-shopping-app-perfect-sparks-online-hate-tech-investors-defend-2026-12"
+  },
+  {
+   "id": "fa840130003d",
+   "title": "Nscale winds down work temporarily at its West Virginia site",
+   "source": "TLDR AI",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+  },
+  {
+   "id": "295fd824b04d",
+   "title": "A guest essay models AI revenue if growth does not slow",
+   "source": "TLDR AI",
+   "url": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth"
+  },
+  {
+   "id": "9d8c3c316fa9",
+   "title": "Perplexity adds browser reading to its Agent API",
+   "source": "TLDR AI",
+   "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
+  },
+  {
+   "id": "434b20fa08f0",
+   "title": "AI Futures discusses a delay before labs use their own frontier models",
+   "source": "TLDR AI",
+   "url": "https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal"
+  },
+  {
+   "id": "2bcb4dffb10b",
+   "title": "An engineer reflects on adapting to agentic development",
+   "source": "TLDR AI",
+   "url": "https://yehudacohen.substack.com/p/on-trying-to-outrun-ai"
+  },
+  {
+   "id": "a75917cb9bdc",
+   "title": "Anthropic updates its assessments of automated AI research and misalignment",
+   "source": "Hacker News",
+   "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  {
+   "id": "2febccc075fc",
+   "title": "Bloomberg reports local opposition to India’s data center buildout",
+   "source": "Techmeme",
+   "url": "https://www.bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant"
+  },
+  {
+   "id": "2f488338f0eb",
+   "title": "A practical look at making signed OpenBadges",
+   "source": "Terence Eden",
+   "url": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/"
+  },
+  {
+   "id": "f019ada4bb26",
+   "title": "TensorFlow moves to maintenance with version 2.22",
+   "source": "Techmeme",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937"
   },
   {
    "id": "65b70a073b14",
@@ -56,10 +158,10 @@
    "url": "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/"
   },
   {
-   "id": "2febccc075fc",
-   "title": "Bloomberg reports local opposition to India’s data center buildout",
-   "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant"
+   "id": "0c4edefdfc47",
+   "title": "Nvidia documents released datasets behind Nemotron",
+   "source": "TLDR AI",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
   }
  ]
 }
