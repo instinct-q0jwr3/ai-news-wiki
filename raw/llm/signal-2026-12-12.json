@@ -1,0 +1,39 @@
+{
+ "id": "signal-2026-12-12",
+ "date": "2026-12-12",
+ "created": "2026-12-12",
+ "status": "provisional",
+ "reserve": "c9da1743795c",
+ "picks": [
+  {
+   "id": "1a7892e91015",
+   "front": "Models",
+   "source": "openai.com",
+   "why": "Read the official account of native audio and video understanding and the rollout."
+  },
+  {
+   "id": "056c596a1f2c",
+   "front": "Evaluation",
+   "source": "artificialanalysis.ai",
+   "why": "A separate benchmark measures accuracy and task cost rather than relying on launch claims."
+  },
+  {
+   "id": "6c141aaf510d",
+   "front": "Products",
+   "source": "9to5mac.com",
+   "why": "The report separates Persistent in Codex and the API from the broader Astra rollout."
+  },
+  {
+   "id": "89475773b083",
+   "front": "Research",
+   "source": "arxiv.org",
+   "why": "The preprint tests a different approach to fine-tuning models."
+  },
+  {
+   "id": "b5ab632a584b",
+   "front": "Tools",
+   "source": "github.com",
+   "why": "The project uses an on-device model for multilingual proofreading."
+  }
+ ]
+}

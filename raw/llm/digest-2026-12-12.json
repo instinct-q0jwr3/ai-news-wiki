@@ -1,0 +1,57 @@
+{
+ "id": "digest-2026-12-12",
+ "schema": 3,
+ "model": "agent-pass",
+ "lead": [
+  "OpenAI’s December 11 release of GPT-6.3 Astra leads this pass, alongside independent benchmark results, a long-horizon agent test from Meta and California’s executive order."
+ ],
+ "sections": [
+  {
+   "title": "GPT-6.3 Astra arrives with audio and video understanding",
+   "intro": "OpenAI announced Astra on December 11. Persistent mode and the independent evaluations tell different parts of the story: more time helps some tasks and can cost more.",
+   "stories": [
+    "1a7892e91015",
+    "056c596a1f2c",
+    "6c141aaf510d",
+    "3ddc3afd5b23"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Policy proposals, incident response and reported company plans",
+   "intro": "Maryland declared an emergency after reported cyber incidents. The U.S. funding text and the proposal for an industry-funded AI safety institute should not be read as enacted policy.",
+   "stories": [
+    "f270460e94fe",
+    "accdaf71947b",
+    "c3b7bfaec260",
+    "aa8b44c0a6c0",
+    "9424f865c5c3",
+    "d15a50a610c7",
+    "661b50fa9bc3"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Research, tooling and the economics of AI",
+   "intro": "A preprint tests another approach to fine-tuning, Google changes a cache-write rate, and articles and discussions examine local proofreading, agent-written code and who benefits from automation.",
+   "stories": [
+    "89475773b083",
+    "1b839a9eda9d",
+    "b5ab632a584b",
+    "c9da1743795c",
+    "551b1bfc12e2",
+    "5799c0f2f57a",
+    "3af49a025eac",
+    "e08bc3cd6501"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot): tests, music and California’s order",
+   "intro": "[Arena WebDev](https://arena.ai/leaderboard/code/webdev) put Astra at 1,829 in its December 11 snapshot. [Meta’s PSIVal](https://research.meta.ai/blog/psival) simulates weeks or months of personal-agent tasks; the best Muse variant it tested passed 27.6 percent. [ACE Music V1 Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) makes weights available for local song generation. [California’s executive order](https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/) directs agencies to prepare risk guidance and update state encryption, without enacting proposed developer caps.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  }
+ ]
+}

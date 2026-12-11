@@ -1,17 +1,11 @@
 {
- "generated_at": "2026-12-11T17:25:06+00:00",
+ "generated_at": "2026-12-11T23:25:31+00:00",
  "stories": [
   {
-   "id": "8b3cc13f7200",
-   "title": "A U.S. proposal to trace some open-model downloads",
+   "id": "1a7892e91015",
+   "title": "OpenAI launches GPT-6.3 Astra",
    "source": "Hacker News",
-   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
-  },
-  {
-   "id": "7f9a5fa40c08",
-   "title": "OpenFace describes a volunteer archive of open models",
-   "source": "Hacker News",
-   "url": "https://openface.co/"
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
   },
   {
    "id": "2847ccfc85b8",
@@ -20,148 +14,148 @@
    "url": "https://twitter.com/jcenters/status/2131159012800626885"
   },
   {
-   "id": "b58176bd871d",
-   "title": "Hacker News readers suggest books for learning AI",
+   "id": "89475773b083",
+   "title": "A study tests evolution strategies for model fine-tuning",
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50854831"
+   "url": "https://arxiv.org/abs/2509.24372"
   },
   {
-   "id": "43e1a0803ef8",
-   "title": "Google engineer Jeff Klingner resigns over AI safety concerns",
-   "source": "Techmeme",
-   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
-  },
-  {
-   "id": "7aca28a2a151",
-   "title": "An essay extends the Bitter Lesson to AI research",
-   "source": "TLDR AI",
-   "url": "https://divagr.com/blog/on-a-second-order-bitter-lesson-gemini-4-neon-and-the-inklings-of-rsi"
-  },
-  {
-   "id": "415dafe27f00",
-   "title": "Gemini Transcribe 1",
+   "id": "056c596a1f2c",
+   "title": "Artificial Analysis ranks GPT-6.3 Astra second on its index",
    "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
   },
   {
-   "id": "d31ef4c429ab",
-   "title": "Qwen-SVG uses code to represent vision, text and audio",
-   "source": "TLDR AI",
-   "url": "https://github.com/QwenLM/Qwen-SVG"
-  },
-  {
-   "id": "34760e5b0bd0",
-   "title": "AI R&D Risk Update: December 2026",
-   "source": "TLDR AI",
-   "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf"
-  },
-  {
-   "id": "3df67104eb19",
-   "title": "TechCrunch reports Instinct support for RCS on Google Messages",
-   "source": "TLDR AI",
-   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
-  },
-  {
-   "id": "01f298bc5c9f",
-   "title": "Pretraining data can play a large role in misalignment",
+   "id": "1b839a9eda9d",
+   "title": "Google announces a Gemini 4 cache-write pricing change",
    "source": "Hacker News",
-   "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+   "url": "https://aistudio.google.com/docs/changelog"
   },
   {
-   "id": "3c6cbfbc9260",
-   "title": "Cryptography researchers call for guarded model access",
-   "source": "Lobsters",
-   "url": "https://cryptography-letter.ai/"
-  },
-  {
-   "id": "98a8a054c412",
-   "title": "A New York Times headline cites Australian concern about cyberattacks and AI",
-   "source": "Techmeme",
-   "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html"
-  },
-  {
-   "id": "1dfbbd644d24",
-   "title": "CTech reports Salesforce acquisition talks for Noma Security",
-   "source": "Techmeme",
-   "url": "https://www.calcalistech.com/ctechnews/article/ankmtuatz"
-  },
-  {
-   "id": "1db23c60a229",
-   "title": "SpaceX’s Arizona data center advances past a zoning vote",
-   "source": "TLDR AI",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife"
-  },
-  {
-   "id": "839ece376b2f",
-   "title": "Business Insider reports backlash to the Perfect shopping app",
-   "source": "Techmeme",
-   "url": "https://www.businessinsider.com/ai-shopping-app-perfect-sparks-online-hate-tech-investors-defend-2026-12"
-  },
-  {
-   "id": "fa840130003d",
-   "title": "Nscale winds down work temporarily at its West Virginia site",
-   "source": "TLDR AI",
-   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
-  },
-  {
-   "id": "295fd824b04d",
-   "title": "A guest essay models AI revenue if growth does not slow",
-   "source": "TLDR AI",
-   "url": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth"
-  },
-  {
-   "id": "9d8c3c316fa9",
-   "title": "Perplexity adds browser reading to its Agent API",
-   "source": "TLDR AI",
-   "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
-  },
-  {
-   "id": "434b20fa08f0",
-   "title": "AI Futures discusses a delay before labs use their own frontier models",
-   "source": "TLDR AI",
-   "url": "https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal"
-  },
-  {
-   "id": "2bcb4dffb10b",
-   "title": "An engineer reflects on adapting to agentic development",
-   "source": "TLDR AI",
-   "url": "https://yehudacohen.substack.com/p/on-trying-to-outrun-ai"
-  },
-  {
-   "id": "a75917cb9bdc",
-   "title": "Anthropic updates its assessments of automated AI research and misalignment",
+   "id": "ddf3853723dc",
+   "title": "Tell HN: Stripe closed our account, keeping $226k we added to Global Payouts",
    "source": "Hacker News",
-   "url": "https://www.anthropic.com/news/risk-report-updates"
+   "url": "https://news.ycombinator.com/item?id=50855370"
   },
   {
-   "id": "2febccc075fc",
-   "title": "Bloomberg reports local opposition to India’s data center buildout",
+   "id": "f270460e94fe",
+   "title": "Maryland declares emergency after reported cyber incidents",
+   "source": "Hacker News",
+   "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292"
+  },
+  {
+   "id": "c9da1743795c",
+   "title": "An essay argues developers still need to understand generated code",
+   "source": "Hacker News",
+   "url": "https://wasp.sh/blog/2026/12/03/should-you-read-ai-code"
+  },
+  {
+   "id": "b5ab632a584b",
+   "title": "Relecture presents local multilingual proofreading",
+   "source": "Hacker News",
+   "url": "https://github.com/arnaudsm/Relecture"
+  },
+  {
+   "id": "551b1bfc12e2",
+   "title": "The Guardian examines AI and income inequality",
+   "source": "Hacker News",
+   "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy"
+  },
+  {
+   "id": "5799c0f2f57a",
+   "title": "The Bulwark discusses competing ideas of AI welfare",
+   "source": "Hacker News",
+   "url": "https://www.thebulwark.com/p/the-shrimp-maximizer-problem-effective-altruism-ai"
+  },
+  {
+   "id": "9424f865c5c3",
+   "title": "Business Insider reports OpenAI is eyeing a 2027 listing",
+   "source": "Hacker News",
+   "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12"
+  },
+  {
+   "id": "3af49a025eac",
+   "title": "Hacker News discusses a software-factory subscription",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50859956"
+  },
+  {
+   "id": "accdaf71947b",
+   "title": "Reuters reports a proposal to change who appoints the Copyright Office director",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant"
+   "url": "https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/"
   },
   {
-   "id": "2f488338f0eb",
-   "title": "A practical look at making signed OpenBadges",
-   "source": "Terence Eden",
-   "url": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/"
-  },
-  {
-   "id": "f019ada4bb26",
-   "title": "TensorFlow moves to maintenance with version 2.22",
+   "id": "6209b925fc59",
+   "title": "Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task",
    "source": "Techmeme",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937"
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
   },
   {
-   "id": "65b70a073b14",
-   "title": "OpenAI establishes a supply-chain subsidiary in Shanghai",
+   "id": "3ddc3afd5b23",
+   "title": "Astra’s standard rates stay the same, with a long-context tier",
    "source": "Techmeme",
-   "url": "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/"
+   "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
   },
   {
-   "id": "0c4edefdfc47",
-   "title": "Nvidia documents released datasets behind Nemotron",
-   "source": "TLDR AI",
-   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+   "id": "c3b7bfaec260",
+   "title": "Politico reports a proposal for an industry-funded AI safety institute",
+   "source": "Techmeme",
+   "url": "https://www.politico.com/news/2026/12/11/white-house-weighs-ai-safety-01207240"
+  },
+  {
+   "id": "661b50fa9bc3",
+   "title": "Scientific American covers the cryptography researchers’ letter",
+   "source": "Techmeme",
+   "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/"
+  },
+  {
+   "id": "9e3da324d10d",
+   "title": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement",
+   "source": "Techmeme",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+  },
+  {
+   "id": "e08bc3cd6501",
+   "title": "Stratechery’s weekly roundup covers Apple, apps and AI",
+   "source": "Stratechery",
+   "url": "https://stratechery.com/2026/apple-apps-and-ai/"
+  },
+  {
+   "id": "6c141aaf510d",
+   "title": "OpenAI adds Persistent mode to Codex and the Responses API",
+   "source": "Techmeme",
+   "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
+  },
+  {
+   "id": "139f786f17bd",
+   "title": "Anthropic study that includes \"Model 7\" data: absent more pacing, AI will likely far surpass the best humans at most cognitive tasks by the end of 2028",
+   "source": "Techmeme",
+   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+  },
+  {
+   "id": "d15a50a610c7",
+   "title": "Axios reports an Anthropic co-founder’s share donation pledge",
+   "source": "Techmeme",
+   "url": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts"
+  },
+  {
+   "id": "aa8b44c0a6c0",
+   "title": "Politico reports on proposed U.S. defense funding for AI and cybersecurity",
+   "source": "Techmeme",
+   "url": "https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043"
+  },
+  {
+   "id": "1c9b7330e3f5",
+   "title": "OpenAI is telling people in the IPO industry that it is optimistic it can go public in H1 2027, using Anthropic's market cap as a \"comparable\"",
+   "source": "Techmeme",
+   "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12"
+  },
+  {
+   "id": "a32eb64fe450",
+   "title": "Maryland Governor Wes Moore declares a state of emergency, saying a \"coordinated, AI driven\" cyberattack had caused outages in its unemployment benefits system",
+   "source": "Techmeme",
+   "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html?unlocked_article_code=1.XFE.f0pE.HMkkMHHJzV-A&smid=url-share"
   }
  ]
 }

@@ -150,5 +150,27 @@
    "front": "Ciencia",
    "why": "Una entrevista de Latent Space en la que el CEO de Octant sostiene que los LLM pueden aprender el método científico antes que la biología; se leyeron las notas del episodio y las afirmaciones son del invitado."
   }
+ },
+ "2026-12-12": {
+  "1a7892e91015": {
+   "title": "OpenAI lanza GPT-6.3 Astra",
+   "why": "Lee el anuncio oficial sobre la comprensión de audio y vídeo y el despliegue."
+  },
+  "056c596a1f2c": {
+   "title": "Artificial Analysis sitúa GPT-6.3 Astra segundo en su índice",
+   "why": "Una prueba separada mide la precisión y el coste por tarea frente a las afirmaciones del lanzamiento."
+  },
+  "6c141aaf510d": {
+   "title": "OpenAI añade el modo Persistent a Codex y a la API Responses",
+   "why": "El artículo distingue Persistent en Codex y la API del despliegue general de Astra."
+  },
+  "89475773b083": {
+   "title": "Un estudio prueba estrategias evolutivas para ajustar modelos",
+   "why": "El preprint prueba otra forma de ajustar modelos."
+  },
+  "b5ab632a584b": {
+   "title": "Relecture presenta corrección gramatical multilingüe local",
+   "why": "El proyecto usa un modelo en el dispositivo para corregir textos en varios idiomas."
+  }
  }
 }

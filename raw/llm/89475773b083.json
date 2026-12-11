@@ -1,0 +1,9 @@
+{
+ "id": "89475773b083",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The arXiv paper reports full-parameter fine-tuning of billion-parameter language models using evolution strategies. Its experiments show an alternative in tested settings, not a universal replacement for reinforcement learning.",
+ "highlights": [
+  "A study tests evolution strategies for model fine-tuning"
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "id": "3ddc3afd5b23",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "VentureBeat reports that GPT-6.3 Astra retains standard rates of $8 per million input tokens and $40 per million output tokens. OpenAI’s API documentation lists $16 and $60 respectively for the whole request above 272,000 input tokens.",
+ "highlights": [
+  "Astra’s standard rates stay the same, with a long-context tier"
+ ]
+}

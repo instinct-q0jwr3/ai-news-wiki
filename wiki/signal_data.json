@@ -4026,9 +4026,65 @@
    }
   ],
   "reserve": "04ef1578927c",
-  "status": "provisional",
+  "status": "final",
   "thin": 3,
   "total": 51,
   "unreadable": 7
+ },
+ "2026-12-12": {
+  "ok": 12,
+  "paywall": 0,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Models",
+    "id": "1a7892e91015",
+    "minutes": 16,
+    "source": "openai.com",
+    "title": "OpenAI launches GPT-6.3 Astra",
+    "why": "Read the official account of native audio and video understanding and the rollout."
+   },
+   {
+    "cat": "ok",
+    "front": "Evaluation",
+    "id": "056c596a1f2c",
+    "minutes": 4,
+    "source": "artificialanalysis.ai",
+    "title": "Artificial Analysis ranks GPT-6.3 Astra second on its index",
+    "why": "A separate benchmark measures accuracy and task cost rather than relying on launch claims."
+   },
+   {
+    "cat": "ok",
+    "front": "Products",
+    "id": "6c141aaf510d",
+    "minutes": 4,
+    "source": "9to5mac.com",
+    "title": "OpenAI adds Persistent mode to Codex and the Responses API",
+    "why": "The report separates Persistent in Codex and the API from the broader Astra rollout."
+   },
+   {
+    "cat": "ok",
+    "front": "Research",
+    "id": "89475773b083",
+    "minutes": 1,
+    "source": "arxiv.org",
+    "title": "A study tests evolution strategies for model fine-tuning",
+    "why": "The preprint tests a different approach to fine-tuning models."
+   },
+   {
+    "cat": "ok",
+    "front": "Tools",
+    "id": "b5ab632a584b",
+    "minutes": 1,
+    "source": "github.com",
+    "title": "Relecture presents local multilingual proofreading",
+    "why": "The project uses an on-device model for multilingual proofreading."
+   }
+  ],
+  "reserve": "c9da1743795c",
+  "status": "provisional",
+  "thin": 2,
+  "total": 19,
+  "unreadable": 5
  }
 }
