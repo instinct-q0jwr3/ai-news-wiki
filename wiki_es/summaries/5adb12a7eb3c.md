@@ -1,13 +1,13 @@
-<!-- en-sha: f1df48a4d7 -->
+<!-- en-sha: 06b078cf9d -->
 # Los datos de Character.AI salen a subasta concursal
 
-_type: news-summary · created: 2026-12-10 · updated: 2026-12-10 · confidence: high_
+_type: news-summary · created: 2026-12-10 · updated: 2026-12-11 · confidence: high_
 
 `daring-fireball` `openai` `anthropic` `google` `meta` `gemini`
 
 ## Resumen
 
-TechCrunch informa de que la empresa en quiebra subasta datos de 21 millones de cuentas estadounidenses, incluidas conversaciones y metadatos de las cuentas. La oferta publicada no significa que la venta se haya cerrado.
+TechCrunch informa de que la empresa en quiebra puso a subasta datos de más de 21 millones de cuentas estadounidenses, incluidos chats privados. La fiscalía general de Carolina del Norte dice que 42 fiscales generales presentaron una objeción ante el tribunal de quiebras. Ni la propuesta de venta ni la objeción demuestran que los datos hayan cambiado de manos.
 
 ## Puntos clave
 

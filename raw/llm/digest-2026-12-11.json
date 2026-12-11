@@ -4,7 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
-  "The December 11 updates include Gemini Transcribe and Claude Duet overnight, then Anthropic’s safety assessments, a Texas grid delay and comparisons of the same AI model across API providers."
+  "The December 11 updates include Gemini Transcribe and Claude Duet overnight, Anthropic’s risk assessment in the morning, and midday reporting on OpenAI’s Shanghai subsidiary and Uber’s internal app platform."
  ],
  "sections": [
   {
@@ -76,6 +76,41 @@
   {
    "title": "X (from Grok Bot): SQLite and Linux desktop",
    "intro": "[sqlite-utils 4.3](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/) adds command-line tools for recording, creating and checking database migrations. [Mistral Vibe Desktop](https://docs.mistral.ai/vibe/code/desktop/linux) is available on x86-64 Linux as a Debian package or AppImage; Mistral recommends the Debian package on Ubuntu to keep Chromium’s sandbox enabled.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  },
+  {
+   "title": "Supply chains, infrastructure and chip design",
+   "intro": "Reuters reports a new supply-chain subsidiary for OpenAI in Shanghai. A Bloomberg preview describes opposition to Indian data centers, and a resurfaced June analysis looks at Tensordyne’s choice of arithmetic.",
+   "stories": [
+    "65b70a073b14",
+    "2febccc075fc",
+    "7c1f3afd5bea"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Making games, video and AI futures",
+   "intro": "An art-direction guide, Sharp Tech’s move to video, a critique of a vision of AI abundance and a satire about running models at home.",
+   "stories": [
+    "144d7476ad7c",
+    "bfa9bce2f8bc",
+    "25486b67c371",
+    "ce18ae19c830"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot): internal apps and service updates",
+   "intro": "[Uber Engineering](https://www.uber.com/us/en/blog/ai-vibe-coding/) says employees have created more than 30,000 internal Vibe apps since April, with more than 7,500 used weekly and most builders outside Engineering. [OpenAI](https://status.openai.com/incidents/01M9HNXJMJS7GX6CTBV93TCCWH) marked the incident affecting some Codex and ChatGPT conversations resolved. As checked at midday CET, [HashiCorp](https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W) still listed a full HCP Terraform outage while investigating unauthorized access.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  },
+  {
+   "title": "X (from Grok Bot): House funding text and bankruptcy context",
+   "intro": "The [U.S. House amendment](https://www.congress.gov/119/bills/hres1689/BILLS-119hres1689eh.htm) puts $2 billion toward Defense Department cybersecurity and AI. [Politico](https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043) reports that lawmakers want it to support the NSA after encryption briefings; the text does not specifically earmark the money for the NSA and the measure is not law. Separately, the [North Carolina attorney general](https://ncdoj.gov/attorney-general-jeff-jackson-takes-action-to-protect-kids-data-in-character-ai-bankruptcy/) says 42 attorneys general objected to the proposed Character.AI data sale in bankruptcy court.",
    "stories": [],
    "concepts": [],
    "verified_source_notes": true

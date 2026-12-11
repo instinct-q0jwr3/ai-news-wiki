@@ -2,13 +2,13 @@
  {
   "name": "Hacker News",
   "url": "https://news.ycombinator.com/",
-  "stories": 1855,
+  "stories": 1859,
   "last": "2026-12-11"
  },
  {
   "name": "Techmeme",
   "url": "https://www.techmeme.com/feed.xml",
-  "stories": 1800,
+  "stories": 1802,
   "last": "2026-12-11"
  },
  {
@@ -50,8 +50,8 @@
  {
   "name": "Stratechery",
   "url": "https://stratechery.com/feed/",
-  "stories": 41,
-  "last": "2026-12-10"
+  "stories": 42,
+  "last": "2026-12-11"
  },
  {
   "name": "Marcus on AI",
@@ -78,6 +78,12 @@
   "last": "2026-12-04"
  },
  {
+  "name": "X (from Grok Bot)",
+  "url": "",
+  "stories": 21,
+  "last": "2026-12-11"
+ },
+ {
   "name": "Ed Zitron",
   "url": "https://www.wheresyoured.at/rss/",
   "stories": 20,
@@ -88,12 +94,6 @@
   "url": "https://worksonmymachine.substack.com/feed",
   "stories": 20,
   "last": "2026-09-25"
- },
- {
-  "name": "X (from Grok Bot)",
-  "url": "",
-  "stories": 20,
-  "last": "2026-12-11"
  },
  {
   "name": "Armin Ronacher",

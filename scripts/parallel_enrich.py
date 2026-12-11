@@ -11,6 +11,7 @@ def corpus():
     seen, xs = set(), []
     for s in sorted(glob.glob('raw/snapshots/*.json'), key=os.path.getmtime):
         for i in json.load(open(s))['items']:
+            if i['id'] in D.EDITORIAL_EXCLUSIONS: continue
             if i['id'] not in seen:
                 seen.add(i['id']); xs.append(i)
     return xs

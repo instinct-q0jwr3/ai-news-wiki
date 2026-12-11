@@ -1,4 +1,4 @@
-# ‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’
+# Character.AI user data heads to bankruptcy auction
 
 _type: news-summary · created: 2026-12-10 · updated: 2026-12-11 · confidence: high_
 
@@ -6,7 +6,7 @@ _type: news-summary · created: 2026-12-10 · updated: 2026-12-11 · confidence:
 
 ## Summary
 
-TechCrunch reports that the bankrupt chatbot company is putting data from 21 million US accounts up for auction, including conversations and account metadata. The reported bid does not mean the sale has closed.
+TechCrunch reports that the bankrupt chatbot company put data from more than 21 million US accounts up for auction, including private chats. The North Carolina attorney general says 42 attorneys general filed an objection in bankruptcy court. Neither the proposed sale nor the objection establishes that the data has changed hands.
 
 ## Highlights
 

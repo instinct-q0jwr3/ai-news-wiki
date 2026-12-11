@@ -8,7 +8,7 @@ from editorial_render import complete_excerpt, group_sources
 
 ROOT=Path(__file__).resolve().parents[1]; WIKI=ROOT/'wiki'; RAW=ROOT/'raw'/'snapshots'
 # Keep these feed receipts in snapshots without promoting them into editorial pages.
-EDITORIAL_EXCLUSIONS={'d9f9a014544b', '61c873735de6'}
+EDITORIAL_EXCLUSIONS={'d9f9a014544b', '61c873735de6', 'abf02e5c20c1', '8926862d0ac0', '817acb9b4c66'}
 
 ENTITY_DEFS={
  'openai':('OpenAI','organization',['openai','chatgpt','gpt-','codex','sora'],'OpenAI develops frontier AI models and products, including the GPT, ChatGPT and Codex families. This page follows its model releases, agent products, partnerships, business moves, evaluations and safety record.'),
