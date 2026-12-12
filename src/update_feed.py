@@ -18,6 +18,9 @@ from pathlib import Path
 from typing import Iterable
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+from editorial_safety import safe_receipt
+
 RAW_DIR = ROOT / "raw" / "snapshots"
 DAILY_DIR = ROOT / "wiki" / "daily"
 INDEX = ROOT / "wiki" / "index.md"
@@ -293,7 +296,8 @@ def render_daily(day: str, items: list[dict], generated: str) -> str:
             meta = []
             if source == "Hacker News" and (item.get("score") or item.get("comments")):
                 meta.append(f"{item.get('score', 0)} points, {item.get('comments', 0)} comments")
-            meta.append(f"[Original source]({item['url']})")
+            if item.get("url"):
+                meta.append(f"[Original source]({item['url']})")
             lines.extend(["_" + " \u00b7 ".join(meta) + "_", ""])
         lines.append("")
     return "\n".join(lines).rstrip() + "\n"
@@ -339,7 +343,7 @@ def main() -> int:
         matches = ["tldr ai"] if item.get("source") == "TLDR AI" else ai_matches(item, terms)
         if matches:
             item["ai_matches"] = matches
-            filtered.append(item)
+            filtered.append(safe_receipt(item))
     filtered.sort(key=lambda x: (x["source"], -x.get("score", 0), x["title"].lower()))
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     DAILY_DIR.mkdir(parents=True, exist_ok=True)

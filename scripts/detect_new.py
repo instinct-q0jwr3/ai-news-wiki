@@ -9,12 +9,13 @@ def norm(u):
     query = urlencode([(k,v) for k,v in parse_qsl(p.query) if k in keys])
     return host + path + ('?' + query if query else '')
 os.chdir(sys.argv[1] if len(sys.argv)>1 else '.')
-snaps = sorted(glob.glob('raw/snapshots/*.json'), key=os.path.getmtime)
+snaps = sorted(glob.glob('raw/snapshots/*.json'))
 latest = json.load(open(snaps[-1]))
 seen, seen_url, seen_title = set(), {}, {}
 for s in snaps[:-1]:
     for i in json.load(open(s))['items']:
-        seen.add(i['id']); seen_url[norm(i.get('url'))] = i['id']
+        seen.add(i['id'])
+        if key := norm(i.get('url')): seen_url[key] = i['id']
         seen_title[(i.get('title') or '').strip().lower()] = i['id']
 digested = set()
 for f in glob.glob('raw/llm/digest-*.json') + glob.glob('raw/llm/weekly-*.json'):

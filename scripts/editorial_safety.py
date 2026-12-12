@@ -1,0 +1,36 @@
+"""Reviewed editorial notes for sources whose operational material is withheld."""
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+NOTES = json.loads((ROOT / 'config/editorial-withheld.json').read_text())
+ALIASES = {'a6468e19f82c': '94ceb01449d4'}
+WITHHELD = set(NOTES) | set(ALIASES)
+# Otherwise safe articles can syndicate restricted material in their page bodies.
+CACHE_WITHHELD = WITHHELD | {'489008422033', 'b0c31fca6029'}
+
+
+def safe_receipt(row):
+    """Keep receipt/date membership, not the restricted excerpt or its locator."""
+    sid = row.get('id')
+    if sid not in WITHHELD:
+        return row
+    return {**{k: row[k] for k in ('id', 'source', 'score', 'comments', 'ai_matches') if k in row},
+            'title': NOTES[ALIASES.get(sid, sid)][0], 'url': '', 'summary': ''}
+
+
+def render_reviewed_spanish():
+    """Generate the reviewed ES counterparts without falling back to old translations."""
+    from i18n import stamp
+    headings = {'## Summary': '## Resumen', '## Source': '## Fuente',
+                '## Related pages': '## Páginas relacionadas',
+                'Source link withheld by editorial policy.': 'Enlace original omitido por criterio editorial.',
+                '_No related entity or concept page yet._': '_Aún no hay páginas relacionadas._'}
+    for sid, (title, es_title, prose, es_prose) in NOTES.items():
+        en = ROOT / 'wiki' / 'summaries' / (sid + '.md')
+        es = ROOT / 'wiki_es' / 'summaries' / en.name
+        lines = en.read_text().splitlines()
+        lines[0] = '# ' + es_title
+        lines[lines.index(prose)] = es_prose
+        es.write_text('\n'.join(headings.get(line, line) for line in lines) + '\n')
+        stamp(en)

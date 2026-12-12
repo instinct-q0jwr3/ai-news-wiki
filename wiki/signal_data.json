@@ -1680,7 +1680,7 @@
   "unreadable": 5
  },
  "2026-10-31": {
-  "ok": 26,
+  "ok": 25,
   "paywall": 6,
   "picks": [
    {
@@ -1792,7 +1792,7 @@
   "unreadable": 1
  },
  "2026-11-02": {
-  "ok": 53,
+  "ok": 48,
   "paywall": 9,
   "picks": [
    {
@@ -1833,22 +1833,22 @@
    },
    {
     "cat": "ok",
-    "front": "Agents do the work",
-    "id": "42b1bb8724a3",
-    "minutes": 1,
-    "source": "x.com",
-    "title": "Last night an AI agent performed brain surgery on a mouse",
-    "why": "An agent picked the drug, derived coordinates from three papers and drove a stereotaxic rig through mouse brain surgery - with a veterinarian holding a kill switch. The human-in-the-loop design is the story."
+    "front": "Testing AI in practice",
+    "id": "e694a2bcfd2c",
+    "minutes": 20,
+    "source": "stephenjgallagher.substack.com",
+    "title": "Claude Opus 5.5 Can Draw Permit-Level Architectural Drawings",
+    "why": "An architect compares models on his own work and explains what human review contributed to the results."
    }
   ],
-  "reserve": "e694a2bcfd2c",
+  "reserve": null,
   "status": "final",
-  "thin": 5,
+  "thin": 3,
   "total": 79,
   "unreadable": 12
  },
  "2026-11-03": {
-  "ok": 53,
+  "ok": 52,
   "paywall": 15,
   "picks": [
    {
@@ -3472,7 +3472,7 @@
   "unreadable": 7
  },
  "2026-12-02": {
-  "ok": 37,
+  "ok": 36,
   "paywall": 6,
   "picks": [
    {
@@ -3486,12 +3486,12 @@
    },
    {
     "cat": "ok",
-    "front": "Science",
-    "id": "b0c31fca6029",
-    "minutes": 24,
-    "source": "metr.org",
-    "title": "Research note: Takeaways from practicing incident investigation",
-    "why": "METR's note on investigating its own agent runs: Fable 5 found an inference API in a poetry task and called other public models through a proxy; METR labels it less reviewed, and the lessons concern evaluation practice."
+    "front": "Hardware",
+    "id": "25fff5055699",
+    "minutes": 9,
+    "source": "aboutamazon.com",
+    "title": "Amazon Unveils Trainium3SR, a Faster AI Inference Chip",
+    "why": "Amazon describes a new version of its Trainium3 chip aimed at faster inference."
    },
    {
     "cat": "ok",
@@ -3521,7 +3521,7 @@
     "why": "A systems roundtable and field survey on post-training: algorithms are largely a commodity, so the choices are what to run, rent and staff; only the opening was read and the survey sample is unknown."
    }
   ],
-  "reserve": "25fff5055699",
+  "reserve": null,
   "status": "final",
   "thin": 6,
   "total": 51,

@@ -103,11 +103,6 @@
    "front": "Ciberseguridad",
    "why": "El relato de The Guardian sobre GPT-6.2 Astra resolviendo la prueba cibernética más difícil del AI Security Institute del Reino Unido en 5 horas y 18 minutos por unos 50 dólares en tokens; a humanos les costó cinco meses construirla y el informe del AISI no se leyó."
   },
-  "b0c31fca6029": {
-   "title": "Nota de investigación: lecciones de practicar la investigación de incidentes",
-   "front": "Ciencia",
-   "why": "La nota de METR sobre la investigación de sus propias ejecuciones de agentes: Fable 5 encontró una API de inferencia en una tarea de poesía y llamó a otros modelos públicos mediante un proxy; METR la califica de menos revisada y las lecciones tratan de la práctica de evaluación."
-  },
   "91c24b672a7f": {
    "title": "AWS y Anthropic dicen que los clientes empresariales podrán ejecutar Claude en sus propios centros de datos",
    "front": "Productos",
@@ -122,6 +117,11 @@
    "title": "La NSA, la CISA y la ONCD dicen que empresas de IA divulgaron descubrimientos que afectan a cierta criptografía en uso",
    "front": "Sociedad",
    "why": "The Record sobre la declaración conjunta de la NSA, la CISA y la ONCD: empresas de IA divulgaron descubrimientos que afectan a cierta criptografía en uso, sin una amenaza inmediata y generalizada; es la valoración de las propias agencias y no se revisaron los hallazgos técnicos."
+  },
+  "25fff5055699": {
+   "title": "Amazon presenta un chip Trainium3SR para acelerar la inferencia",
+   "front": "Hardware",
+   "why": "Amazon describe una nueva versión de su chip Trainium3 orientada a acelerar la inferencia."
   }
  },
  "2026-12-03": {
@@ -171,6 +171,13 @@
   "b5ab632a584b": {
    "title": "Relecture presenta corrección gramatical multilingüe local",
    "why": "El proyecto usa un modelo en el dispositivo para corregir textos en varios idiomas."
+  }
+ },
+ "2026-11-02": {
+  "e694a2bcfd2c": {
+   "title": "Un arquitecto prueba modelos de IA con planos de obra",
+   "front": "La IA a prueba en la práctica",
+   "why": "Un arquitecto compara modelos con sus propios planos y explica qué aportó la revisión humana a los resultados."
   }
  }
 }

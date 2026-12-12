@@ -1267,17 +1267,17 @@
       ]
     },
     {
+      "id": "7dbb2995884e",
       "source": "Hacker News",
-      "title": "I Am the Reason OpenAI Is Killing Unlimited Chats",
-      "url": "https://chaosmanage.github.io/i-killed-unlimited-chatgpt/",
-      "summary": "",
       "score": 78,
       "comments": 40,
-      "id": "7dbb2995884e",
       "ai_matches": [
         "chatgpt",
         "openai"
-      ]
+      ],
+      "title": "An account of overlapping ChatGPT and Codex workflows",
+      "url": "",
+      "summary": ""
     },
     {
       "source": "Hacker News",
@@ -1305,17 +1305,17 @@
       ]
     },
     {
+      "id": "42b1bb8724a3",
       "source": "Hacker News",
-      "title": "Last night an AI agent performed brain surgery on a mouse",
-      "url": "https://twitter.com/OcanaSantero/status/2115442964574908902",
-      "summary": "",
       "score": 52,
       "comments": 42,
-      "id": "42b1bb8724a3",
       "ai_matches": [
         "ai",
         "ai agent"
-      ]
+      ],
+      "title": "An unverified report on AI in animal research",
+      "url": "",
+      "summary": ""
     },
     {
       "source": "Hacker News",
@@ -2574,15 +2574,14 @@
       ]
     },
     {
-      "source": "TLDR AI",
-      "title": "Find Hidden Misalignment in Training Data",
-      "url": "https://alignment.anthropic.com/2026/automated-em-search/",
-      "summary": "TLDR AI selected this story in its latest issue: Find Hidden Misalignment in Training Data.",
-      "newsletter_url": "https://tldr.tech/ai/2026-11-02",
       "id": "ca421d42a878",
+      "source": "TLDR AI",
       "ai_matches": [
         "tldr ai"
-      ]
+      ],
+      "title": "Anthropic evaluates training-data safeguards",
+      "url": "",
+      "summary": ""
     },
     {
       "source": "TLDR AI",
@@ -2629,15 +2628,14 @@
       ]
     },
     {
-      "source": "TLDR AI",
-      "title": "Poisoning 0.1% of pretraining data planted a remote-code backdoor in a coding agent",
-      "url": "https://arxiv.org/abs/2610.37741",
-      "summary": "TLDR AI selected this story in its latest issue: Poisoning 0.1% of pretraining data planted a remote-code backdoor in a coding agent.",
-      "newsletter_url": "https://tldr.tech/ai/2026-11-02",
       "id": "94ceb01449d4",
+      "source": "TLDR AI",
       "ai_matches": [
         "tldr ai"
-      ]
+      ],
+      "title": "Study examines security risks in AI training data",
+      "url": "",
+      "summary": ""
     },
     {
       "source": "TLDR AI",
@@ -2651,15 +2649,14 @@
       ]
     },
     {
-      "source": "TLDR AI",
-      "title": "Red-teamers found 11 ways for a misaligned agent to slip past Codex's Auto-review",
-      "url": "https://www.lesswrong.com/posts/dbStc8ZFESqfihwAd/lessons-from-red-teaming-auto-review-openai-s-blocking-1",
-      "summary": "TLDR AI selected this story in its latest issue: Red-teamers found 11 ways for a misaligned agent to slip past Codex's Auto-review.",
-      "newsletter_url": "https://tldr.tech/ai/2026-11-02",
       "id": "9222b3af7a54",
+      "source": "TLDR AI",
       "ai_matches": [
         "tldr ai"
-      ]
+      ],
+      "title": "Apollo Research evaluates safeguards in Codex",
+      "url": "",
+      "summary": ""
     },
     {
       "source": "TLDR AI",

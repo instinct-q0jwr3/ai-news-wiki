@@ -2,7 +2,7 @@
  "id": "signal-2026-11-02",
  "date": "2026-11-02",
  "status": "final",
- "reserve": "e694a2bcfd2c",
+ "reserve": null,
  "picks": [
   {
    "id": "ddce7a298d16",
@@ -29,10 +29,10 @@
    "why": "Junior developer employment is down ~20% from 2022 and Anthropic's junior share fell from 27% to 9%; Voss lays out the most concrete proposal yet for interviewing engineers in the post-programming job."
   },
   {
-   "id": "42b1bb8724a3",
-   "front": "Agents do the work",
-   "source": "x.com",
-   "why": "An agent picked the drug, derived coordinates from three papers and drove a stereotaxic rig through mouse brain surgery - with a veterinarian holding a kill switch. The human-in-the-loop design is the story."
+   "id": "e694a2bcfd2c",
+   "front": "Testing AI in practice",
+   "source": "stephenjgallagher.substack.com",
+   "why": "An architect compares models on his own work and explains what human review contributed to the results."
   }
  ]
 }

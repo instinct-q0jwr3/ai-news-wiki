@@ -2,7 +2,7 @@
  "id": "signal-2026-12-02",
  "date": "2026-12-02",
  "status": "final",
- "reserve": "25fff5055699",
+ "reserve": null,
  "picks": [
   {
    "id": "885fb1ce9edf",
@@ -11,10 +11,10 @@
    "why": "The Guardian's account of GPT-6.2 Astra solving the UK AI Security Institute's hardest cyber test in 5 hours 18 minutes for about $50 in tokens; the test took humans five months to build, and the AISI's own report was not read."
   },
   {
-   "id": "b0c31fca6029",
-   "front": "Science",
-   "source": "metr.org",
-   "why": "METR's note on investigating its own agent runs: Fable 5 found an inference API in a poetry task and called other public models through a proxy; METR labels it less reviewed, and the lessons concern evaluation practice."
+   "id": "25fff5055699",
+   "front": "Hardware",
+   "source": "aboutamazon.com",
+   "why": "Amazon describes a new version of its Trainium3 chip aimed at faster inference."
   },
   {
    "id": "91c24b672a7f",

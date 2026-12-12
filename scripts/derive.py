@@ -5,6 +5,7 @@ import datetime as dt, json, re
 from collections import Counter, defaultdict
 from pathlib import Path
 from editorial_render import complete_excerpt, group_sources
+from editorial_safety import ALIASES, CACHE_WITHHELD, NOTES, WITHHELD, render_reviewed_spanish, safe_receipt
 
 ROOT=Path(__file__).resolve().parents[1]; WIKI=ROOT/'wiki'; RAW=ROOT/'raw'/'snapshots'
 # Keep these feed receipts in snapshots without promoting them into editorial pages.
@@ -197,6 +198,7 @@ def enrich_sources(xs):
     stats={'cache_hit':0,'fetched_ok':0,'fetched_thin':0,'fetch_error':0,'budget_skipped':0,'circuit_skipped':0}
     start=time.monotonic(); fetches=0; domfails=Counter(); circuit=set()
     for x in xs:
+        if x['id'] in CACHE_WITHHELD: continue
         url=x.get('url','')
         if not url.startswith('http'): SOURCES[x['id']]={}; stats['fetch_error']+=1; continue
         c,cached=cache_entry(x)
@@ -303,7 +305,7 @@ def compute_new():
     by_id={}
     for q in snaps:
         for x in json.loads(q.read_text()).get('items',[]):
-            if x.get('id'): by_id[x['id']]=x
+            if x.get('id'): by_id[x['id']]=safe_receipt(x)
     NEW_STORIES=sorted((by_id[i] for i in NEW_IDS if i in by_id),key=lambda x:-x.get('score',0))
     seen_keep=set(); remapped=[]
     for x in NEW_STORIES:
@@ -351,8 +353,8 @@ def load_stories():
     for p in sorted(RAW.glob('*.json')):
         data=json.loads(p.read_text()); seen_at=data.get('generated_at','')
         for raw in data.get('items',[]):
-            if raw.get('id') in EDITORIAL_EXCLUSIONS: continue
-            x=dict(raw); key=x.get('id') or re.sub(r'\W+',' ',x.get('title','').lower()).strip()
+            if raw.get('id') in EDITORIAL_EXCLUSIONS or raw.get('id') in ALIASES: continue
+            x=dict(safe_receipt(raw)); key=x.get('id') or re.sub(r'\W+',' ',x.get('title','').lower()).strip()
             if key not in rows:
                 x['first_seen']=seen_at; x['last_seen']=seen_at; rows[key]=x
             else:
@@ -377,6 +379,7 @@ def load_stories():
             if dup.get('score',0)>keep.get('score',0): keep['score']=dup['score']; keep['comments']=dup.get('comments',0)
             del rows[k]
     xs=list(rows.values()); stamp=max((x.get('last_seen','') for x in xs),default='')
+    MERGED.update({a:{'to':i,'title':NOTES[i][0]} for a,i in ALIASES.items()})
     red=[{'from':k,'to':v['to'],'title':v['title']} for k,v in sorted(MERGED.items())]
     # Preserve pre-existing redirects: history can outlive the snapshots the merge is derived from.
     redfile=RAW.parent/'redirects.json'
@@ -493,10 +496,11 @@ def build_summaries(xs,stamp):
     for x in xs:
         valid.add(f'{x["id"]}.md'); ents,concepts=related(x); tags=[x.get('source','source').lower().replace(' ','-')]+ents+concepts
         related_links=[entity_link(s) for s in ents]+[concept_link(s) for s in concepts]
-        meta=metadata('news-summary',fmt_date(x.get('first_seen')),fmt_date(stamp),'high',tags)
+        meta=metadata('news-summary',fmt_date(x.get('first_seen')),fmt_date(stamp),('low' if x['id']=='42b1bb8724a3' else 'high'),tags)
         src_url=SOURCES.get(x['id'],{}).get('url') or x['url']
         source=f'[Read the original story]({src_url})'
-        if x.get('newsletter_url'): source+=f' · [TLDR AI issue]({x["newsletter_url"]})'
+        if x['id'] in NOTES: source='Source link withheld by editorial policy.'
+        elif x.get('newsletter_url'): source+=f' · [TLDR AI issue]({x["newsletter_url"]})'
         r=None; llm=False; other_source_read=False; lf=ROOT/'raw'/'llm'/f"{x['id']}.json"
         if lf.exists():
             try:
@@ -504,6 +508,7 @@ def build_summaries(xs,stamp):
                 other_source_read=d.get('supplemental_reading') is True
                 if d.get('prose'): r={'prose':d['prose'],'highlights':d.get('highlights',[])}; llm=True
             except Exception: r=None
+        if x['id'] in NOTES: r={'prose':NOTES[x['id']][2],'highlights':[]}
         if r is None: r=rich_summary(x)
         RICH[x['id']]=r
         if r:
@@ -524,6 +529,7 @@ def build_summaries(xs,stamp):
                 note='_The full source text could not be retrieved (blocked or unreadable page).'
                 summary_sec+='\n\n'+(note+'_' if other_source_read else note[:-1]+'; this summary is based on the feed excerpt._')
         elif sstat=='ok': cat='ok'
+        elif x['id'] in CACHE_WITHHELD: cat='withheld'
         else: cat='unknown'
         SOURCE_CAT[x['id']]=cat
         text=f'# {x["title"]}\n\n{meta}\n\n## Summary\n\n{summary_sec}\n\n## Source\n\n{source}\n\n## Related pages\n\n'+((' · '.join(related_links)) if related_links else '_No related entity or concept page yet._')+'\n'
@@ -760,9 +766,9 @@ def build_daily():
         if not re.match(r'\d{4}-\d{2}-\d{2}',day): continue
         stamps[day]=max(stamps.get(day,''),gen)
         for raw in data.get('items',[]):
-            x=dict(raw); key=x.get('id')
+            x=dict(safe_receipt(raw)); key=x.get('id')
             if not key: continue
-            if key in EDITORIAL_EXCLUSIONS or first.get(key)!=day: continue
+            if key in EDITORIAL_EXCLUSIONS or key in ALIASES or first.get(key)!=day: continue
             rows=days.setdefault(day,{})
             if key not in rows: rows[key]=x
             else:
@@ -783,7 +789,9 @@ if _to.exists():
 
 def short_title(x):
     """Succinct display title: editorial override, else original-style trim of the feed title. Never touches ids."""
-    t=TITLE_OVERRIDES.get(x.get('id',''))
+    sid=x.get('id','')
+    if sid in WITHHELD: return NOTES[ALIASES.get(sid,sid)][0]
+    t=TITLE_OVERRIDES.get(sid)
     if t: return t
     t=(x.get('title') or '').strip()
     t=re.sub(r'^(Sources?|Report|Exclusive|Rumou?r):\s+','',t)
@@ -798,6 +806,6 @@ def main():
     xs,stamp=load_stories(); compute_new()
     for x in xs:
         t=short_title(x); x['feed_title']=x.get('title',''); x['title']=t
-    enrich_sources(xs); build_summaries(xs,stamp); build_signal(xs); build_daily(); build_entities(xs,stamp); build_concepts(xs,stamp); build_weekly(xs,stamp); update_index(stamp,xs)
+    enrich_sources(xs); build_summaries(xs,stamp); render_reviewed_spanish(); build_signal(xs); build_daily(); build_entities(xs,stamp); build_concepts(xs,stamp); build_weekly(xs,stamp); update_index(stamp,xs)
     print(f'Regenerated summaries and contextual pages from {len(xs)} unique stories')
 if __name__=='__main__': main()

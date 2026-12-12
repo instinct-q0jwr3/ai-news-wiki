@@ -27,7 +27,7 @@
   },
   {
    "title": "The workbench",
-   "intro": "One developer's confession: he turned ordinary ChatGPT chats into a multi-agent dev shop over MCP, and OpenAI's usage merger is closing the loophole.",
+   "intro": "Developers report on AI coding workflows, software tools and alternatives for building on the small web.",
    "stories": [
     "7dbb2995884e",
     "a1f670e25734",
@@ -157,7 +157,7 @@
   },
   {
    "title": "The intrusion post-mortem",
-   "intro": "Microsoft traces a malicious Claude Code Cursor-extension incident from Teams impersonation to certificate-services abuse.",
+   "intro": "Microsoft's incident review is a reminder to verify support requests and the provenance of software extensions.",
    "stories": [
     "60d5a169cf02"
    ],
@@ -190,7 +190,7 @@
   },
   {
    "title": "The swarm papers",
-   "intro": "YC Labs publishes the multi-agent experiments behind yesterday's Minecraft story: emergent roles, hierarchies and coordination.",
+   "intro": "Two pieces this week explore how groups of agents cooperate and how that cooperation can be supervised.",
    "stories": [
     "feaf536b4e18",
     "4ad35515f220"
@@ -199,7 +199,7 @@
   },
   {
    "title": "Agents do the work",
-   "intro": "An agent drives stereotaxic arms for mouse brain surgery under a vet's kill switch, Better Together lets personal agents gang up on spam, and inside the frontier labs the agent workdays already outnumber the human ones.",
+   "intro": "This section looks at agent-assisted work, spam reporting and software testing. A social media claim about animal research remains unverified.",
    "stories": [
     "42b1bb8724a3",
     "75e51494e1c4",
@@ -210,7 +210,7 @@
   },
   {
    "title": "The alignment desk",
-   "intro": "Anthropic shows training data can be crafted to slip past production monitors, a poisoning paper plants an RCE backdoor with 0.1% of pretraining data, red-teamers find 11 ways around Codex's Auto-review, and Scott Alexander argues SURA has it wrong.",
+   "intro": "Research from Anthropic, Apollo Research and others examines gaps in AI safeguards. This section also includes debate over AI policy and an independent study of alignment.",
    "stories": [
     "ca421d42a878",
     "94ceb01449d4",
