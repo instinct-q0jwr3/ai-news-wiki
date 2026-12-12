@@ -1,59 +1,65 @@
 {
- "generated_at": "2026-12-12T05:26:33+00:00",
+ "generated_at": "2026-12-12T11:28:31+00:00",
  "stories": [
   {
-   "id": "dd7184a4318f",
-   "title": "An open timeline traces AI’s roots before modern computing",
+   "id": "8fedf328424b",
+   "title": "An essay describes how AI searches can reinforce a guess",
    "source": "Hacker News",
-   "url": "https://eraofai.org/"
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
   },
   {
-   "id": "13ae5605ec29",
-   "title": "Literati presents a live LaTeX editor",
+   "id": "7d4ed54139b9",
+   "title": "A comparison finds fewer early Advent of Code solvers",
    "source": "Hacker News",
-   "url": "https://literati.ai/"
+   "url": "https://blog.peng.ly/advent-of-code-is-shrinking/"
   },
   {
-   "id": "0a86979d89ef",
-   "title": "AMD reports 127 CUDA-to-HIP ports in its MOAT project",
+   "id": "91ba11f9b7ae",
+   "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
    "source": "Hacker News",
-   "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says"
   },
   {
-   "id": "e53bcfe5f838",
-   "title": "An atlas maps homotopy groups of spheres and their sources",
+   "id": "ac05b0ad7063",
+   "title": "RDUI presents a reaction-diffusion sandbox",
    "source": "Hacker News",
-   "url": "https://spheres.konradvoelkel.com/"
+   "url": "https://rdui.app"
   },
   {
-   "id": "a8808d82895c",
-   "title": "The Wall Street Journal reports OpenAI trailed internal revenue targets",
+   "id": "24c17f79e751",
+   "title": "A developer proposes a one-prompt game benchmark",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50864361"
+  },
+  {
+   "id": "52f9e335b20a",
+   "title": "A demo compares code-built videos and interactive guides",
+   "source": "Hacker News",
+   "url": "https://www.signalandnoise.email/projects/geb-astra/"
+  },
+  {
+   "id": "a9ff3f4ba8e5",
+   "title": "Mercor says it is winding down work with Chinese customers",
    "source": "Techmeme",
-   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?st=fxR5WM&reflink=desktopwebshare_permalink"
+   "url": "http://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai"
   },
   {
-   "id": "543890645d6b",
-   "title": "Datasette’s GraphQL plugin adds support for Datasette Agent",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
-  },
-  {
-   "id": "4eff3df1289a",
-   "title": "A U.S. memorandum directs agencies to strengthen cyber defenses",
+   "id": "9c719e7026a4",
+   "title": "CTech reports Chainalysis acquired Gen Labs",
    "source": "Techmeme",
-   "url": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/"
+   "url": "https://www.calcalistech.com/ctechnews/article/rjul11eegxx"
   },
   {
-   "id": "a3728848e9a7",
-   "title": "OpenAI postpones the first look at its device to 2027",
+   "id": "92bdc309e045",
+   "title": "Huawei says Ascend shipments exceeded one million in 2026",
    "source": "Techmeme",
-   "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations"
   },
   {
-   "id": "c0f378f64e4b",
-   "title": "Latent Space rounds up reactions to GPT-6.3 Astra",
-   "source": "Latent.Space",
-   "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
+   "id": "475cacef82dd",
+   "title": "Forbes reports Google has paused work with Mercor",
+   "source": "Techmeme",
+   "url": "http://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/"
   }
  ]
 }
