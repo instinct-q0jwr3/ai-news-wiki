@@ -1,35 +1,77 @@
 {
- "generated_at": "2026-12-12T17:28:21+00:00",
+ "generated_at": "2026-12-12T23:29:11+00:00",
  "stories": [
   {
-   "id": "2581f2cddd0f",
-   "title": "No Slop UI demonstrates a checklist for reviewing interface design",
+   "id": "ff13acd0539d",
+   "title": "OpenAI adds 12 mathematics manuscripts to its public repository",
    "source": "Hacker News",
-   "url": "https://no-slop-ui.dev/"
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
   },
   {
-   "id": "1157f2922c03",
-   "title": "Nature interviews Anthropic's Jared Kaplan on research priorities",
+   "id": "39b999f1d361",
+   "title": "OpenAI posts a manuscript claiming a proof of Schanuel’s conjecture",
+   "source": "Hacker News",
+   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+  },
+  {
+   "id": "4efb9b3d7858",
+   "title": "Anthropic’s pricing page lists Claude Ultra at ten times Pro’s weekly usage",
+   "source": "Hacker News",
+   "url": "https://claude.com/pricing"
+  },
+  {
+   "id": "f90011e5b676",
+   "title": "Hacker News Power Tools shows cited answers about discussion threads",
+   "source": "Hacker News",
+   "url": "https://veeragoni.github.io/hackernews-powertools/"
+  },
+  {
+   "id": "bbd4fdae5b4d",
+   "title": "A researcher questions assumptions about recursive AI improvement",
+   "source": "Hacker News",
+   "url": "https://twitter.com/kjaved_/status/2131425163702874339"
+  },
+  {
+   "id": "a3c1d514df70",
+   "title": "Nanocodec demonstrates browser-based video encoding",
+   "source": "Hacker News",
+   "url": "https://cribbinsb.github.io/nanocodec/"
+  },
+  {
+   "id": "6385ae4e1097",
+   "title": "Hacker News discusses transparency in hiring interviews",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50869529"
+  },
+  {
+   "id": "2631e4e11418",
+   "title": "The New Yorker examines how AI wealth could change philanthropy",
+   "source": "Hacker News",
+   "url": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy"
+  },
+  {
+   "id": "1e6e00933a56",
+   "title": "OpenAI posts research on the algebraic independence of odd zeta values",
+   "source": "Hacker News",
+   "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf"
+  },
+  {
+   "id": "573938ffd742",
+   "title": "Zoomlogi reports $28 million in combined seed and Series A funding",
    "source": "Techmeme",
-   "url": "https://www.nature.com/articles/d41586-026-04061-4"
+   "url": "https://www.axios.com/pro/health-tech-deals/2026/12/10/zoomlogi-series-a-28m"
   },
   {
-   "id": "6104633fcdce",
-   "title": "Axios reports Kaon launched with $265 million",
+   "id": "92007e288afb",
+   "title": "Reuters reports on privacy concerns in Character.AI’s proposed sale",
    "source": "Techmeme",
-   "url": "https://www.axios.com/pro/health-tech-deals/2026/12/09/kaon-debut-265m-brain-mapping"
+   "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/"
   },
   {
-   "id": "7ec5f779c497",
-   "title": "A developer investigates a Firefox loading error on ChatGPT",
-   "source": "Lobsters",
-   "url": "https://joshua.hu/chatgpt-fail-loading-firefox"
-  },
-  {
-   "id": "5c813109cd77",
-   "title": "US farmers weigh AI and automation as costs rise",
-   "source": "Techmeme",
-   "url": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html?unlocked_article_code=1.XVE.yaI1.wJgh3bL3Ttuf&smid=url-share"
+   "id": "fb65378a641e",
+   "title": "Cory Doctorow uses Windows Solitaire to illustrate platform control",
+   "source": "Pluralistic",
+   "url": "https://pluralistic.net/2026/12/12/vaderism/"
   }
  ]
 }

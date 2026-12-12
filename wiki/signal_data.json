@@ -4082,9 +4082,65 @@
    }
   ],
   "reserve": "c9da1743795c",
-  "status": "provisional",
+  "status": "final",
   "thin": 4,
   "total": 42,
   "unreadable": 8
+ },
+ "2026-12-13": {
+  "ok": 7,
+  "paywall": 0,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Plans",
+    "id": "4efb9b3d7858",
+    "minutes": 9,
+    "source": "claude.com",
+    "title": "Anthropic’s pricing page lists Claude Ultra at ten times Pro’s weekly usage",
+    "why": "Anthropic’s pricing page clarifies the published Ultra usage terms."
+   },
+   {
+    "cat": "ok",
+    "front": "Developer tools",
+    "id": "a3c1d514df70",
+    "minutes": 1,
+    "source": "cribbinsb.github.io",
+    "title": "Nanocodec demonstrates browser-based video encoding",
+    "why": "An experimental browser demo compares video encoding results against reference encoders."
+   },
+   {
+    "cat": "ok",
+    "front": "Philanthropy",
+    "id": "2631e4e11418",
+    "minutes": 16,
+    "source": "newyorker.com",
+    "title": "The New Yorker examines how AI wealth could change philanthropy",
+    "why": "A report looks at how nonprofits are preparing for possible donations from the AI industry."
+   },
+   {
+    "cat": "ok",
+    "front": "Community tools",
+    "id": "f90011e5b676",
+    "minutes": 1,
+    "source": "veeragoni.github.io",
+    "title": "Hacker News Power Tools shows cited answers about discussion threads",
+    "why": "A developer demo presents answers about community discussions with citations back to comments."
+   },
+   {
+    "cat": "ok",
+    "front": "Platforms",
+    "id": "fb65378a641e",
+    "minutes": 15,
+    "source": "pluralistic.net",
+    "title": "Cory Doctorow uses Windows Solitaire to illustrate platform control",
+    "why": "An opinion essay uses Windows Solitaire to talk about who controls software distribution."
+   }
+  ],
+  "reserve": "6385ae4e1097",
+  "status": "provisional",
+  "thin": 3,
+  "total": 12,
+  "unreadable": 2
  }
 }

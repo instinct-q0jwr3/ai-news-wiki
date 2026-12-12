@@ -4,6 +4,7 @@
  "model": "agent-pass",
  "lead": [
   "Monday's first pass adds 12 stories: the NSA-AI labs encryption headlines, the UK's AI-law rejection, swyx's AI Systems Engineering essay, the Conway profile and Apple's 2026 App Store Awards.",
+  "The first December 13 update covers OpenAI’s December 12 mathematics release, new measurements of Astra, and reported privacy concerns in the proposed sale of Character.AI.",
   "The evening update adds an open research model from Aleph Alpha, the scope of the Getty appeal, and two reports on what it takes to expand AI infrastructure.",
   "Monday morning adds 13 stories: the Poincare claim, the CNAS loss-of-control report, the Alice Huang probe, three funding rounds, Anything's shutdown and MaaC.",
   "Monday midday adds 18 stories: Buterin on AI math, the mathocalypse count, the FBI's IP list, Blue Origin's round, the neocloud capex cut and the US-China gap call.",
@@ -1192,6 +1193,46 @@
   {
    "title": "Saturday evening: X (from Grok Bot): Research models, copyright and data centers",
    "intro": "[Aleph Alpha](https://aleph-alpha.com/en/blog/bienenelfe-mini) released Bienenelfe-Mini, an English-German research model with 11.9 billion total parameters, 650 million active parameters and checkpoints from each training stage. The [December 10 UK judgment](https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599/data.pdf) dismissed Getty’s appeal on secondary copyright infringement; it did not decide whether training on copyrighted work is lawful in general. [The New Indian Express](https://www.newindianexpress.com/states/telangana/2026/Dec/12/open-ai-team-meets-telangana-cm-revanth-discuss-ai-investments-data-centre-infrastructure-in-state) reported on OpenAI’s infrastructure talks with Telangana, without a confirmed investment amount or construction start. [SemiAnalysis](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) argues that staffing US data-center projects is a local problem: workers may be available nationally but not where projects are being built.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  },
+  {
+   "title": "Sunday overnight: Mathematics manuscripts",
+   "intro": "OpenAI’s December 12 repository update includes claims about abc, Schanuel’s conjecture and the extended Riemann hypothesis. Publication makes the work available for scrutiny; it does not settle the claims.",
+   "stories": [
+    "ff13acd0539d",
+    "39b999f1d361",
+    "1e6e00933a56"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Sunday overnight: Software, costs and community tools",
+   "intro": "Developers shared browser-based demos and their experiences with hiring. A separate opinion piece questions whether improvements in AI research can continue at the same rate indefinitely.",
+   "stories": [
+    "4efb9b3d7858",
+    "f90011e5b676",
+    "bbd4fdae5b4d",
+    "a3c1d514df70",
+    "6385ae4e1097",
+    "fb65378a641e"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Sunday overnight: Funding, philanthropy and privacy",
+   "intro": "Reporting looks at how AI wealth could affect giving, Zoomlogi’s combined funding and the uncertainty around account ages in Character.AI’s proposed sale.",
+   "stories": [
+    "2631e4e11418",
+    "92007e288afb",
+    "573938ffd742"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Sunday overnight: X (from Grok Bot): Agent benchmarks and software releases",
+   "intro": "[Agent Arena](https://arena.ai/leaderboard/agent/models/gpt-6.3-astra-max-uaqj) ranked GPT-6.3 Astra Max second on December 12 (1,385 points across 3,449 sessions; rank spread 1 to 3). [OrcaRouter](https://www.orcarouter.ai/blog/gpt-6-3-astra-perplexity-wandr-cost) reports Perplexity’s own WANDR result of 84.6% at $3.13 per task in inference costs, not a user price or a comparable Arena result. [Google](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/) announced the phased Gemini 4 rollout in Gemini Notebook for Google AI subscribers on December 9. [T3 Code 0.1.16](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16) adds beta thread groups and windows, plus a subagents panel.",
    "stories": [],
    "concepts": [],
    "verified_source_notes": true

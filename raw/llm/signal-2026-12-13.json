@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-13",
+ "date": "2026-12-13",
+ "status": "provisional",
+ "reserve": "6385ae4e1097",
+ "picks": [
+  {
+   "id": "4efb9b3d7858",
+   "front": "Plans",
+   "source": "claude.com",
+   "why": "Anthropic’s pricing page clarifies the published Ultra usage terms."
+  },
+  {
+   "id": "a3c1d514df70",
+   "front": "Developer tools",
+   "source": "cribbinsb.github.io",
+   "why": "An experimental browser demo compares video encoding results against reference encoders."
+  },
+  {
+   "id": "2631e4e11418",
+   "front": "Philanthropy",
+   "source": "newyorker.com",
+   "why": "A report looks at how nonprofits are preparing for possible donations from the AI industry."
+  },
+  {
+   "id": "f90011e5b676",
+   "front": "Community tools",
+   "source": "veeragoni.github.io",
+   "why": "A developer demo presents answers about community discussions with citations back to comments."
+  },
+  {
+   "id": "fb65378a641e",
+   "front": "Platforms",
+   "source": "pluralistic.net",
+   "why": "An opinion essay uses Windows Solitaire to talk about who controls software distribution."
+  }
+ ]
+}
