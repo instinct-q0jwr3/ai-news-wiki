@@ -1,6 +1,6 @@
 # Concept: Ai Business Models
 
-_type: concept · created: 2026-12-11 · updated: 2026-12-11 · confidence: medium_
+_type: concept · created: 2026-12-12 · updated: 2026-12-12 · confidence: medium_
 
 `concept` `ai-business-models`
 

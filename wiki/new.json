@@ -1,161 +1,59 @@
 {
- "generated_at": "2026-12-11T23:25:31+00:00",
+ "generated_at": "2026-12-12T05:26:33+00:00",
  "stories": [
   {
-   "id": "1a7892e91015",
-   "title": "OpenAI launches GPT-6.3 Astra",
+   "id": "dd7184a4318f",
+   "title": "An open timeline traces AI’s roots before modern computing",
    "source": "Hacker News",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   "url": "https://eraofai.org/"
   },
   {
-   "id": "2847ccfc85b8",
-   "title": "A user reports that Claude stopped a book-related task",
+   "id": "13ae5605ec29",
+   "title": "Literati presents a live LaTeX editor",
    "source": "Hacker News",
-   "url": "https://twitter.com/jcenters/status/2131159012800626885"
+   "url": "https://literati.ai/"
   },
   {
-   "id": "89475773b083",
-   "title": "A study tests evolution strategies for model fine-tuning",
+   "id": "0a86979d89ef",
+   "title": "AMD reports 127 CUDA-to-HIP ports in its MOAT project",
    "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2509.24372"
+   "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html"
   },
   {
-   "id": "056c596a1f2c",
-   "title": "Artificial Analysis ranks GPT-6.3 Astra second on its index",
+   "id": "e53bcfe5f838",
+   "title": "An atlas maps homotopy groups of spheres and their sources",
    "source": "Hacker News",
-   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+   "url": "https://spheres.konradvoelkel.com/"
   },
   {
-   "id": "1b839a9eda9d",
-   "title": "Google announces a Gemini 4 cache-write pricing change",
-   "source": "Hacker News",
-   "url": "https://aistudio.google.com/docs/changelog"
-  },
-  {
-   "id": "ddf3853723dc",
-   "title": "Tell HN: Stripe closed our account, keeping $226k we added to Global Payouts",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50855370"
-  },
-  {
-   "id": "f270460e94fe",
-   "title": "Maryland declares emergency after reported cyber incidents",
-   "source": "Hacker News",
-   "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292"
-  },
-  {
-   "id": "c9da1743795c",
-   "title": "An essay argues developers still need to understand generated code",
-   "source": "Hacker News",
-   "url": "https://wasp.sh/blog/2026/12/03/should-you-read-ai-code"
-  },
-  {
-   "id": "b5ab632a584b",
-   "title": "Relecture presents local multilingual proofreading",
-   "source": "Hacker News",
-   "url": "https://github.com/arnaudsm/Relecture"
-  },
-  {
-   "id": "551b1bfc12e2",
-   "title": "The Guardian examines AI and income inequality",
-   "source": "Hacker News",
-   "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy"
-  },
-  {
-   "id": "5799c0f2f57a",
-   "title": "The Bulwark discusses competing ideas of AI welfare",
-   "source": "Hacker News",
-   "url": "https://www.thebulwark.com/p/the-shrimp-maximizer-problem-effective-altruism-ai"
-  },
-  {
-   "id": "9424f865c5c3",
-   "title": "Business Insider reports OpenAI is eyeing a 2027 listing",
-   "source": "Hacker News",
-   "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12"
-  },
-  {
-   "id": "3af49a025eac",
-   "title": "Hacker News discusses a software-factory subscription",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50859956"
-  },
-  {
-   "id": "accdaf71947b",
-   "title": "Reuters reports a proposal to change who appoints the Copyright Office director",
+   "id": "a8808d82895c",
+   "title": "The Wall Street Journal reports OpenAI trailed internal revenue targets",
    "source": "Techmeme",
-   "url": "https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/"
+   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?st=fxR5WM&reflink=desktopwebshare_permalink"
   },
   {
-   "id": "6209b925fc59",
-   "title": "Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "id": "543890645d6b",
+   "title": "Datasette’s GraphQL plugin adds support for Datasette Agent",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+  },
+  {
+   "id": "4eff3df1289a",
+   "title": "A U.S. memorandum directs agencies to strengthen cyber defenses",
    "source": "Techmeme",
-   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+   "url": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/"
   },
   {
-   "id": "3ddc3afd5b23",
-   "title": "Astra’s standard rates stay the same, with a long-context tier",
+   "id": "a3728848e9a7",
+   "title": "OpenAI postpones the first look at its device to 2027",
    "source": "Techmeme",
-   "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+   "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
   },
   {
-   "id": "c3b7bfaec260",
-   "title": "Politico reports a proposal for an industry-funded AI safety institute",
-   "source": "Techmeme",
-   "url": "https://www.politico.com/news/2026/12/11/white-house-weighs-ai-safety-01207240"
-  },
-  {
-   "id": "661b50fa9bc3",
-   "title": "Scientific American covers the cryptography researchers’ letter",
-   "source": "Techmeme",
-   "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/"
-  },
-  {
-   "id": "9e3da324d10d",
-   "title": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement",
-   "source": "Techmeme",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-  },
-  {
-   "id": "e08bc3cd6501",
-   "title": "Stratechery’s weekly roundup covers Apple, apps and AI",
-   "source": "Stratechery",
-   "url": "https://stratechery.com/2026/apple-apps-and-ai/"
-  },
-  {
-   "id": "6c141aaf510d",
-   "title": "OpenAI adds Persistent mode to Codex and the Responses API",
-   "source": "Techmeme",
-   "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
-  },
-  {
-   "id": "139f786f17bd",
-   "title": "Anthropic study that includes \"Model 7\" data: absent more pacing, AI will likely far surpass the best humans at most cognitive tasks by the end of 2028",
-   "source": "Techmeme",
-   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
-  },
-  {
-   "id": "d15a50a610c7",
-   "title": "Axios reports an Anthropic co-founder’s share donation pledge",
-   "source": "Techmeme",
-   "url": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts"
-  },
-  {
-   "id": "aa8b44c0a6c0",
-   "title": "Politico reports on proposed U.S. defense funding for AI and cybersecurity",
-   "source": "Techmeme",
-   "url": "https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043"
-  },
-  {
-   "id": "1c9b7330e3f5",
-   "title": "OpenAI is telling people in the IPO industry that it is optimistic it can go public in H1 2027, using Anthropic's market cap as a \"comparable\"",
-   "source": "Techmeme",
-   "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12"
-  },
-  {
-   "id": "a32eb64fe450",
-   "title": "Maryland Governor Wes Moore declares a state of emergency, saying a \"coordinated, AI driven\" cyberattack had caused outages in its unemployment benefits system",
-   "source": "Techmeme",
-   "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html?unlocked_article_code=1.XFE.f0pE.HMkkMHHJzV-A&smid=url-share"
+   "id": "c0f378f64e4b",
+   "title": "Latent Space rounds up reactions to GPT-6.3 Astra",
+   "source": "Latent.Space",
+   "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
   }
  ]
 }

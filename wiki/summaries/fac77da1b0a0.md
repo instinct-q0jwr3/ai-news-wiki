@@ -1,6 +1,6 @@
 # World 2030
 
-_type: news-summary · created: 2026-11-17 · updated: 2026-12-11 · confidence: high_
+_type: news-summary · created: 2026-11-17 · updated: 2026-12-12 · confidence: high_
 
 `tldr-ai`
 

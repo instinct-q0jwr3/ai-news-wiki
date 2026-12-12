@@ -1,6 +1,6 @@
 # Bloomberg reports local opposition to India’s data center buildout
 
-_type: news-summary · created: 2026-12-11 · updated: 2026-12-11 · confidence: high_
+_type: news-summary · created: 2026-12-11 · updated: 2026-12-12 · confidence: high_
 
 `techmeme` `google` `microsoft` `amazon` `compute-buildout`
 

@@ -1,6 +1,6 @@
 # Bengaluru-based Oolka, which develops a personal finance AI agent, raised a $45M Series B led by Bessemer, with Prosus, Accel, Lightspeed, and Z47 participating
 
-_type: news-summary · created: 2026-12-10 · updated: 2026-12-11 · confidence: high_
+_type: news-summary · created: 2026-12-10 · updated: 2026-12-12 · confidence: high_
 
 `techmeme` `agentic-systems`
 

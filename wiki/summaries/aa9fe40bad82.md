@@ -1,6 +1,6 @@
 # European carmakers are turning to AI agents and other tools to increase productivity and shorten vehicle development cycles to keep pace with Chinese rivals
 
-_type: news-summary · created: 2026-12-07 · updated: 2026-12-11 · confidence: high_
+_type: news-summary · created: 2026-12-07 · updated: 2026-12-12 · confidence: high_
 
 `techmeme` `agentic-systems`
 

@@ -1,6 +1,6 @@
 # Anthropic
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-11 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-12 · confidence: medium_
 
 `entity` `anthropic` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,8 @@ Anthropic develops the Claude model family and related coding and agent products
 
 ## Timeline
 
+- **2026-12-12** - The project brings together known, partial and open entries across several homotopy theories and links them to theorems. Its authors say AI helps draft and check entries; that does not make every entry a verified formal proof. ([An atlas maps homotopy groups of spheres and their sources](../summaries/e53bcfe5f838.md) · [Anthropic](../entities/anthropic.md))
+- **2026-12-11** - OpenAI announced GPT-6.3 Astra on December 11 for paid ChatGPT and Codex plans and the API. The model can understand audio and video directly. OpenAI says Plus, Pro and Business get triple the Astra usage versus 6.2. X (from Grok Bot) flagged the release;… ([OpenAI launches GPT-6.3 Astra](../summaries/1a7892e91015.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
 - **2026-12-11** - Artificial Analysis scored Astra at 64 and Claude Fable 5.2 at 65. At maximum effort it estimated $6.13 versus $26.54 per task on its index, not a general price comparison. X (from Grok Bot) flagged the results, also reported by Crypto Briefing. ([Artificial Analysis ranks GPT-6.3 Astra second on its index](../summaries/056c596a1f2c.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md))
 - **2026-12-11** - A Hacker News thread asks why Anthropic does not sell an end-to-end tool for turning development tickets into working software. It is a reader suggestion, not an Anthropic announcement. ([Hacker News discusses a software-factory subscription](../summaries/3af49a025eac.md) · [Anthropic](../entities/anthropic.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
 - **2026-12-11** - Axios reports that Anthropic co-founder Tom Brown and his wife pledged shares through Trump Accounts for eligible children. This describes their announced pledge, not documented transfers or an exact value. X (from Grok Bot) flagged the announcement; Axios… ([Axios reports an Anthropic co-founder’s share donation pledge](../summaries/d15a50a610c7.md) · [Anthropic](../entities/anthropic.md) · [Small and specialist models](../concepts/small-specialist-models.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md)) ⚠

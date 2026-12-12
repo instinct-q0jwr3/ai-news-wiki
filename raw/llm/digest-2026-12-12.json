@@ -3,7 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
-  "OpenAI’s December 11 release of GPT-6.3 Astra leads this pass, alongside independent benchmark results, a long-horizon agent test from Meta and California’s executive order."
+  "The December 12 coverage starts with GPT-6.3 Astra and adds GitHub Copilot availability, OpenAI’s hardware delay, and an Agent Arena study on how task costs and token use moved in opposite directions."
  ],
  "sections": [
   {
@@ -49,6 +49,43 @@
   {
    "title": "X (from Grok Bot): tests, music and California’s order",
    "intro": "[Arena WebDev](https://arena.ai/leaderboard/code/webdev) put Astra at 1,829 in its December 11 snapshot. [Meta’s PSIVal](https://research.meta.ai/blog/psival) simulates weeks or months of personal-agent tasks; the best Muse variant it tested passed 27.6 percent. [ACE Music V1 Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) makes weights available for local song generation. [California’s executive order](https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/) directs agencies to prepare risk guidance and update state encryption, without enacting proposed developer caps.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  },
+  {
+   "title": "OpenAI’s hardware timetable and U.S. cyber policy",
+   "intro": "OpenAI confirms to Fortune it will not unveil its device in 2026. Separately, reports about internal revenue targets are not audited results, and a federal memorandum directs cybersecurity improvements.",
+   "stories": [
+    "a3728848e9a7",
+    "a8808d82895c",
+    "4eff3df1289a",
+    "c0f378f64e4b"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "AI-assisted porting, queries and research tools",
+   "intro": "AMD reports its progress porting CUDA projects to HIP. Simon Willison shows GraphQL in Datasette, and other projects cover LaTeX collaboration, AI history and a mathematical atlas.",
+   "stories": [
+    "0a86979d89ef",
+    "543890645d6b",
+    "13ae5605ec29",
+    "dd7184a4318f",
+    "e53bcfe5f838"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot): agent costs, robotics and product availability",
+   "intro": "Across 5.3 million Agent Arena tasks from July to November, [reported cost per task](https://cryptobriefing.com/agent-arena-token-cost-jevons-paradox/) fell 18 percent and tokens per task rose 1.4-fold. That is not an estimate of industry spending. [AA-Robotics v0.1 coverage](https://cryptobriefing.com/gpt-6-3-astra-record-robotics-benchmark/) reports 96 points for GPT-6.3 Astra on physical tabletop tasks, up from 79. [GitHub](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/) lists a gradual rollout of Astra for Copilot Pro+, Max, Business and Enterprise.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  },
+  {
+   "title": "X (from Grok Bot): Perplexity Decider and Fennec",
+   "intro": "NVIDIA lists [Perplexity Decider v1.3](https://build.nvidia.com/perplexity-ai/pplx-decider-v1-3/modelcard) as hosted and [v1.2](https://catalog.ngc.nvidia.com/orgs/nim/perplexity-ai/containers/pplx-decider-v1.2/-) as downloadable; they are different versions of a classification model. Runta’s [open-source Fennec](https://github.com/runta-dev/fennec) is a Mac client for running coding-agent sessions remotely, with hosted and self-managed options.",
    "stories": [],
    "concepts": [],
    "verified_source_notes": true

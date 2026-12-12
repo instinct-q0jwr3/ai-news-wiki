@@ -1,6 +1,6 @@
 # Character.AI user data heads to bankruptcy auction
 
-_type: news-summary · created: 2026-12-10 · updated: 2026-12-11 · confidence: high_
+_type: news-summary · created: 2026-12-10 · updated: 2026-12-12 · confidence: high_
 
 `daring-fireball` `openai` `anthropic` `google` `meta` `gemini`
 

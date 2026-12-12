@@ -1,0 +1,9 @@
+{
+ "id": "0a86979d89ef",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "AMD says that as of November 30 its AI-assisted effort completed 127 ports, opened 119 upstream pull requests and had 38 land. It reports testing on AMD GPUs and requiring human approval before submission. A port is not the same as an upstream merge.",
+ "highlights": [
+  "AMD reports 127 CUDA-to-HIP ports in its MOAT project"
+ ]
+}

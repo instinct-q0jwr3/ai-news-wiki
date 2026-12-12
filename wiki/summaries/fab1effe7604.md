@@ -1,6 +1,6 @@
 # Anthropic launches Explore, a Claude page for finding and adapting shared artifacts, with a public page for all users and company pages for Team and Enterprise
 
-_type: news-summary · created: 2026-12-10 · updated: 2026-12-11 · confidence: high_
+_type: news-summary · created: 2026-12-10 · updated: 2026-12-12 · confidence: high_
 
 `techmeme` `anthropic`
 

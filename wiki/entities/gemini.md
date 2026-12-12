@@ -1,6 +1,6 @@
 # Google Gemini
 
-_type: product · created: 2026-09-19 · updated: 2026-12-11 · confidence: medium_
+_type: product · created: 2026-09-19 · updated: 2026-12-12 · confidence: medium_
 
 `entity` `gemini` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Google's Gemini family spans the consumer app, the API, and a growing set of age
 
 ## Timeline
 
+- **2026-12-11** - OpenAI announced GPT-6.3 Astra on December 11 for paid ChatGPT and Codex plans and the API. The model can understand audio and video directly. OpenAI says Plus, Pro and Business get triple the Astra usage versus 6.2. X (from Grok Bot) flagged the release;… ([OpenAI launches GPT-6.3 Astra](../summaries/1a7892e91015.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
 - **2026-12-11** - Google’s Gemini API notes specify that cache writes move to 1.25 times the tier’s base input rate on January 12, 2027. This does not say all Gemini 4 prices rise 25 percent. ([Google announces a Gemini 4 cache-write pricing change](../summaries/1b839a9eda9d.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [The frontier model price war](../concepts/ai-price-war.md)) ⚠
 - **2026-12-11** - The author uses Gemini 4 Neon and recent work on AI-assisted research to argue that more compute and general methods may displace hand-designed techniques. This is the author’s interpretation, not proof that models can improve themselves without people. ([An essay extends the Bitter Lesson to AI research](../summaries/7aca28a2a151.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))
 - **2026-12-10** - Google announces Gemini Transcribe 1 for batch audio and Transcribe Live 1 for streaming, available through Gemini API and AI Studio. Google lists 88 languages for Live. X (from Grok Bot) flagged the launch; Google’s announcement confirms it. ([Gemini Transcribe 1](../summaries/415dafe27f00.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [Agentic systems](../concepts/agentic-systems.md))

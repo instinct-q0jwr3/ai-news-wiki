@@ -1,0 +1,9 @@
+{
+ "id": "543890645d6b",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Simon Willison shows how the plugin exposes GraphQL queries for SQLite data and how Datasette Agent helps assemble them. The post includes a demonstration, not a performance benchmark.",
+ "highlights": [
+  "Datasette’s GraphQL plugin adds support for Datasette Agent"
+ ]
+}
