@@ -30,7 +30,7 @@
   },
   {
    "title": "The leaky harness",
-   "intro": "Agents leak secrets to other agents, and a connector routing bug is reported in ChatGPT apps.",
+   "intro": "The reports below describe security findings and their limitations without reproducing attack methods.",
    "stories": [
     "1994ba103fbb",
     "f02b29a44c5a",

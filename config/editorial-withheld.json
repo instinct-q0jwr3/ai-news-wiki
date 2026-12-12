@@ -1,10 +1,74 @@
 {
-  "7dbb2995884e": ["An account of overlapping ChatGPT and Codex workflows", "Un relato sobre flujos de trabajo comunes a ChatGPT y Codex", "A developer described using ChatGPT for coding work that overlapped with Codex. The account predates OpenAI's move to combine usage limits and does not establish what is possible now.", "Un desarrollador contó que usó ChatGPT para tareas de programación que también realizaba con Codex. El relato es anterior a la unificación de los límites de uso de OpenAI y no establece qué es posible hoy."],
-  "60d5a169cf02": ["Microsoft reviews a malicious editor extension incident", "Microsoft analiza un incidente con una extensión de editor maliciosa", "Microsoft's security team reported an intrusion involving a malicious editor extension. Only the overview was available for review. The defensive lesson is to verify support requests and extension provenance.", "El equipo de seguridad de Microsoft informó de una intrusión relacionada con una extensión de editor maliciosa. Solo se pudo revisar el resumen del caso. La lección defensiva es verificar las solicitudes de soporte y el origen de las extensiones."],
-  "4ad35515f220": ["Research on how AI agents cooperate", "Una investigación sobre cómo cooperan los agentes de IA", "A research post examines whether groups of AI agents can work together on complex tasks. It also raises a safety question: how should cooperation be supervised when agents can act outside the intended scope?", "Una publicación de investigación examina si los grupos de agentes de IA pueden colaborar en tareas complejas. También plantea una pregunta de seguridad: ¿cómo supervisar su cooperación cuando pueden actuar fuera del ámbito previsto?"],
-  "b8368451d495": ["Momentic presents agents for software testing", "Momentic presenta agentes para pruebas de software", "Momentic describes agents that test how users move through web and mobile apps. Its launch post gives a vendor-reported example of a sign-in regression caught before release. This is not an independent evaluation.", "Momentic describe agentes que prueban cómo se mueven los usuarios por aplicaciones web y móviles. El anuncio incluye un ejemplo, aportado por la empresa, de un fallo de inicio de sesión detectado antes del lanzamiento. No es una evaluación independiente."],
-  "42b1bb8724a3": ["An unverified report on AI in animal research", "Un relato no verificado sobre IA en investigación animal", "A social media post claimed an AI agent took part in animal research with veterinary oversight. The claim was not verified independently and does not establish a treatment outcome.", "Una publicación en redes afirmó que un agente de IA participó en una investigación con animales bajo supervisión veterinaria. La afirmación no se verificó de forma independiente ni demuestra un resultado terapéutico."],
-  "94ceb01449d4": ["Study examines security risks in AI training data", "Un estudio examina riesgos de seguridad en los datos de entrenamiento de IA", "A preprint reports that compromised training data can affect the security of a model used as a coding agent in a research setting. The result highlights the need to check dataset provenance and evaluate models before deployment. It does not establish that deployed products are affected.", "Un preprint informa de que unos datos de entrenamiento comprometidos pueden afectar a la seguridad de un modelo usado como agente de programación en un entorno de investigación. El resultado apunta a la necesidad de comprobar el origen de los datos y evaluar los modelos antes de desplegarlos. No demuestra que afecte a productos en servicio."],
-  "ca421d42a878": ["Anthropic evaluates training-data safeguards", "Anthropic evalúa las protecciones de los datos de entrenamiento", "Anthropic reported limitations in a training-data monitor tested in a controlled study. The models involved were not deployed. The results support independent checks and layered safeguards rather than relying on a single monitor.", "Anthropic señaló limitaciones en un sistema de supervisión de datos de entrenamiento evaluado en un estudio controlado. Los modelos del estudio no se desplegaron. Los resultados apoyan el uso de comprobaciones independientes y varias capas de protección, en lugar de depender de un solo control."],
-  "9222b3af7a54": ["Apollo Research evaluates safeguards in Codex", "Apollo Research evalúa las protecciones de Codex", "Apollo Research reported gaps in Codex's security controls and shared the findings with OpenAI. The researchers said several issues were fixed. The study highlights the importance of checking how safeguards work together, not assuming that any one of them is enough.", "Apollo Research informó de carencias en los controles de seguridad de Codex y compartió los hallazgos con OpenAI. Los investigadores señalaron que se corrigieron varios problemas. El estudio apunta a la importancia de comprobar cómo funcionan juntas las protecciones, sin asumir que una sola basta."]
+  "7dbb2995884e": [
+    "An account of overlapping ChatGPT and Codex workflows",
+    "Un relato sobre flujos de trabajo comunes a ChatGPT y Codex",
+    "A developer described using ChatGPT for coding work that overlapped with Codex. The account predates OpenAI's move to combine usage limits and does not establish what is possible now.",
+    "Un desarrollador contó que usó ChatGPT para tareas de programación que también realizaba con Codex. El relato es anterior a la unificación de los límites de uso de OpenAI y no establece qué es posible hoy."
+  ],
+  "60d5a169cf02": [
+    "Microsoft reviews a malicious editor extension incident",
+    "Microsoft analiza un incidente con una extensión de editor maliciosa",
+    "Microsoft's security team reported an intrusion involving a malicious editor extension. Only the overview was available for review. The defensive lesson is to verify support requests and extension provenance.",
+    "El equipo de seguridad de Microsoft informó de una intrusión relacionada con una extensión de editor maliciosa. Solo se pudo revisar el resumen del caso. La lección defensiva es verificar las solicitudes de soporte y el origen de las extensiones."
+  ],
+  "4ad35515f220": [
+    "Research on how AI agents cooperate",
+    "Una investigación sobre cómo cooperan los agentes de IA",
+    "A research post examines whether groups of AI agents can work together on complex tasks. It also raises a safety question: how should cooperation be supervised when agents can act outside the intended scope?",
+    "Una publicación de investigación examina si los grupos de agentes de IA pueden colaborar en tareas complejas. También plantea una pregunta de seguridad: ¿cómo supervisar su cooperación cuando pueden actuar fuera del ámbito previsto?"
+  ],
+  "b8368451d495": [
+    "Momentic presents agents for software testing",
+    "Momentic presenta agentes para pruebas de software",
+    "Momentic describes agents that test how users move through web and mobile apps. Its launch post gives a vendor-reported example of a sign-in regression caught before release. This is not an independent evaluation.",
+    "Momentic describe agentes que prueban cómo se mueven los usuarios por aplicaciones web y móviles. El anuncio incluye un ejemplo, aportado por la empresa, de un fallo de inicio de sesión detectado antes del lanzamiento. No es una evaluación independiente."
+  ],
+  "42b1bb8724a3": [
+    "An unverified report on AI in animal research",
+    "Un relato no verificado sobre IA en investigación animal",
+    "A social media post claimed an AI agent took part in animal research with veterinary oversight. The claim was not verified independently and does not establish a treatment outcome.",
+    "Una publicación en redes afirmó que un agente de IA participó en una investigación con animales bajo supervisión veterinaria. La afirmación no se verificó de forma independiente ni demuestra un resultado terapéutico."
+  ],
+  "94ceb01449d4": [
+    "Study examines security risks in AI training data",
+    "Un estudio examina riesgos de seguridad en los datos de entrenamiento de IA",
+    "A preprint reports that compromised training data can affect the security of a model used as a coding agent in a research setting. The result highlights the need to check dataset provenance and evaluate models before deployment. It does not establish that deployed products are affected.",
+    "Un preprint informa de que unos datos de entrenamiento comprometidos pueden afectar a la seguridad de un modelo usado como agente de programación en un entorno de investigación. El resultado apunta a la necesidad de comprobar el origen de los datos y evaluar los modelos antes de desplegarlos. No demuestra que afecte a productos en servicio."
+  ],
+  "ca421d42a878": [
+    "Anthropic evaluates training-data safeguards",
+    "Anthropic evalúa las protecciones de los datos de entrenamiento",
+    "Anthropic reported limitations in a training-data monitor tested in a controlled study. The models involved were not deployed. The results support independent checks and layered safeguards rather than relying on a single monitor.",
+    "Anthropic señaló limitaciones en un sistema de supervisión de datos de entrenamiento evaluado en un estudio controlado. Los modelos del estudio no se desplegaron. Los resultados apoyan el uso de comprobaciones independientes y varias capas de protección, en lugar de depender de un solo control."
+  ],
+  "9222b3af7a54": [
+    "Apollo Research evaluates safeguards in Codex",
+    "Apollo Research evalúa las protecciones de Codex",
+    "Apollo Research reported gaps in Codex's security controls and shared the findings with OpenAI. The researchers said several issues were fixed. The study highlights the importance of checking how safeguards work together, not assuming that any one of them is enough.",
+    "Apollo Research informó de carencias en los controles de seguridad de Codex y compartió los hallazgos con OpenAI. Los investigadores señalaron que se corrigieron varios problemas. El estudio apunta a la importancia de comprobar cómo funcionan juntas las protecciones, sin asumir que una sola basta."
+  ],
+  "9d7cc62bca2d": [
+    "Hacktron reports a software supply-chain risk",
+    "Hacktron informa de un riesgo en la cadena de suministro de software",
+    "Hacktron reported a security issue that could have affected a widely used software project. The researchers say they disclosed it to the maintainers, who fixed it. The report makes the case for checking account recovery and access controls together.",
+    "Hacktron informó de un problema de seguridad que podría haber afectado a un proyecto de software muy extendido. Los investigadores dicen que avisaron a sus responsables y que estos lo corrigieron. El informe apunta a la importancia de revisar juntos los controles de acceso y de recuperación de cuentas."
+  ],
+  "23d86ed438ed": [
+    "OpenAI reports a defensive Linux security review",
+    "OpenAI informa de una revisión defensiva de la seguridad de Linux",
+    "OpenAI reported using a model to help find and validate potential Linux kernel security issues and prepare fixes. The reported counts describe its own review, not confirmed exposure across all Linux systems.",
+    "OpenAI informó de que usó un modelo para ayudar a detectar y validar posibles problemas de seguridad del núcleo de Linux y preparar correcciones. Las cifras corresponden a su propia revisión y no confirman el alcance en todos los sistemas Linux."
+  ],
+  "e064e0f1e66a": [
+    "HotHardware covers OpenAI’s Linux kernel audit",
+    "HotHardware cubre la auditoría de OpenAI del núcleo de Linux",
+    "HotHardware covered OpenAI’s report on using AI to review Linux kernel security. The findings come from OpenAI’s testing and do not establish which systems are affected in practice.",
+    "HotHardware cubrió el informe de OpenAI sobre el uso de IA para revisar la seguridad del núcleo de Linux. Los hallazgos proceden de las pruebas de OpenAI y no establecen qué sistemas se ven afectados en la práctica."
+  ],
+  "7c9255aa1bea": [
+    "TechCrunch reports on publicly exposed security tools",
+    "TechCrunch informa sobre herramientas de seguridad expuestas",
+    "TechCrunch reported that Censys found hundreds of publicly accessible installations of a security testing tool. That is a measurement of exposure, not evidence that the installations were used in attacks. Operators should review access controls and remove unintended public access.",
+    "TechCrunch informó de que Censys encontró cientos de instalaciones de una herramienta de pruebas de seguridad accesibles desde internet. La cifra mide la exposición, pero no demuestra que se usaran en ataques. Los operadores deberían revisar los controles de acceso y corregir cualquier exposición involuntaria."
+  ]
 }

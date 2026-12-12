@@ -1792,7 +1792,7 @@
   "unreadable": 1
  },
  "2026-11-02": {
-  "ok": 48,
+  "ok": 47,
   "paywall": 9,
   "picks": [
    {
@@ -1806,12 +1806,12 @@
    },
    {
     "cat": "ok",
-    "front": "Supply-chain security",
-    "id": "9d7cc62bca2d",
-    "minutes": 6,
-    "source": "hacktron.ai",
-    "title": "Securing Internet-Critical Software: How We Could Have Backdoored Bash",
-    "why": "An AI pentest agent found the two-month window where a backtick email address led to root on GNU Savannah and push access to Bash as its maintainer - the xz scenario demonstrated, responsibly, in days."
+    "front": "Measurement",
+    "id": "7b658da57a6c",
+    "minutes": 1,
+    "source": "stateof.ai",
+    "title": "There is no single AI adoption rate",
+    "why": "A methodological note explains why AI adoption numbers cannot be compared without checking who and what each survey measures."
    },
    {
     "cat": "ok",
@@ -2013,10 +2013,10 @@
   "status": "final",
   "thin": 6,
   "total": 73,
-  "unreadable": 9
+  "unreadable": 8
  },
  "2026-11-06": {
-  "ok": 46,
+  "ok": 45,
   "paywall": 11,
   "picks": [
    {
@@ -2072,7 +2072,7 @@
   "unreadable": 5
  },
  "2026-11-07": {
-  "ok": 20,
+  "ok": 19,
   "paywall": 5,
   "picks": [
    {
@@ -2121,7 +2121,7 @@
     "why": "A Lobsters thread on AI's side effects: slop-ranked search, rate limiting, login walls and Anubis checks that make routine technical lookups slower."
    }
   ],
-  "reserve": "7c9255aa1bea",
+  "reserve": null,
   "status": "final",
   "thin": 2,
   "total": 28,
@@ -4032,8 +4032,8 @@
   "unreadable": 7
  },
  "2026-12-12": {
-  "ok": 24,
-  "paywall": 3,
+  "ok": 26,
+  "paywall": 4,
   "picks": [
    {
     "cat": "ok",
@@ -4083,8 +4083,8 @@
   ],
   "reserve": "c9da1743795c",
   "status": "provisional",
-  "thin": 3,
-  "total": 37,
-  "unreadable": 7
+  "thin": 4,
+  "total": 42,
+  "unreadable": 8
  }
 }

@@ -4,15 +4,18 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 NOTES = json.loads((ROOT / 'config/editorial-withheld.json').read_text())
-ALIASES = {'a6468e19f82c': '94ceb01449d4'}
+ALIASES = {'a6468e19f82c': '94ceb01449d4', '5668364a46fe': '23d86ed438ed', '79f3323638fa': '23d86ed438ed'}
 WITHHELD = set(NOTES) | set(ALIASES)
 # Otherwise safe articles can syndicate restricted material in their page bodies.
-CACHE_WITHHELD = WITHHELD | {'489008422033', 'b0c31fca6029'}
+EXCLUDED_RECEIPTS = {'c7c179b0eeff'}
+CACHE_WITHHELD = WITHHELD | EXCLUDED_RECEIPTS | {'489008422033', 'b0c31fca6029'}
 
 
 def safe_receipt(row):
     """Keep receipt/date membership, not the restricted excerpt or its locator."""
     sid = row.get('id')
+    if sid in EXCLUDED_RECEIPTS:
+        return {**row, 'url': '', 'summary': ''}
     if sid not in WITHHELD:
         return row
     return {**{k: row[k] for k in ('id', 'source', 'score', 'comments', 'ai_matches') if k in row},

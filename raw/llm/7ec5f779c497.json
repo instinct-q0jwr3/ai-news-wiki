@@ -1,0 +1,9 @@
+{
+ "id": "7ec5f779c497",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A developer traced a ChatGPT loading failure in Firefox to an apparent mismatch in how the service signaled compression dictionaries. The report describes one observed failure and does not establish its wider scope or whether the service has since fixed it.",
+ "highlights": [
+  "A developer investigates a Firefox loading error on ChatGPT"
+ ]
+}

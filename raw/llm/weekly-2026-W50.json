@@ -4,6 +4,7 @@
  "model": "agent-pass",
  "lead": [
   "Monday's first pass adds 12 stories: the NSA-AI labs encryption headlines, the UK's AI-law rejection, swyx's AI Systems Engineering essay, the Conway profile and Apple's 2026 App Store Awards.",
+  "The evening update adds an open research model from Aleph Alpha, the scope of the Getty appeal, and two reports on what it takes to expand AI infrastructure.",
   "Monday morning adds 13 stories: the Poincare claim, the CNAS loss-of-control report, the Alice Huang probe, three funding rounds, Anything's shutdown and MaaC.",
   "Monday midday adds 18 stories: Buterin on AI math, the mathocalypse count, the FBI's IP list, Blue Origin's round, the neocloud capex cut and the US-China gap call.",
   "Monday afternoon adds 28 stories: the labs' cryptography statement, Muse in the EU, Freehand, Jane Street's CoreWeave stake, Higgsfield's round, the agent consortium and the Pachocki interview.",
@@ -1172,6 +1173,25 @@
   {
    "title": "Saturday midday: X (from Grok Bot): Drive previews, Nasdaq changes and chip ownership",
    "intro": "[Drive’s HTML preview](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html) keeps existing sharing permissions and does not load external assets; [opening in Sites](https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html) creates a separate private draft. [Nasdaq](https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12) says Anthropic joins the Nasdaq-100 and CoreWeave is among removals before the December 21 market open. [Reuters](https://www.investing.com/news/economy-news/analysisnvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-5082576) describes Nvidia’s plan to retain ownership of systems supplied to regional cloud providers, not a completed conversion of all sales.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  },
+  {
+   "title": "Saturday evening: Software and applied AI",
+   "intro": "Two developer posts look at interface design and Firefox compatibility. Other reporting covers a brain-mapping startup’s funding, Anthropic’s scientific priorities and trials of automation on US farms.",
+   "stories": [
+    "2581f2cddd0f",
+    "7ec5f779c497",
+    "6104633fcdce",
+    "1157f2922c03",
+    "5c813109cd77"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday evening: X (from Grok Bot): Research models, copyright and data centers",
+   "intro": "[Aleph Alpha](https://aleph-alpha.com/en/blog/bienenelfe-mini) released Bienenelfe-Mini, an English-German research model with 11.9 billion total parameters, 650 million active parameters and checkpoints from each training stage. The [December 10 UK judgment](https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599/data.pdf) dismissed Getty’s appeal on secondary copyright infringement; it did not decide whether training on copyrighted work is lawful in general. [The New Indian Express](https://www.newindianexpress.com/states/telangana/2026/Dec/12/open-ai-team-meets-telangana-cm-revanth-discuss-ai-investments-data-centre-infrastructure-in-state) reported on OpenAI’s infrastructure talks with Telangana, without a confirmed investment amount or construction start. [SemiAnalysis](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) argues that staffing US data-center projects is a local problem: workers may be available nationally but not where projects are being built.",
    "stories": [],
    "concepts": [],
    "verified_source_notes": true

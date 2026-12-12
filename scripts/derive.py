@@ -9,7 +9,7 @@ from editorial_safety import ALIASES, CACHE_WITHHELD, NOTES, WITHHELD, render_re
 
 ROOT=Path(__file__).resolve().parents[1]; WIKI=ROOT/'wiki'; RAW=ROOT/'raw'/'snapshots'
 # Keep these feed receipts in snapshots without promoting them into editorial pages.
-EDITORIAL_EXCLUSIONS={'d9f9a014544b', '61c873735de6', 'abf02e5c20c1', '8926862d0ac0', '817acb9b4c66', '34760e5b0bd0', '9e3da324d10d', '6209b925fc59', '139f786f17bd', 'a32eb64fe450', '1c9b7330e3f5', 'ddf3853723dc', '91ba11f9b7ae'}
+EDITORIAL_EXCLUSIONS={'c7c179b0eeff', 'd9f9a014544b', '61c873735de6', 'abf02e5c20c1', '8926862d0ac0', '817acb9b4c66', '34760e5b0bd0', '9e3da324d10d', '6209b925fc59', '139f786f17bd', 'a32eb64fe450', '1c9b7330e3f5', 'ddf3853723dc', '91ba11f9b7ae'}
 
 ENTITY_DEFS={
  'openai':('OpenAI','organization',['openai','chatgpt','gpt-','codex','sora'],'OpenAI develops frontier AI models and products, including the GPT, ChatGPT and Codex families. This page follows its model releases, agent products, partnerships, business moves, evaluations and safety record.'),
@@ -310,7 +310,7 @@ def compute_new():
     seen_keep=set(); remapped=[]
     for x in NEW_STORIES:
         kid=MERGED.get(x['id'],{}).get('to',x['id'])
-        if kid in seen_keep or kid not in by_id: continue
+        if kid in seen_keep or kid not in by_id or kid in EDITORIAL_EXCLUSIONS: continue
         seen_keep.add(kid); remapped.append(by_id[kid])
     NEW_STORIES=remapped
     state={'generated_at':latest.get('generated_at',''),'stories':[{'id':x['id'],'title':short_title(x),'source':x.get('source',''),'url':x.get('url','')} for x in NEW_STORIES]}
