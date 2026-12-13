@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-14",
+ "date": "2026-12-14",
+ "status": "provisional",
+ "reserve": "1b50479e96b7",
+ "picks": [
+  {
+   "id": "b4ec140acdf2",
+   "front": "Models",
+   "source": "simonwillison.net",
+   "why": "Hands-on tests show GPT-6.3 Astra producing video and 3D work by writing code."
+  },
+  {
+   "id": "bf54018094b3",
+   "front": "Security",
+   "source": "air.security",
+   "why": "A live worm variant plants poisoned config files that AI coding agents auto-run; 385 repositories hit."
+  },
+  {
+   "id": "60b638ceec55",
+   "front": "Research",
+   "source": "sid.ai",
+   "why": "An estimate that LLMs write a public web's worth of text every 15 days, with the methodology spelled out."
+  },
+  {
+   "id": "fc63f74671c1",
+   "front": "Security research",
+   "source": "mlq.ai",
+   "why": "An AI agent pulled HDCP keys from up to 303 monitor models, a milestone for agent-driven security work."
+  },
+  {
+   "id": "ac4f6b0b3065",
+   "front": "Labor",
+   "source": "fox40.com",
+   "why": "California nurses will strike over Kaiser's AI policies, which their union calls unsafe and untested."
+  }
+ ]
+}

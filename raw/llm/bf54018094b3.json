@@ -1,0 +1,9 @@
+{
+ "id": "bf54018094b3",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "AIR Research Lab describes a live campaign, a variant of the Shai-Hulud worm it names AI Hulud, that uses stolen GitHub tokens to plant agent configuration files for Claude, Gemini and Cursor into repositories their victims already own, so that opening the folder runs a credential stealer. About 385 repositories across roughly 50 hijacked accounts were affected at publication time, with commits disguised by reusing each repository's previous message and date. The defensive advice: review unexpected agent configuration files and hooks before opening projects, watch for repositories you did not create, and rotate GitHub tokens.",
+ "highlights": [
+  "AI Hulud campaign poisons the config files AI coding agents read"
+ ]
+}

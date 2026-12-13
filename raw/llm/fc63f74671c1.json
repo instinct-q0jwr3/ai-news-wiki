@@ -1,0 +1,9 @@
+{
+ "id": "fc63f74671c1",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "MLQ.ai reports that Vector 35's Xusheng Li used an AI agent to extract 12 private HDCP receiver keys from public firmware covering up to 303 monitor models, plus the shared LC128 secret, and built an FPGA receiver that authenticated with all 12 keys and decrypted protected HDMI video. Li withheld the raw keys, reported the leak to the display makers and to HDCP licensor DCP, and one vendor pulled its firmware downloads; DCP's published revocation list currently has no entries, since revoking shared keys could cut legitimate owners off from legal playback. The work shows both the security research agents can accelerate and the fragility of widely shared embedded secrets.",
+ "highlights": [
+  "Researcher uses an AI agent to break HDCP 2.x with keys from monitor firmware"
+ ]
+}

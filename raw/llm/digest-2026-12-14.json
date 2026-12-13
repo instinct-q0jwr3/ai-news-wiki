@@ -1,0 +1,46 @@
+{
+ "id": "digest-2026-12-14",
+ "date": "2026-12-14",
+ "schema": 3,
+ "model": "agent-pass",
+ "lead": [
+  "The overnight update adds Astra's video talent, an estimate of LLM output volume, two agent-security stories, a Samsung chip investment, a nurses' strike over AI and a defense of the software profession."
+ ],
+ "sections": [
+  {
+   "title": "Models in practice",
+   "intro": "Simon Willison shows GPT-6.3 Astra producing video and 3D work through code, and a research paper estimates LLMs now write a public web's worth of text every 15 days.",
+   "stories": [
+    "b4ec140acdf2",
+    "60b638ceec55"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Agent security, from worms to firmware",
+   "intro": "A live campaign poisons the configuration files AI coding agents read, and a researcher used an AI agent to extract HDCP keys from monitor firmware.",
+   "stories": [
+    "bf54018094b3",
+    "fc63f74671c1"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Chips, labor and commentary",
+   "intro": "Samsung weighs a ~$226M stake in Rebellions, California nurses will strike over Kaiser's AI policies, and Sean Goedecke argues AI cyberattacks will be good for the profession.",
+   "stories": [
+    "1b50479e96b7",
+    "ac4f6b0b3065",
+    "664554abd1fc"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot): Keras ultra-low-bit quantization",
+   "intro": "An X (from Grok Bot) lead pointed to François Chollet's announcement of ultra-low-bit quantization in Keras. The project's own documentation confirms the pieces: a [TernaryDense layer](https://keras.io/api/layers/core_layers/ternary_dense/) and [GPTQ support for KerasHub models](https://keras.io/guides/gptq_quantization_in_keras/) via keras.quantizers.GPTQConfig. Chollet's post adds 2-bit packing and AWQ; those specifics were not independently verified. Other claims in the same dispatch remain unconfirmed and are not published.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  }
+ ]
+}

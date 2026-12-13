@@ -4138,9 +4138,65 @@
    }
   ],
   "reserve": "6385ae4e1097",
-  "status": "provisional",
+  "status": "final",
   "thin": 4,
   "total": 32,
   "unreadable": 4
+ },
+ "2026-12-14": {
+  "ok": 10,
+  "paywall": 1,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Models",
+    "id": "b4ec140acdf2",
+    "minutes": 10,
+    "source": "simonwillison.net",
+    "title": "Simon Willison: GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "why": "Hands-on tests show GPT-6.3 Astra producing video and 3D work by writing code."
+   },
+   {
+    "cat": "ok",
+    "front": "Security",
+    "id": "bf54018094b3",
+    "minutes": 9,
+    "source": "air.security",
+    "title": "AI Hulud campaign poisons the config files AI coding agents read",
+    "why": "A live worm variant plants poisoned config files that AI coding agents auto-run; 385 repositories hit."
+   },
+   {
+    "cat": "ok",
+    "front": "Research",
+    "id": "60b638ceec55",
+    "minutes": 27,
+    "source": "sid.ai",
+    "title": "Research estimates LLMs now write a public web's worth of text every 15 days",
+    "why": "An estimate that LLMs write a public web's worth of text every 15 days, with the methodology spelled out."
+   },
+   {
+    "cat": "ok",
+    "front": "Security research",
+    "id": "fc63f74671c1",
+    "minutes": 2,
+    "source": "mlq.ai",
+    "title": "Researcher uses an AI agent to break HDCP 2.x with keys from monitor firmware",
+    "why": "An AI agent pulled HDCP keys from up to 303 monitor models, a milestone for agent-driven security work."
+   },
+   {
+    "cat": "ok",
+    "front": "Labor",
+    "id": "ac4f6b0b3065",
+    "minutes": 4,
+    "source": "fox40.com",
+    "title": "California nurses set to strike over Kaiser's AI policies",
+    "why": "California nurses will strike over Kaiser's AI policies, which their union calls unsafe and untested."
+   }
+  ],
+  "reserve": "1b50479e96b7",
+  "status": "provisional",
+  "thin": 1,
+  "total": 12,
+  "unreadable": 0
  }
 }

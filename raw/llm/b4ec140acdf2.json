@@ -1,0 +1,9 @@
+{
+ "id": "b4ec140acdf2",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Simon Willison reports that OpenAI's GPT-6.3 Astra, generally available for about 48 hours, is strikingly good at 2D and 3D animation and modeling. He shows how it produces video without the retired Sora: it generates reference images with the image_gen tool and then writes code, in one case a custom C++ animation engine, to assemble the result. His examples include an intentionally slop-styled clip of a crying kitten flooding Dubai, rescued by a muscular pelican on a bicycle, and a Blender-rendered kakapo parrot video.",
+ "highlights": [
+  "Simon Willison: GPT-6.3 Astra is a beast at video creation and 3D modeling"
+ ]
+}

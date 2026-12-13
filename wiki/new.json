@@ -1,47 +1,77 @@
 {
- "generated_at": "2026-12-13T17:33:58+00:00",
+ "generated_at": "2026-12-13T23:34:46+00:00",
  "stories": [
   {
-   "id": "8f0934603283",
-   "title": "Physics benchmark: frontier model solves all but one of 50 expert problems",
+   "id": "fc63f74671c1",
+   "title": "Researcher uses an AI agent to break HDCP 2.x with keys from monitor firmware",
    "source": "Hacker News",
-   "url": "https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them"
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
   },
   {
-   "id": "8dee02517eb3",
-   "title": "Microsoft's Brad Smith warns of a critical-infrastructure AI accident within 60 days",
+   "id": "60b638ceec55",
+   "title": "Research estimates LLMs now write a public web's worth of text every 15 days",
    "source": "Hacker News",
-   "url": "https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/"
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text"
   },
   {
-   "id": "a146a11bc863",
-   "title": "Game lures slow AI attack agents in Tracebit's AWS experiment",
+   "id": "bf54018094b3",
+   "title": "AI Hulud campaign poisons the config files AI coding agents read",
+   "source": "Hacker News",
+   "url": "https://www.air.security/blog-posts/ai-hulud"
+  },
+  {
+   "id": "ac4f6b0b3065",
+   "title": "California nurses set to strike over Kaiser's AI policies",
+   "source": "Hacker News",
+   "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/"
+  },
+  {
+   "id": "a25d181d1ab1",
+   "title": "Ask HN: How to measure what a token-saving tool saves?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50874373"
+  },
+  {
+   "id": "60d29e4de2b3",
+   "title": "Ask HN: What are your predictions for 2027?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50878976"
+  },
+  {
+   "id": "76423f96ee59",
+   "title": "F1 opens aero simulation to GPUs in 2028 under a 125 kW hardware cap",
+   "source": "Hacker News",
+   "url": "https://mlq.ai/news/f1-opens-aero-simulation-to-gpus-in-2028-under-a-125-kw-hardware-cap/"
+  },
+  {
+   "id": "80e1091ad575",
+   "title": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs",
    "source": "Techmeme",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
+   "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12"
   },
   {
-   "id": "890dca8f90cc",
-   "title": "Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math",
+   "id": "b4ec140acdf2",
+   "title": "Simon Willison: GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+  },
+  {
+   "id": "b7729c36dd3e",
+   "title": "Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers sitting idle",
    "source": "Techmeme",
-   "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?st=Ty6jQA&reflink=desktopwebshare_permalink"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us"
   },
   {
-   "id": "98050c16c302",
-   "title": "Apple's 2027 roadmap: six iPhones, first smart glasses and a Watch redesign",
+   "id": "1b50479e96b7",
+   "title": "Samsung weighs a ~$226M investment in AI chip startup Rebellions",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k"
+   "url": "https://en.yna.co.kr/view/AEN20261213001800320"
   },
   {
-   "id": "b5b26151999e",
-   "title": "US-China AI talks stall ahead of the Miami G20",
-   "source": "Techmeme",
-   "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06"
-  },
-  {
-   "id": "8187b2271991",
-   "title": "Armin Ronacher: agents are now building languages for agents",
-   "source": "Armin Ronacher",
-   "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/"
+   "id": "664554abd1fc",
+   "title": "Sean Goedecke: AI cyberattacks will be good for software engineers",
+   "source": "seangoedecke",
+   "url": "https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/"
   }
  ]
 }
