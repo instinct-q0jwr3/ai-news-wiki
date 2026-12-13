@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The midday update adds three funding rounds, a survey of self-driving labs, a Stanford lecturer’s account of AI in his classroom and institutional backing for Bitcoin’s post-quantum defenses.",
   "The morning update adds an independent Lean check of OpenAI’s formal Riemann statements, a Datasette sign-in plugin and a forecast about how AI chips may be packaged.",
   "The first December 13 update covers OpenAI’s December 12 mathematics release, new measurements of Astra, and reported privacy concerns in the proposed sale of Character.AI."
  ],
@@ -61,6 +62,40 @@
   {
    "title": "X (from Grok Bot): Advanced chip packaging outlook",
    "intro": "[FourWeekMBA](https://fourweekmba.com/ai-semianalysis-intel-emib-t-at-17-of-ai-packaging-by-2030/) and [TLDR](https://tldr.tech/story/6ca0076c-9e53-41df-a679-952e458f345c) report that SemiAnalysis expects 2.5D chip packaging demand to shift toward TSMC’s CoWoS-L and Intel’s EMIB-T by 2030. This is a forecast, not a measure of current demand or a commitment by either company.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  },
+  {
+   "title": "Funding: materials, asset-backed finance and medtech compliance",
+   "intro": "Three new rounds landed: Kairos Materials raised nearly $100 million for AI-driven materials discovery, Setpoint took about $330 million from Hg to expand its asset-backed finance platform into Europe, and Rematiq raised $23 million for AI regulatory compliance in medical technology.",
+   "stories": [
+    "58abe7534120",
+    "af86fe7b91f7",
+    "c1caa75d0d56"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Self-driving labs and AI in the classroom",
+   "intro": "Knowable Magazine reviews how autonomous labs are beginning to deliver catalysts and alloys, while a Stanford lecturer describes what AI use is doing to his students.",
+   "stories": [
+    "0a0b3e3592ec",
+    "a6e045cd920e"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Institutional backing for Bitcoin’s post-quantum move",
+   "intro": "The Bitcoin Security Consortium, with Wall Street and crypto-native members, is funding and testing the developers’ post-quantum signature plan.",
+   "stories": [
+    "619e6b3c06f6"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot): Astra usage limits",
+   "intro": "[FourWeekMBA](https://fourweekmba.com/ai-openai-says-gpt-6-3-astras-3x-usage-boost-is-permanent/) reports that OpenAI’s Thibault Sottiaux said on X that the tripling of GPT-6.3 Astra usage limits, announced at launch on December 11 for Plus, Pro and Business users, is permanent; the launch post had not stated a duration. Other claims in the same dispatch remain unconfirmed and are not published.",
    "stories": [],
    "concepts": [],
    "verified_source_notes": true
