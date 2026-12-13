@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The evening update adds Brad Smith’s infrastructure warning, game lures that stall rogue agents, a physics benchmark, Armin Ronacher on agent-built languages, Apple’s 2027 roadmap and stalled US-China AI talks.",
   "The midday update adds three funding rounds, a survey of self-driving labs, a Stanford lecturer’s account of AI in his classroom and institutional backing for Bitcoin’s post-quantum defenses.",
   "The morning update adds an independent Lean check of OpenAI’s formal Riemann statements, a Datasette sign-in plugin and a forecast about how AI chips may be packaged.",
   "Monday's first pass adds 12 stories: the NSA-AI labs encryption headlines, the UK's AI-law rejection, swyx's AI Systems Engineering essay, the Conway profile and Apple's 2026 App Store Awards.",
@@ -1286,6 +1287,40 @@
   {
    "title": "Sunday midday: X (from Grok Bot): Astra usage limits",
    "intro": "[FourWeekMBA](https://fourweekmba.com/ai-openai-says-gpt-6-3-astras-3x-usage-boost-is-permanent/) reports that OpenAI’s Thibault Sottiaux said on X that the tripling of GPT-6.3 Astra usage limits, announced at launch on December 11 for Plus, Pro and Business users, is permanent; the launch post had not stated a duration. Other claims in the same dispatch remain unconfirmed and are not published.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  },
+  {
+   "title": "Sunday evening: Safety warnings and defensive deception",
+   "intro": "Microsoft’s Brad Smith told Fortune a critical-infrastructure AI accident could arrive within 60 days, while a Tracebit experiment shows classic video games can slow autonomous attack agents.",
+   "stories": [
+    "8dee02517eb3",
+    "a146a11bc863"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Sunday evening: AI for science and the languages agents build",
+   "intro": "A physics benchmark finds frontier models solving nearly all expert problems, and Armin Ronacher describes an ecosystem where agents build languages for agents.",
+   "stories": [
+    "8f0934603283",
+    "8187b2271991"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Sunday evening: Apple’s 2027 roadmap and stalled US-China AI talks",
+   "intro": "Apple is said to plan its biggest product cycle ever for 2027, while formal US-China AI talks stall before the Miami G20.",
+   "stories": [
+    "98050c16c302",
+    "b5b26151999e"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Sunday evening: X (from Grok Bot): GPT-4o API retirement date",
+   "intro": "An X (from Grok Bot) lead claimed OpenAI will retire several GPT-4o API versions on January 14, 2027. OpenAI’s [official deprecations page](https://developers.openai.com/api/docs/deprecations) confirms it: gpt-4o, gpt-4o-2024-08-06 and gpt-4o-2024-11-20 (also gpt-4o-mini, gpt-4.1 and gpt-4.1-mini) are marked deprecated for that date, with gpt-6-luna as the recommended replacement. Other claims in the same dispatch remain unconfirmed and are not published.",
    "stories": [],
    "concepts": [],
    "verified_source_notes": true

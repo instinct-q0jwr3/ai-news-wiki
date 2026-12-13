@@ -1,0 +1,9 @@
+{
+ "id": "8187b2271991",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Armin Ronacher argues that the moment for designing languages for agents is already passing, because agents are starting to build languages for agents. He traces an industry swing from Go to Rust for agent-written code, mounting frustration with Rust's compile times and disk footprint, and a wave of compiler forks such as Astral's Ohm experiment, which he says compiles more than twice as fast and uses about half the disk space. He also describes Anomaly's Blood, an agent-built language with typed effects, code stored in sqlite and no unsafe, already used to rewrite command-line tools, and a CPython bytecode compiler in Rust written by Codex that matches CPython's output on the top 10,000 PyPI packages.",
+ "highlights": [
+  "Armin Ronacher: agents are now building languages for agents"
+ ]
+}
