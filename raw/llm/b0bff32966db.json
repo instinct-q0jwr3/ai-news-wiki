@@ -1,0 +1,9 @@
+{
+ "id": "b0bff32966db",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Simon Willison released a Datasette authentication plugin that accepts Bluesky accounts and other compatible AT Protocol identities. His announcement describes how the sign-in works from a user’s perspective. It does not independently assess the plugin’s security.",
+ "highlights": [
+  "Datasette plugin adds sign-in with Bluesky and AT Protocol"
+ ]
+}

@@ -2,7 +2,7 @@
 
 A cumulative, cross-linked map of AI news. Every story has its own summary and original source.
 
-_Updated: `2026-12-12T23:29:11+00:00` · 5284 unique stories._
+_Updated: `2026-12-13T05:30:40+00:00` · 5287 unique stories._
 
 ## Explore
 

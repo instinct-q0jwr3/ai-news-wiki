@@ -1,6 +1,6 @@
 # OpenAI
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-12 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-13 · confidence: medium_
 
 `entity` `openai` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,8 @@ OpenAI develops frontier AI models and products, including the GPT, ChatGPT and 
 
 ## Timeline
 
+- **2026-12-13** - A check hosted on MIT’s mathematics site reports that all the checkers it ran passed on the formal statements supplied by OpenAI. The report explicitly separates that result from verifying whether those statements capture every claim made in the… ([Independent Lean checks pass for statements in OpenAI’s Riemann manuscript](../summaries/59a2b0e2a2c6.md) · [OpenAI](../entities/openai.md))
+- **2026-12-13** - Simon Willison released a Datasette authentication plugin that accepts Bluesky accounts and other compatible AT Protocol identities. His announcement describes how the sign-in works from a user’s perspective. It does not independently assess the plugin’s… ([Datasette plugin adds sign-in with Bluesky and AT Protocol](../summaries/b0bff32966db.md) · [OpenAI](../entities/openai.md) · [Google](../entities/google.md))
 - **2026-12-12** - OpenAI’s December 12 update lists 12 manuscripts, including a claimed result on the abc conjecture. Its repository and merged change confirm publication, not independent verification of the proofs. An X (from Grok Bot) lead flagged the release; OpenAI’s… ([OpenAI adds 12 mathematics manuscripts to its public repository](../summaries/ff13acd0539d.md) · [OpenAI](../entities/openai.md)) ⚠
 - **2026-12-12** - OpenAI lists Schanuel’s conjecture among the December 12 manuscripts. This is a claim in a published preprint, not an independently verified result. ([OpenAI posts a manuscript claiming a proof of Schanuel’s conjecture](../summaries/39b999f1d361.md) · [OpenAI](../entities/openai.md)) ⚠
 - **2026-12-12** - The manuscript is part of OpenAI’s December 12 group of releases on transcendence. The repository confirms it was posted; the work’s claims have not been independently verified here. ([OpenAI posts research on the algebraic independence of odd zeta values](../summaries/1e6e00933a56.md) · [OpenAI](../entities/openai.md)) ⚠

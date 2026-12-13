@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The morning update adds an independent Lean check of OpenAI’s formal Riemann statements, a Datasette sign-in plugin and a forecast about how AI chips may be packaged.",
   "Monday's first pass adds 12 stories: the NSA-AI labs encryption headlines, the UK's AI-law rejection, swyx's AI Systems Engineering essay, the Conway profile and Apple's 2026 App Store Awards.",
   "The first December 13 update covers OpenAI’s December 12 mathematics release, new measurements of Astra, and reported privacy concerns in the proposed sale of Character.AI.",
   "The evening update adds an open research model from Aleph Alpha, the scope of the Getty appeal, and two reports on what it takes to expand AI infrastructure.",
@@ -1233,6 +1234,23 @@
   {
    "title": "Sunday overnight: X (from Grok Bot): Agent benchmarks and software releases",
    "intro": "[Agent Arena](https://arena.ai/leaderboard/agent/models/gpt-6.3-astra-max-uaqj) ranked GPT-6.3 Astra Max second on December 12 (1,385 points across 3,449 sessions; rank spread 1 to 3). [OrcaRouter](https://www.orcarouter.ai/blog/gpt-6-3-astra-perplexity-wandr-cost) reports Perplexity’s own WANDR result of 84.6% at $3.13 per task in inference costs, not a user price or a comparable Arena result. [Google](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/) announced the phased Gemini 4 rollout in Gemini Notebook for Google AI subscribers on December 9. [T3 Code 0.1.16](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16) adds beta thread groups and windows, plus a subagents panel.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  },
+  {
+   "title": "Sunday morning: Independent checks and developer tools",
+   "intro": "A new Lean run checked statements supplied by OpenAI. The result does not establish whether those statements capture the full claims of the paper. The other two entries cover an authentication plugin and background on the AI effect.",
+   "stories": [
+    "59a2b0e2a2c6",
+    "b0bff32966db",
+    "952cec9b9fea"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Sunday morning: X (from Grok Bot): Advanced chip packaging outlook",
+   "intro": "[FourWeekMBA](https://fourweekmba.com/ai-semianalysis-intel-emib-t-at-17-of-ai-packaging-by-2030/) and [TLDR](https://tldr.tech/story/6ca0076c-9e53-41df-a679-952e458f345c) report that SemiAnalysis expects 2.5D chip packaging demand to shift toward TSMC’s CoWoS-L and Intel’s EMIB-T by 2030. This is a forecast, not a measure of current demand or a commitment by either company.",
    "stories": [],
    "concepts": [],
    "verified_source_notes": true

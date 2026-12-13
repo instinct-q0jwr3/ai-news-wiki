@@ -1,77 +1,23 @@
 {
- "generated_at": "2026-12-12T23:29:11+00:00",
+ "generated_at": "2026-12-13T05:30:40+00:00",
  "stories": [
   {
-   "id": "ff13acd0539d",
-   "title": "OpenAI adds 12 mathematics manuscripts to its public repository",
+   "id": "59a2b0e2a2c6",
+   "title": "Independent Lean checks pass for statements in OpenAI’s Riemann manuscript",
    "source": "Hacker News",
-   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+   "url": "https://math.mit.edu/~drew/erh/"
   },
   {
-   "id": "39b999f1d361",
-   "title": "OpenAI posts a manuscript claiming a proof of Schanuel’s conjecture",
+   "id": "952cec9b9fea",
+   "title": "Wikipedia explains the AI effect",
    "source": "Hacker News",
-   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+   "url": "https://en.wikipedia.org/wiki/AI_effect"
   },
   {
-   "id": "4efb9b3d7858",
-   "title": "Anthropic’s pricing page lists Claude Ultra at ten times Pro’s weekly usage",
-   "source": "Hacker News",
-   "url": "https://claude.com/pricing"
-  },
-  {
-   "id": "f90011e5b676",
-   "title": "Hacker News Power Tools shows cited answers about discussion threads",
-   "source": "Hacker News",
-   "url": "https://veeragoni.github.io/hackernews-powertools/"
-  },
-  {
-   "id": "bbd4fdae5b4d",
-   "title": "A researcher questions assumptions about recursive AI improvement",
-   "source": "Hacker News",
-   "url": "https://twitter.com/kjaved_/status/2131425163702874339"
-  },
-  {
-   "id": "a3c1d514df70",
-   "title": "Nanocodec demonstrates browser-based video encoding",
-   "source": "Hacker News",
-   "url": "https://cribbinsb.github.io/nanocodec/"
-  },
-  {
-   "id": "6385ae4e1097",
-   "title": "Hacker News discusses transparency in hiring interviews",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50869529"
-  },
-  {
-   "id": "2631e4e11418",
-   "title": "The New Yorker examines how AI wealth could change philanthropy",
-   "source": "Hacker News",
-   "url": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy"
-  },
-  {
-   "id": "1e6e00933a56",
-   "title": "OpenAI posts research on the algebraic independence of odd zeta values",
-   "source": "Hacker News",
-   "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf"
-  },
-  {
-   "id": "573938ffd742",
-   "title": "Zoomlogi reports $28 million in combined seed and Series A funding",
-   "source": "Techmeme",
-   "url": "https://www.axios.com/pro/health-tech-deals/2026/12/10/zoomlogi-series-a-28m"
-  },
-  {
-   "id": "92007e288afb",
-   "title": "Reuters reports on privacy concerns in Character.AI’s proposed sale",
-   "source": "Techmeme",
-   "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/"
-  },
-  {
-   "id": "fb65378a641e",
-   "title": "Cory Doctorow uses Windows Solitaire to illustrate platform control",
-   "source": "Pluralistic",
-   "url": "https://pluralistic.net/2026/12/12/vaderism/"
+   "id": "b0bff32966db",
+   "title": "Datasette plugin adds sign-in with Bluesky and AT Protocol",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
   }
  ]
 }

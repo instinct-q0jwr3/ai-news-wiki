@@ -1,6 +1,6 @@
 # Google
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-12 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-13 · confidence: medium_
 
 `entity` `google` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Google builds AI across Google DeepMind, Gemini and its consumer and cloud produ
 
 ## Timeline
 
+- **2026-12-13** - Simon Willison released a Datasette authentication plugin that accepts Bluesky accounts and other compatible AT Protocol identities. His announcement describes how the sign-in works from a user’s perspective. It does not independently assess the plugin’s… ([Datasette plugin adds sign-in with Bluesky and AT Protocol](../summaries/b0bff32966db.md) · [OpenAI](../entities/openai.md) · [Google](../entities/google.md))
 - **2026-12-12** - Doctorow contrasts older versions of Windows Solitaire with newer versions that include advertising and paid options. He uses the example to argue that software distribution choices affect how much control users retain. This is an opinion essay. ([Cory Doctorow uses Windows Solitaire to illustrate platform control](../summaries/fb65378a641e.md) · [Google](../entities/google.md) · [Microsoft](../entities/microsoft.md) · [Apple](../entities/apple.md) · [Amazon](../entities/amazon.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))
 - **2026-12-12** - In an interview with Nature, Anthropic's chief scientist described the company's interest in biomedical research and how it chooses scientific problems to work on. These are the lab's priorities and Kaplan's expectations, not results from a clinical or… ([Nature interviews Anthropic's Jared Kaplan on research priorities](../summaries/1157f2922c03.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md)) ⚠
 - **2026-12-12** - The Show HN item links to a browser sandbox for reaction-diffusion. Only the page’s loading text was readable, so interactive features and performance were not tested. ([RDUI presents a reaction-diffusion sandbox](../summaries/ac05b0ad7063.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Agentic systems](../concepts/agentic-systems.md) · [Small and specialist models](../concepts/small-specialist-models.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md)) ⚠
