@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The midday update leads with Quanta's tour of a week of AI-driven mathematical breakthroughs, plus a UN panel on AI risks to children, South Korea's free AI services, police use of Revelen and an essay calling AI digital plastic.",
   "The morning update adds Amodei's 60 Minutes interview, Blackwell fingerprints in Chinese models, two funding rounds, an enterprise AI gateway raise and younger viewers cooling on AI content.",
   "Monday overnight: The overnight update adds Astra's video talent, an estimate of LLM output volume, two agent-security stories, a Samsung chip investment, a nurses' strike over AI and a defense of the software profession."
  ],
@@ -75,6 +76,32 @@
    "stories": [],
    "concepts": [],
    "verified_source_notes": true
+  },
+  {
+   "title": "Monday midday: A week of upheaval in mathematics",
+   "intro": "Quanta walks through December's cascade: an invariant-subspace counterexample, a 4D smooth Poincare disproof, an anonymous 4.5-million-line Lean proof and Alpoge's abc announcement.",
+   "stories": [
+    "6a072b40b933"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday midday: AI risks for children and AI in police work",
+   "intro": "A UN panel maps 10 areas of AI harm to children, and about a dozen US police agencies trace shell casings with Revelen.",
+   "stories": [
+    "8e5ad084831b",
+    "9797c4e6493f"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday midday: State-backed AI and an essay making the rounds",
+   "intro": "South Korea launches free national AI services, and an essay argues AI is just digital plastic.",
+   "stories": [
+    "9bd2cfa4626c",
+    "cb3b13e660b5"
+   ],
+   "concepts": []
   }
  ]
 }
