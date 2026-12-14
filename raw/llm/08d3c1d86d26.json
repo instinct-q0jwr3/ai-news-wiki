@@ -1,0 +1,9 @@
+{
+ "id": "08d3c1d86d26",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Meta introduced PSIVal, a benchmark that evaluates simulated personal goals over time instead of isolated tasks. The initial suite contains 37 scenarios. Meta reports that its best system passed roughly one run in four, a result from its simulation rather than a measure of real-world reliability.",
+ "highlights": [
+  "Meta's PSIVal tests personal assistants on longer scenarios"
+ ]
+}

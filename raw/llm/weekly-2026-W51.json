@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The evening update covers DeepSeek V4.1 Flash, Google’s proactive Gemini agent and new ways to evaluate models and check their answers.",
   "The midday update leads with Quanta's tour of a week of AI-driven mathematical breakthroughs, plus a UN panel on AI risks to children, South Korea's free AI services, police use of Revelen and an essay calling AI digital plastic.",
   "The morning update adds Amodei's 60 Minutes interview, Blackwell fingerprints in Chinese models, two funding rounds, an enterprise AI gateway raise and younger viewers cooling on AI content.",
   "Monday overnight: The overnight update adds Astra's video talent, an estimate of LLM output volume, two agent-security stories, a Samsung chip investment, a nurses' strike over AI and a defense of the software profession."
@@ -102,6 +103,34 @@
     "cb3b13e660b5"
    ],
    "concepts": []
+  },
+  {
+   "title": "Monday evening: DeepSeek and Gemini releases",
+   "intro": "DeepSeek updates Flash across web, app and API. Google launches its continuous Gemini agent in four markets and rolls out separate mobile Live features more widely.",
+   "stories": [
+    "973c1cca89a1",
+    "0b001f33bfa4",
+    "22cdbddad23b"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday evening: Models, benchmarks and citations",
+   "intro": "Thinking Machines releases an open base checkpoint, Cloudflare updates Clef, Meta tests assistants over longer periods and Dan Holloran explains what a native citation can establish.",
+   "stories": [
+    "d7703e80f8b6",
+    "4b022a4deb85",
+    "08d3c1d86d26",
+    "c9806340ed8d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday evening: X (from Grok Bot): security advisory for a community package",
+   "intro": "Independent security researchers reported compromised releases of a community MCP package that connects to Zotero. [Zotero’s forum](https://forums.zotero.org/discussion/135167/psa-zotero-mcp-server-0-18-1-is-compromised) clarifies that it is not a Zotero project. Users who installed an affected release should disable the integration, check with their security team and rotate potentially exposed credentials from a clean device. The report does not establish a breach of Zotero itself.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
   }
  ]
 }

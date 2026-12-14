@@ -1,0 +1,9 @@
+{
+ "id": "c9806340ed8d",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Dan Holloran argues that a citation API can identify a real passage and its location without guaranteeing that the passage supports the model's claim. He uses Anthropic's citation format as an example. The distinction matters when a reader or application must decide whether to trust an answer.",
+ "highlights": [
+  "Native citations identify a passage, not whether it proves a claim"
+ ]
+}
