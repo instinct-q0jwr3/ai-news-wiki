@@ -1,0 +1,9 @@
+{
+ "id": "c9bc2a2d5241",
+ "model": "agent-pass",
+ "schema": 1,
+ "prose": "Sebastian Raschka's calculator estimates inference memory from model weights and the key-value cache. Its worked examples show how changing the batch size or context window changes memory needs even when the model weights stay fixed. These are estimates, not guarantees for a particular runtime.",
+ "highlights": [
+  "A calculator estimates memory needed to run language models"
+ ]
+}

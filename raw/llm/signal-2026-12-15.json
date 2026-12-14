@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-15",
+ "date": "2026-12-15",
+ "status": "provisional",
+ "reserve": "c9bc2a2d5241",
+ "picks": [
+  {
+   "id": "03520e04cc2f",
+   "front": "Assistants",
+   "source": "openai.com",
+   "why": "The official launch specifies which Mac users can try voice and text control."
+  },
+  {
+   "id": "24176f1f7f0d",
+   "front": "Mobile",
+   "source": "claude.com",
+   "why": "Anthropic spells out the beta requirements and what counts against usage."
+  },
+  {
+   "id": "b1d77e04ed8e",
+   "front": "Platforms",
+   "source": "apple.com",
+   "why": "Apple details the Siri AI changes in 27.3."
+  },
+  {
+   "id": "ddc87125a46b",
+   "front": "Infrastructure",
+   "source": "cloudflare.com",
+   "why": "Cloudflare details a major CPU and cloud commitment without naming the customer."
+  },
+  {
+   "id": "f4e613883c68",
+   "front": "Privacy",
+   "source": "mediapost.com",
+   "why": "The inquiry focuses on unresolved allegations about the Muse assistant."
+  }
+ ]
+}

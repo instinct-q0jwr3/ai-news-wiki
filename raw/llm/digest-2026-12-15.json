@@ -1,0 +1,46 @@
+{
+ "id": "digest-2026-12-15",
+ "date": "2026-12-15",
+ "schema": 3,
+ "model": "agent-pass",
+ "lead": [
+  "The overnight update covers Skydive on Mac, Claude widgets, Apple’s 27.3 updates and the UK’s interim WhatsApp order."
+ ],
+ "sections": [
+  {
+   "title": "Desktop and mobile assistants",
+   "intro": "OpenAI rolls out voice and text control on Mac to eligible plans. Anthropic tests custom home screen widgets, and Apple expands Siri AI in 27.3.",
+   "stories": [
+    "03520e04cc2f",
+    "24176f1f7f0d",
+    "b1d77e04ed8e"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Compute and memory",
+   "intro": "Cloudflare announces a seven-year deal with an unnamed US AI company. Sebastian Raschka’s calculator illustrates what drives inference memory.",
+   "stories": [
+    "ddc87125a46b",
+    "c9bc2a2d5241"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Two separate Meta investigations",
+   "intro": "The [UK CMA](https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp) imposed interim measures on WhatsApp while it investigates competition. Florida’s inquiry concerns privacy allegations about Muse. Neither action establishes wrongdoing.",
+   "stories": [
+    "d5a35b182f4c",
+    "f4e613883c68"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot): Chat and Work in one conversation",
+   "intro": "[OpenAI’s help center](https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt) says the unified experience is rolling out to Plus, Pro and Business. Those plans share one allowance across ChatGPT and Codex; text chats in Instant remain unlimited. This is separate from Skydive’s initial access rules.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  }
+ ]
+}

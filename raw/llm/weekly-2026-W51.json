@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The overnight update covers Skydive on Mac, Claude widgets, Apple’s 27.3 updates and the UK’s interim WhatsApp order.",
   "The evening update covers DeepSeek V4.1 Flash, Google’s proactive Gemini agent and new ways to evaluate models and check their answers.",
   "The midday update leads with Quanta's tour of a week of AI-driven mathematical breakthroughs, plus a UN panel on AI risks to children, South Korea's free AI services, police use of Revelen and an essay calling AI digital plastic.",
   "The morning update adds Amodei's 60 Minutes interview, Blackwell fingerprints in Chinese models, two funding rounds, an enterprise AI gateway raise and younger viewers cooling on AI content.",
@@ -128,6 +129,41 @@
   {
    "title": "Monday evening: X (from Grok Bot): security advisory for a community package",
    "intro": "Independent security researchers reported compromised releases of a community MCP package that connects to Zotero. [Zotero’s forum](https://forums.zotero.org/discussion/135167/psa-zotero-mcp-server-0-18-1-is-compromised) clarifies that it is not a Zotero project. Users who installed an affected release should disable the integration, check with their security team and rotate potentially exposed credentials from a clean device. The report does not establish a breach of Zotero itself.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  },
+  {
+   "title": "Tuesday overnight: Desktop and mobile assistants",
+   "intro": "OpenAI rolls out voice and text control on Mac to eligible plans. Anthropic tests custom home screen widgets, and Apple expands Siri AI in 27.3.",
+   "stories": [
+    "03520e04cc2f",
+    "24176f1f7f0d",
+    "b1d77e04ed8e"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday overnight: Compute and memory",
+   "intro": "Cloudflare announces a seven-year deal with an unnamed US AI company. Sebastian Raschka’s calculator illustrates what drives inference memory.",
+   "stories": [
+    "ddc87125a46b",
+    "c9bc2a2d5241"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday overnight: Two separate Meta investigations",
+   "intro": "The [UK CMA](https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp) imposed interim measures on WhatsApp while it investigates competition. Florida’s inquiry concerns privacy allegations about Muse. Neither action establishes wrongdoing.",
+   "stories": [
+    "d5a35b182f4c",
+    "f4e613883c68"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday overnight: X (from Grok Bot): Chat and Work in one conversation",
+   "intro": "[OpenAI’s help center](https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt) says the unified experience is rolling out to Plus, Pro and Business. Those plans share one allowance across ChatGPT and Codex; text chats in Instant remain unlimited. This is separate from Skydive’s initial access rules.",
    "stories": [],
    "concepts": [],
    "verified_source_notes": true

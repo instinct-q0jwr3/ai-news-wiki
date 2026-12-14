@@ -4194,9 +4194,65 @@
    }
   ],
   "reserve": "1b50479e96b7",
-  "status": "provisional",
+  "status": "final",
   "thin": 7,
   "total": 73,
   "unreadable": 6
+ },
+ "2026-12-15": {
+  "ok": 13,
+  "paywall": 3,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Assistants",
+    "id": "03520e04cc2f",
+    "minutes": 8,
+    "source": "openai.com",
+    "title": "OpenAI launches Skydive for voice and text control on Mac",
+    "why": "The official launch specifies which Mac users can try voice and text control."
+   },
+   {
+    "cat": "ok",
+    "front": "Mobile",
+    "id": "24176f1f7f0d",
+    "minutes": 3,
+    "source": "claude.com",
+    "title": "Claude adds a beta for custom home screen widgets",
+    "why": "Anthropic spells out the beta requirements and what counts against usage."
+   },
+   {
+    "cat": "ok",
+    "front": "Platforms",
+    "id": "b1d77e04ed8e",
+    "minutes": 16,
+    "source": "apple.com",
+    "title": "Apple expands Siri AI with its 27.3 software updates",
+    "why": "Apple details the Siri AI changes in 27.3."
+   },
+   {
+    "cat": "ok",
+    "front": "Infrastructure",
+    "id": "ddc87125a46b",
+    "minutes": 16,
+    "source": "cloudflare.com",
+    "title": "Cloudflare announces a computing deal worth more than $8.6 billion",
+    "why": "Cloudflare details a major CPU and cloud commitment without naming the customer."
+   },
+   {
+    "cat": "ok",
+    "front": "Privacy",
+    "id": "f4e613883c68",
+    "minutes": 3,
+    "source": "mediapost.com",
+    "title": "Florida opens an inquiry into privacy allegations about Meta Muse",
+    "why": "The inquiry focuses on unresolved allegations about the Muse assistant."
+   }
+  ],
+  "reserve": "c9bc2a2d5241",
+  "status": "provisional",
+  "thin": 0,
+  "total": 19,
+  "unreadable": 3
  }
 }
