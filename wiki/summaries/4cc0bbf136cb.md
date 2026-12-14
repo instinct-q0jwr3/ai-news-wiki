@@ -1,6 +1,6 @@
 # Apple says ChatGPT was the most downloaded free iPhone app in the US for the second year in a row, followed by Gemini, TikTok, WhatsApp, Google, and Threads
 
-_type: news-summary · created: 2026-12-09 · updated: 2026-12-13 · confidence: high_
+_type: news-summary · created: 2026-12-09 · updated: 2026-12-14 · confidence: high_
 
 `techmeme` `openai` `google` `apple` `gemini`
 

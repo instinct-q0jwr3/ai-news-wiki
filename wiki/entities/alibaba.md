@@ -1,6 +1,6 @@
 # Alibaba
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-13 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-14 · confidence: medium_
 
 `entity` `alibaba` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Alibaba develops the Qwen model family and AI cloud services. This page follows 
 
 ## Timeline
 
+- **2026-12-14** - Will DePue reports that models from Tencent and Alibaba carry the numerical fingerprint of NVIDIA's export-controlled Blackwell GPUs in their starting weights, bringing the count of Chinese AI labs with the pattern to six after DeepSeek, Moonshot AI,… ([Forensic analysis finds Blackwell fingerprints in Tencent and Alibaba models](../summaries/90c37e018499.md) · [Alibaba](../entities/alibaba.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-11** - Relecture’s project page describes a multilingual grammar checker that runs its model locally. Its performance and memory figures are developer claims, not independent measurements. ([Relecture presents local multilingual proofreading](../summaries/b5ab632a584b.md) · [Meta](../entities/meta.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md) · [Small and specialist models](../concepts/small-specialist-models.md))
 - **2026-12-11** - The Qwen-SVG research project represents visual elements, subtitles and sound as code that can be rendered together. Its examples show the approach rather than proving it is a general replacement for multimodal models. ([Qwen-SVG uses code to represent vision, text and audio](../summaries/d31ef4c429ab.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md))
 - **2026-12-10** - Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models… ([Running local LLMs like Qwen inside Datasette to analyze data and build custom apps](../summaries/c6f671977cf1.md) · [Meta](../entities/meta.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md) · [Agentic systems](../concepts/agentic-systems.md) · [Small and specialist models](../concepts/small-specialist-models.md))

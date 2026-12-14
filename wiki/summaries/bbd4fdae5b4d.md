@@ -1,6 +1,6 @@
 # A researcher questions assumptions about recursive AI improvement
 
-_type: news-summary · created: 2026-12-12 · updated: 2026-12-13 · confidence: high_
+_type: news-summary · created: 2026-12-12 · updated: 2026-12-14 · confidence: high_
 
 `hacker-news`
 

@@ -1,6 +1,6 @@
 # OpenAI
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-13 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-14 · confidence: medium_
 
 `entity` `openai` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ OpenAI develops frontier AI models and products, including the GPT, ChatGPT and 
 
 ## Timeline
 
+- **2026-12-14** - The concept of the game is figuring out how to guide lasers to their objectives using mirrors and later other mechanics like beam splitters, portals, linked grids and more. ([Show HN: A logic puzzle game where you guide lasers with mirrors and portals](../summaries/7594b59b9ace.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
 - **2026-12-13** - Simon Willison reports that OpenAI's GPT-6.3 Astra, generally available for about 48 hours, is strikingly good at 2D and 3D animation and modeling. He shows how it produces video without the retired Sora: it generates reference images with the image_gen… ([Simon Willison: GPT-6.3 Astra is a beast at video creation and 3D modeling](../summaries/b4ec140acdf2.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [External AI evaluation](../concepts/external-evaluation.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
 - **2026-12-13** - OpenAI released solutions to about a dozen long-standing math problems on Saturday, adding to a growing list of important math riddles the AI colossus says it has cracked. ([OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs](../summaries/80e1091ad575.md) · [OpenAI](../entities/openai.md)) ⚠
 - **2026-12-13** - Armin Ronacher argues that the moment for designing languages for agents is already passing, because agents are starting to build languages for agents. He traces an industry swing from Go to Rust for agent-written code, mounting frustration with Rust's… ([Armin Ronacher: agents are now building languages for agents](../summaries/8187b2271991.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))

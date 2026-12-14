@@ -1,6 +1,6 @@
 # Local Note: This Is Why People Despise ‘Big Tech’ and AI Especially
 
-_type: news-summary · created: 2026-12-09 · updated: 2026-12-13 · confidence: high_
+_type: news-summary · created: 2026-12-09 · updated: 2026-12-14 · confidence: high_
 
 `daring-fireball` `compute-buildout` `ai-policy-regulation`
 

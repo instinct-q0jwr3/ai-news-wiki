@@ -1,6 +1,6 @@
 # Concept: Consumer Ai Assistants
 
-_type: concept · created: 2026-12-13 · updated: 2026-12-13 · confidence: medium_
+_type: concept · created: 2026-12-14 · updated: 2026-12-14 · confidence: medium_
 
 `concept` `consumer-ai-assistants`
 

@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The morning update adds Amodei's 60 Minutes interview, Blackwell fingerprints in Chinese models, two funding rounds, an enterprise AI gateway raise and younger viewers cooling on AI content.",
   "Monday overnight: The overnight update adds Astra's video talent, an estimate of LLM output volume, two agent-security stories, a Samsung chip investment, a nurses' strike over AI and a defense of the software profession."
  ],
  "sections": [
@@ -37,6 +38,40 @@
   {
    "title": "Monday overnight: X (from Grok Bot): Keras ultra-low-bit quantization",
    "intro": "An X (from Grok Bot) lead pointed to François Chollet's announcement of ultra-low-bit quantization in Keras. The project's own documentation confirms the pieces: a [TernaryDense layer](https://keras.io/api/layers/core_layers/ternary_dense/) and [GPTQ support for KerasHub models](https://keras.io/guides/gptq_quantization_in_keras/) via keras.quantizers.GPTQConfig. Chollet's post adds 2-bit packing and AWQ; those specifics were not independently verified. Other claims in the same dispatch remain unconfirmed and are not published.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  },
+  {
+   "title": "Monday morning: Amodei on risk and release",
+   "intro": "The Anthropic CEO told 60 Minutes no current model is too dangerous to release, while a new report flags rogue-development risk in an unreleased one.",
+   "stories": [
+    "0e06ca3426bc"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday morning: Frontier hardware and forensics",
+   "intro": "A forensic analysis ties Chinese models to Blackwell GPUs, and Beacon Photonics emerges with $20M for lasers on silicon.",
+   "stories": [
+    "90c37e018499",
+    "04527dd0df1d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday morning: AI money and audiences",
+   "intro": "Opmed and LiteLLM raised fresh rounds, and a Luminate report finds young viewers cooling on AI-made entertainment.",
+   "stories": [
+    "da6fe193099b",
+    "38394d8238c6",
+    "268150b0683d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday morning: X (from Grok Bot): video benchmarks and faster local inference",
+   "intro": "Two X (from Grok Bot) leads checked out. [CryptoBriefing](https://cryptobriefing.com/alibaba-happywan-tops-video-leaderboards/) reports Alibaba's HappyWan, released December 7-8, tops all six Artificial Analysis video leaderboards in blind human preference voting. NVIDIA Research's [SoloSpec page](https://nvlabs.github.io/SoloSpec/) confirms the open technique that turns an LLM into its own diffusion drafter for faster local inference; the claimed 3.65x speedup was not verified. Other claims in the same dispatch remain unconfirmed and are not published.",
    "stories": [],
    "concepts": [],
    "verified_source_notes": true
