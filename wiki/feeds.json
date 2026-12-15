@@ -2,13 +2,13 @@
  {
   "name": "Hacker News",
   "url": "https://news.ycombinator.com/",
-  "stories": 1947,
+  "stories": 1952,
   "last": "2026-12-15"
  },
  {
   "name": "Techmeme",
   "url": "https://www.techmeme.com/feed.xml",
-  "stories": 1889,
+  "stories": 1896,
   "last": "2026-12-15"
  },
  {
@@ -32,8 +32,8 @@
  {
   "name": "Latent.Space",
   "url": "https://www.latent.space/feed",
-  "stories": 99,
-  "last": "2026-12-12"
+  "stories": 100,
+  "last": "2026-12-15"
  },
  {
   "name": "Daring Fireball",
@@ -54,6 +54,12 @@
   "last": "2026-12-14"
  },
  {
+  "name": "X (from Grok Bot)",
+  "url": "",
+  "stories": 36,
+  "last": "2026-12-15"
+ },
+ {
   "name": "Marcus on AI",
   "url": "https://garymarcus.substack.com/feed",
   "stories": 35,
@@ -64,12 +70,6 @@
   "url": "https://berthub.eu/articles/index.xml",
   "stories": 34,
   "last": "2026-11-10"
- },
- {
-  "name": "X (from Grok Bot)",
-  "url": "",
-  "stories": 34,
-  "last": "2026-12-15"
  },
  {
   "name": "antirez",
@@ -104,8 +104,8 @@
  {
   "name": "Anil Dash",
   "url": "https://www.anildash.com/feed.xml",
-  "stories": 14,
-  "last": "2026-12-09"
+  "stories": 15,
+  "last": "2026-12-15"
  },
  {
   "name": "geohot",

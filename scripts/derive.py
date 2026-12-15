@@ -21,6 +21,13 @@ EDITORIAL_EXCLUSIONS |= {
     'cd79fe315d85', 'd4eb37dada6f', 'fd9af6d4dd67', 'fea53b8e6fc8',
 }
 
+# Midnight: preserve duplicate, out-of-scope and unverified receipts without promoting them.
+EDITORIAL_EXCLUSIONS |= {
+    '085022766526', '3106b7690e4a', '4956588fb6d5', '62acabd792dc', '802ea38400b4', '87fd2c490c42',
+    '97f6068cf373', '993715c8e959', 'ab4a17639c2c', 'b4deca95f4eb', 'da8f9c8e33b2', 'dab105ed2994',
+    'e53f7568b68f',
+}
+
 ENTITY_DEFS={
  'openai':('OpenAI','organization',['openai','chatgpt','gpt-','codex','sora'],'OpenAI develops frontier AI models and products, including the GPT, ChatGPT and Codex families. This page follows its model releases, agent products, partnerships, business moves, evaluations and safety record.'),
  'anthropic':('Anthropic','organization',['anthropic','claude'],'Anthropic develops the Claude model family and related coding and agent products. This page tracks its research, releases, enterprise strategy, evaluations and safety work.'),

@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-16",
+ "date": "2026-12-16",
+ "status": "provisional",
+ "reserve": "e1459a75ec4a",
+ "picks": [
+  {
+   "id": "7e6d8a9ac0b9",
+   "front": "Decision models",
+   "source": "blog.google",
+   "why": "Google explains what the model scores, where to access it and how input is priced."
+  },
+  {
+   "id": "b8172d1492e6",
+   "front": "Audio",
+   "source": "blog.google",
+   "why": "The primary source explains editing and the phased access terms."
+  },
+  {
+   "id": "6b96300caae7",
+   "front": "Mac",
+   "source": "9to5google.com",
+   "why": "The rollout matters because free access is limited by language, account and country."
+  },
+  {
+   "id": "6decca07f855",
+   "front": "Governance",
+   "source": "anthropic.com",
+   "why": "The proposal distinguishes independent access from handling sensitive material."
+  },
+  {
+   "id": "49fc7cf6825e",
+   "front": "Product access",
+   "source": "news.ycombinator.com",
+   "why": "OpenAI’s updated guide confirms the early closure and the remaining request deadline."
+  }
+ ]
+}

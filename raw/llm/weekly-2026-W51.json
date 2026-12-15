@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The overnight update covers Google’s model launches, a wider Mac rollout, and what Prism users can still do after the early shutdown.",
   "The evening update covers Anthropic’s account of internal agent use, NVIDIA’s decision model, AI funding and proposals for oversight.",
   "The midday update distinguishes OpenAI’s Beal manuscript from a verified proof and covers coding agents, video benchmarks and AI infrastructure.",
   "The morning update covers independent Lean checks, the Go project’s contribution rules, Mac accessibility permissions and proposed data center financing.",
@@ -279,6 +280,48 @@
    "stories": [],
    "concepts": [],
    "verified_source_notes": true
+  },
+  {
+   "title": "Wednesday overnight: Google’s model and Mac releases",
+   "intro": "Decision 2 scores fixed options; Lyria 4 edits music by section. Gemini computer use becomes free for eligible Mac users in four markets.",
+   "stories": [
+    "7e6d8a9ac0b9",
+    "b8172d1492e6",
+    "6b96300caae7"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday overnight: Evaluating models and responding to misuse",
+   "intro": "Anthropic proposes embedded independent evaluation. Harbor and Wizard Boxer illustrate two kinds of testing. A separate cross-company disclosure is covered in defensive terms.",
+   "stories": [
+    "6decca07f855",
+    "9af35d6589c5",
+    "5ad4aadb944a",
+    "ff76765b0f82"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday overnight: Product access and controls",
+   "intro": "Prism is offline but its support request window remains open. Galileo opens beta sign-ups, Comma announces an update, and Anil Dash argues for choice about where AI is used.",
+   "stories": [
+    "49fc7cf6825e",
+    "e1459a75ec4a",
+    "7467723703b9",
+    "ea4529573601"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday overnight: Security funding, chip efficiency and adoption",
+   "intro": "Aurascape raises a Series B. Jalapeño’s efficiency claim is tied to a specific benchmark, and Copilot’s usage figure is an internal number reported by Bloomberg.",
+   "stories": [
+    "0e9b154166e5",
+    "fc66496c7507",
+    "9ede2f861d0e"
+   ],
+   "concepts": []
   }
  ]
 }

@@ -4250,9 +4250,65 @@
    }
   ],
   "reserve": "c9bc2a2d5241",
-  "status": "provisional",
+  "status": "final",
   "thin": 4,
   "total": 53,
   "unreadable": 6
+ },
+ "2026-12-16": {
+  "ok": 12,
+  "paywall": 1,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Decision models",
+    "id": "7e6d8a9ac0b9",
+    "minutes": 4,
+    "source": "blog.google",
+    "title": "Google launches Gemini Decision 2",
+    "why": "Google explains what the model scores, where to access it and how input is priced."
+   },
+   {
+    "cat": "ok",
+    "front": "Audio",
+    "id": "b8172d1492e6",
+    "minutes": 7,
+    "source": "blog.google",
+    "title": "Google launches Lyria 4 with section and instrument editing",
+    "why": "The primary source explains editing and the phased access terms."
+   },
+   {
+    "cat": "ok",
+    "front": "Mac",
+    "id": "6b96300caae7",
+    "minutes": 3,
+    "source": "9to5google.com",
+    "title": "Google makes Gemini computer use free for eligible Mac users",
+    "why": "The rollout matters because free access is limited by language, account and country."
+   },
+   {
+    "cat": "ok",
+    "front": "Governance",
+    "id": "6decca07f855",
+    "minutes": 15,
+    "source": "anthropic.com",
+    "title": "Anthropic proposes principles for embedding independent AI evaluators",
+    "why": "The proposal distinguishes independent access from handling sensitive material."
+   },
+   {
+    "cat": "ok",
+    "front": "Product access",
+    "id": "49fc7cf6825e",
+    "minutes": 2,
+    "source": "news.ycombinator.com",
+    "title": "OpenAI shuts down Prism ahead of schedule",
+    "why": "OpenAI’s updated guide confirms the early closure and the remaining request deadline."
+   }
+  ],
+  "reserve": "e1459a75ec4a",
+  "status": "provisional",
+  "thin": 0,
+  "total": 14,
+  "unreadable": 0
  }
 }
