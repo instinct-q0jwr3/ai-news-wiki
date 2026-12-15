@@ -1,6 +1,6 @@
 # Inspect: An open-source framework for large language model evaluations
 
-_type: news-summary · created: 2026-09-30 · updated: 2026-12-14 · confidence: high_
+_type: news-summary · created: 2026-09-30 · updated: 2026-12-15 · confidence: high_
 
 `hacker-news` `external-evaluation`
 

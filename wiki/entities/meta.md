@@ -1,6 +1,6 @@
 # Meta
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-14 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-15 · confidence: medium_
 
 `entity` `meta` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,7 @@ Meta develops open-weight Llama models and deploys AI across its social products
 
 ## Timeline
 
+- **2026-12-15** - The Competition and Markets Authority is investigating Meta over potential violations. ([UK orders Meta to open WhatsApp to third-party AI agents](../summaries/19c432a006d8.md) · [Meta](../entities/meta.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-14** - MediaPost reports that Florida Attorney General James Uthmeier issued a subpoena to Meta after reports about how Muse handles private messages and personal information. The inquiry examines potential violations of state law. Meta says users control the… ([Florida opens an inquiry into privacy allegations about Meta Muse](../summaries/f4e613883c68.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-14** - The UK Competition and Markets Authority ordered Meta to allow rival AI agents to operate on WhatsApp on the terms in place immediately before the CMA opened its investigation, while its investigation continues. This is an interim measure, not a finding… ([UK competition regulator issues interim WhatsApp order](../summaries/d5a35b182f4c.md) · [Meta](../entities/meta.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md)) ⚠
 - **2026-12-14** - Object permanence: Queen plans SMS Christmas speech; Pirates of Hollywood; What tech bosses should say to Trump; Federal Wallet Inspectors; Bill Gates v DRM; Memoir of Gitmo child; Star Wars snowflakes; Skull and crossbones hair-bun… ([Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)](../summaries/a7be4e1a3c12.md) · [Meta](../entities/meta.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))

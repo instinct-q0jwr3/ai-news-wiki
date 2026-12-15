@@ -1,6 +1,6 @@
 # Apple
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-14 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-15 · confidence: medium_
 
 `entity` `apple` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Apple integrates AI into devices and services, with an emphasis on on-device pro
 
 ## Timeline
 
+- **2026-12-15** - After using Siri AI daily ever since WWDC in June, I’m really rather happy overall, at least with using it for simple queries. ([By the Way, Those Siri AI By-the-Way’s Suck](../summaries/d9268112c5a2.md) · [Apple](../entities/apple.md))
 - **2026-12-14** - Apple says the 27.3 updates expand the tasks Siri AI can do across its apps and add language support. The updates also redesign Health on iPhone and iPad. Six Colors reports that Siri Recap and Live Rewind did not ship in 27.3; their absence should not be… ([Apple expands Siri AI with its 27.3 software updates](../summaries/b1d77e04ed8e.md) · [Apple](../entities/apple.md) · [Small and specialist models](../concepts/small-specialist-models.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-14** - Jason Snell, Six Colors: Apple has released version 27.3 updates for its operating systems, which have been in beta testing for more than a month and feature numerous upgrades for the iPhone Duo, as well as a brand-new version of the… ([Apple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch](../summaries/0ccf90169981.md) · [Apple](../entities/apple.md) · [External AI evaluation](../concepts/external-evaluation.md))
 - **2026-12-14** - Zac Hall / 9to5Mac : Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more — Apple has released iOS 27.3 for iPhone. ([Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more](../summaries/989020e721c9.md) · [Apple](../entities/apple.md))

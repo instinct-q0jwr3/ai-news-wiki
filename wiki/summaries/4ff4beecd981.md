@@ -1,6 +1,6 @@
 # OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max
 
-_type: news-summary · created: 2026-12-14 · updated: 2026-12-14 · confidence: high_
+_type: news-summary · created: 2026-12-14 · updated: 2026-12-15 · confidence: high_
 
 `hacker-news`
 

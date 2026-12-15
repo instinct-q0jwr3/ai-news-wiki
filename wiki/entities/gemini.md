@@ -1,6 +1,6 @@
 # Google Gemini
 
-_type: product · created: 2026-09-19 · updated: 2026-12-14 · confidence: medium_
+_type: product · created: 2026-09-19 · updated: 2026-12-15 · confidence: medium_
 
 `entity` `gemini` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Google's Gemini family spans the consumer app, the API, and a growing set of age
 
 ## Timeline
 
+- **2026-12-15** - Comments My wife was away with her family for the weekend, so it was an ideal time to hack on a side project. ([I Spent the Weekend Cloning IRC to the Gemini Protocol](../summaries/89d31b3fc469.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))
 - **2026-12-14** - Abner Li / 9to5Google : Gemini agent can pull info from Google apps, make phone calls in the US, and make purchases with Google Pay, rolling out in the US, Australia, Canada, S. ([Gemini agent can pull info from Google apps, make phone calls in the US, and make purchases with Google Pay, rolling out in the US, Australia, Canada, S. Korea](../summaries/baf6854b7cd7.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-14** - Google is rolling out Gemini 4 Live features to Android and iOS in more than 70 languages where Live is available. Users can hand off tasks using speech, their camera or screen sharing, then leave the conversation while work continues. This rollout is… ([Gemini Live lets mobile tasks continue after a conversation ends](../summaries/22cdbddad23b.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-14** - Google introduced a free Gemini agent that keeps tasks in one conversation and can work across Google apps and the web in the background. Initial availability is in the US, Canada, Australia and South Korea. Google says important actions like sending… ([Google rolls out a proactive Gemini agent in four markets](../summaries/0b001f33bfa4.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [Agentic systems](../concepts/agentic-systems.md))

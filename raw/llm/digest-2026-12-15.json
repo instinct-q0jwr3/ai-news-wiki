@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The morning update covers independent Lean checks, the Go project’s contribution rules, Mac accessibility permissions and proposed data center financing.",
   "The overnight update covers Skydive on Mac, Claude widgets, Apple’s 27.3 updates and the UK’s interim WhatsApp order."
  ],
  "sections": [
@@ -41,6 +42,24 @@
    "stories": [],
    "concepts": [],
    "verified_source_notes": true
+  },
+  {
+   "title": "Proofs and accountability",
+   "intro": "Lean accepts proofs of the published formal statements. The Go team sets expectations for people submitting AI-assisted work.",
+   "stories": [
+    "3c0c297a7db6",
+    "aa177d16decb"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Desktop permissions and data center financing",
+   "intro": "A new macOS permission changes how apps access one another. TeraWulf proposes a debt offering for a campus leased to Anthropic.",
+   "stories": [
+    "7200af15fa69",
+    "c751700aa5fd"
+   ],
+   "concepts": []
   }
  ]
 }

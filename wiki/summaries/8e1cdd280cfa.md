@@ -1,6 +1,6 @@
 # Google doubles API prices for Gemini coding models
 
-_type: news-summary · created: 2026-12-08 · updated: 2026-12-14 · confidence: high_
+_type: news-summary · created: 2026-12-08 · updated: 2026-12-15 · confidence: high_
 
 `hacker-news` `google` `gemini`
 

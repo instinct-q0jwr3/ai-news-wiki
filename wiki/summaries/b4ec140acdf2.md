@@ -1,6 +1,6 @@
 # Simon Willison: GPT-6.3 Astra is a beast at video creation and 3D modeling
 
-_type: news-summary · created: 2026-12-13 · updated: 2026-12-14 · confidence: high_
+_type: news-summary · created: 2026-12-13 · updated: 2026-12-15 · confidence: high_
 
 `simon-willison` `openai` `anthropic` `external-evaluation` `ai-coding-agents`
 

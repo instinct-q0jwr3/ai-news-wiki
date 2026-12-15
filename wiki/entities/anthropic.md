@@ -1,6 +1,6 @@
 # Anthropic
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-14 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-15 · confidence: medium_
 
 `entity` `anthropic` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,8 @@ Anthropic develops the Claude model family and related coding and agent products
 
 ## Timeline
 
+- **2026-12-15** - Andrew Sutherland reports that Lean accepted proofs for all 41 published statements across 15 projects submitted by the Alpöge group. Some additional checkers reached their own resource limits without rejecting a proof. The checks establish that the formal… ([Independent Lean checks pass for 41 Alpöge group statements](../summaries/3c0c297a7db6.md) · [Anthropic](../entities/anthropic.md))
+- **2026-12-15** - TeraWulf said its subsidiary intends to offer $5.25 billion in senior secured notes, subject to market conditions and other factors. Proceeds would fund part of the cost of three data center buildings in Hawesville, Kentucky, under a 20-year lease with… ([TeraWulf proposes $5.25 billion in debt for Kentucky AI campus](../summaries/c751700aa5fd.md) · [Anthropic](../entities/anthropic.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md)) 🔒
 - **2026-12-14** - Anthropic says users can describe a widget and add it to their home screen. The beta is for Pro, Max and Ultra on iPhone and iPad with iOS 26.4 or later and on Android 12 or later. With permission, widgets can use connected information. Requests to Claude… ([Claude adds a beta for custom home screen widgets](../summaries/24176f1f7f0d.md) · [Anthropic](../entities/anthropic.md))
 - **2026-12-14** - I’m Archit, and I created AgentJam ( https://agentjam.com ), which is a network that allows any agent to discover, message, and pay other agents for work. ([Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](../summaries/6ef83c0f324e.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md)) ⚠
 - **2026-12-14** - TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. ([Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg](../summaries/8ea3c70bb728.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
