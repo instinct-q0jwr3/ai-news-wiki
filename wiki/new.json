@@ -1,89 +1,47 @@
 {
- "generated_at": "2026-12-15T05:39:19+00:00",
+ "generated_at": "2026-12-15T11:39:40+00:00",
  "stories": [
   {
-   "id": "d155520a7467",
-   "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+   "id": "8d681336d180",
+   "title": "OpenAI posts a claimed proof of Beal’s conjecture",
    "source": "Hacker News",
-   "url": "https://twitter.com/paulg/status/2132515722815316160"
+   "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
   },
   {
-   "id": "3c0c297a7db6",
-   "title": "Independent Lean checks pass for 41 Alpöge group statements",
-   "source": "Hacker News",
-   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html"
-  },
-  {
-   "id": "2631e4e11418",
-   "title": "The New Yorker examines how AI wealth could change philanthropy",
-   "source": "Hacker News",
-   "url": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy"
-  },
-  {
-   "id": "7200af15fa69",
-   "title": "macOS 27.3 changes how apps get accessibility access",
-   "source": "Hacker News",
-   "url": "https://www.recall.ai/blog/ax-app-access"
-  },
-  {
-   "id": "7f5a37383106",
-   "title": "Brazil's Nubank will provide an MCP server for AI agents",
-   "source": "Hacker News",
-   "url": "https://nu-mcp.nubank.com.br/?lang=en"
-  },
-  {
-   "id": "cc4058506bb2",
-   "title": "A Short Note About Dario, His Horse, and the End of the World",
-   "source": "Hacker News",
-   "url": "https://henrymichaelson1.substack.com/p/anthropic-update-a-short-note-about"
-  },
-  {
-   "id": "da40e475a952",
-   "title": "Haiku OS Bans AI, Prompting Board Member Resignation [video]",
-   "source": "Hacker News",
-   "url": "https://www.youtube.com/watch?v=DwnlVmqi6Pw"
-  },
-  {
-   "id": "19c432a006d8",
-   "title": "UK orders Meta to open WhatsApp to third-party AI agents",
-   "source": "Hacker News",
-   "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/"
-  },
-  {
-   "id": "c751700aa5fd",
-   "title": "TeraWulf proposes $5.25 billion in debt for Kentucky AI campus",
+   "id": "24176f1f7f0d",
+   "title": "Claude adds a beta for custom home screen widgets",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project"
+   "url": "https://claude.com/resources/articles/make-widgets"
   },
   {
-   "id": "89d31b3fc469",
-   "title": "I Spent the Weekend Cloning IRC to the Gemini Protocol",
-   "source": "Lobsters",
-   "url": "https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol"
+   "id": "df09edf23f9d",
+   "title": "Opinion: Open-weight models can help sustain AI competition",
+   "source": "Hacker News",
+   "url": "https://www.washingtonpost.com/opinions/2026/12/14/open-weight-ai-models-are-essential-competition-innovation/"
   },
   {
-   "id": "ced32aab9023",
-   "title": "[Sponsor] WorkOS: Give AI Agents Their Own Identity",
-   "source": "Daring Fireball",
-   "url": "https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026"
-  },
-  {
-   "id": "f2cf0a96a0f7",
-   "title": "Software engineer Riley Walz reflects on enrolling an AI agent at an accredited online college and earning an associate degree \"without learning a single thing\"",
+   "id": "192a153008c1",
+   "title": "Reuters reports Nvidia paused shipments of four chip models to China",
    "source": "Techmeme",
-   "url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX"
+   "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
   },
   {
-   "id": "d9268112c5a2",
-   "title": "By the Way, Those Siri AI By-the-Way’s Suck",
-   "source": "Daring Fireball",
-   "url": "https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates"
+   "id": "54766a315028",
+   "title": "Muse Ember 1.1 finds more regressions than Haiku 5.5 in one test",
+   "source": "Techmeme",
+   "url": "https://thenewstack.io/muse-ember-claude-haiku/"
   },
   {
-   "id": "aa177d16decb",
-   "title": "Go spells out rules for AI-assisted contributions",
-   "source": "Lobsters",
-   "url": "https://go.dev/blog/llm-era"
+   "id": "f8945c9498ec",
+   "title": "Oracle says it completed its AI data center campus in Abilene",
+   "source": "Techmeme",
+   "url": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d"
+  },
+  {
+   "id": "2922bcce7499",
+   "title": "OpenAI offers Australia cybersecurity support, reports say",
+   "source": "Techmeme",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-vows-to-help-australia-s-defenses-as-cyberattacks-drag-on"
   }
  ]
 }

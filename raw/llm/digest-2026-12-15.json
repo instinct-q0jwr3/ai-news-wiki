@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The midday update distinguishes OpenAI’s Beal manuscript from a verified proof and covers coding agents, video benchmarks and AI infrastructure.",
   "The morning update covers independent Lean checks, the Go project’s contribution rules, Mac accessibility permissions and proposed data center financing.",
   "The overnight update covers Skydive on Mac, Claude widgets, Apple’s 27.3 updates and the UK’s interim WhatsApp order."
  ],
@@ -60,6 +61,40 @@
     "c751700aa5fd"
    ],
    "concepts": []
+  },
+  {
+   "title": "Manuscripts and model tests",
+   "intro": "OpenAI made its Beal claim public without establishing independent validation. A coding test illustrates a cost, speed and accuracy trade-off.",
+   "stories": [
+    "8d681336d180",
+    "54766a315028",
+    "df09edf23f9d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Data centers, chips and defensive support",
+   "intro": "Oracle reports an Abilene milestone. Reuters reports a pause in certain Nvidia shipments to China, and press accounts describe an OpenAI offer of defensive support to Australia.",
+   "stories": [
+    "f8945c9498ec",
+    "192a153008c1",
+    "2922bcce7499"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot): Sakana Code and PixVerse V7",
+   "intro": "[Sakana AI](https://sakana.ai/sakana-code-release/) released Sakana Code for macOS and a CLI for macOS and Linux. Apache 2.0 covers the core engine and CLI, not the hosted Fugu Max v2 model, which [Sakana says is not available in the EU or EEA](https://sakana.ai/fugu/). [AI Watch](https://ai.watch.impress.co.jp/docs/news/2164954.html) corroborates the launch. [PixVerse released V7](https://pixverse.ai/en/blog/pixverse-unveils-v7); at review time it led the [Artificial Analysis text-to-video leaderboard with audio](https://artificialanalysis.ai/video/leaderboard/text-to-video) by point estimate, while its confidence interval overlapped HappyWan’s. [The Defiant](https://thedefiant.io/frontier/ai/pixverse-v7-tops-artificial-analysis-s-text-to-video-board-with-audio) corroborates the leaderboard result.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  },
+  {
+   "title": "X (from Grok Bot): private infrastructure, investment and policy",
+   "intro": "Separately from the CPU deal covered overnight, [Cloudflare announced Everywhere](https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-cloudflare-everywhere/) for select companies and sovereign entities to run parts of its platform on private infrastructure, as [The Register reports](https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603). [Cloudflare’s SEC filing](https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm) confirms the CPU agreement with an unnamed US AI company. [L&T’s exchange filing](https://www.medianama.com/wp-content/uploads/2026/12/NVIDIA-LT-deal.pdf) says Nvidia acquired 14.04% of LTN Compute for ₹218.60 crore, as [Moneycontrol reports](https://www.moneycontrol.com/news/business/companies/nvidia-buys-14-04-stake-in-l-t-s-ltn-compute-for-rs-218-60-crore-to-boost-ai-infrastructure-in-india-14103801.html). Senator Josh Hawley [introduced a bill](https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/) restricting AI exports, support, research and investment involving China. [CBS News covered the proposal](https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/); it is not law.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
   }
  ]
 }
