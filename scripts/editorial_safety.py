@@ -7,7 +7,7 @@ NOTES = json.loads((ROOT / 'config/editorial-withheld.json').read_text())
 ALIASES = {'a6468e19f82c': '94ceb01449d4', '5668364a46fe': '23d86ed438ed', '79f3323638fa': '23d86ed438ed'}
 WITHHELD = set(NOTES) | set(ALIASES)
 # Otherwise safe articles can syndicate restricted material in their page bodies.
-EXCLUDED_RECEIPTS = {'c7c179b0eeff'}
+EXCLUDED_RECEIPTS = {'23cdaead3796', '5eb2de5b9732', '7090b3ccd4b6', 'b0688f10e7bd', 'c7c179b0eeff', 'fea53b8e6fc8'}
 CACHE_WITHHELD = WITHHELD | EXCLUDED_RECEIPTS | {'489008422033', 'b0c31fca6029'}
 
 

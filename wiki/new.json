@@ -1,47 +1,95 @@
 {
- "generated_at": "2026-12-15T11:39:40+00:00",
+ "generated_at": "2026-12-15T17:40:30+00:00",
  "stories": [
   {
-   "id": "8d681336d180",
-   "title": "OpenAI posts a claimed proof of Beal’s conjecture",
+   "id": "29c0bedfb77f",
+   "title": "Anthropic reports how it uses tens of thousands of Claude agents",
    "source": "Hacker News",
-   "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+   "url": "https://www.anthropic.com/institute/scaling-agents"
   },
   {
-   "id": "24176f1f7f0d",
-   "title": "Claude adds a beta for custom home screen widgets",
-   "source": "Techmeme",
-   "url": "https://claude.com/resources/articles/make-widgets"
-  },
-  {
-   "id": "df09edf23f9d",
-   "title": "Opinion: Open-weight models can help sustain AI competition",
+   "id": "fb1b67b47f84",
+   "title": "HarnessKG preprint studies reusable external memory for language models",
    "source": "Hacker News",
-   "url": "https://www.washingtonpost.com/opinions/2026/12/14/open-weight-ai-models-are-essential-competition-innovation/"
+   "url": "https://arxiv.org/abs/2612.19018"
   },
   {
-   "id": "192a153008c1",
-   "title": "Reuters reports Nvidia paused shipments of four chip models to China",
-   "source": "Techmeme",
-   "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+   "id": "4fd6b21f58c1",
+   "title": "Developer traces large Go binary to two AI SDKs in one project",
+   "source": "Hacker News",
+   "url": "https://jo3-l.dev/posts/chonky-sdk/"
   },
   {
-   "id": "54766a315028",
-   "title": "Muse Ember 1.1 finds more regressions than Haiku 5.5 in one test",
+   "id": "093e316e9e40",
+   "title": "Irregular raises $200 million to expand AI safety testing",
    "source": "Techmeme",
-   "url": "https://thenewstack.io/muse-ember-claude-haiku/"
+   "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
   },
   {
-   "id": "f8945c9498ec",
-   "title": "Oracle says it completed its AI data center campus in Abilene",
+   "id": "41661c98c448",
+   "title": "Halter raises $255 million for its cattle management technology",
    "source": "Techmeme",
-   "url": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows"
   },
   {
-   "id": "2922bcce7499",
-   "title": "OpenAI offers Australia cybersecurity support, reports say",
+   "id": "d930441708fe",
+   "title": "Goodfire raises $200 million for model interpretability",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-vows-to-help-australia-s-defenses-as-cyberattacks-drag-on"
+   "url": "https://www.semafor.com/article/12/15/2026/goodfire-raises-200-million-in-bid-to-finally-understand-ai"
+  },
+  {
+   "id": "97dac5117928",
+   "title": "MNT Research sets rules for AI-generated contributions",
+   "source": "Lobsters",
+   "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html"
+  },
+  {
+   "id": "2636ddd9a5db",
+   "title": "Perplexity tests delegation against automatic model routing",
+   "source": "TLDR AI",
+   "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing"
+  },
+  {
+   "id": "888cc8ebe0f3",
+   "title": "The New York Times licenses content to Google for AI products",
+   "source": "Techmeme",
+   "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/"
+  },
+  {
+   "id": "9c800c82273b",
+   "title": "All Purpose announces $180 million in early-stage funding",
+   "source": "Techmeme",
+   "url": "https://www.wsj.com/pro/venture-capital/all-purpose-a-startup-seeking-to-corral-ai-swarms-is-valued-at-1-billion-5d4c5834?st=1PNr7t&reflink=article_copyURL_share"
+  },
+  {
+   "id": "0adbb90a84d7",
+   "title": "Report: A draft G20 declaration adopts the US term “Super Intelligence”",
+   "source": "Techmeme",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us"
+  },
+  {
+   "id": "0d7bb23202f0",
+   "title": "NVIDIA releases Nemotron 3.5 Decision with open weights",
+   "source": "Techmeme",
+   "url": "https://thenewstack.io/nvidia-nemotron-decision-model/"
+  },
+  {
+   "id": "d9127967b198",
+   "title": "Trump rejects broad global AI rules at the G20",
+   "source": "Techmeme",
+   "url": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/"
+  },
+  {
+   "id": "eb28aa9e7013",
+   "title": "Analysis: Agents may shorten the lead from optimizing AI inference",
+   "source": "TLDR AI",
+   "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage"
+  },
+  {
+   "id": "38601660d2b1",
+   "title": "Claude Enterprise adds an automatic model selector in beta",
+   "source": "TLDR AI",
+   "url": "https://claude.com/resources/articles/auto-model-router"
   }
  ]
 }

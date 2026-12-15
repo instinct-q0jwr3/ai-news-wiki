@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The evening update covers Anthropic’s account of internal agent use, NVIDIA’s decision model, AI funding and proposals for oversight.",
   "The midday update distinguishes OpenAI’s Beal manuscript from a verified proof and covers coding agents, video benchmarks and AI infrastructure.",
   "The morning update covers independent Lean checks, the Go project’s contribution rules, Mac accessibility permissions and proposed data center financing.",
   "The overnight update covers Skydive on Mac, Claude widgets, Apple’s 27.3 updates and the UK’s interim WhatsApp order."
@@ -92,6 +93,63 @@
   {
    "title": "X (from Grok Bot): private infrastructure, investment and policy",
    "intro": "Separately from the CPU deal covered overnight, [Cloudflare announced Everywhere](https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-cloudflare-everywhere/) for select companies and sovereign entities to run parts of its platform on private infrastructure, as [The Register reports](https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603). [Cloudflare’s SEC filing](https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm) confirms the CPU agreement with an unnamed US AI company. [L&T’s exchange filing](https://www.medianama.com/wp-content/uploads/2026/12/NVIDIA-LT-deal.pdf) says Nvidia acquired 14.04% of LTN Compute for ₹218.60 crore, as [Moneycontrol reports](https://www.moneycontrol.com/news/business/companies/nvidia-buys-14-04-stake-in-l-t-s-ltn-compute-for-rs-218-60-crore-to-boost-ai-infrastructure-in-india-14103801.html). Senator Josh Hawley [introduced a bill](https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/) restricting AI exports, support, research and investment involving China. [CBS News covered the proposal](https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/); it is not law.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  },
+  {
+   "title": "How agents are used and evaluated",
+   "intro": "Anthropic reports internal activity, not a causal productivity result. NVIDIA releases a smaller model for bounded decisions, alongside new comparisons of automatic model selection and delegation.",
+   "stories": [
+    "29c0bedfb77f",
+    "0d7bb23202f0",
+    "38601660d2b1",
+    "2636ddd9a5db"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Research and developer practice",
+   "intro": "A preprint tests reusable memory. Developers examine package size, contribution rules and what happens when inference optimizations become easier to reproduce.",
+   "stories": [
+    "fb1b67b47f84",
+    "4fd6b21f58c1",
+    "97dac5117928",
+    "eb28aa9e7013"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Investment and content licensing",
+   "intro": "Four funding rounds span interpretation, agent coordination, safety testing and agriculture. The New York Times confirms an AI content agreement with Google.",
+   "stories": [
+    "d930441708fe",
+    "9c800c82273b",
+    "093e316e9e40",
+    "41661c98c448",
+    "888cc8ebe0f3"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "AI governance at the G20",
+   "intro": "The US position and a reported draft declaration are separate developments. Neither establishes a new international rule.",
+   "stories": [
+    "d9127967b198",
+    "0adbb90a84d7"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "X (from Grok Bot): benchmark energy and scope",
+   "intro": "[GitHub and Microsoft’s AI for Good Lab](https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/) estimated that Copilot Fusion Max used 41% less energy per attempt than Claude Code with Opus 5.5 Max on Terminal-Bench 4.1 and cost 58% less per attempt. As [Superpower Daily notes](https://superpowerdaily.com/posts/github-estimates-copilot-fusion-used-41-less-energy-than-its-closest-benchmark-rival), the company analysis modeled energy use rather than measuring it directly. [Arena’s changelog](https://arena.ai/company/leaderboard-changelog) confirms that the safety preview expanded to 39 tested models, 17 closed and 22 open-weight; [Crypto Briefing](https://cryptobriefing.com/arena-safety-leaderboard-39-ai-models/) corroborates the scope. Those results apply to the tested models and configurations, not to all models in either category.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  },
+  {
+   "title": "X (from Grok Bot): oversight proposals",
+   "intro": "[OpenAI’s policy team](https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control) proposed a US federal agency to oversee the most powerful AI systems, with domestic oversight and international coordination. [The Associated Press](https://apnews.com/article/ai-regulation-trump-congress-openai-14e2ef3f802a02e266c9feddda746e7a) corroborates the proposal; no agency was created by the announcement. In a [World Day of Peace message](https://www.vatican.va/content/leo-xiv/en/messages/peace/documents/20261208-messaggio-pace.html), Pope Leo XIV supported a ban on lethal autonomous weapons and emphasized human accountability. [CBS News](https://www.cbsnews.com/news/pope-leo-warns-ai-warfare/) corroborates the appeal.",
    "stories": [],
    "concepts": [],
    "verified_source_notes": true

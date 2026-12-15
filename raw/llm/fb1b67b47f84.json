@@ -1,0 +1,9 @@
+{
+ "id": "fb1b67b47f84",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The authors propose updating a structured external memory without changing the language model’s weights. They report gains over prompting without memory on their benchmarks and some transfer to another frozen model. These are preprint results under the authors’ evaluation protocol.",
+ "highlights": [
+  "HarnessKG preprint studies reusable external memory for language models"
+ ]
+}

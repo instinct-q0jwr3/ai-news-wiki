@@ -1,0 +1,9 @@
+{
+ "id": "0d7bb23202f0",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Nemotron 3.5 Decision is an 8B-class model that scores preset options rather than generating a free-form answer. NVIDIA describes uses such as routing requests and triaging tickets. The model card lists OpenMDW 1.1 and reports 66 on Artificial Analysis’s Decision Index v2.1 for a specific NVFP4 throughput configuration. That score does not establish how other configurations perform. An X (from Grok Bot) lead flagged the release; The New Stack corroborates the launch. [NVIDIA announcement](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/) · [Model card](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16).",
+ "highlights": [
+  "NVIDIA releases Nemotron 3.5 Decision with open weights"
+ ]
+}

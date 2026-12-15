@@ -1,0 +1,9 @@
+{
+ "id": "4fd6b21f58c1",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A developer attributes roughly 75 MB of one Go binary to the Anthropic and OpenAI SDKs. The post describes how runtime reflection interfered with the linker’s removal of unused code in this build. The size is specific to the project and is not a general SDK footprint.",
+ "highlights": [
+  "Developer traces large Go binary to two AI SDKs in one project"
+ ]
+}

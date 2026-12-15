@@ -1,0 +1,10 @@
+{
+ "id": "2636ddd9a5db",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Perplexity compared a stronger model delegating simpler subtasks to a cheaper model with routers that select one model for a task. The delegation setup scored higher at a lower cost in the company’s tests, as The Decoder reports. That is evidence about this benchmark and configuration, not a general finding about all agent workflows. [The Decoder coverage](https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/).",
+ "highlights": [
+  "Perplexity tests delegation against automatic model routing"
+ ],
+ "supplemental_reading": true
+}
