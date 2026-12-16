@@ -5,6 +5,8 @@ def norm(u):
     p = urlsplit(u)
     path = re.sub(r'/$','',p.path)
     host = p.netloc.lower().removeprefix('www.')
+    # A profile can carry unrelated posts. Only explicit post links can match.
+    if host in {'x.com','twitter.com','mobile.twitter.com'} and '/status/' not in path: return ''
     keys = {'id', 'v'}  # Content IDs are meaningful on Qwen blogs as well as HN/YouTube.
     query = urlencode([(k,v) for k,v in parse_qsl(p.query) if k in keys])
     # A publisher homepage is not a story identity.

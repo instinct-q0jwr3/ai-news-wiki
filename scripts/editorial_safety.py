@@ -15,6 +15,7 @@ EXCLUDED_RECEIPTS.add('23db2658be57')
 WITHHELD_RECEIPT_TITLES = {'324db235ef76': 'Security research receipt withheld',
                            'e73540257044': 'AI access policy receipt withheld'}
 WITHHELD_RECEIPT_TITLES.update({'1e24eae9cfa2': 'Security model duplicate receipt withheld', 'ca66f82ea34e': 'Security research receipt withheld', '37c399f983d3': 'Security research receipt withheld', '2b3b8be0e233': 'Security research duplicate receipt withheld', '666ee8e0983b': 'Security incident receipt withheld'})
+WITHHELD_RECEIPT_TITLES['d15829e166be'] = 'Security research duplicate receipt withheld'
 EXCLUDED_RECEIPTS.update(WITHHELD_RECEIPT_TITLES)
 CACHE_WITHHELD = WITHHELD | EXCLUDED_RECEIPTS | {'489008422033', 'b0c31fca6029'}
 

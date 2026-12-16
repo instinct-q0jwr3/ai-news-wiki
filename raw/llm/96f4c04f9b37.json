@@ -1,0 +1,9 @@
+{
+ "id": "96f4c04f9b37",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The authors of the ArchEval preprint tested six coding agents on a suite of 15 tasks across 10 areas of computer architecture. The agents often produced working designs, but no agent beat improved reference designs in more than half of its runs. This describes the authors’ benchmark and is not a general result for chip design.",
+ "highlights": [
+  "The benchmark uses improved reference designs as a stronger comparison"
+ ]
+}

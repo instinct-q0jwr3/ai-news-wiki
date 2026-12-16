@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-17",
+ "date": "2026-12-17",
+ "status": "provisional",
+ "reserve": "7f9c909b6405",
+ "picks": [
+  {
+   "id": "048064951b6b",
+   "front": "Live audio",
+   "source": "blog.google",
+   "why": "The original announcement distinguishes the Live models and where each is offered."
+  },
+  {
+   "id": "2bc40b6be7e8",
+   "front": "Identity",
+   "source": "claude.com",
+   "why": "Anthropic explains why sign-in is separate from credits and usage."
+  },
+  {
+   "id": "96f4c04f9b37",
+   "front": "Evaluation",
+   "source": "arxiv.org",
+   "why": "The benchmark uses stronger reference designs to distinguish coding from architecture."
+  },
+  {
+   "id": "9ee36a8a5e19",
+   "front": "Mathematics",
+   "source": "math.mit.edu",
+   "why": "The checker documents which additional formal statements were tested."
+  },
+  {
+   "id": "8bc71bbe31bd",
+   "front": "Creative tools",
+   "source": "about.fb.com",
+   "why": "Meta explains the 30-second individual clip limit and other release details."
+  }
+ ]
+}

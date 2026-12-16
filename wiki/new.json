@@ -1,161 +1,71 @@
 {
- "generated_at": "2026-12-16T17:46:28+00:00",
+ "generated_at": "2026-12-16T23:45:15+00:00",
  "stories": [
   {
-   "id": "ff10da8df1fe",
-   "title": "Opensky offers an open-source desktop assistant across three operating systems",
+   "id": "048064951b6b",
+   "title": "Google launches Gemini Live 1 and Gemini Live Duplex 1",
    "source": "Hacker News",
-   "url": "https://github.com/saadkamal/opensky"
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
   },
   {
-   "id": "1dc1ebe05670",
-   "title": "Allstate says its response to AI-assisted attacks led to service outages",
+   "id": "9ee36a8a5e19",
+   "title": "MIT reviewer checks additional Lean proofs in the Alpöge project",
    "source": "Hacker News",
-   "url": "https://www.allstate.com/serviceupdate"
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html"
   },
   {
-   "id": "68a18df5995a",
-   "title": "Superheat shows a prototype water heater that reuses GPU heat",
+   "id": "6246e4dd91eb",
+   "title": "OpenCode reports recovery after upstream provider degradation",
    "source": "Hacker News",
-   "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"
+   "url": "https://opencode.ai/status/"
   },
   {
-   "id": "59903bb92da9",
-   "title": "DeepSeek Flash solves 113 of 129 tasks in Requesty’s coding test",
+   "id": "96f4c04f9b37",
+   "title": "ArchEval benchmark separates coding from computer architecture design",
    "source": "Hacker News",
-   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+   "url": "https://arxiv.org/abs/2612.21142"
   },
   {
-   "id": "d0e70764d152",
-   "title": "A fast.ai essay argues that finding the problem matters as much as solving it",
+   "id": "ad9715103791",
+   "title": "Arden publishes a local-first personal assistant for Mac and iPhone",
    "source": "Hacker News",
-   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
+   "url": "https://github.com/arden-hq/arden"
   },
   {
-   "id": "3bbee2553a34",
-   "title": "Reuters reports New York is examining NVIDIA’s corporate governance",
-   "source": "Hacker News",
-   "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html"
-  },
-  {
-   "id": "0a1834d9ecdc",
-   "title": "Anthropic and Arm expand a research-preview standard for connected devices",
-   "source": "Hacker News",
-   "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
-  },
-  {
-   "id": "b8172d1492e6",
-   "title": "Google launches Lyria 4 with section and instrument editing",
+   "id": "a73e118025ad",
+   "title": "Forbes and Reuters report a roughly $1.5 billion Physical Intelligence round",
    "source": "Techmeme",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+   "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/"
   },
   {
-   "id": "b6e657f14daf",
-   "title": "METR studies how reliably AI monitors identify off-task actions",
-   "source": "TLDR AI",
-   "url": ""
-  },
-  {
-   "id": "72f242cf4c6e",
-   "title": "Claude Code adds opt-in MCP event subscriptions in beta",
-   "source": "TLDR AI",
-   "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code"
-  },
-  {
-   "id": "6a106675b19f",
-   "title": "Physical Intelligence introduces π1 for longer sequences of robot tasks",
+   "id": "311148b77a92",
+   "title": "Reuters reports SpaceX is designing an AI chip with Broadcom",
    "source": "Techmeme",
-   "url": "https://www.pi.website/"
+   "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/"
   },
   {
-   "id": "823ab2cca789",
-   "title": "Google and MIT FutureTech study how scientists use AI",
-   "source": "TLDR AI",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026"
-  },
-  {
-   "id": "70d6096d0403",
-   "title": "Base Labs releases Nibbling as a noncommercial post-training research artifact",
-   "source": "TLDR AI",
-   "url": "https://labs.baseten.co/articles/nibbling-open-source-post-training"
-  },
-  {
-   "id": "92c97db94205",
-   "title": "Reuters reports lender pushback on expanding OpenAI’s credit facility",
+   "id": "d72e53dd473a",
+   "title": "The Information reports Meta plans internal AI token budgets",
    "source": "Techmeme",
-   "url": "https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/"
+   "url": "https://www.theinformation.com/articles/meta-roll-ai-token-budgets-january-rein-costs"
   },
   {
-   "id": "8d681336d180",
-   "title": "OpenAI posts a claimed proof of Beal’s conjecture",
-   "source": "Hacker News",
-   "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
-  },
-  {
-   "id": "ded52a4bdc80",
-   "title": "Hugging Face previews Diffusers.js for browser-based media generation",
-   "source": "TLDR AI",
-   "url": "https://huggingface.co/blog/diffusersjs"
-  },
-  {
-   "id": "a80d14f7a3bc",
-   "title": "Anthropic estimates a modest AI contribution to US productivity growth",
+   "id": "2bc40b6be7e8",
+   "title": "Anthropic adds beta sign-in with Claude for supported apps and plugins",
    "source": "Techmeme",
-   "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+   "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account"
   },
   {
-   "id": "446fa9796665",
-   "title": "An OpenAI-hosted essay asks what decisions remain worth making ourselves",
-   "source": "TLDR AI",
-   "url": "https://openai.com/index/the-judgement-bubble/"
-  },
-  {
-   "id": "004fcff00f44",
-   "title": "Reuters reports $1 billion Google and FTC settlement with school AI Mode opt-outs",
+   "id": "8bc71bbe31bd",
+   "title": "Meta launches Muse Video 2 and Muse Image 2",
    "source": "Techmeme",
-   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+   "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
   },
   {
-   "id": "c2b2bf4d8c44",
-   "title": "OpenRouter combines decisions and extraction in one v1 API",
-   "source": "TLDR AI",
-   "url": "https://openrouter.ai/blog/announcements/decisions-api-v1/"
-  },
-  {
-   "id": "cd296d3eabfa",
-   "title": "Google introduces a model for defensive security work",
+   "id": "7f9c909b6405",
+   "title": "Muse rolls out on Meta’s AI glasses as a limited US beta",
    "source": "Techmeme",
-   "url": ""
-  },
-  {
-   "id": "8c09d160d036",
-   "title": "Bloomberg tallies $318 billion in non-IPO share sales by US-listed companies",
-   "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/tech-s-318-billion-us-share-sale-record-sets-high-bar-for-2027"
-  },
-  {
-   "id": "2eddf2bbefdd",
-   "title": "Ian Barber argues model and hardware design still shape one another",
-   "source": "TLDR AI",
-   "url": "https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design/"
-  },
-  {
-   "id": "19ccf432e2dd",
-   "title": "Bloomberg reports talks on roughly $17 billion in Anthropic chip financing",
-   "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic"
-  },
-  {
-   "id": "c88341426e1d",
-   "title": "Replit confirms acquisition of open-source coding agent maker Cline",
-   "source": "Techmeme",
-   "url": "https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee"
-  },
-  {
-   "id": "75956ba0dd81",
-   "title": "House Democrats publish AI Bill of Rights principles",
-   "source": "Techmeme",
-   "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html"
+   "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/"
   }
  ]
 }

@@ -1,0 +1,50 @@
+{
+ "id": "digest-2026-12-17",
+ "date": "2026-12-17",
+ "schema": 3,
+ "model": "agent-pass",
+ "lead": [
+  "The overnight update covers Google’s live audio models, Meta’s media and glasses rollouts, Claude account sign-in, and new checks of AI-assisted design and mathematics."
+ ],
+ "sections": [
+  {
+   "title": "Live audio, glasses and creative tools",
+   "intro": "Google separates its two Live models. Meta announces video and image models and a limited glasses beta.",
+   "stories": [
+    "048064951b6b",
+    "8bc71bbe31bd",
+    "7f9c909b6405"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Accounts and tool reliability",
+   "intro": "Claude sign-in is for account access, not usage credits. Arden describes its local setup and OpenCode reports recovery.",
+   "stories": [
+    "2bc40b6be7e8",
+    "ad9715103791",
+    "6246e4dd91eb"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Design and mathematical verification",
+   "intro": "ArchEval measures work against stronger baselines. A Lean checker verifies additional statements from a separate mathematical project.",
+   "stories": [
+    "96f4c04f9b37",
+    "9ee36a8a5e19"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Reported financing and infrastructure plans",
+   "intro": "Forbes and Reuters report a robotics round. A proposed chip timeline and reported internal token budgets are distinct from confirmed plans or consumer policy.",
+   "stories": [
+    "a73e118025ad",
+    "311148b77a92",
+    "d72e53dd473a"
+   ],
+   "concepts": []
+  }
+ ]
+}
