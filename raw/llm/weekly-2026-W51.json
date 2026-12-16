@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The evening update covers a reported Google–FTC settlement, Replit’s Cline acquisition, Anthropic and Arm’s device standard, and defensive research on monitoring AI actions.",
   "The midday update covers OpenAI’s enterprise usage data, the limits of AI-drafted CT reports, the STMicroelectronics and AWS agreement, and the UK’s proposed G20 safeguards.",
   "The morning update covers AI productivity estimates, Wikimedia’s hardware costs, Muse in India and a defensive look at AI security.",
   "The overnight update covers Google’s model launches, a wider Mac rollout, and what Prism users can still do after the early shutdown.",
@@ -393,6 +394,64 @@
     "5f882a5b1ce9",
     "cb2e1c9f5b7e",
     "8cf9bbd9de82"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday evening: Search controls and AI policy",
+   "intro": "Reuters reports a Google settlement covering school and parental controls. House Democrats release principles, not a new law.",
+   "stories": [
+    "004fcff00f44",
+    "75956ba0dd81"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday evening: Agents on computers and devices",
+   "intro": "Anthropic and Arm expand their device standard in research preview. Physical Intelligence presents π1, and Replit confirms the Cline acquisition.",
+   "stories": [
+    "0a1834d9ecdc",
+    "6a106675b19f",
+    "c88341426e1d",
+    "ff10da8df1fe",
+    "72f242cf4c6e",
+    "c2b2bf4d8c44"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday evening: Evidence and limits in practice",
+   "intro": "A coding benchmark ties DeepSeek with two rivals. Researchers report self-assessed time savings among scientists, while other work asks what results and decisions should stay under human review.",
+   "stories": [
+    "59903bb92da9",
+    "823ab2cca789",
+    "d0e70764d152",
+    "446fa9796665",
+    "2eddf2bbefdd",
+    "70d6096d0403",
+    "ded52a4bdc80"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday evening: Defensive security and oversight",
+   "intro": "Allstate describes outages during its response. Short defensive notes on Google and METR separate the research claims from deployment evidence.",
+   "stories": [
+    "1dc1ebe05670",
+    "cd296d3eabfa",
+    "b6e657f14daf"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday evening: Financing, infrastructure and governance",
+   "intro": "Anthropic’s reported chip financing and OpenAI’s effort to expand its credit line are separate talks, not signed deals. Reporting also covers a governance inquiry, a stock-sale tally and a hardware prototype.",
+   "stories": [
+    "19ccf432e2dd",
+    "92c97db94205",
+    "3bbee2553a34",
+    "8c09d160d036",
+    "68a18df5995a"
    ],
    "concepts": []
   }

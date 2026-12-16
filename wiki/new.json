@@ -1,77 +1,161 @@
 {
- "generated_at": "2026-12-16T11:43:41+00:00",
+ "generated_at": "2026-12-16T17:46:28+00:00",
  "stories": [
   {
-   "id": "6d06a58dcc73",
-   "title": "RadAIBench finds frequent major errors in full CT report drafts",
+   "id": "ff10da8df1fe",
+   "title": "Opensky offers an open-source desktop assistant across three operating systems",
    "source": "Hacker News",
-   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
+   "url": "https://github.com/saadkamal/opensky"
   },
   {
-   "id": "8cf9bbd9de82",
-   "title": "LocalGPT offers a mobile chat client for self-hosted models",
+   "id": "1dc1ebe05670",
+   "title": "Allstate says its response to AI-assisted attacks led to service outages",
    "source": "Hacker News",
-   "url": "https://github.com/yazinsai/localgpt"
+   "url": "https://www.allstate.com/serviceupdate"
   },
   {
-   "id": "cb2e1c9f5b7e",
-   "title": "Platformer tests Skydive’s accessibility gains and privacy trade-offs",
+   "id": "68a18df5995a",
+   "title": "Superheat shows a prototype water heater that reuses GPU heat",
+   "source": "Hacker News",
+   "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"
+  },
+  {
+   "id": "59903bb92da9",
+   "title": "DeepSeek Flash solves 113 of 129 tasks in Requesty’s coding test",
+   "source": "Hacker News",
+   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+  },
+  {
+   "id": "d0e70764d152",
+   "title": "A fast.ai essay argues that finding the problem matters as much as solving it",
+   "source": "Hacker News",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
+  },
+  {
+   "id": "3bbee2553a34",
+   "title": "Reuters reports New York is examining NVIDIA’s corporate governance",
+   "source": "Hacker News",
+   "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html"
+  },
+  {
+   "id": "0a1834d9ecdc",
+   "title": "Anthropic and Arm expand a research-preview standard for connected devices",
+   "source": "Hacker News",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+  },
+  {
+   "id": "b8172d1492e6",
+   "title": "Google launches Lyria 4 with section and instrument editing",
    "source": "Techmeme",
-   "url": "https://www.platformer.news/openais-skydive-feels-like-the-future/"
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
   },
   {
-   "id": "239f7db12f08",
-   "title": "Manifest launches with a $60 million seed round for AI agent evaluation",
+   "id": "b6e657f14daf",
+   "title": "METR studies how reliably AI monitors identify off-task actions",
+   "source": "TLDR AI",
+   "url": ""
+  },
+  {
+   "id": "72f242cf4c6e",
+   "title": "Claude Code adds opt-in MCP event subscriptions in beta",
+   "source": "TLDR AI",
+   "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code"
+  },
+  {
+   "id": "6a106675b19f",
+   "title": "Physical Intelligence introduces π1 for longer sequences of robot tasks",
    "source": "Techmeme",
-   "url": "https://x.com/manifesthq"
+   "url": "https://www.pi.website/"
   },
   {
-   "id": "5f882a5b1ce9",
-   "title": "Bert Hubert urges the Dutch government to fix fragile public IT before adding AI",
-   "source": "Bert Hubert",
-   "url": "https://berthub.eu/articles/posts/it-ai-en-digitale-autonomie/"
+   "id": "823ab2cca789",
+   "title": "Google and MIT FutureTech study how scientists use AI",
+   "source": "TLDR AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026"
   },
   {
-   "id": "9d6e4f9f9a41",
-   "title": "EU lawmakers criticize the US MATCH Act as the House stalls its defense package",
+   "id": "70d6096d0403",
+   "title": "Base Labs releases Nibbling as a noncommercial post-training research artifact",
+   "source": "TLDR AI",
+   "url": "https://labs.baseten.co/articles/nibbling-open-source-post-training"
+  },
+  {
+   "id": "92c97db94205",
+   "title": "Reuters reports lender pushback on expanding OpenAI’s credit facility",
    "source": "Techmeme",
-   "url": "https://www.politico.eu/article/eu-lawmakers-condemn-double-standards-us-match-act/"
+   "url": "https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/"
   },
   {
-   "id": "fdb5d6eebc30",
-   "title": "NVIDIA loses roughly $2.9 trillion in market value from its October peak",
+   "id": "8d681336d180",
+   "title": "OpenAI posts a claimed proof of Beal’s conjecture",
+   "source": "Hacker News",
+   "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+  },
+  {
+   "id": "ded52a4bdc80",
+   "title": "Hugging Face previews Diffusers.js for browser-based media generation",
+   "source": "TLDR AI",
+   "url": "https://huggingface.co/blog/diffusersjs"
+  },
+  {
+   "id": "a80d14f7a3bc",
+   "title": "Anthropic estimates a modest AI contribution to US productivity growth",
    "source": "Techmeme",
-   "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867"
+   "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
   },
   {
-   "id": "b87c5cee1def",
-   "title": "OpenAI says agent products generated 76% of its enterprise output tokens in November",
+   "id": "446fa9796665",
+   "title": "An OpenAI-hosted essay asks what decisions remain worth making ourselves",
+   "source": "TLDR AI",
+   "url": "https://openai.com/index/the-judgement-bubble/"
+  },
+  {
+   "id": "004fcff00f44",
+   "title": "Reuters reports $1 billion Google and FTC settlement with school AI Mode opt-outs",
    "source": "Techmeme",
-   "url": "https://openai.com/signals/enterprise-data/"
+   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
   },
   {
-   "id": "8d99410c3a9f",
-   "title": "Skydive, The Transition Period, Claude Widgets",
-   "source": "Stratechery",
-   "url": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/"
+   "id": "c2b2bf4d8c44",
+   "title": "OpenRouter combines decisions and extraction in one v1 API",
+   "source": "TLDR AI",
+   "url": "https://openrouter.ai/blog/announcements/decisions-api-v1/"
   },
   {
-   "id": "f9e786180173",
-   "title": "STMicroelectronics expands its AWS deal to supply lasers for AI data centers",
+   "id": "cd296d3eabfa",
+   "title": "Google introduces a model for defensive security work",
    "source": "Techmeme",
-   "url": "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/"
+   "url": ""
   },
   {
-   "id": "f071174a09b6",
-   "title": "UK aims to use its G20 presidency to agree AI safeguards",
+   "id": "8c09d160d036",
+   "title": "Bloomberg tallies $318 billion in non-IPO share sales by US-listed companies",
    "source": "Techmeme",
-   "url": "https://www.ft.com/content/ffb0c5e9-2dfe-4133-81ca-129d35a39e66"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/tech-s-318-billion-us-share-sale-record-sets-high-bar-for-2027"
   },
   {
-   "id": "76bf7553911d",
-   "title": "Business Insider reports Discovery Loop is seeking a roughly $22 billion pre-money valuation",
+   "id": "2eddf2bbefdd",
+   "title": "Ian Barber argues model and hardware design still shape one another",
+   "source": "TLDR AI",
+   "url": "https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design/"
+  },
+  {
+   "id": "19ccf432e2dd",
+   "title": "Bloomberg reports talks on roughly $17 billion in Anthropic chip financing",
    "source": "Techmeme",
-   "url": "https://www.businessinsider.com/jeff-deans-discovery-loop-closing-in-on-22-billion-valuation-2026-12"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic"
+  },
+  {
+   "id": "c88341426e1d",
+   "title": "Replit confirms acquisition of open-source coding agent maker Cline",
+   "source": "Techmeme",
+   "url": "https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee"
+  },
+  {
+   "id": "75956ba0dd81",
+   "title": "House Democrats publish AI Bill of Rights principles",
+   "source": "Techmeme",
+   "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html"
   }
  ]
 }

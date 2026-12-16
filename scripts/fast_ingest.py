@@ -5,6 +5,7 @@ import sys, json, datetime as dt
 from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, 'src')
 import update_feed as uf
+from editorial_safety import sanitize_feed_urls
 
 def main():
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
@@ -28,7 +29,7 @@ def main():
         matches = ["tldr ai"] if item.get("source") == "TLDR AI" else uf.ai_matches(item, terms)
         if matches:
             item["ai_matches"] = matches
-            filtered.append(uf.safe_receipt(item))
+            filtered.append(uf.safe_receipt(sanitize_feed_urls(item)))
     filtered.sort(key=lambda x: (x["source"], -x.get("score", 0), x["title"].lower()))
     uf.RAW_DIR.mkdir(parents=True, exist_ok=True)
     uf.DAILY_DIR.mkdir(parents=True, exist_ok=True)

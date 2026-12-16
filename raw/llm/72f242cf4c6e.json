@@ -1,0 +1,7 @@
+{
+ "id": "72f242cf4c6e",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Anthropic says Claude Code can subscribe to events from Model Context Protocol servers that support them, such as a completed build. The beta is opt-in on Pro, Max and Ultra and requires a supported Claude Code version. The announcement does not say that every MCP server provides events.",
+ "highlights": []
+}

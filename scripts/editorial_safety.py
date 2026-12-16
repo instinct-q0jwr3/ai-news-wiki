@@ -1,6 +1,7 @@
 """Reviewed editorial notes for sources whose operational material is withheld."""
 import json
 from pathlib import Path
+from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
 ROOT = Path(__file__).resolve().parents[1]
 NOTES = json.loads((ROOT / 'config/editorial-withheld.json').read_text())
@@ -13,8 +14,20 @@ EXCLUDED_RECEIPTS |= {'4956588fb6d5', '87fd2c490c42'}
 EXCLUDED_RECEIPTS.add('23db2658be57')
 WITHHELD_RECEIPT_TITLES = {'324db235ef76': 'Security research receipt withheld',
                            'e73540257044': 'AI access policy receipt withheld'}
+WITHHELD_RECEIPT_TITLES.update({'1e24eae9cfa2': 'Security model duplicate receipt withheld', 'ca66f82ea34e': 'Security research receipt withheld', '37c399f983d3': 'Security research receipt withheld', '2b3b8be0e233': 'Security research duplicate receipt withheld', '666ee8e0983b': 'Security incident receipt withheld'})
 EXCLUDED_RECEIPTS.update(WITHHELD_RECEIPT_TITLES)
 CACHE_WITHHELD = WITHHELD | EXCLUDED_RECEIPTS | {'489008422033', 'b0c31fca6029'}
+
+
+def sanitize_feed_urls(row):
+    for field in ('url', 'newsletter_url', 'feed_url'):
+        value = row.get(field) or ''
+        if 'accesstoken=' not in value.lower():
+            continue
+        parts = urlsplit(value)
+        query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True) if k.lower() != 'accesstoken']
+        row = {**row, field: urlunsplit(parts._replace(query=urlencode(query)))}
+    return row
 
 
 def safe_receipt(row):
