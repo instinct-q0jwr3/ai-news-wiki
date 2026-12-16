@@ -2,13 +2,13 @@
  {
   "name": "Hacker News",
   "url": "https://news.ycombinator.com/",
-  "stories": 1953,
+  "stories": 1955,
   "last": "2026-12-16"
  },
  {
   "name": "Techmeme",
   "url": "https://www.techmeme.com/feed.xml",
-  "stories": 1905,
+  "stories": 1913,
   "last": "2026-12-16"
  },
  {
@@ -50,8 +50,8 @@
  {
   "name": "Stratechery",
   "url": "https://stratechery.com/feed/",
-  "stories": 44,
-  "last": "2026-12-14"
+  "stories": 45,
+  "last": "2026-12-16"
  },
  {
   "name": "X (from Grok Bot)",
@@ -60,16 +60,16 @@
   "last": "2026-12-15"
  },
  {
+  "name": "Bert Hubert",
+  "url": "https://berthub.eu/articles/index.xml",
+  "stories": 35,
+  "last": "2026-12-16"
+ },
+ {
   "name": "Marcus on AI",
   "url": "https://garymarcus.substack.com/feed",
   "stories": 35,
   "last": "2026-12-01"
- },
- {
-  "name": "Bert Hubert",
-  "url": "https://berthub.eu/articles/index.xml",
-  "stories": 34,
-  "last": "2026-11-10"
  },
  {
   "name": "antirez",

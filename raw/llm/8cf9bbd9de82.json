@@ -1,0 +1,9 @@
+{
+ "id": "8cf9bbd9de82",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The developer of LocalGPT released an open-source iOS and Android chat client for models running on a separate computer. The project lists TestFlight for iOS and an APK for Android. A self-hosted model does not make every feature private: optional external services receive the requests sent to them.",
+ "highlights": [
+  "The app runs on the phone; inference runs on the configured server"
+ ]
+}

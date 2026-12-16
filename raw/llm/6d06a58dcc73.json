@@ -1,0 +1,9 @@
+{
+ "id": "6d06a58dcc73",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "RadAIBench compared drafts for 70 chest and abdominal CT scans with original radiologist reports. Its automated judge marked at least one major error in 57 of 70 drafts from the best model on this test, GPT-6.3 Astra. The result describes a small benchmark, with selected slices for general-purpose models and an automated judge. It is not a clinical trial or a performance estimate for all radiology workflows.",
+ "highlights": [
+  "Even the best model on this test had a major error in 57 of 70 drafts"
+ ]
+}

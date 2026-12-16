@@ -30,6 +30,7 @@ EDITORIAL_EXCLUSIONS |= {
 
 # Morning pass: duplicate coverage, a publisher homepage and military procurement detail.
 EDITORIAL_EXCLUSIONS |= {'b979e93f22c4', '4f2e979d18f7', '23db2658be57'}
+EDITORIAL_EXCLUSIONS |= {'324db235ef76', 'e73540257044', 'bf3b25d23b59'}
 
 ENTITY_DEFS={
  'openai':('OpenAI','organization',['openai','chatgpt','gpt-','codex','sora'],'OpenAI develops frontier AI models and products, including the GPT, ChatGPT and Codex families. This page follows its model releases, agent products, partnerships, business moves, evaluations and safety record.'),

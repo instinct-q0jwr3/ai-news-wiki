@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The midday update covers OpenAI’s enterprise usage data, the limits of AI-drafted CT reports, the STMicroelectronics and AWS agreement, and the UK’s proposed G20 safeguards.",
   "The morning update covers AI productivity estimates, Wikimedia’s hardware costs, Muse in India and a defensive look at AI security.",
   "The overnight update covers Google’s model launches, a wider Mac rollout, and what Prism users can still do after the early shutdown.",
   "The evening update covers Anthropic’s account of internal agent use, NVIDIA’s decision model, AI funding and proposals for oversight.",
@@ -360,6 +361,38 @@
    "stories": [
     "82ecc4bb2521",
     "f77b7144e8a2"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday midday: AI use and its limits",
+   "intro": "OpenAI measures its customers’ use of agents, while a CT reporting benchmark finds frequent errors in full drafts.",
+   "stories": [
+    "b87c5cee1def",
+    "6d06a58dcc73"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday midday: Data-center supply and AI funding",
+   "intro": "STMicroelectronics expands its AWS agreement. Manifest announces a seed round, while Discovery Loop’s reported target remains under negotiation.",
+   "stories": [
+    "f9e786180173",
+    "239f7db12f08",
+    "76bf7553911d",
+    "fdb5d6eebc30"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday midday: Policy, access and control",
+   "intro": "The UK seeks common safeguards, several MEPs object to the US MATCH Act, and hands-on coverage examines who controls devices and data.",
+   "stories": [
+    "f071174a09b6",
+    "9d6e4f9f9a41",
+    "5f882a5b1ce9",
+    "cb2e1c9f5b7e",
+    "8cf9bbd9de82"
    ],
    "concepts": []
   }

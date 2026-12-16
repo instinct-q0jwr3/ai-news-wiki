@@ -1,71 +1,77 @@
 {
- "generated_at": "2026-12-16T05:42:13+00:00",
+ "generated_at": "2026-12-16T11:43:41+00:00",
  "stories": [
   {
-   "id": "859051a87dba",
-   "title": "Simulated universes test whether AI models can infer unfamiliar physics",
+   "id": "6d06a58dcc73",
+   "title": "RadAIBench finds frequent major errors in full CT report drafts",
    "source": "Hacker News",
-   "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/"
+   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
   },
   {
-   "id": "3fafc9d6042f",
-   "title": "Reuters reports $4 billion in server shipments to ByteDance from Inspur-linked firms",
+   "id": "8cf9bbd9de82",
+   "title": "LocalGPT offers a mobile chat client for self-hosted models",
+   "source": "Hacker News",
+   "url": "https://github.com/yazinsai/localgpt"
+  },
+  {
+   "id": "cb2e1c9f5b7e",
+   "title": "Platformer tests Skydive’s accessibility gains and privacy trade-offs",
    "source": "Techmeme",
-   "url": "https://www.reuters.com/world/china/inspur-linked-firms-shipped-4-billion-servers-bytedance-after-us-blacklist-2026-12-16/"
+   "url": "https://www.platformer.news/openais-skydive-feels-like-the-future/"
   },
   {
-   "id": "af4b43cef670",
-   "title": "Meta starts rolling out Muse in India",
+   "id": "239f7db12f08",
+   "title": "Manifest launches with a $60 million seed round for AI agent evaluation",
    "source": "Techmeme",
-   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+   "url": "https://x.com/manifesthq"
   },
   {
-   "id": "aacaae48f6a0",
-   "title": "Forbes reports a possible cyber incident behind Google’s Mercor pause",
+   "id": "5f882a5b1ce9",
+   "title": "Bert Hubert urges the Dutch government to fix fragile public IT before adding AI",
+   "source": "Bert Hubert",
+   "url": "https://berthub.eu/articles/posts/it-ai-en-digitale-autonomie/"
+  },
+  {
+   "id": "9d6e4f9f9a41",
+   "title": "EU lawmakers criticize the US MATCH Act as the House stalls its defense package",
    "source": "Techmeme",
-   "url": "https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/"
+   "url": "https://www.politico.eu/article/eu-lawmakers-condemn-double-standards-us-match-act/"
   },
   {
-   "id": "a80d14f7a3bc",
-   "title": "Anthropic estimates a modest AI contribution to US productivity growth",
+   "id": "fdb5d6eebc30",
+   "title": "NVIDIA loses roughly $2.9 trillion in market value from its October peak",
    "source": "Techmeme",
-   "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+   "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867"
   },
   {
-   "id": "d5987767759f",
-   "title": "OpenAI reports security risks from more capable models",
+   "id": "b87c5cee1def",
+   "title": "OpenAI says agent products generated 76% of its enterprise output tokens in November",
    "source": "Techmeme",
-   "url": ""
+   "url": "https://openai.com/signals/enterprise-data/"
   },
   {
-   "id": "1f1466f5319e",
-   "title": "Wikimedia says annual hardware spending rose to about $13 million",
+   "id": "8d99410c3a9f",
+   "title": "Skydive, The Transition Period, Claude Widgets",
+   "source": "Stratechery",
+   "url": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/"
+  },
+  {
+   "id": "f9e786180173",
+   "title": "STMicroelectronics expands its AWS deal to supply lasers for AI data centers",
    "source": "Techmeme",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
+   "url": "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/"
   },
   {
-   "id": "82ecc4bb2521",
-   "title": "US proposals address frontier AI oversight and model-platform registration",
+   "id": "f071174a09b6",
+   "title": "UK aims to use its G20 presidency to agree AI safeguards",
    "source": "Techmeme",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface"
+   "url": "https://www.ft.com/content/ffb0c5e9-2dfe-4133-81ca-129d35a39e66"
   },
   {
-   "id": "75f3c5ff3c09",
-   "title": "Doppel raises $150 million for defenses against impersonation and fraud",
+   "id": "76bf7553911d",
+   "title": "Business Insider reports Discovery Loop is seeking a roughly $22 billion pre-money valuation",
    "source": "Techmeme",
-   "url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/"
-  },
-  {
-   "id": "fb6e64d94173",
-   "title": "AI-enabled attacks raise the cost of overdue security fixes",
-   "source": "Krebs on Security",
-   "url": ""
-  },
-  {
-   "id": "f77b7144e8a2",
-   "title": "The Washington Post reports a Pentagon AI computing funding request",
-   "source": "Techmeme",
-   "url": "https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/"
+   "url": "https://www.businessinsider.com/jeff-deans-discovery-loop-closing-in-on-22-billion-valuation-2026-12"
   }
  ]
 }
