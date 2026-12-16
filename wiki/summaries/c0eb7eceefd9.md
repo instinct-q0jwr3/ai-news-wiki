@@ -1,6 +1,6 @@
 # Introducing TorchNeuron: Native PyTorch backend for AWS Trainium
 
-_type: news-summary · created: 2026-10-20 · updated: 2026-12-15 · confidence: high_
+_type: news-summary · created: 2026-10-20 · updated: 2026-12-16 · confidence: high_
 
 `tldr-ai` `amazon`
 

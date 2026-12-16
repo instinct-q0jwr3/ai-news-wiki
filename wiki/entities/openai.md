@@ -1,6 +1,6 @@
 # OpenAI
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-15 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-16 · confidence: medium_
 
 `entity` `openai` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ OpenAI develops frontier AI models and products, including the GPT, ChatGPT and 
 
 ## Timeline
 
+- **2026-12-16** - OpenAI described internal security evaluations that raise concerns about how AI capabilities may change the likelihood and pace of attacks. These are the developer’s findings, not proof that a particular system was compromised. The defensive takeaway is to… ([OpenAI reports security risks from more capable models](../summaries/d5987767759f.md) · [OpenAI](../entities/openai.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
 - **2026-12-15** - OpenAI’s migration guide says the LaTeX workspace is already offline, ahead of the previously announced January 1, 2027 shutdown. In-app export is no longer available. The guide says affected users can request a copy of their projects from Support by… ([OpenAI shuts down Prism ahead of schedule](../summaries/49fc7cf6825e.md) · [OpenAI](../entities/openai.md))
 - **2026-12-15** - Anil Dash argues that people and communities can resist treating AI adoption as inevitable and choose how the technology is used around them. The essay is a case for consumer and collective choice, not a survey of public opinion. ([Opinion: People can set limits on AI’s place in their lives](../summaries/ea4529573601.md) · [OpenAI](../entities/openai.md) · [Google](../entities/google.md) · [Amazon](../entities/amazon.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md) · [The frontier model price war](../concepts/ai-price-war.md))
 - **2026-12-15** - The Verge and GeekWire describe an experimental app from Joe and Alexander Belfiore that groups AI chats by topic and keeps track of useful context. Public sign-ups opened for the invite-only beta, rather than unrestricted access. Desktop and mobile apps… ([Galileo opens sign-ups for an invite-only AI chat beta](../summaries/e1459a75ec4a.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Microsoft](../entities/microsoft.md) · [Google Gemini](../entities/gemini.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))

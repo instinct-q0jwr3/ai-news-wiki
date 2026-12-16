@@ -1,6 +1,6 @@
 # Concept: Agentic systems
 
-_type: concept · created: 2026-09-19 · updated: 2026-12-15 · confidence: medium_
+_type: concept · created: 2026-09-19 · updated: 2026-12-16 · confidence: medium_
 
 `concept` `agentic-systems`
 
@@ -32,10 +32,11 @@ Systems that plan or act through tools. This page tracks architecture, control, 
 
 ## Related entities
 
-[Anthropic](../entities/anthropic.md) · [OpenAI](../entities/openai.md) · [Meta](../entities/meta.md) · [Google](../entities/google.md) · [Amazon](../entities/amazon.md) · [Apple](../entities/apple.md) · [Muse (Meta)](../entities/muse.md) · [Microsoft](../entities/microsoft.md)
+[Anthropic](../entities/anthropic.md) · [OpenAI](../entities/openai.md) · [Meta](../entities/meta.md) · [Google](../entities/google.md) · [Amazon](../entities/amazon.md) · [Muse (Meta)](../entities/muse.md) · [Apple](../entities/apple.md) · [Microsoft](../entities/microsoft.md)
 
 ## Timeline
 
+- **2026-12-16** - TechCrunch and The Indian Express reported that Meta’s Muse assistant is rolling out in India, with the standalone app on iOS first and Android expected later. Local-service integrations are part of the rollout. This launch does not establish the… ([Meta starts rolling out Muse in India](../summaries/af4b43cef670.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-15** - Latent Space interviews Manifest cofounder Alex Shaw about Harbor, including how its tasks separate the environment where an agent works from the verifier that judges the outcome. The discussion is about designing and sharing evaluations, not a ranking of… ([How Harbor structures evaluations for AI agents](../summaries/9af35d6589c5.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md))
 - **2026-12-15** - Aurascape announced a $55 million Series B co-led by Seligman Ventures and Mayfield, as Fortune also reported. The company says its software helps organizations enforce their AI security policies. The funding and launch do not establish that the controls… ([Aurascape raises $55 million for enterprise AI security](../summaries/0e9b154166e5.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
 - **2026-12-15** - Google says it is rolling out free computer use in the Gemini app for Mac to personal accounts for users 18 and older in English in the US, India, Japan and South Korea. The announcement does not include Spain in that rollout. It is separate from the wider… ([Google makes Gemini computer use free for eligible Mac users](../summaries/6b96300caae7.md) · [Google](../entities/google.md) · [Apple](../entities/apple.md) · [Google Gemini](../entities/gemini.md) · [Agentic systems](../concepts/agentic-systems.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
@@ -65,4 +66,3 @@ Systems that plan or act through tools. This page tracks architecture, control, 
 - **2026-12-14** - So here's what I think sets it apart: - It's designed for agents to use with a CLI, MCP, and a skill. - It runs locally on your machine as a website. - It supports 2D and 3D layers, so you can draw architecture in layers and move shapes… ([Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories](../summaries/16e1c38d4bbf.md) · [Anthropic](../entities/anthropic.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-14** - shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the… ([shot-scraper video, to help agents make videos of their work](../summaries/91733a4d5685.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-14** - Deerfield Management Aegis Ventures agentic AI funding — Health tech startup Ascertain secured $24 million in new funding to expand … ([Ascertain, whose agentic AI helps healthcare providers with admin tasks like eligibility checks and referrals, raised $24M co-led by Deerfield and Alive VC](../summaries/b02bc769426d.md) · [Agentic systems](../concepts/agentic-systems.md)) ⚠
-- **2026-12-14** - Calcalist reports that Opmed raised a $30 million Series B led by Viola Growth to expand its agentic platform for hospital operations beyond operating-room scheduling into workforce planning, demand forecasting and resource allocation. The Israeli-founded… ([Opmed raises $30M Series B to bring AI agents into hospital operations](../summaries/da6fe193099b.md) · [Agentic systems](../concepts/agentic-systems.md))

@@ -1,6 +1,6 @@
 # Politico reports a proposal for an industry-funded AI safety institute
 
-_type: news-summary · created: 2026-12-11 · updated: 2026-12-15 · confidence: high_
+_type: news-summary · created: 2026-12-11 · updated: 2026-12-16 · confidence: high_
 
 `techmeme` `ai-safety-incidents` `ai-policy-regulation`
 

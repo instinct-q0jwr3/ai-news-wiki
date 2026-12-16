@@ -1,6 +1,6 @@
 # Wizard Boxer is an open experiment in detecting AI-written text
 
-_type: news-summary · created: 2026-12-15 · updated: 2026-12-15 · confidence: high_
+_type: news-summary · created: 2026-12-15 · updated: 2026-12-16 · confidence: high_
 
 `hacker-news`
 

@@ -7,6 +7,8 @@ def norm(u):
     host = p.netloc.lower().removeprefix('www.')
     keys = {'id', 'v'}  # Content IDs are meaningful on Qwen blogs as well as HN/YouTube.
     query = urlencode([(k,v) for k,v in parse_qsl(p.query) if k in keys])
+    # A publisher homepage is not a story identity.
+    if not path and not query: return ''
     return host + path + ('?' + query if query else '')
 os.chdir(sys.argv[1] if len(sys.argv)>1 else '.')
 snaps = sorted(glob.glob('raw/snapshots/*.json'))

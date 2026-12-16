@@ -10,6 +10,7 @@ WITHHELD = set(NOTES) | set(ALIASES)
 # Otherwise safe articles can syndicate restricted material in their page bodies.
 EXCLUDED_RECEIPTS = {'23cdaead3796', '5eb2de5b9732', '7090b3ccd4b6', 'b0688f10e7bd', 'c7c179b0eeff', 'fea53b8e6fc8'}
 EXCLUDED_RECEIPTS |= {'4956588fb6d5', '87fd2c490c42'}
+EXCLUDED_RECEIPTS.add('23db2658be57')
 CACHE_WITHHELD = WITHHELD | EXCLUDED_RECEIPTS | {'489008422033', 'b0c31fca6029'}
 
 

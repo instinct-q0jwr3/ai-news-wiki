@@ -1,6 +1,6 @@
 # Google
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-15 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-16 · confidence: medium_
 
 `entity` `google` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,7 +10,8 @@ Google builds AI across Google DeepMind, Gemini and its consumer and cloud produ
 
 ## Timeline
 
-- **2026-12-15** - Google says its updated decision model scores fixed options given inputs such as text, images, audio, video and PDFs. It reports 79 points on the Artificial Analysis Decision Index, tied at the top at launch, and faster results than Decision 1. Google… ([Google launches Gemini Decision 2](../summaries/7e6d8a9ac0b9.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))
+- **2026-12-16** - Forbes, citing people familiar with the situation, reported a suspected late-November incident at Mercor and linked it to Google’s previously reported pause. The nature and scope of the incident remain unclear, including whether any Google data was… ([Forbes reports a possible cyber incident behind Google’s Mercor pause](../summaries/aacaae48f6a0.md) · [Google](../entities/google.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md)) ⚠
+- **2026-12-15** - Google says its updated decision model scores fixed options given inputs such as text, images, audio, video and PDFs. It reports 79 points on the Artificial Analysis Decision Index, tied at the top at launch, and faster results than Decision 1. Google… ([Google launches Gemini Decision 2](../summaries/7e6d8a9ac0b9.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [External AI evaluation](../concepts/external-evaluation.md))
 - **2026-12-15** - Anil Dash argues that people and communities can resist treating AI adoption as inevitable and choose how the technology is used around them. The essay is a case for consumer and collective choice, not a survey of public opinion. ([Opinion: People can set limits on AI’s place in their lives](../summaries/ea4529573601.md) · [OpenAI](../entities/openai.md) · [Google](../entities/google.md) · [Amazon](../entities/amazon.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md) · [The frontier model price war](../concepts/ai-price-war.md))
 - **2026-12-15** - The Verge and GeekWire describe an experimental app from Joe and Alexander Belfiore that groups AI chats by topic and keeps track of useful context. Public sign-ups opened for the invite-only beta, rather than unrestricted access. Desktop and mobile apps… ([Galileo opens sign-ups for an invite-only AI chat beta](../summaries/e1459a75ec4a.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Microsoft](../entities/microsoft.md) · [Google Gemini](../entities/gemini.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))
 - **2026-12-15** - Google says Lyria 4 outlines a song before rendering it and can revise individual sections or instruments. It is rolling out for eligible Google AI Ultra subscribers in Flow Music, AI Studio, the Gemini API and the Gemini app; Gemini for business has a… ([Google launches Lyria 4 with section and instrument editing](../summaries/b8172d1492e6.md) · [Google](../entities/google.md))

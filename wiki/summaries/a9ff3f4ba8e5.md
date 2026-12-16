@@ -1,6 +1,6 @@
 # Mercor says it is winding down work with Chinese customers
 
-_type: news-summary · created: 2026-12-12 · updated: 2026-12-15 · confidence: high_
+_type: news-summary · created: 2026-12-12 · updated: 2026-12-16 · confidence: high_
 
 `techmeme`
 

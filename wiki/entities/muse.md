@@ -1,6 +1,6 @@
 # Muse (Meta)
 
-_type: product · created: 2026-09-19 · updated: 2026-12-15 · confidence: medium_
+_type: product · created: 2026-09-19 · updated: 2026-12-16 · confidence: medium_
 
 `entity` `muse` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,7 @@ Muse is Meta's personal AI agent for consumers, built by Meta Superintelligence 
 
 ## Timeline
 
+- **2026-12-16** - TechCrunch and The Indian Express reported that Meta’s Muse assistant is rolling out in India, with the standalone app on iOS first and Android expected later. Local-service integrations are part of the rollout. This launch does not establish the… ([Meta starts rolling out Muse in India](../summaries/af4b43cef670.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-15** - SemiAnalysis reported up to 17 times the performance per watt of Nvidia’s Vera Rubin NVL72 in an AgentX comparison using Meta’s Muse Spark Open model. The result concerns one tested workload and engineering samples; it does not establish an advantage… ([SemiAnalysis reports efficiency results for OpenAI’s Jalapeño chip](../summaries/fc66496c7507.md) · [OpenAI](../entities/openai.md) · [Meta](../entities/meta.md) · [NVIDIA](../entities/nvidia.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md))
 - **2026-12-15** - In three software engineering tests run by The New Stack, Meta’s Muse Ember 1.1 and Claude Haiku 5.5 tied on an operational repair. Their bug-fix scores were close, and Ember led on regression detection. Across this small test set, Ember took longer and… ([Muse Ember 1.1 finds more regressions than Haiku 5.5 in one test](../summaries/54766a315028.md) · [Anthropic](../entities/anthropic.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md))
 - **2026-12-14** - MediaPost reports that Florida Attorney General James Uthmeier issued a subpoena to Meta after reports about how Muse handles private messages and personal information. The inquiry examines potential violations of state law. Meta says users control the… ([Florida opens an inquiry into privacy allegations about Meta Muse](../summaries/f4e613883c68.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md))

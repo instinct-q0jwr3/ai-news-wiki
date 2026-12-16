@@ -1,6 +1,6 @@
 # Google Gemini
 
-_type: product · created: 2026-09-19 · updated: 2026-12-15 · confidence: medium_
+_type: product · created: 2026-09-19 · updated: 2026-12-16 · confidence: medium_
 
 `entity` `gemini` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,7 +10,7 @@ Google's Gemini family spans the consumer app, the API, and a growing set of age
 
 ## Timeline
 
-- **2026-12-15** - Google says its updated decision model scores fixed options given inputs such as text, images, audio, video and PDFs. It reports 79 points on the Artificial Analysis Decision Index, tied at the top at launch, and faster results than Decision 1. Google… ([Google launches Gemini Decision 2](../summaries/7e6d8a9ac0b9.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))
+- **2026-12-15** - Google says its updated decision model scores fixed options given inputs such as text, images, audio, video and PDFs. It reports 79 points on the Artificial Analysis Decision Index, tied at the top at launch, and faster results than Decision 1. Google… ([Google launches Gemini Decision 2](../summaries/7e6d8a9ac0b9.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [External AI evaluation](../concepts/external-evaluation.md))
 - **2026-12-15** - The Verge and GeekWire describe an experimental app from Joe and Alexander Belfiore that groups AI chats by topic and keeps track of useful context. Public sign-ups opened for the invite-only beta, rather than unrestricted access. Desktop and mobile apps… ([Galileo opens sign-ups for an invite-only AI chat beta](../summaries/e1459a75ec4a.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Microsoft](../entities/microsoft.md) · [Google Gemini](../entities/gemini.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))
 - **2026-12-15** - Google says it is rolling out free computer use in the Gemini app for Mac to personal accounts for users 18 and older in English in the US, India, Japan and South Korea. The announcement does not include Spain in that rollout. It is separate from the wider… ([Google makes Gemini computer use free for eligible Mac users](../summaries/6b96300caae7.md) · [Google](../entities/google.md) · [Apple](../entities/apple.md) · [Google Gemini](../entities/gemini.md) · [Agentic systems](../concepts/agentic-systems.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-15** - Comments My wife was away with her family for the weekend, so it was an ideal time to hack on a side project. ([I Spent the Weekend Cloning IRC to the Gemini Protocol](../summaries/89d31b3fc469.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))

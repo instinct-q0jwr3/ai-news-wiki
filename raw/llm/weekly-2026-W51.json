@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The morning update covers AI productivity estimates, Wikimedia’s hardware costs, Muse in India and a defensive look at AI security.",
   "The overnight update covers Google’s model launches, a wider Mac rollout, and what Prism users can still do after the early shutdown.",
   "The evening update covers Anthropic’s account of internal agent use, NVIDIA’s decision model, AI funding and proposals for oversight.",
   "The midday update distinguishes OpenAI’s Beal manuscript from a verified proof and covers coding agents, video benchmarks and AI infrastructure.",
@@ -320,6 +321,45 @@
     "0e9b154166e5",
     "fc66496c7507",
     "9ede2f861d0e"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday morning: Evidence and assumptions",
+   "intro": "Anthropic estimates a possible contribution to US productivity. Simulated universes provide a narrower test of model reasoning.",
+   "stories": [
+    "a80d14f7a3bc",
+    "859051a87dba"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday morning: Security reporting and defensive work",
+   "intro": "A follow-up on Mercor leaves the scope unresolved. Two short notes focus on defensive lessons, and Doppel announces a financing round.",
+   "stories": [
+    "aacaae48f6a0",
+    "fb6e64d94173",
+    "d5987767759f",
+    "75f3c5ff3c09"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday morning: Platform and infrastructure pressures",
+   "intro": "Muse rolls out in India. Wikimedia separates hardware price increases from pressure on servers, and Reuters reports shipments to ByteDance.",
+   "stories": [
+    "af4b43cef670",
+    "1f1466f5319e",
+    "3fafc9d6042f"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday morning: US policy and budget proposals",
+   "intro": "Two AI policy proposals have different scopes. Reported Defense Department funding is still a request.",
+   "stories": [
+    "82ecc4bb2521",
+    "f77b7144e8a2"
    ],
    "concepts": []
   }

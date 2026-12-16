@@ -1,6 +1,6 @@
 # Meta
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-15 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-16 · confidence: medium_
 
 `entity` `meta` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,7 @@ Meta develops open-weight Llama models and deploys AI across its social products
 
 ## Timeline
 
+- **2026-12-16** - TechCrunch and The Indian Express reported that Meta’s Muse assistant is rolling out in India, with the standalone app on iOS first and Android expected later. Local-service integrations are part of the rollout. This launch does not establish the… ([Meta starts rolling out Muse in India](../summaries/af4b43cef670.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-15** - SemiAnalysis reported up to 17 times the performance per watt of Nvidia’s Vera Rubin NVL72 in an AgentX comparison using Meta’s Muse Spark Open model. The result concerns one tested workload and engineering samples; it does not establish an advantage… ([SemiAnalysis reports efficiency results for OpenAI’s Jalapeño chip](../summaries/fc66496c7507.md) · [OpenAI](../entities/openai.md) · [Meta](../entities/meta.md) · [NVIDIA](../entities/nvidia.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md))
 - **2026-12-15** - Irregular announced a $200 million Series B led by Greenoaks at a $1.5 billion valuation. The AI testing company says the funding will support its evaluation work, and CNBC reports it plans to grow its team and improve test environments. The funding does… ([Irregular raises $200 million to expand AI safety testing](../summaries/093e316e9e40.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Meta](../entities/meta.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [Agent incidents and rogue behavior](../concepts/agent-incidents.md))
 - **2026-12-15** - In three software engineering tests run by The New Stack, Meta’s Muse Ember 1.1 and Claude Haiku 5.5 tied on an operational repair. Their bug-fix scores were close, and Ember led on regression detection. Across this small test set, Ember took longer and… ([Muse Ember 1.1 finds more regressions than Haiku 5.5 in one test](../summaries/54766a315028.md) · [Anthropic](../entities/anthropic.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md))

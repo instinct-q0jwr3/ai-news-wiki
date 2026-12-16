@@ -1,6 +1,6 @@
 # Anthropic
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-15 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-16 · confidence: medium_
 
 `entity` `anthropic` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Anthropic develops the Claude model family and related coding and agent products
 
 ## Timeline
 
+- **2026-12-16** - Anthropic researchers estimate that AI may have added 0.3 to 1 percentage point a year to US labor productivity growth since 2025. They note uncertainty about measurement and other forces affecting productivity. The report finds little evidence of broad… ([Anthropic estimates a modest AI contribution to US productivity growth](../summaries/a80d14f7a3bc.md) · [Anthropic](../entities/anthropic.md))
 - **2026-12-15** - Anthropic published seven principles for laws that would give independent evaluators ongoing access inside frontier AI developers. It argues for safeguards around sensitive information and ways to raise concerns about denied access. The company says it has… ([Anthropic proposes principles for embedding independent AI evaluators](../summaries/6decca07f855.md) · [Anthropic](../entities/anthropic.md) · [Amazon](../entities/amazon.md) · [External AI evaluation](../concepts/external-evaluation.md))
 - **2026-12-15** - The Verge and GeekWire describe an experimental app from Joe and Alexander Belfiore that groups AI chats by topic and keeps track of useful context. Public sign-ups opened for the invite-only beta, rather than unrestricted access. Desktop and mobile apps… ([Galileo opens sign-ups for an invite-only AI chat beta](../summaries/e1459a75ec4a.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Microsoft](../entities/microsoft.md) · [Google Gemini](../entities/gemini.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))
 - **2026-12-15** - A developer attributes roughly 75 MB of one Go binary to the Anthropic and OpenAI SDKs. The post describes how runtime reflection interfered with the linker’s removal of unused code in this build. The size is specific to the project and is not a general… ([Developer traces large Go binary to two AI SDKs in one project](../summaries/4fd6b21f58c1.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md))
