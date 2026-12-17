@@ -1,0 +1,9 @@
+{
+ "id": "2ddfe84e2c2f",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The authors describe how broken tasks, grading errors and poorly matched tasks can distort public benchmark scores. They recommend examining test cases and model traces and using evaluations that match the work a team needs to do. This is a methodological critique, not a new ranking.",
+ "highlights": [
+  "A score can hide flaws in the tasks and their grading"
+ ]
+}

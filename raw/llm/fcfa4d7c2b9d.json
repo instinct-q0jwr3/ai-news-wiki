@@ -1,0 +1,9 @@
+{
+ "id": "fcfa4d7c2b9d",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The authors fitted scaling laws across pretraining, supervised fine-tuning and reinforcement learning on code and math. In their tests, end-to-end optimization favored smaller base models trained on more tokens than a pretraining-only calculation. The study does not establish a general model-size rule.",
+ "highlights": [
+  "The result applies to the studied settings and objectives"
+ ]
+}

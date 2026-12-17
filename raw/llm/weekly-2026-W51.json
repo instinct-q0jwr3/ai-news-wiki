@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The evening update covers Claude’s Microsoft 365 rollout, Figma in Slack, new results in research math, and funding for energy and care software.",
   "The midday update covers two cases in court, a historian’s archival find, and Amazon’s plans for shopping agents.",
   "The morning update follows the FTC’s proposed Google order, a court ruling on Character.AI and Forbes’s new reporting on Anthropic and Mercor.",
   "The overnight update covers Google’s live audio models, Meta’s media and glasses rollouts, Claude account sign-in, and new checks of AI-assisted design and mathematics.",
@@ -538,6 +539,42 @@
    "stories": [
     "826ba49ad235",
     "fb08c7f5873b"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Thursday evening: Workplace and development tools",
+   "intro": "Claude for Outlook reaches paid plans, Figma adds agent requests in Slack, and desktop and tokenizer releases report performance gains.",
+   "stories": [
+    "46170b96131e",
+    "f7ae6a88fa02",
+    "2a055b7f081f",
+    "49b9b5ab66ed",
+    "719be90a93f8",
+    "83e8d5acd4ad"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Thursday evening: Measuring models and systems",
+   "intro": "Epoch AI tests more inference on hard mathematics problems. Two other pieces examine training trade-offs and whether benchmark scores describe useful work.",
+   "stories": [
+    "ce1ace665b15",
+    "fcfa4d7c2b9d",
+    "2ddfe84e2c2f",
+    "329bfa1eb4c3"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Thursday evening: Funding and operational oversight",
+   "intro": "Crux and Ellipsis Health announce new funding. Other coverage looks at permissions, cloud project continuity and a security acquisition.",
+   "stories": [
+    "2d3b7e8fc725",
+    "6b2dc88b233e",
+    "dec3c75bd2aa",
+    "0d413a9482f2",
+    "a5f17cb7a4c3"
    ],
    "concepts": []
   }

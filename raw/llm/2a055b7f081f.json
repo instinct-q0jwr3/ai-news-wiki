@@ -1,0 +1,9 @@
+{
+ "id": "2a055b7f081f",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The OpenCode 2.6.0 changelog says the desktop client no longer launches Chromium and migrates existing installations. The developers report up to 100 times faster performance on some measures and as little as 40 MB of CPU-side memory in Windows Task Manager. These are release-note figures, not universal or independent measurements.",
+ "highlights": [
+  "The figures describe selected tests, not every task"
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "id": "49b9b5ab66ed",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Hugging Face released version 1.0 of its Tokenizers library for Python, Rust and JavaScript. It reports up to 50 times faster performance than 0.23 in its release benchmarks and identical token IDs in 99.99% of tested encodes. Developers should still test output compatibility before migrating a production workload.",
+ "highlights": [
+  "The speed and compatibility figures are from the publisher’s tests"
+ ]
+}

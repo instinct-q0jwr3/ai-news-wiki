@@ -1,29 +1,95 @@
 {
- "generated_at": "2026-12-17T11:47:01+00:00",
+ "generated_at": "2026-12-17T17:47:55+00:00",
  "stories": [
   {
-   "id": "826ba49ad235",
-   "title": "Historian reports finding a 1593 case naming Shakespeare with AI-assisted search",
-   "source": "Techmeme",
-   "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack"
+   "id": "2a055b7f081f",
+   "title": "OpenCode Desktop replaces Electron with a Rust-based app",
+   "source": "Hacker News",
+   "url": "https://opencode.ai/changelog/v2.6.0"
   },
   {
-   "id": "09596d25d8cc",
-   "title": "Four US states seek independent AI oversight in federal court",
+   "id": "83e8d5acd4ad",
+   "title": "OpenRouter lists Mistral 5 Flash and Nano",
+   "source": "Hacker News",
+   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7"
+  },
+  {
+   "id": "0d413a9482f2",
+   "title": "Canarics describes a Google Cloud suspension and a slow appeal",
+   "source": "Hacker News",
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project"
+  },
+  {
+   "id": "fcfa4d7c2b9d",
+   "title": "Researchers test scaling laws across pretraining and post-training",
+   "source": "TLDR AI",
+   "url": "https://sadhikamalladi.github.io/blog/2026/12/16/end-to-end-scaling/"
+  },
+  {
+   "id": "2d3b7e8fc725",
+   "title": "Crux raises $100 million for energy and infrastructure financing",
    "source": "Techmeme",
+   "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/"
+  },
+  {
+   "id": "49b9b5ab66ed",
+   "title": "Hugging Face releases Tokenizers 1.0",
+   "source": "TLDR AI",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release"
+  },
+  {
+   "id": "ce1ace665b15",
+   "title": "Epoch AI tests whether more inference compute helps on research math",
+   "source": "TLDR AI",
+   "url": "https://epoch.ai/publications/inference-scaling-research-mathematics"
+  },
+  {
+   "id": "dec3c75bd2aa",
+   "title": "LangChain leaders discuss permissions and accountability for agents",
+   "source": "Latent.Space",
+   "url": "https://latent.space/p/langchain-agents/"
+  },
+  {
+   "id": "329bfa1eb4c3",
+   "title": "Cloudflare measures redundant requests from named web crawlers",
+   "source": "TLDR AI",
+   "url": "https://blog.cloudflare.com/crawler-waste-freshness"
+  },
+  {
+   "id": "a5f17cb7a4c3",
+   "title": "Cognition announces an acquisition to expand defensive security work",
+   "source": "TLDR AI",
    "url": ""
   },
   {
-   "id": "fb08c7f5873b",
-   "title": "Andy Jassy discusses Amazon’s AI investment and shopping agents",
-   "source": "Stratechery",
-   "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/"
+   "id": "6b2dc88b233e",
+   "title": "Ellipsis Health raises $70 million to expand its AI care manager",
+   "source": "Techmeme",
+   "url": "https://www.axios.com/pro/health-tech-deals/2026/12/17/ellipsis-70m-series-b"
   },
   {
-   "id": "5ec3a39bee98",
-   "title": "Music labels seek to reverse OpenAI’s interim copyright ruling in India",
-   "source": "Techmeme",
-   "url": "https://www.reuters.com/world/music-labels-seek-overturn-openais-landmark-court-win-india-2026-12-17/"
+   "id": "46170b96131e",
+   "title": "Anthropic makes Claude for Outlook generally available on paid plans",
+   "source": "TLDR AI",
+   "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"
+  },
+  {
+   "id": "719be90a93f8",
+   "title": "TypeSafe introduces long-term support with Jev 1.16",
+   "source": "TLDR AI",
+   "url": "https://typesafe.ai/blog/jev-1-16"
+  },
+  {
+   "id": "2ddfe84e2c2f",
+   "title": "A benchmark review argues for checking tasks and graders, not just scores",
+   "source": "TLDR AI",
+   "url": "https://hamel.dev/blog/posts/benchmarks/index.html"
+  },
+  {
+   "id": "f7ae6a88fa02",
+   "title": "Figma brings its agent into Slack threads",
+   "source": "TLDR AI",
+   "url": "https://www.figma.com/release-notes/?title=figmas-agent-is-now-in-slack"
   }
  ]
 }
