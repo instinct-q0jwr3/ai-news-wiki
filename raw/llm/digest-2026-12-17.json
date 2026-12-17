@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The morning update follows the FTC’s proposed Google order, a court ruling on Character.AI and Forbes’s new reporting on Anthropic and Mercor.",
   "The overnight update covers Google’s live audio models, Meta’s media and glasses rollouts, Claude account sign-in, and new checks of AI-assisted design and mathematics."
  ],
  "sections": [
@@ -45,6 +46,32 @@
     "d72e53dd473a"
    ],
    "concepts": []
+  },
+  {
+   "title": "Policy, a court decision and AI safety commitments",
+   "intro": "A judge authorizes Character.AI’s business sale. Amazon and Microsoft reportedly join a voluntary White House accord.",
+   "stories": [
+    "d6ccd5dd4520",
+    "b547c1f860e9"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "A contractor pause and practical tools",
+   "intro": "Forbes reports a second lab paused work with Mercor. Fortune covers Coinflow’s funding, and a hands-on Skydive test distinguishes screen access from linked accounts.",
+   "stories": [
+    "3d3f572abe2d",
+    "30c99ddb98af",
+    "f4bdc732cfdb"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Regulatory filings update earlier coverage",
+   "intro": "The [FTC published proposed terms](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law) in its Google case, pending judicial approval. [Allstate’s filing](https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm) dates its first suspicious activity to November 18 and leaves the incident’s scope open.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
   }
  ]
 }

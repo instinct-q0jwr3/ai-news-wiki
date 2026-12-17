@@ -1,6 +1,6 @@
 # Go spells out rules for AI-assisted contributions
 
-_type: news-summary · created: 2026-12-15 · updated: 2026-12-16 · confidence: high_
+_type: news-summary · created: 2026-12-15 · updated: 2026-12-17 · confidence: high_
 
 `lobsters`
 

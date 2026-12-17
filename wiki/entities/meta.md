@@ -1,6 +1,6 @@
 # Meta
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-16 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-17 · confidence: medium_
 
 `entity` `meta` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,7 @@ Meta develops open-weight Llama models and deploys AI across its social products
 
 ## Timeline
 
+- **2026-12-17** - Reuters reported that President Donald Trump gave Amazon and Microsoft permission to join the White House’s voluntary AI safety accord. CNBC and the BBC subsequently reported that both joined. The agreement is voluntary, not a new law, and Trump did not… ([Amazon and Microsoft join the voluntary White House AI safety accord, CNBC reports](../summaries/b547c1f860e9.md) · [OpenAI](../entities/openai.md) · [Microsoft](../entities/microsoft.md) · [Meta](../entities/meta.md) · [Amazon](../entities/amazon.md) · [NVIDIA](../entities/nvidia.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))
 - **2026-12-16** - Arden’s maintainers released the source for a personal assistant built around a local Mac server and a companion iPhone app. The project supports multiple model providers and an optional relay it says users can host themselves. Local-first storage does not… ([Arden publishes a local-first personal assistant for Mac and iPhone](../summaries/ad9715103791.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md) · [SpaceXAI (xAI)](../entities/xai.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
 - **2026-12-16** - Reuters relays The Information’s account of an internal memo saying Meta plans monthly AI token budgets for full-time employees starting in January 2027. The reported budgets concern employee use, not a change to Muse or other consumer plans. Meta did not… ([The Information reports Meta plans internal AI token budgets](../summaries/d72e53dd473a.md) · [Meta](../entities/meta.md))
 - **2026-12-16** - Meta says Muse Video 2 generates individual clips up to 30 seconds long with synchronized audio, and Muse Image 2 adds image generation and editing. Meta also announces access through its Model API and deployments in some of its own apps. This is about… ([Meta launches Muse Video 2 and Muse Image 2](../summaries/8bc71bbe31bd.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md))

@@ -1,6 +1,6 @@
 # Anthropic
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-16 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-17 · confidence: medium_
 
 `entity` `anthropic` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Anthropic develops the Claude model family and related coding and agent products
 
 ## Timeline
 
+- **2026-12-17** - Forbes cites four people saying Anthropic suspended work with Mercor after the late-November incident described in earlier coverage. An Anthropic spokesperson told Forbes the company had no evidence that its models or customer data were accessed or… ([Forbes reports Anthropic paused work with Mercor after a reported incident](../summaries/3d3f572abe2d.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md))
 - **2026-12-16** - MIT mathematician Andrew Sutherland reports that checking has finished on 60 additional formal statements found in the Alpöge–Anonymous–Claude source, beyond the 41 published statements. He distinguishes these from two related conditional statements and… ([MIT reviewer checks additional Lean proofs in the Alpöge project](../summaries/9ee36a8a5e19.md) · [Anthropic](../entities/anthropic.md))
 - **2026-12-16** - Arden’s maintainers released the source for a personal assistant built around a local Mac server and a companion iPhone app. The project supports multiple model providers and an optional relay it says users can host themselves. Local-first storage does not… ([Arden publishes a local-first personal assistant for Mac and iPhone](../summaries/ad9715103791.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md) · [SpaceXAI (xAI)](../entities/xai.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
 - **2026-12-16** - Anthropic says users on Free, Pro, Max, Ultra and Team can create an account or sign in with Claude where a participating developer has enabled it. This beta is an identity feature and does not give third-party apps a user’s Claude plan credits or usage… ([Anthropic adds beta sign-in with Claude for supported apps and plugins](../summaries/2bc40b6be7e8.md) · [Anthropic](../entities/anthropic.md))

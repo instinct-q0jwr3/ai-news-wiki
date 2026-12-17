@@ -1,6 +1,6 @@
 # How are you dealing with all the negative side effects of AI on the web?
 
-_type: news-summary · created: 2026-11-07 · updated: 2026-12-16 · confidence: high_
+_type: news-summary · created: 2026-11-07 · updated: 2026-12-17 · confidence: high_
 
 `lobsters` `google`
 

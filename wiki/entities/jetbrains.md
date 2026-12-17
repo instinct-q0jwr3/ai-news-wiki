@@ -1,6 +1,6 @@
 # JetBrains
 
-_type: organization · created: 2026-09-22 · updated: 2026-12-16 · confidence: medium_
+_type: organization · created: 2026-09-22 · updated: 2026-12-17 · confidence: medium_
 
 `entity` `jetbrains` `agentic-systems` `ai-safety-incidents` `labor-displacement`
 

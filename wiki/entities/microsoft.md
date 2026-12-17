@@ -1,6 +1,6 @@
 # Microsoft
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-16 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-17 · confidence: medium_
 
 `entity` `microsoft` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Microsoft develops and distributes AI through Azure, Copilot, research and major
 
 ## Timeline
 
+- **2026-12-17** - Reuters reported that President Donald Trump gave Amazon and Microsoft permission to join the White House’s voluntary AI safety accord. CNBC and the BBC subsequently reported that both joined. The agreement is voluntary, not a new law, and Trump did not… ([Amazon and Microsoft join the voluntary White House AI safety accord, CNBC reports](../summaries/b547c1f860e9.md) · [OpenAI](../entities/openai.md) · [Microsoft](../entities/microsoft.md) · [Meta](../entities/meta.md) · [Amazon](../entities/amazon.md) · [NVIDIA](../entities/nvidia.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))
 - **2026-12-15** - The Verge and GeekWire describe an experimental app from Joe and Alexander Belfiore that groups AI chats by topic and keeps track of useful context. Public sign-ups opened for the invite-only beta, rather than unrestricted access. Desktop and mobile apps… ([Galileo opens sign-ups for an invite-only AI chat beta](../summaries/e1459a75ec4a.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Microsoft](../entities/microsoft.md) · [Google Gemini](../entities/gemini.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))
 - **2026-12-15** - Bloomberg reports that a Microsoft executive told staff that Copilot exceeded 80 million weekly commercial users across free and paid tiers, more than double a year earlier. This is a reported internal figure, not a public count of paying customers.… ([Bloomberg reports a weekly Copilot usage milestone](../summaries/9ede2f861d0e.md) · [Microsoft](../entities/microsoft.md)) 🔒
 - **2026-12-13** - It is a very broad question to ask, however it is December 2026 and it is almost the end of the year. ([Ask HN: What are your predictions for 2027?](../summaries/60d29e4de2b3.md) · [Microsoft](../entities/microsoft.md) · [JetBrains](../entities/jetbrains.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))

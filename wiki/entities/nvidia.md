@@ -1,6 +1,6 @@
 # NVIDIA
 
-_type: organization · created: 2026-09-20 · updated: 2026-12-16 · confidence: medium_
+_type: organization · created: 2026-09-20 · updated: 2026-12-17 · confidence: medium_
 
 `entity` `nvidia` `agentic-systems` `ai-policy-regulation` `ai-price-war` `ai-safety-incidents`
 
@@ -10,6 +10,7 @@ NVIDIA supplies the GPUs, networking and software behind most frontier AI traini
 
 ## Timeline
 
+- **2026-12-17** - Reuters reported that President Donald Trump gave Amazon and Microsoft permission to join the White House’s voluntary AI safety accord. CNBC and the BBC subsequently reported that both joined. The agreement is voluntary, not a new law, and Trump did not… ([Amazon and Microsoft join the voluntary White House AI safety accord, CNBC reports](../summaries/b547c1f860e9.md) · [OpenAI](../entities/openai.md) · [Microsoft](../entities/microsoft.md) · [Meta](../entities/meta.md) · [Amazon](../entities/amazon.md) · [NVIDIA](../entities/nvidia.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))
 - **2026-12-16** - Reuters cites people briefed on a SpaceX and Broadcom chip project. It reports that one source named TSMC as the planned manufacturer, and said production could start as early as mid-2028, but both sources cautioned that the design might not be ready for… ([Reuters reports SpaceX is designing an AI chip with Broadcom](../summaries/311148b77a92.md) · [NVIDIA](../entities/nvidia.md))
 - **2026-12-16** - Reuters, citing a person familiar with the matter, reports that the New York attorney general’s office subpoenaed NVIDIA in a governance inquiry. The report does not establish wrongdoing or mean charges have been filed. This report is separate from the… ([Reuters reports New York is examining NVIDIA’s corporate governance](../summaries/3bbee2553a34.md) · [NVIDIA](../entities/nvidia.md))
 - **2026-12-16** - Reuters relays Bloomberg’s report that lenders are discussing about $17 billion in financing to help Anthropic purchase NVIDIA chips. The amount and participation are reported terms under discussion, not signed debt or guaranteed chip purchases. ([Bloomberg reports talks on roughly $17 billion in Anthropic chip financing](../summaries/19ccf432e2dd.md) · [Anthropic](../entities/anthropic.md) · [NVIDIA](../entities/nvidia.md))

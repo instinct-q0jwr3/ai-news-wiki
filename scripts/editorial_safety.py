@@ -16,6 +16,7 @@ WITHHELD_RECEIPT_TITLES = {'324db235ef76': 'Security research receipt withheld',
                            'e73540257044': 'AI access policy receipt withheld'}
 WITHHELD_RECEIPT_TITLES.update({'1e24eae9cfa2': 'Security model duplicate receipt withheld', 'ca66f82ea34e': 'Security research receipt withheld', '37c399f983d3': 'Security research receipt withheld', '2b3b8be0e233': 'Security research duplicate receipt withheld', '666ee8e0983b': 'Security incident receipt withheld'})
 WITHHELD_RECEIPT_TITLES['d15829e166be'] = 'Security research duplicate receipt withheld'
+WITHHELD_RECEIPT_TITLES.update({'af49c0770ff8': 'Biotechnology reporting receipt withheld', '8e83f5d6bdba': 'Export-control reporting receipt withheld', '5f7bdf130fde': 'Distribution service receipt withheld'})
 EXCLUDED_RECEIPTS.update(WITHHELD_RECEIPT_TITLES)
 CACHE_WITHHELD = WITHHELD | EXCLUDED_RECEIPTS | {'489008422033', 'b0c31fca6029'}
 
@@ -23,10 +24,12 @@ CACHE_WITHHELD = WITHHELD | EXCLUDED_RECEIPTS | {'489008422033', 'b0c31fca6029'}
 def sanitize_feed_urls(row):
     for field in ('url', 'newsletter_url', 'feed_url'):
         value = row.get(field) or ''
-        if 'accesstoken=' not in value.lower():
+        if 'accesstoken=' not in value.lower() and 'gift=' not in value.lower():
             continue
         parts = urlsplit(value)
-        query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True) if k.lower() != 'accesstoken']
+        scrub = {'accesstoken'}
+        if parts.hostname in {'www.theatlantic.com','theatlantic.com'}: scrub.add('gift')
+        query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True) if k.lower() not in scrub]
         row = {**row, field: urlunsplit(parts._replace(query=urlencode(query)))}
     return row
 

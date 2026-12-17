@@ -1,6 +1,6 @@
 # Six Experts on Reclaiming AI for the Public Good
 
-_type: news-summary · created: 2026-12-06 · updated: 2026-12-16 · confidence: high_
+_type: news-summary · created: 2026-12-06 · updated: 2026-12-17 · confidence: high_
 
 `hacker-news`
 

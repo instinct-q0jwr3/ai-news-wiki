@@ -1,6 +1,6 @@
 # Quoting Claude Model 4
 
-_type: news-summary · created: 2026-12-10 · updated: 2026-12-16 · confidence: high_
+_type: news-summary · created: 2026-12-10 · updated: 2026-12-17 · confidence: high_
 
 `simon-willison` `anthropic` `ai-safety-incidents`
 

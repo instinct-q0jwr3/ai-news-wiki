@@ -1,6 +1,6 @@
 # Amazon
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-16 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-17 · confidence: medium_
 
 `entity` `amazon` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,7 @@ Amazon operates the largest cloud platform and a growing AI stack, from AWS infr
 
 ## Timeline
 
+- **2026-12-17** - Reuters reported that President Donald Trump gave Amazon and Microsoft permission to join the White House’s voluntary AI safety accord. CNBC and the BBC subsequently reported that both joined. The agreement is voluntary, not a new law, and Trump did not… ([Amazon and Microsoft join the voluntary White House AI safety accord, CNBC reports](../summaries/b547c1f860e9.md) · [OpenAI](../entities/openai.md) · [Microsoft](../entities/microsoft.md) · [Meta](../entities/meta.md) · [Amazon](../entities/amazon.md) · [NVIDIA](../entities/nvidia.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))
 - **2026-12-16** - [STMicroelectronics](https://www.globenewswire.com/news-release/2026/12/16/3422337/0/en/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers.h… ([STMicroelectronics expands its AWS deal to supply lasers for AI data centers](../summaries/f9e786180173.md) · [Amazon](../entities/amazon.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-15** - Anil Dash argues that people and communities can resist treating AI adoption as inevitable and choose how the technology is used around them. The essay is a case for consumer and collective choice, not a survey of public opinion. ([Opinion: People can set limits on AI’s place in their lives](../summaries/ea4529573601.md) · [OpenAI](../entities/openai.md) · [Google](../entities/google.md) · [Amazon](../entities/amazon.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md) · [The frontier model price war](../concepts/ai-price-war.md))
 - **2026-12-15** - Anthropic published seven principles for laws that would give independent evaluators ongoing access inside frontier AI developers. It argues for safeguards around sensitive information and ways to raise concerns about denied access. The company says it has… ([Anthropic proposes principles for embedding independent AI evaluators](../summaries/6decca07f855.md) · [Anthropic](../entities/anthropic.md) · [Amazon](../entities/amazon.md) · [External AI evaluation](../concepts/external-evaluation.md))

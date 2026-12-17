@@ -38,6 +38,8 @@ EDITORIAL_EXCLUSIONS.update(['4aae67bcab8c', '523f43266f94', 'a100e52634c4', 'a8
 # A generic social profile did not substantiate this separate ranking receipt.
 EDITORIAL_EXCLUSIONS.add('1ffab999331a')
 
+EDITORIAL_EXCLUSIONS.update(['0aa4344eb290', '282b5c0a8949', '28f171787bc0', '44cd607a9692', '5f7bdf130fde', '7f57b5c7aaad', '8e83f5d6bdba', 'a5b26dd91c4c', 'af49c0770ff8', 'd0f375342b85'])
+
 ENTITY_DEFS={
  'openai':('OpenAI','organization',['openai','chatgpt','gpt-','codex','sora'],'OpenAI develops frontier AI models and products, including the GPT, ChatGPT and Codex families. This page follows its model releases, agent products, partnerships, business moves, evaluations and safety record.'),
  'anthropic':('Anthropic','organization',['anthropic','claude'],'Anthropic develops the Claude model family and related coding and agent products. This page tracks its research, releases, enterprise strategy, evaluations and safety work.'),

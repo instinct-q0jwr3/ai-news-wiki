@@ -2,6 +2,8 @@
  "id": "1dc1ebe05670",
  "schema": 1,
  "model": "agent-pass",
- "prose": "Allstate says it faced repeated attacks over several weeks and took some systems offline in stages to defend them. The insurer says it used backup plans for claims and customer support and reversed late fees. Its update does not independently establish the attackers’ methods or whether data was exposed.",
- "highlights": []
+ "prose": "In its [SEC filing](https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm), Allstate dates the first suspicious activity to November 18 and says it believes the activity was AI-driven. It took applications offline and used backup plans for claims and other services. The company says it is still investigating the scope, nature and impact. The filing does not establish whether customer data were exposed.",
+ "highlights": [
+  "The filing adds a start date, while the extent of the incident remains unknown"
+ ]
 }
