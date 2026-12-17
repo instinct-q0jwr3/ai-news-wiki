@@ -1,5 +1,5 @@
-<!-- en-sha: b2fd0b3056 -->
-# OpenRouter lista Mistral 5 Flash y Nano
+<!-- en-sha: 9e0c32520a -->
+# Mistral presenta oficialmente las versiones preliminares de Mistral 5 Flash y Nano
 
 _type: news-summary · created: 2026-12-17 · updated: 2026-12-17 · confidence: high_
 
@@ -7,11 +7,11 @@ _type: news-summary · created: 2026-12-17 · updated: 2026-12-17 · confidence:
 
 ## Resumen
 
-OpenRouter lista Flash y Nano con entrada de texto e imagen y ventanas de contexto de un millón de tokens. Son fichas del proveedor, no un anuncio completo de Mistral. Las fichas no aclaran la licencia de los pesos ni el rendimiento comparativo.
+El [anuncio de Mistral](https://mistral.ai/news/mistral-5/) confirma las versiones preliminares de Flash y Nano, desarrolladas con NVIDIA. Describe acceso por API y en los planes de pago de Mistral Vibe, y publica los pesos con la licencia Mistral Ecosystem Open-Weight 5, una licencia modificada, no la MIT sin restricciones. Actualiza la información anterior, que solo confirmaba las fichas de un proveedor. Las afirmaciones de rendimiento de la empresa no son garantías generales.
 
 ## Puntos clave
 
-- Las fichas de los modelos están verificadas; las afirmaciones sobre licencias no
+- El anuncio oficial confirma el nombre de la licencia y las vías de acceso
 
 ## Fuente
 

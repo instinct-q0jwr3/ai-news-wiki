@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-18",
+ "date": "2026-12-18",
+ "status": "provisional",
+ "reserve": "7a1e31946458",
+ "picks": [
+  {
+   "id": "371d426bf733",
+   "front": "Voice tools",
+   "source": "claude.com",
+   "why": "The announcement separates desktop dictation and live mobile translation."
+  },
+  {
+   "id": "a9f87c2bf449",
+   "front": "Engineering",
+   "source": "perplexity.ai",
+   "why": "The launch explains where a task can run and which plans include it."
+  },
+  {
+   "id": "d11af5131903",
+   "front": "Code review",
+   "source": "whiteboard.build",
+   "why": "The project describes tying a review diagram to code and evidence."
+  },
+  {
+   "id": "3b6d85588885",
+   "front": "Visualization",
+   "source": "simonwillison.net",
+   "why": "The short demonstration makes its dependence on orientation explicit."
+  },
+  {
+   "id": "eaa8da457dd8",
+   "front": "Work",
+   "source": "economist.com",
+   "why": "The essay uses examples rather than claiming a forecast for future jobs."
+  }
+ ]
+}

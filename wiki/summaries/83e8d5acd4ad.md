@@ -1,4 +1,4 @@
-# OpenRouter lists Mistral 5 Flash and Nano
+# Mistral officially previews Mistral 5 Flash and Nano
 
 _type: news-summary · created: 2026-12-17 · updated: 2026-12-17 · confidence: high_
 
@@ -6,11 +6,11 @@ _type: news-summary · created: 2026-12-17 · updated: 2026-12-17 · confidence:
 
 ## Summary
 
-OpenRouter lists Flash and Nano with text and image input and one-million-token context windows. These are provider listings rather than a full release announcement from Mistral. The listings do not settle the weight license or comparative performance.
+[Mistral’s announcement](https://mistral.ai/news/mistral-5/) confirms previews of Flash and Nano, developed with NVIDIA. It describes API and paid Mistral Vibe access and publishes the weights under the Mistral Ecosystem Open-Weight 5 license, a modified license rather than unrestricted MIT terms. This updates the prior report of provider listings alone. The company’s performance claims are not general guarantees.
 
 ## Highlights
 
-- The model listings are verified; broader licensing claims are not
+- The official preview confirms the license name and access routes
 
 ## Source
 

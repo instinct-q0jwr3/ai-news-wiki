@@ -1,0 +1,39 @@
+{
+ "id": "digest-2026-12-18",
+ "date": "2026-12-18",
+ "schema": 3,
+ "model": "agent-pass",
+ "lead": [
+  "The overnight update covers Claude dictation, Perplexity’s coding release, Mistral’s official preview and what new reporting does and does not establish."
+ ],
+ "sections": [
+  {
+   "title": "Dictation, coding and code review",
+   "intro": "Claude previews two voice features. Perplexity’s coding agent launches for paid plans, and Whiteboard describes an approach to reviewing large changes.",
+   "stories": [
+    "371d426bf733",
+    "a9f87c2bf449",
+    "d11af5131903"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Evidence, policy and future plans",
+   "intro": "Media reports distinguish an alleged harm from a court finding and a reported Meta target from a launch. Other pieces explore work and an AI-assisted visualization.",
+   "stories": [
+    "397f8a052a98",
+    "7a1e31946458",
+    "eaa8da457dd8",
+    "3b6d85588885"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Mistral confirms the model preview",
+   "intro": "Mistral’s official announcement confirms its Flash and Nano previews and names their weight license. The existing provider-listing story was updated rather than duplicated.",
+   "stories": [],
+   "concepts": [],
+   "verified_source_notes": true
+  }
+ ]
+}

@@ -4362,9 +4362,65 @@
    }
   ],
   "reserve": "7f9c909b6405",
-  "status": "provisional",
+  "status": "final",
   "thin": 1,
   "total": 35,
+  "unreadable": 0
+ },
+ "2026-12-18": {
+  "ok": 6,
+  "paywall": 0,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Voice tools",
+    "id": "371d426bf733",
+    "minutes": 3,
+    "source": "claude.com",
+    "title": "Anthropic adds quick write and live translation in beta",
+    "why": "The announcement separates desktop dictation and live mobile translation."
+   },
+   {
+    "cat": "ok",
+    "front": "Engineering",
+    "id": "a9f87c2bf449",
+    "minutes": 10,
+    "source": "perplexity.ai",
+    "title": "Perplexity launches a coding agent for local, remote and cloud work",
+    "why": "The launch explains where a task can run and which plans include it."
+   },
+   {
+    "cat": "ok",
+    "front": "Code review",
+    "id": "d11af5131903",
+    "minutes": 1,
+    "source": "whiteboard.build",
+    "title": "Whiteboard offers visual walkthroughs for large code reviews",
+    "why": "The project describes tying a review diagram to code and evidence."
+   },
+   {
+    "cat": "ok",
+    "front": "Visualization",
+    "id": "3b6d85588885",
+    "minutes": 1,
+    "source": "simonwillison.net",
+    "title": "Simon Willison turns a geography question into an AI-assisted visualization",
+    "why": "The short demonstration makes its dependence on orientation explicit."
+   },
+   {
+    "cat": "ok",
+    "front": "Work",
+    "id": "eaa8da457dd8",
+    "minutes": 10,
+    "source": "economist.com",
+    "title": "The Economist explores what people might do if paid work shrinks",
+    "why": "The essay uses examples rather than claiming a forecast for future jobs."
+   }
+  ],
+  "reserve": "7a1e31946458",
+  "status": "provisional",
+  "thin": 0,
+  "total": 7,
   "unreadable": 0
  }
 }
