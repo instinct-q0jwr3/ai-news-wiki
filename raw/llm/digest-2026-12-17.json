@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The midday update covers two cases in court, a historian’s archival find, and Amazon’s plans for shopping agents.",
   "The morning update follows the FTC’s proposed Google order, a court ruling on Character.AI and Forbes’s new reporting on Anthropic and Mercor.",
   "The overnight update covers Google’s live audio models, Meta’s media and glasses rollouts, Claude account sign-in, and new checks of AI-assisted design and mathematics."
  ],
@@ -72,6 +73,24 @@
    "stories": [],
    "concepts": [],
    "verified_source_notes": true
+  },
+  {
+   "title": "AI safety and copyright in court",
+   "intro": "Four US states seek independent safety oversight, while music labels challenge an interim ruling in India. Neither step is a new court finding on the merits.",
+   "stories": [
+    "09596d25d8cc",
+    "5ec3a39bee98"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Archival research and shopping agents",
+   "intro": "A historian describes using AI to locate a record that could be checked independently. Amazon’s CEO discusses future relationships with shopping agents without announcing a launch.",
+   "stories": [
+    "826ba49ad235",
+    "fb08c7f5873b"
+   ],
+   "concepts": []
   }
  ]
 }

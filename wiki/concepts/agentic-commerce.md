@@ -17,10 +17,11 @@ AI agents that browse, decide and buy on a user's behalf force a negotiation bet
 
 ## Related entities
 
-[Meta](../entities/meta.md) · [Amazon](../entities/amazon.md) · [Muse (Meta)](../entities/muse.md) · [Shopify](../entities/shopify.md)
+[Amazon](../entities/amazon.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md) · [Shopify](../entities/shopify.md)
 
 ## Timeline
 
+- **2026-12-17** - In a Stratechery interview, Amazon CEO Andy Jassy defended spending on AI infrastructure and said Amazon expects to work with general-purpose shopping agents. He described access as a relationship that should account for security, customer experience and… ([Andy Jassy discusses Amazon’s AI investment and shopping agents](../summaries/fb08c7f5873b.md) · [Amazon](../entities/amazon.md) · [Agentic systems](../concepts/agentic-systems.md) · [Agentic commerce](../concepts/agentic-commerce.md))
 - **2026-12-08** - A Latent Space Lightning Pod interview with Apify cofounder and CEO Jan Curn covers what happens when agents start paying for tools: Apify paid developers over $2 million in October alone, four times a year earlier, and the episode demos an agent paying… ([⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](../summaries/39d466d9424f.md) · [Agentic systems](../concepts/agentic-systems.md) · [Agentic commerce](../concepts/agentic-commerce.md))
 - **2026-11-30** - Stratechery's piece argues that agentic commerce is misunderstood: the purchase is not the point, and the future lies in an agent that solves problems and constructs carts, an opportunity it says Meta can exploit. It opens with Black Friday figures quoted… ([Agentic Commerce and Cart Construction](../summaries/50b1023dd65a.md) · [Meta](../entities/meta.md) · [Agentic systems](../concepts/agentic-systems.md) · [Agentic commerce](../concepts/agentic-commerce.md))
 - **2026-11-19** - Stratechery’s teaser introduces an interview about agentic commerce, advertising and retailers serving automated buyers. The retrieved page otherwise contains subscription material rather than the interview. The competing arguments and supporting evidence… ([An Interview With Eric Seufert About Agentic Commerce](../summaries/8d3c9acf2822.md) · [Agentic systems](../concepts/agentic-systems.md) · [Agentic commerce](../concepts/agentic-commerce.md))
