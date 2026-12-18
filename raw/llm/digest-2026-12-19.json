@@ -1,0 +1,39 @@
+{
+ "id": "digest-2026-12-19",
+ "date": "2026-12-19",
+ "schema": 3,
+ "model": "agent-pass",
+ "lead": [
+  "The overnight update covers Muse Glimmer weights, how ChatGPT renders interactive answers, and what new research and oversight reporting can establish."
+ ],
+ "sections": [
+  {
+   "title": "Model weights and interactive answers",
+   "intro": "Meta releases model weights for supported devices. OpenAI explains how it builds interactive responses in ChatGPT.",
+   "stories": [
+    "7a4e78747c9f",
+    "6d79386acd3a"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Research, security and governance",
+   "intro": "Similarity is not proof of distillation. Microsoft moves up a migration target, and two reports describe changes in research and safety leadership.",
+   "stories": [
+    "d944abe57ef8",
+    "1af844697748",
+    "e0910f540a33",
+    "7d03ecc3d805"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Market value",
+   "intro": "CNBC reports a closing market-cap milestone for Anthropic.",
+   "stories": [
+    "1e2da837e138"
+   ],
+   "concepts": []
+  }
+ ]
+}

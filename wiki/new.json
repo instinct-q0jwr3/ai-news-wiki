@@ -1,71 +1,47 @@
 {
- "generated_at": "2026-12-18T17:51:10+00:00",
+ "generated_at": "2026-12-18T23:51:43+00:00",
  "stories": [
   {
-   "id": "b5202ee7acd5",
-   "title": "Google releases Gemini Helium for high-volume work",
+   "id": "7a4e78747c9f",
+   "title": "Meta releases Muse Glimmer 1.5 model weights",
    "source": "Hacker News",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+   "url": "https://dev.meta.ai/models/muse-glimmer"
   },
   {
-   "id": "ddfba1ac6128",
-   "title": "OpenAI launches GPT-Live-1.2 with real-time video",
+   "id": "6d79386acd3a",
+   "title": "OpenAI explains how it built interactive responses in ChatGPT",
    "source": "Hacker News",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+   "url": "https://openai.com/index/how-we-built-intelligent-ui/"
   },
   {
-   "id": "9ab284730bf5",
-   "title": "Bloomberg reports court approval for Disney's Character.AI technology license",
+   "id": "d944abe57ef8",
+   "title": "Epoch AI studies similarities in model outputs",
+   "source": "Hacker News",
+   "url": "https://epoch.ai/publications/evidence-of-distillation"
+  },
+  {
+   "id": "7d03ecc3d805",
+   "title": "Wall Street Journal reports a change in OpenAI safety oversight",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids"
+   "url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a"
   },
   {
-   "id": "2cfcca6ffe1d",
-   "title": "Stability AI introduces Stable Audio Signature Models",
-   "source": "TLDR AI",
-   "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models"
-  },
-  {
-   "id": "371d426bf733",
-   "title": "Anthropic adds quick write and live translation in beta",
+   "id": "e0910f540a33",
+   "title": "Interpretability researcher Neel Nanda leaves Google DeepMind for METR",
    "source": "Techmeme",
-   "url": "https://claude.com/resources/articles/talk-instead-of-type"
+   "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
   },
   {
-   "id": "a9f87c2bf449",
-   "title": "Perplexity launches a coding agent for local, remote and cloud work",
+   "id": "1af844697748",
+   "title": "Microsoft moves up its target for post-quantum cryptography",
    "source": "Techmeme",
-   "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+   "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
   },
   {
-   "id": "d3920aee16a2",
-   "title": "Thinking Machines opens a limited US preview of Inkling Interaction",
+   "id": "1e2da837e138",
+   "title": "CNBC reports Anthropic closed above $2 trillion in market value",
    "source": "Techmeme",
-   "url": "https://thinkingmachines.ai/news/inkling-interaction/"
-  },
-  {
-   "id": "4df0d937922a",
-   "title": "An evaluation directory maps who gets early access to AI models",
-   "source": "TLDR AI",
-   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
-  },
-  {
-   "id": "3967b14abdbc",
-   "title": "An observational study tracks what follows merged agent pull requests",
-   "source": "TLDR AI",
-   "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges"
-  },
-  {
-   "id": "bdf3c67fc554",
-   "title": "Meta opens developer access to Muse Realtime Voice",
-   "source": "TLDR AI",
-   "url": "https://research.meta.ai/blog/muse-realtime-voice"
-  },
-  {
-   "id": "32f434006bef",
-   "title": "CNBC reports Nvidia asked cloud partners for export-control checks",
-   "source": "Techmeme",
-   "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+   "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
   }
  ]
 }

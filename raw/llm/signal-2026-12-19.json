@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-19",
+ "date": "2026-12-19",
+ "status": "provisional",
+ "reserve": "1e2da837e138",
+ "picks": [
+  {
+   "id": "7a4e78747c9f",
+   "front": "Model weights",
+   "source": "dev.meta.ai",
+   "why": "The model page names the weights license and the limits of local device support."
+  },
+  {
+   "id": "6d79386acd3a",
+   "front": "Interfaces",
+   "source": "openai.com",
+   "why": "The engineering account explains how ChatGPT presents interactive responses."
+  },
+  {
+   "id": "d944abe57ef8",
+   "front": "Research",
+   "source": "epoch.ai",
+   "why": "The authors explain why similarities cannot prove distillation."
+  },
+  {
+   "id": "1af844697748",
+   "front": "Security",
+   "source": "cyberscoop.com",
+   "why": "The article distinguishes a transition target for critical systems from a completed migration."
+  },
+  {
+   "id": "e0910f540a33",
+   "front": "Oversight",
+   "source": "theguardian.com",
+   "why": "The report attributes the case for slowing AI development to the researcher."
+  }
+ ]
+}

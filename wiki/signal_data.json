@@ -4418,9 +4418,65 @@
    }
   ],
   "reserve": "7a1e31946458",
-  "status": "provisional",
+  "status": "final",
   "thin": 0,
   "total": 23,
   "unreadable": 1
+ },
+ "2026-12-19": {
+  "ok": 6,
+  "paywall": 1,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Model weights",
+    "id": "7a4e78747c9f",
+    "minutes": 2,
+    "source": "dev.meta.ai",
+    "title": "Meta releases Muse Glimmer 1.5 model weights",
+    "why": "The model page names the weights license and the limits of local device support."
+   },
+   {
+    "cat": "ok",
+    "front": "Interfaces",
+    "id": "6d79386acd3a",
+    "minutes": 17,
+    "source": "openai.com",
+    "title": "OpenAI explains how it built interactive responses in ChatGPT",
+    "why": "The engineering account explains how ChatGPT presents interactive responses."
+   },
+   {
+    "cat": "ok",
+    "front": "Research",
+    "id": "d944abe57ef8",
+    "minutes": 10,
+    "source": "epoch.ai",
+    "title": "Epoch AI studies similarities in model outputs",
+    "why": "The authors explain why similarities cannot prove distillation."
+   },
+   {
+    "cat": "ok",
+    "front": "Security",
+    "id": "1af844697748",
+    "minutes": 3,
+    "source": "cyberscoop.com",
+    "title": "Microsoft moves up its target for post-quantum cryptography",
+    "why": "The article distinguishes a transition target for critical systems from a completed migration."
+   },
+   {
+    "cat": "ok",
+    "front": "Oversight",
+    "id": "e0910f540a33",
+    "minutes": 6,
+    "source": "theguardian.com",
+    "title": "Interpretability researcher Neel Nanda leaves Google DeepMind for METR",
+    "why": "The report attributes the case for slowing AI development to the researcher."
+   }
+  ],
+  "reserve": "1e2da837e138",
+  "status": "provisional",
+  "thin": 0,
+  "total": 7,
+  "unreadable": 0
  }
 }
