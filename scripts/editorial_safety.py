@@ -22,6 +22,7 @@ WITHHELD_RECEIPT_TITLES.update({'438589aa4aab': 'Biotechnology research receipt 
 WITHHELD_RECEIPT_TITLES.update({'7018e48f06a0': 'Safeguard discussion receipt withheld', '3cbb92ca3d6c': 'Privacy and security reporting receipt withheld'})
 WITHHELD_RECEIPT_TITLES.update({'0c638f65cd4a': 'Security tooling receipt withheld', '878d3c056c2f': 'Biotechnology research roundup receipt withheld'})
 WITHHELD_RECEIPT_TITLES.update({'675eb0ae7f69': 'Military reporting receipt withheld'})
+WITHHELD_RECEIPT_TITLES.update({'1b603e2979d7': 'Security incident receipt withheld', '34c36489fa90': 'Uncorroborated product timeline receipt withheld', '60ebf1089da3': 'Prelaunch speculation receipt withheld'})
 EXCLUDED_RECEIPTS.update(WITHHELD_RECEIPT_TITLES)
 CACHE_WITHHELD = WITHHELD | EXCLUDED_RECEIPTS | {'489008422033', 'b0c31fca6029'}
 

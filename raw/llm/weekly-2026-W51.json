@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The evening update covers Gemini Helium, GPT-Live-1.2, developer audio releases and who gets to evaluate models before release.",
   "At midday: AI research careers and teaching, a third-party Codex plugin update, and two attributed reports on chips and banks.",
   "The morning update covers Inkling Interaction’s US preview, LionsBot’s funding and the limits of reported bank security assessments.",
   "The overnight update covers Claude dictation, Perplexity’s coding release, Mistral’s official preview and what new reporting does and does not establish.",
@@ -642,6 +643,35 @@
    "stories": [
     "e59249818774",
     "5db79008af7c"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday evening: Gemini Helium and live video",
+   "intro": "Google rolls out Helium for high-volume workloads. OpenAI adds real-time video in the API and on eligible ChatGPT mobile plans.",
+   "stories": [
+    "b5202ee7acd5",
+    "ddfba1ac6128"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday evening: Audio for developers",
+   "intro": "Meta opens API access to its voice model. Stability AI offers audio customization using recordings the user has rights to.",
+   "stories": [
+    "bdf3c67fc554",
+    "2cfcca6ffe1d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday evening: Evaluation, software and oversight",
+   "intro": "An evaluator directory tracks documented access, and a repository study tracks fixes and reverts. Separate reporting covers Disney’s license approval and Nvidia’s compliance requests.",
+   "stories": [
+    "4df0d937922a",
+    "3967b14abdbc",
+    "9ab284730bf5",
+    "32f434006bef"
    ],
    "concepts": []
   }

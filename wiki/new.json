@@ -1,35 +1,71 @@
 {
- "generated_at": "2026-12-18T11:50:14+00:00",
+ "generated_at": "2026-12-18T17:51:10+00:00",
  "stories": [
   {
-   "id": "7438f60753f2",
-   "title": "A preprint calls for more judgment in introductory machine learning courses",
+   "id": "b5202ee7acd5",
+   "title": "Google releases Gemini Helium for high-volume work",
    "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2612.28743"
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
   },
   {
-   "id": "e59249818774",
-   "title": "Reuters reports Huawei's 2027 AI chip shipment target",
+   "id": "ddfba1ac6128",
+   "title": "OpenAI launches GPT-Live-1.2 with real-time video",
+   "source": "Hacker News",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+  },
+  {
+   "id": "9ab284730bf5",
+   "title": "Bloomberg reports court approval for Disney's Character.AI technology license",
    "source": "Techmeme",
-   "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids"
   },
   {
-   "id": "5db79008af7c",
-   "title": "Bloomberg reports a $44 billion drop in market value for three Singapore banks",
+   "id": "2cfcca6ffe1d",
+   "title": "Stability AI introduces Stable Audio Signature Models",
+   "source": "TLDR AI",
+   "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models"
+  },
+  {
+   "id": "371d426bf733",
+   "title": "Anthropic adds quick write and live translation in beta",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow"
+   "url": "https://claude.com/resources/articles/talk-instead-of-type"
   },
   {
-   "id": "41ece261569d",
-   "title": "The San Francisco Standard examines researchers moving from universities to AI labs",
+   "id": "a9f87c2bf449",
+   "title": "Perplexity launches a coding agent for local, remote and cloud work",
    "source": "Techmeme",
-   "url": "https://sfstandard.com/2026/12/17/ai-labs-poaching-university-professors/"
+   "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
   },
   {
-   "id": "5a5f46a5116c",
-   "title": "Simon Willison updates his Codex plugin for LLM",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+   "id": "d3920aee16a2",
+   "title": "Thinking Machines opens a limited US preview of Inkling Interaction",
+   "source": "Techmeme",
+   "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+  },
+  {
+   "id": "4df0d937922a",
+   "title": "An evaluation directory maps who gets early access to AI models",
+   "source": "TLDR AI",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+  },
+  {
+   "id": "3967b14abdbc",
+   "title": "An observational study tracks what follows merged agent pull requests",
+   "source": "TLDR AI",
+   "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges"
+  },
+  {
+   "id": "bdf3c67fc554",
+   "title": "Meta opens developer access to Muse Realtime Voice",
+   "source": "TLDR AI",
+   "url": "https://research.meta.ai/blog/muse-realtime-voice"
+  },
+  {
+   "id": "32f434006bef",
+   "title": "CNBC reports Nvidia asked cloud partners for export-control checks",
+   "source": "Techmeme",
+   "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
   }
  ]
 }

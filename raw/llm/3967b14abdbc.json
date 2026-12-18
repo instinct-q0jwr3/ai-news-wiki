@@ -1,0 +1,9 @@
+{
+ "id": "3967b14abdbc",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A study followed 84,589 merged pull requests across 200 public repositories. It found more subsequent reverts or fixes by its measures among pull requests marked as agent-authored. The raw gap narrowed when comparing changes of similar size. The study does not establish causation, and its sample check was done by two AI models rather than human reviewers.",
+ "highlights": [
+  "The observed gap shrank when comparing changes of similar size"
+ ]
+}
