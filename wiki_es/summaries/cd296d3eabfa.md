@@ -1,7 +1,7 @@
 <!-- en-sha: f8921dcf72 -->
 # Google presenta un modelo para trabajo de seguridad defensiva
 
-_type: news-summary · created: 2026-12-16 · updated: 2026-12-17 · confidence: high_
+_type: news-summary · created: 2026-12-16 · updated: 2026-12-18 · confidence: high_
 
 `techmeme` `google` `ai-safety-incidents`
 

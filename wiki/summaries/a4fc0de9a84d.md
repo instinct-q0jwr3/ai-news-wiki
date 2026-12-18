@@ -1,6 +1,6 @@
 # NVIDIA Releases Nemotron's 30B Image Generator
 
-_type: news-summary · created: 2026-11-30 · updated: 2026-12-17 · confidence: high_
+_type: news-summary · created: 2026-11-30 · updated: 2026-12-18 · confidence: high_
 
 `tldr-ai` `nvidia`
 

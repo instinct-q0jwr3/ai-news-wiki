@@ -1,6 +1,6 @@
 # The Case for AI Systems Engineering
 
-_type: news-summary · created: 2026-12-06 · updated: 2026-12-17 · confidence: high_
+_type: news-summary · created: 2026-12-06 · updated: 2026-12-18 · confidence: high_
 
 `latent.space`
 

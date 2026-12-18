@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The morning update covers Inkling Interaction’s US preview, LionsBot’s funding and the limits of reported bank security assessments.",
   "The overnight update covers Claude dictation, Perplexity’s coding release, Mistral’s official preview and what new reporting does and does not establish.",
   "The evening update covers Claude’s Microsoft 365 rollout, Figma in Slack, new results in research math, and funding for energy and care software.",
   "The midday update covers two cases in court, a historian’s archival find, and Amazon’s plans for shopping agents.",
@@ -606,6 +607,23 @@
    "stories": [],
    "concepts": [],
    "verified_source_notes": true
+  },
+  {
+   "title": "Friday morning: Real-time interaction and robotics",
+   "intro": "Thinking Machines opens a US preview distinct from API access. LionsBot announces funding to expand beyond cleaning robots.",
+   "stories": [
+    "d3920aee16a2",
+    "93d1a4bb8dae"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday morning: Defensive security context",
+   "intro": "The Wall Street Journal reports internal bank assessments, not confirmed independent attribution.",
+   "stories": [
+    "cbe23abbbe99"
+   ],
+   "concepts": []
   }
  ]
 }

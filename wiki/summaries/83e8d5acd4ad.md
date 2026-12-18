@@ -1,6 +1,6 @@
 # Mistral officially previews Mistral 5 Flash and Nano
 
-_type: news-summary · created: 2026-12-17 · updated: 2026-12-17 · confidence: high_
+_type: news-summary · created: 2026-12-17 · updated: 2026-12-18 · confidence: high_
 
 `hacker-news` `mistral`
 

@@ -1,6 +1,6 @@
 # Cloudflare, in its first agreement dedicating hardware to one customer, signs a seven-year, $8.6B+ deal with an unnamed US AI lab, including $7.9B for CPU infra
 
-_type: news-summary · created: 2026-12-14 · updated: 2026-12-17 · confidence: high_
+_type: news-summary · created: 2026-12-14 · updated: 2026-12-18 · confidence: high_
 
 `techmeme` `compute-buildout`
 

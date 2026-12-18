@@ -1,6 +1,6 @@
 # Concept: Agentic systems
 
-_type: concept · created: 2026-09-19 · updated: 2026-12-17 · confidence: medium_
+_type: concept · created: 2026-09-19 · updated: 2026-12-18 · confidence: medium_
 
 `concept` `agentic-systems`
 
@@ -36,6 +36,7 @@ Systems that plan or act through tools. This page tracks architecture, control, 
 
 ## Timeline
 
+- **2026-12-18** - Thinking Machines Lab opened a free US web preview for Inkling Interaction. The company says the model can use audio and video in real time while other tasks run in parallel. The API is open to selected design partners, with a waitlist for wider access.… ([Thinking Machines opens a limited US preview of Inkling Interaction](../summaries/d3920aee16a2.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-17** - Whiteboard describes a review interface that ties diagrams and walkthroughs back to code and evidence from agent sessions. It says self-hosting is in alpha. The product description is not independent evidence that it reduces review time or catches more… ([Whiteboard offers visual walkthroughs for large code reviews](../summaries/d11af5131903.md) · [Anthropic](../entities/anthropic.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
 - **2026-12-17** - Reuters relays The Information’s report of an internal memo that describes an enterprise Muse product in the first half of 2027. This is a reported target, not a product announcement. The reporting does not establish any change to availability or rules for… ([The Information reports Meta is planning an enterprise Muse product](../summaries/7a1e31946458.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-17** - Perplexity says its engineering agent can select different models and run tasks on connected machines or in the cloud from its Mac app or command-line client. It lists availability for Pro and Max. A task can continue elsewhere after a laptop closes, but… ([Perplexity launches a coding agent for local, remote and cloud work](../summaries/a9f87c2bf449.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
@@ -65,4 +66,3 @@ Systems that plan or act through tools. This page tracks architecture, control, 
 - **2026-12-15** - Brazil's Nubank will provide an MCP server for AI agents. Hacker News selected it as an AI-relevant development. ([Brazil's Nubank will provide an MCP server for AI agents](../summaries/7f5a37383106.md) · [Agentic systems](../concepts/agentic-systems.md)) ⚠
 - **2026-12-15** - The Competition and Markets Authority is investigating Meta over potential violations. ([UK orders Meta to open WhatsApp to third-party AI agents](../summaries/19c432a006d8.md) · [Meta](../entities/meta.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-15** - The web has a new kind of user: AI agents. ([Sponsor WorkOS: Give AI Agents Their Own Identity](../summaries/ced32aab9023.md) · [Agentic systems](../concepts/agentic-systems.md))
-- **2026-12-15** - Mr. Walz is a software engineer at an A.I. ([Software engineer Riley Walz reflects on enrolling an AI agent at an accredited online college and earning an associate degree "without learning a single thing"](../summaries/f2cf0a96a0f7.md) · [Agentic systems](../concepts/agentic-systems.md)) 🔒

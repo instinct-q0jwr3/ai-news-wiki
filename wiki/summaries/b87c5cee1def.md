@@ -1,6 +1,6 @@
 # OpenAI says agent products generated 76% of its enterprise output tokens in November
 
-_type: news-summary · created: 2026-12-16 · updated: 2026-12-17 · confidence: high_
+_type: news-summary · created: 2026-12-16 · updated: 2026-12-18 · confidence: high_
 
 `techmeme` `openai` `agentic-systems`
 
