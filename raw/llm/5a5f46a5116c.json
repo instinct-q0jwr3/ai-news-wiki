@@ -1,0 +1,9 @@
+{
+ "id": "5a5f46a5116c",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Simon Willison released an early update that makes his Codex plugin compatible with newer versions of the LLM command-line tool. He says the plugin uses an existing Codex or ChatGPT session under the user's subscription. This is a third-party release, not an OpenAI announcement of a new plan or model.",
+ "highlights": [
+  "The update concerns plugin compatibility, not new OpenAI access"
+ ]
+}

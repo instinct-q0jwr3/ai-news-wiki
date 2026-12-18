@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "At midday: AI research careers and teaching, a third-party Codex plugin update, and two attributed reports on chips and banks.",
   "The morning update covers Inkling Interaction’s US preview, LionsBot’s funding and the limits of reported bank security assessments.",
   "The overnight update covers Claude dictation, Perplexity’s coding release, Mistral’s official preview and what new reporting does and does not establish."
  ],
@@ -50,6 +51,25 @@
    "intro": "The Wall Street Journal reports internal bank assessments, not confirmed independent attribution.",
    "stories": [
     "cbe23abbbe99"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Universities, teaching and tools",
+   "intro": "A preprint measures stated course outcomes, while a news investigation explores how moves to industry affect researchers. A separate plugin update concerns compatibility.",
+   "stories": [
+    "7438f60753f2",
+    "41ece261569d",
+    "5a5f46a5116c"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Chips and financing",
+   "intro": "Reuters reports a planning target, not a delivery forecast. Bloomberg reports a change in bank market value, not loan losses.",
+   "stories": [
+    "e59249818774",
+    "5db79008af7c"
    ],
    "concepts": []
   }
