@@ -1,6 +1,6 @@
 # Show HN: Custom X64-86 Operating System Written from Scratch
 
-_type: news-summary · created: 2026-12-04 · updated: 2026-12-18 · confidence: high_
+_type: news-summary · created: 2026-12-04 · updated: 2026-12-19 · confidence: high_
 
 `hacker-news`
 

@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The morning update covers new Claude research limits, Skydive on Windows, Muse interest sharing and three reports on how models are used in practice.",
   "The overnight update covers Muse Glimmer weights, how ChatGPT renders interactive answers, and what new research and oversight reporting can establish.",
   "The evening update covers Gemini Helium, GPT-Live-1.2, developer audio releases and who gets to evaluate models before release.",
   "At midday: AI research careers and teaching, a third-party Codex plugin update, and two attributed reports on chips and banks.",
@@ -701,6 +702,26 @@
    "intro": "CNBC reports a closing market-cap milestone for Anthropic.",
    "stories": [
     "1e2da837e138"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday morning: Product access and privacy",
+   "intro": "Skydive arrives on Windows with a separate temporary offer. Axios reports different default settings for new and existing Muse users.",
+   "stories": [
+    "487dcc1e7271",
+    "be6b8af3ab15"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday morning: Research and production use",
+   "intro": "Anthropic outlines a restriction for its next Opus. OpenAI, Etched and Morphik report results that apply to specific studies or tasks.",
+   "stories": [
+    "b3c29860d9ea",
+    "b73542a8c19c",
+    "84117a2b9fb8",
+    "a4cf833f6ccf"
    ],
    "concepts": []
   }

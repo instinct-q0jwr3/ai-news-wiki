@@ -1,6 +1,6 @@
 # The UK AISI releases drafts of its first three frontier AI best practices: monitor high-risk internal deployments, disclose R&D automation, and document risks
 
-_type: news-summary · created: 2026-12-10 · updated: 2026-12-18 · confidence: high_
+_type: news-summary · created: 2026-12-10 · updated: 2026-12-19 · confidence: high_
 
 `techmeme` `ai-safety-incidents`
 

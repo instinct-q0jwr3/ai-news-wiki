@@ -1,6 +1,6 @@
 # Streaming Gemma 4 directly to WebGPU and use the phone as a remote over WebRTC
 
-_type: news-summary · created: 2026-12-06 · updated: 2026-12-18 · confidence: high_
+_type: news-summary · created: 2026-12-06 · updated: 2026-12-19 · confidence: high_
 
 `hacker-news` `compute-buildout`
 

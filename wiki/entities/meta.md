@@ -1,6 +1,6 @@
 # Meta
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-18 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-19 · confidence: medium_
 
 `entity` `meta` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,7 @@ Meta develops open-weight Llama models and deploys AI across its social products
 
 ## Timeline
 
+- **2026-12-19** - Axios reports that Meta's optional Interests feature shares summaries of Muse users' interests and shopping preferences with Facebook and Instagram. It says existing users can opt in and the setting will be on by default for new users who already have… ([Axios reports how Meta plans to share Muse interests with Facebook and Instagram](../summaries/be6b8af3ab15.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md)) ⚠
 - **2026-12-18** - Meta released Muse Glimmer 1.5, a dense multimodal model with 30 billion parameters. The company makes the weights available under Apache 2.0 and describes local use on supported GPUs and compatible Macs. The hardware claim does not apply to every device. ([Meta releases Muse Glimmer 1.5 model weights](../summaries/7a4e78747c9f.md) · [Meta](../entities/meta.md) · [Hugging Face](../entities/hugging-face.md) · [Muse (Meta)](../entities/muse.md))
 - **2026-12-18** - Meta says Muse Realtime Voice, the speech-to-speech model already used in its Muse product, is now available through the Meta Model API and through LiveKit and Pipecat. It can keep a conversation going while another model or agent works in the background.… ([Meta opens developer access to Muse Realtime Voice](../summaries/bdf3c67fc554.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md))
 - **2026-12-17** - Reuters relays The Information’s report of an internal memo that describes an enterprise Muse product in the first half of 2027. This is a reported target, not a product announcement. The reporting does not establish any change to availability or rules for… ([The Information reports Meta is planning an enterprise Muse product](../summaries/7a1e31946458.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md))

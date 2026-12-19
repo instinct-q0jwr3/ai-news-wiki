@@ -1,6 +1,6 @@
 # Opensky offers an open-source desktop assistant across three operating systems
 
-_type: news-summary · created: 2026-12-16 · updated: 2026-12-18 · confidence: high_
+_type: news-summary · created: 2026-12-16 · updated: 2026-12-19 · confidence: high_
 
 `hacker-news` `openai`
 

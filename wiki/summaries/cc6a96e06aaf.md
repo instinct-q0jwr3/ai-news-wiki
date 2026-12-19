@@ -1,6 +1,6 @@
 # Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming
 
-_type: news-summary · created: 2026-12-04 · updated: 2026-12-18 · confidence: high_
+_type: news-summary · created: 2026-12-04 · updated: 2026-12-19 · confidence: high_
 
 `hacker-news` `anthropic` `compute-buildout`
 

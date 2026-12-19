@@ -1,6 +1,6 @@
 # Anthropic
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-18 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-19 · confidence: medium_
 
 `entity` `anthropic` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Anthropic develops the Claude model family and related coding and agent products
 
 ## Timeline
 
+- **2026-12-19** - Anthropic says its next Opus model will block assistance with research into pretraining large language models. It also says it has changed training for publicly released models to slow their gains on AI research tasks. The announcement describes a policy… ([Anthropic announces new Claude limits for pretraining research](../summaries/b3c29860d9ea.md) · [Anthropic](../entities/anthropic.md))
 - **2026-12-18** - CNBC reports that Anthropic shares rose on Friday and the company's closing market capitalization exceeded $2 trillion for the first time. The figure is a snapshot of the stock market, not a measure of operating revenue or cash on hand. ([CNBC reports Anthropic closed above $2 trillion in market value](../summaries/1e2da837e138.md) · [Anthropic](../entities/anthropic.md))
 - **2026-12-17** - Whiteboard describes a review interface that ties diagrams and walkthroughs back to code and evidence from agent sessions. It says self-hosting is in alpha. The product description is not independent evidence that it reduces review time or catches more… ([Whiteboard offers visual walkthroughs for large code reviews](../summaries/d11af5131903.md) · [Anthropic](../entities/anthropic.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
 - **2026-12-17** - Anthropic says quick write lets users dictate or ask for writing help in other apps through the Claude desktop app on Mac, Windows and Linux. It is in beta on Pro, Max, Ultra and Team. Live translation is a separate mobile beta. Anthropic says audio is not… ([Anthropic adds quick write and live translation in beta](../summaries/371d426bf733.md) · [Anthropic](../entities/anthropic.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))

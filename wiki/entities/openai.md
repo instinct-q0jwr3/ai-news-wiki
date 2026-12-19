@@ -1,6 +1,6 @@
 # OpenAI
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-18 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-19 · confidence: medium_
 
 `entity` `openai` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,9 @@ OpenAI develops frontier AI models and products, including the GPT, ChatGPT and 
 
 ## Timeline
 
+- **2026-12-19** - OpenAI's documentation now covers Skydive on the ChatGPT desktop app for Windows as well as Mac. The holiday offer gives eligible Plus and Business Standard users up to one hour a week at Default speed through January 2, 2027. Plus is excluded in the EEA,… ([OpenAI brings Skydive to Windows with a limited holiday offer](../summaries/487dcc1e7271.md) · [OpenAI](../entities/openai.md) · [Agentic systems](../concepts/agentic-systems.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
+- **2026-12-19** - OpenAI and Etched report that an OpenAI model used hardware documentation to write and optimize an inference component for Kimi K3. The companies say the component was numerically accurate in their test. The report covers a particular component and… ([OpenAI and Etched report a chip-specific inference software test](../summaries/84117a2b9fb8.md) · [OpenAI](../entities/openai.md))
+- **2026-12-19** - OpenAI reports that Codex made 16 times as many research design decisions in November as in April when it excluded bulk workflows. The study also uses staff surveys and interviews to describe how employees check or delegate work. The figure is a change in… ([OpenAI studies Codex use and human oversight in its own research](../summaries/b73542a8c19c.md) · [OpenAI](../entities/openai.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
 - **2026-12-18** - OpenAI describes how ChatGPT can render an interactive response when plain text is not the best fit. The engineering write-up explains the mix of Markdown and interface components, with compilation on the server and rendering on the device. It is an… ([OpenAI explains how it built interactive responses in ChatGPT](../summaries/6d79386acd3a.md) · [OpenAI](../entities/openai.md))
 - **2026-12-18** - The Wall Street Journal reports that OpenAI's safety lead now reports to chief research officer Mark Chen, who is resuming direct oversight of the safety teams. The reporting describes a management change, not a change to a published model release standard… ([Wall Street Journal reports a change in OpenAI safety oversight](../summaries/7d03ecc3d805.md) · [OpenAI](../entities/openai.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md)) 🔒
 - **2026-12-18** - OpenAI released GPT-Live-1.2 with support for listening, speaking and processing video at the same time. Developers can use the model in the OpenAI API. In ChatGPT, live video and screen sharing are available on iOS and Android for Plus, Pro, Business and… ([OpenAI launches GPT-Live-1.2 with real-time video](../summaries/ddfba1ac6128.md) · [OpenAI](../entities/openai.md))

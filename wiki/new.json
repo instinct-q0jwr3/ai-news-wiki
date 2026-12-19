@@ -1,47 +1,41 @@
 {
- "generated_at": "2026-12-18T23:51:43+00:00",
+ "generated_at": "2026-12-19T05:52:38+00:00",
  "stories": [
   {
-   "id": "7a4e78747c9f",
-   "title": "Meta releases Muse Glimmer 1.5 model weights",
+   "id": "a4cf833f6ccf",
+   "title": "Morphik reports shifting invoice coding to smaller models",
    "source": "Hacker News",
-   "url": "https://dev.meta.ai/models/muse-glimmer"
+   "url": "https://www.morphik.ai/guides/why-we-finetuned-a-4b-model-to-code-invoices"
   },
   {
-   "id": "6d79386acd3a",
-   "title": "OpenAI explains how it built interactive responses in ChatGPT",
-   "source": "Hacker News",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui/"
-  },
-  {
-   "id": "d944abe57ef8",
-   "title": "Epoch AI studies similarities in model outputs",
-   "source": "Hacker News",
-   "url": "https://epoch.ai/publications/evidence-of-distillation"
-  },
-  {
-   "id": "7d03ecc3d805",
-   "title": "Wall Street Journal reports a change in OpenAI safety oversight",
+   "id": "487dcc1e7271",
+   "title": "OpenAI brings Skydive to Windows with a limited holiday offer",
    "source": "Techmeme",
-   "url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a"
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
   },
   {
-   "id": "e0910f540a33",
-   "title": "Interpretability researcher Neel Nanda leaves Google DeepMind for METR",
+   "id": "b73542a8c19c",
+   "title": "OpenAI studies Codex use and human oversight in its own research",
    "source": "Techmeme",
-   "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+   "url": "https://openai.com/index/human-oversight-of-ai-research"
   },
   {
-   "id": "1af844697748",
-   "title": "Microsoft moves up its target for post-quantum cryptography",
+   "id": "84117a2b9fb8",
+   "title": "OpenAI and Etched report a chip-specific inference software test",
    "source": "Techmeme",
-   "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
+   "url": "https://openai.com/index/faster-inference-with-etched/"
   },
   {
-   "id": "1e2da837e138",
-   "title": "CNBC reports Anthropic closed above $2 trillion in market value",
+   "id": "b3c29860d9ea",
+   "title": "Anthropic announces new Claude limits for pretraining research",
+   "source": "Lobsters",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+   "id": "be6b8af3ab15",
+   "title": "Axios reports how Meta plans to share Muse interests with Facebook and Instagram",
    "source": "Techmeme",
-   "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+   "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
   }
  ]
 }

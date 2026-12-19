@@ -1,6 +1,6 @@
 # Forbes reports a possible cyber incident behind Google’s Mercor pause
 
-_type: news-summary · created: 2026-12-16 · updated: 2026-12-18 · confidence: high_
+_type: news-summary · created: 2026-12-16 · updated: 2026-12-19 · confidence: high_
 
 `techmeme` `google` `ai-safety-incidents`
 

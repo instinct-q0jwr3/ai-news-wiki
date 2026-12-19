@@ -1,0 +1,9 @@
+{
+ "id": "a4cf833f6ccf",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Morphik says it moved roughly 80% of its production invoice-coding workload to smaller fine-tuned models and cut inference cost by about 68%. It reports comparable accuracy on its own held-out evaluation. The result applies to Morphik's task and test setup, not to general-purpose model substitution.",
+ "highlights": [
+  "The figures are vendor-reported results for invoice coding"
+ ]
+}

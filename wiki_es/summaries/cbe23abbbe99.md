@@ -1,7 +1,7 @@
 <!-- en-sha: 7338873171 -->
 # Wall Street Journal informa de una mayor preocupación por la seguridad en grandes bancos de EE. UU.
 
-_type: news-summary · created: 2026-12-18 · updated: 2026-12-18 · confidence: high_
+_type: news-summary · created: 2026-12-18 · updated: 2026-12-19 · confidence: high_
 
 `techmeme` `ai-safety-incidents`
 
