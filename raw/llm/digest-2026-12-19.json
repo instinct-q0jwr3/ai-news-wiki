@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "At midday: Micron’s long-term chip plans, reported AI revenue at Alibaba and how often software job ads mention agentic AI.",
   "The morning update covers new Claude research limits, Skydive on Windows, Muse interest sharing and three reports on how models are used in practice.",
   "The overnight update covers Muse Glimmer weights, how ChatGPT renders interactive answers, and what new research and oversight reporting can establish."
  ],
@@ -53,6 +54,16 @@
     "b73542a8c19c",
     "84117a2b9fb8",
     "a4cf833f6ccf"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Chip investment, AI revenue and jobs",
+   "intro": "Micron’s figures are long-term projections. The other reports measure an annualized revenue rate and mentions of AI in software job postings, not realized annual revenue or hires.",
+   "stories": [
+    "8829ab0083b3",
+    "c9d0cdc3ee3f",
+    "713db34b7e74"
    ],
    "concepts": []
   }
