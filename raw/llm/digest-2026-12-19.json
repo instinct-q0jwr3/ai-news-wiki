@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The evening update covers tools for coding and search, reporting on AI safety decisions, and Axa’s view of AI in insurance.",
   "At midday: Micron’s long-term chip plans, reported AI revenue at Alibaba and how often software job ads mention agentic AI.",
   "The morning update covers new Claude research limits, Skydive on Windows, Muse interest sharing and three reports on how models are used in practice.",
   "The overnight update covers Muse Glimmer weights, how ChatGPT renders interactive answers, and what new research and oversight reporting can establish."
@@ -64,6 +65,24 @@
     "8829ab0083b3",
     "c9d0cdc3ee3f",
     "713db34b7e74"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Coding and search tools",
+   "intro": "Google reports benchmark savings from indexing code. EFF releases a browser extension to hide AI search summaries.",
+   "stories": [
+    "32d9a134b5be",
+    "94d5cd019cc2"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Safety reports and insurance",
+   "intro": "NPR reports allegations and company responses. Axa’s CEO discusses opportunities and risks in an FT interview.",
+   "stories": [
+    "85df46be7343",
+    "c357cb7cc148"
    ],
    "concepts": []
   }

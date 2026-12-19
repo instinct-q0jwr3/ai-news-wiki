@@ -1,0 +1,9 @@
+{
+ "id": "32d9a134b5be",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Google introduced SpannerCG, an open-source code indexer and MCP tool that lets coding agents query a graph of a repository instead of scanning files repeatedly. Google reports up to 50% fewer tokens and up to 65% fewer tool calls in its benchmarks on large repositories. Those are vendor-reported maxima, not guaranteed savings.",
+ "highlights": [
+  "Google measured the savings in its own benchmarks"
+ ]
+}
