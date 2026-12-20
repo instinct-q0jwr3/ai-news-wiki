@@ -1,6 +1,6 @@
 # Sharp Tech introduces video episodes
 
-_type: news-summary · created: 2026-12-11 · updated: 2026-12-19 · confidence: high_
+_type: news-summary · created: 2026-12-11 · updated: 2026-12-20 · confidence: high_
 
 `stratechery` `apple` `agentic-systems`
 

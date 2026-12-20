@@ -1,6 +1,6 @@
 # Anthropic
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-19 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-20 · confidence: medium_
 
 `entity` `anthropic` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Anthropic develops the Claude model family and related coding and agent products
 
 ## Timeline
 
+- **2026-12-20** - Simon Willison describes how datasette.io runs on Datasette, including the Advent calendar and video transcript pages. He says his workflow uses MacWhisper and Claude Code to prepare the latter. The post documents one site's workflow, not a change to… ([Simon Willison explains how the Datasette site publishes transcripts](../summaries/1c297f612996.md) · [Anthropic](../entities/anthropic.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
 - **2026-12-19** - Anthropic released Rattle as a research preview of a Rust-like programming language designed to let developers give formal evidence for properties of programs. The repository says the preview is not maintained or security audited. The availability of… ([Anthropic previews Rattle, a language designed for formal verification](../summaries/572baf88a7b3.md) · [Anthropic](../entities/anthropic.md))
 - **2026-12-19** - NPR reviewed accounts from former employees of OpenAI and Anthropic in court filings, including allegations that the companies relaxed safety commitments. Anthropic disputed the claims in a statement to NPR, and OpenAI said it had safety measures in place.… ([NPR reports former AI employees' allegations about safety decisions](../summaries/85df46be7343.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
 - **2026-12-19** - Anthropic says its next Opus model will block assistance with research into pretraining large language models. It also says it has changed training for publicly released models to slow their gains on AI research tasks. The announcement describes a policy… ([Anthropic announces new Claude limits for pretraining research](../summaries/b3c29860d9ea.md) · [Anthropic](../entities/anthropic.md))

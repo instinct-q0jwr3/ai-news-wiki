@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The morning update looks at how one website publishes transcripts and how a Shenzhen plant uses wastewater automation.",
   "The overnight update covers early-career jobs, delivery glasses, software review and verification, and a defensive website tool.",
   "The evening update covers tools for coding and search, reporting on AI safety decisions, and Axa’s view of AI in insurance.",
   "At midday: Micron’s long-term chip plans, reported AI revenue at Alibaba and how often software job ads mention agentic AI.",
@@ -772,6 +773,15 @@
     "4844e06320c5",
     "572baf88a7b3",
     "1e0ee218abd7"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Sunday morning: Publishing and wastewater automation",
+   "intro": "Simon Willison describes a publishing workflow. Financial Times reports on staffing and capacity at the Honghu plant.",
+   "stories": [
+    "1c297f612996",
+    "cd13779a13f1"
    ],
    "concepts": []
   }
