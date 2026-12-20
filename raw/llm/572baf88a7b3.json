@@ -1,0 +1,9 @@
+{
+ "id": "572baf88a7b3",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Anthropic released Rattle as a research preview of a Rust-like programming language designed to let developers give formal evidence for properties of programs. The repository says the preview is not maintained or security audited. The availability of formal verification tools is not a guarantee that arbitrary programs are secure.",
+ "highlights": [
+  "The research preview has not had a security audit"
+ ]
+}

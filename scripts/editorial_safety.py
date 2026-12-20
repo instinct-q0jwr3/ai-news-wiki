@@ -27,6 +27,7 @@ WITHHELD_RECEIPT_TITLES.update({'6a94993bc08c': 'Parser security research receip
 WITHHELD_RECEIPT_TITLES.update({'9c02863da2a0': 'Unverified aviation reporting receipt withheld', '5c9ce696a367': 'Unverified policy reporting receipt withheld', '38705c575922': 'Unverified security reporting receipt withheld'})
 WITHHELD_RECEIPT_TITLES.update({'b115428dc5b0': 'Repeated security incident receipt withheld', 'cc418de17f40': 'Security incident reporting receipt withheld', '7616bfb3052c': 'Unverified financial reporting receipt withheld', '02268d96fff7': 'Unverified investing research receipt withheld', '1b2429fcea93': 'Unverified AI policy discussion receipt withheld', 'd434197aca90': 'Overlapping technical roundup receipt withheld'})
 WITHHELD_RECEIPT_TITLES.update({'27033edfe89a': 'Unverified opinion receipt withheld', 'a586e79b2d51': 'Unverified allegation receipt withheld', 'c0e5f6fcffa2': 'Overlapping safeguards discussion receipt withheld'})
+WITHHELD_RECEIPT_TITLES.update({'7b463a4b8c12': 'Sensitive research discussion receipt withheld', '3cf91342186a': 'Unverified campaign receipt withheld', '795af80142ec': 'Unverified investing research receipt withheld', 'b6af86bf4215': 'Unsupported pricing commentary receipt withheld'})
 EXCLUDED_RECEIPTS.update(WITHHELD_RECEIPT_TITLES)
 CACHE_WITHHELD = WITHHELD | EXCLUDED_RECEIPTS | {'489008422033', 'b0c31fca6029'}
 

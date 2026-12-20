@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "The overnight update covers early-career jobs, delivery glasses, software review and verification, and a defensive website tool.",
   "The evening update covers tools for coding and search, reporting on AI safety decisions, and Axa’s view of AI in insurance.",
   "At midday: Micron’s long-term chip plans, reported AI revenue at Alibaba and how often software job ads mention agentic AI.",
   "The morning update covers new Claude research limits, Skydive on Windows, Muse interest sharing and three reports on how models are used in practice.",
@@ -752,6 +753,25 @@
    "stories": [
     "85df46be7343",
     "c357cb7cc148"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Sunday overnight: Early-career work and delivery tools",
+   "intro": "Reuters compares early-career employment across occupations. The Wall Street Journal reports from an Amazon delivery route.",
+   "stories": [
+    "8e9892d297b2",
+    "3d23e65828f0"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Sunday overnight: Software review and defense",
+   "intro": "Assert describes a review workflow, Anthropic previews a verification language and Manifold releases website decoys for defense.",
+   "stories": [
+    "4844e06320c5",
+    "572baf88a7b3",
+    "1e0ee218abd7"
    ],
    "concepts": []
   }

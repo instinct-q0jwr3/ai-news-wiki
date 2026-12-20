@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-20",
+ "date": "2026-12-20",
+ "status": "provisional",
+ "reserve": "8829ab0083b3",
+ "picks": [
+  {
+   "id": "8e9892d297b2",
+   "front": "Work",
+   "source": "Reuters via Investing.com",
+   "why": "The report compares occupations rather than assigning all changes to AI."
+  },
+  {
+   "id": "572baf88a7b3",
+   "front": "Verification",
+   "source": "thenewstack.io",
+   "why": "The preview distinguishes formal verification from an audited product."
+  },
+  {
+   "id": "4844e06320c5",
+   "front": "Code review",
+   "source": "news.ycombinator.com",
+   "why": "The founder describes testing the product before reading the change."
+  },
+  {
+   "id": "94d5cd019cc2",
+   "front": "Search",
+   "source": "eff.org",
+   "why": "EFF describes a user-side choice about AI summaries in search."
+  },
+  {
+   "id": "32d9a134b5be",
+   "front": "Developer tools",
+   "source": "cloud.google.com",
+   "why": "Google distinguishes its observed benchmark savings from the tool’s purpose."
+  }
+ ]
+}

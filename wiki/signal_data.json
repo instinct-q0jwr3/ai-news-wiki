@@ -4474,9 +4474,65 @@
    }
   ],
   "reserve": "1e2da837e138",
-  "status": "provisional",
+  "status": "final",
   "thin": 0,
   "total": 20,
   "unreadable": 1
+ },
+ "2026-12-20": {
+  "ok": 3,
+  "paywall": 1,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Work",
+    "id": "8e9892d297b2",
+    "minutes": 11,
+    "source": "Reuters via Investing.com",
+    "title": "Reuters examines early-career employment in AI-exposed occupations",
+    "why": "The report compares occupations rather than assigning all changes to AI."
+   },
+   {
+    "cat": "ok",
+    "front": "Verification",
+    "id": "572baf88a7b3",
+    "minutes": 4,
+    "source": "thenewstack.io",
+    "title": "Anthropic previews Rattle, a language designed for formal verification",
+    "why": "The preview distinguishes formal verification from an audited product."
+   },
+   {
+    "cat": "ok",
+    "front": "Code review",
+    "id": "4844e06320c5",
+    "minutes": 7,
+    "source": "news.ycombinator.com",
+    "title": "Assert's founders describe a product-first review workflow",
+    "why": "The founder describes testing the product before reading the change."
+   },
+   {
+    "cat": "ok",
+    "front": "Search",
+    "id": "94d5cd019cc2",
+    "minutes": 3,
+    "source": "eff.org",
+    "title": "EFF releases Just the Links for Google and Bing search",
+    "why": "EFF describes a user-side choice about AI summaries in search."
+   },
+   {
+    "cat": "ok",
+    "front": "Developer tools",
+    "id": "32d9a134b5be",
+    "minutes": 6,
+    "source": "cloud.google.com",
+    "title": "Google introduces SpannerCG for coding agents",
+    "why": "Google distinguishes its observed benchmark savings from the tool’s purpose."
+   }
+  ],
+  "reserve": "8829ab0083b3",
+  "status": "provisional",
+  "thin": 0,
+  "total": 5,
+  "unreadable": 0
  }
 }

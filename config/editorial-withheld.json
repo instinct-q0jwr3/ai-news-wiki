@@ -154,5 +154,11 @@
   "Wall Street Journal informa de una mayor preocupación por la seguridad en grandes bancos de EE. UU.",
   "The Wall Street Journal cites people familiar with internal US bank assessments of recent cyber activity and reports concern that AI may have accelerated some attacks. Those internal assessments do not establish an independently confirmed state attribution or a verified compromise for any particular bank. The useful defensive response is to review monitoring and incident response without assuming who was behind the activity.",
   "Wall Street Journal cita a personas al tanto de evaluaciones internas de bancos estadounidenses sobre actividad reciente e informa de la preocupación de que la IA haya acelerado algunos ataques. Esas evaluaciones no establecen una atribución estatal confirmada de forma independiente ni una intrusión verificada en un banco concreto. Conviene revisar la vigilancia y la respuesta a incidentes sin dar por hecho quién estuvo detrás."
+ ],
+ "1e0ee218abd7": [
+  "Manifold releases a defensive decoy tool for websites",
+  "Manifold publica una herramienta defensiva de señuelos para sitios web",
+  "Manifold released Chicane, an open-source defensive tool intended to separate decoy requests from real website or API data and give security teams a record of interactions. The company reports limited tests, not proof of protection in general. Decoys do not replace access controls or patching.",
+  "Manifold publicó Chicane, una herramienta defensiva de código abierto que busca separar las solicitudes que reciben los señuelos de los datos reales del sitio o la API y dejar un registro para los equipos de seguridad. La empresa describe pruebas limitadas, no una demostración de protección general. Los señuelos no sustituyen los controles de acceso ni las actualizaciones de seguridad."
  ]
 }
