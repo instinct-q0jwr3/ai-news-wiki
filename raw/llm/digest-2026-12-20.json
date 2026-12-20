@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This evening: the US Senate sends a chip export package to the House and the FT reports on tax and chip financing risks.",
   "At midday: two acquisition agreements, Noetra’s limited model-weight access, and a look at how archives balance access and stewardship.",
   "The morning update looks at how one website publishes transcripts and how a Shenzhen plant uses wastewater automation.",
   "The overnight update covers early-career jobs, delivery glasses, software review and verification, and a defensive website tool."
@@ -52,6 +53,23 @@
    "intro": "Public Seminar reports on the pressure automated collection puts on public research access.",
    "stories": [
     "755476e61ae0"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Chip exports and financing",
+   "intro": "The Senate vote does not make the package law. The reported shorter loan terms for some OpenAI chip financing are lender requests, not signed terms.",
+   "stories": [
+    "e1715c05df86",
+    "fe3eca1c9614"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Europe’s tax base",
+   "intro": "Experts raise a possible risk to European labor tax receipts if automation reduces paid work.",
+   "stories": [
+    "f62faaf67803"
    ],
    "concepts": []
   }

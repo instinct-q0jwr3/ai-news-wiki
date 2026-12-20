@@ -2,6 +2,13 @@ import unittest
 from editorial_render import complete_excerpt, group_sources
 
 class EditorialTests(unittest.TestCase):
+    def test_ft_gift_share_token_is_removed(self):
+        from editorial_safety import sanitize_feed_urls
+        base='https://www.ft.com/content/example'
+        raw={'url':base+'?sharetype=gift&token=example&x=keep'}
+        self.assertEqual(sanitize_feed_urls(raw)['url'],base+'?x=keep')
+        other={'url':'https://example.com/article?sharetype=gift&token=example'}
+        self.assertEqual(sanitize_feed_urls(other),other)
     def test_no_character_cut(self):
         text='A complete sentence with a source caveat. '+('Additional grounded context. '*30)
         self.assertEqual(complete_excerpt(text),text.strip())

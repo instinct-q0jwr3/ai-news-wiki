@@ -37,12 +37,15 @@ CACHE_WITHHELD = WITHHELD | EXCLUDED_RECEIPTS | {'489008422033', 'b0c31fca6029'}
 def sanitize_feed_urls(row):
     for field in ('url', 'newsletter_url', 'feed_url'):
         value = row.get(field) or ''
-        if 'accesstoken=' not in value.lower() and 'gift=' not in value.lower():
+        if not any(key in value.lower() for key in ('accesstoken=', 'gift=', 'sharetype=')):
             continue
         parts = urlsplit(value)
+        params = parse_qsl(parts.query, keep_blank_values=True)
         scrub = {'accesstoken'}
         if parts.hostname in {'www.theatlantic.com','theatlantic.com'}: scrub.add('gift')
-        query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True) if k.lower() not in scrub]
+        if parts.hostname in {'www.ft.com', 'ft.com'} and any(k.lower() == 'sharetype' and v.lower() == 'gift' for k, v in params):
+            scrub.update({'sharetype', 'token'})
+        query = [(k, v) for k, v in params if k.lower() not in scrub]
         row = {**row, field: urlunsplit(parts._replace(query=urlencode(query)))}
     return row
 
