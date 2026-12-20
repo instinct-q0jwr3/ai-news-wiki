@@ -21,7 +21,7 @@ ES={'Signal':'Señal','Daily':'Diario','Weekly':'Semanal','Stories':'Historias',
  'Models':'Modelos','Research':'Investigación','Safety':'Seguridad','Security':'Ciberseguridad','Business':'Negocio','Engineering':'Ingeniería','Agents':'Agentes','Evaluation':'Evaluación','Policy':'Política','Products':'Productos','Governance':'Gobernanza','Industry':'Industria','Science':'Ciencia','Trust':'Confianza','Infrastructure':'Infraestructura','Society':'Sociedad','Hardware':'Hardware','Compute':'Cómputo','Open models':'Modelos abiertos','Culture':'Cultura','Regulation':'Regulación','Economics':'Economía','Privacy':'Privacidad','Work':'Trabajo','Tools':'Herramientas','Media':'Medios','Education':'Educación','Robotics':'Robótica','Government':'Gobierno','Health':'Salud','Labor':'Empleo','Alignment':'Alineamiento','Mathematics':'Matemáticas','Climate':'Clima','Enterprise':'Empresa','Data':'Datos','Inference':'Inferencia'}
 def L(es,en): return es if LANG=='es' else en
 def T(k): return ES.get(k,k) if LANG=='es' else k
-from i18n import en_sha
+from i18n import en_sha, signal_display_title, valid_card_title
 def es_path(p):
     return WIKI_ES/p.relative_to(WIKI)
 def es_text(p):
@@ -382,8 +382,13 @@ def build(lang,outdir):
         def _spage(day):
             r=sd[day]; rows=''
             for k,p in enumerate(r['picks'],1):
-                _o=SES.get(day,{}).get(p['id'],{}); p=dict(p); p['title']=_o.get('title',p['title']); p['why']=_o.get('why',p['why']); p['front']=_o.get('front',T(p['front']))
-                _pn='' if (LANG!='es' or _o) else ' \u00b7 EN'
+                _o=SES.get(day,{}).get(p['id'],{}); p=dict(p)
+                override=_o.get('title')
+                localized=(es_text(WIKI/'summaries'/f"{p['id']}.md")
+                           if LANG=='es' and 'title' in _o and not valid_card_title(override) else None)
+                p['title']=signal_display_title(override,localized,p['title'])
+                p['why']=_o.get('why',p['why']); p['front']=_o.get('front',T(p['front']))
+                _pn='' if LANG!='es' or _o else ' \u00b7 EN'
                 rows+=f'<li class="a-row"><span class="a-n">{k}</span><div><a class="a-t" href="../summaries/{p["id"]}.html">{html.escape(p["title"])}</a><div class="a-m">{html.escape(p["front"])} \u00b7 {html.escape(p["source"])} \u00b7 {p["minutes"]} min{_pn}</div><p class="a-w">{html.escape(p["why"])}</p></div></li>'
             skipped=r['total']-r['ok']
             foot=(f'<p class="meta" style="margin-top:26px">Descartadas antes de clasificar: {skipped} de {r["total"]} historias ({r["paywall"]} con muro de pago, {r["unreadable"]} ilegibles, {r["thin"]} demasiado cortas).</p>') if LANG=='es' else f'<p class="meta" style="margin-top:26px">Skipped before ranking: {skipped} of {r["total"]} stories ({r["paywall"]} paywalled, {r["unreadable"]} unreadable, {r["thin"]} too short).</p>'

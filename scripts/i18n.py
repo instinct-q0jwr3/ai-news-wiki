@@ -10,6 +10,21 @@ Usage: python3 scripts/i18n.py stamp wiki/summaries/<id>.md   (rewrites the hash
 import hashlib,re,sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]; WIKI=ROOT/'wiki'; WIKI_ES=ROOT/'wiki_es'
+def valid_card_title(title):
+    return (isinstance(title, str) and bool(title.strip())
+            and not re.search(r'[\r\n]|<!--|-->|\ben-sha\s*:', title, re.I))
+def markdown_h1(text):
+    """Read the first real level-one heading, not a translation stamp."""
+    clean=re.sub(r'<!--.*?-->', '', text, flags=re.S)
+    for line in clean.splitlines():
+        if line.startswith('# ') and valid_card_title(line[2:]):
+            return line[2:].strip()
+    return ''
+def signal_display_title(override, localized_markdown, fallback):
+    for value in (override, markdown_h1(localized_markdown or ''), fallback):
+        if valid_card_title(value):
+            return value.strip()
+    raise ValueError('Signal selection has no valid story title')
 def body_of(text):
     out=[]
     for line in text.splitlines():
