@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This evening: early access to GPT-Ada, a US shopping rollout, new model evaluations, agent software and hiring for data-center power.",
   "At midday: Epic’s terms retain a training restriction, Wang Yi speaks against a silicon curtain, two startups raise funding, and reports cover an Nscale site and Indian app downloads.",
   "This morning: surveys on AI at work and in education, US lawmakers’ plans for safeguards, a Transformer preprint, and funding for construction, design and healthcare administration.",
   "The overnight update covers native compilation in Bun 1.5, two infrastructure explainers, strict liability arguments in court and an opinion on engineering roles."
@@ -80,6 +81,35 @@
    "stories": [
     "70f04c6a515b",
     "6937000baa4b"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday evening: Early access and US shopping recommendations",
+   "intro": "Voyager starts with GPT-Ada for participants. Amazon says its recommendations on Instinct are for US users over iMessage and RCS.",
+   "stories": [
+    "c2ad4a1cac61",
+    "3f561d033b3a"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday evening: Models and evaluation",
+   "intro": "NVIDIA presents Cascade-3, Thinking Machines reports benchmark results and an EMNLP paper studies cultural preferences in some model answers.",
+   "stories": [
+    "375832ce320b",
+    "75f3ae1b27d0",
+    "5749090d2788"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday evening: Agent software, funding and energy jobs",
+   "intro": "Two funding reports cover compact models and a shared place to run agents. Bloomberg reports on efforts to hire power-market specialists.",
+   "stories": [
+    "4e9c936ab8f7",
+    "4bdd99ebb0f9",
+    "28d3df646457"
    ],
    "concepts": []
   }

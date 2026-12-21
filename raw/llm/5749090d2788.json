@@ -1,0 +1,10 @@
+{
+ "id": "5749090d2788",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A paper published in Findings of EMNLP presents open-ended cultural questions in 24 languages to test regional preferences in language models. In those experiments, Japanese examples were often overrepresented, with results varying by language and model. The study assesses answers to its specific prompts rather than all topics or uses of the models.",
+ "highlights": [
+  "The researchers studied answers to open-ended cultural questions in 24 languages."
+ ],
+ "supplemental_reading": true
+}
