@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "At midday: Epic’s terms retain a training restriction, Wang Yi speaks against a silicon curtain, two startups raise funding, and reports cover an Nscale site and Indian app downloads.",
   "This morning: surveys on AI at work and in education, US lawmakers’ plans for safeguards, a Transformer preprint, and funding for construction, design and healthcare administration.",
   "The overnight update covers native compilation in Bun 1.5, two infrastructure explainers, strict liability arguments in court and an opinion on engineering roles."
  ],
@@ -52,6 +53,33 @@
     "97de32478c6a",
     "11d6a059c460",
     "9ac01d9296c1"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Training rules and chip policy",
+   "intro": "Epic’s preview retains an existing AI restriction. Wang Yi called for international cooperation without announcing a specific countermeasure.",
+   "stories": [
+    "1a72b04a825a",
+    "666ad948f4ab"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Funding for freight and education software",
+   "intro": "Freight Company and Kira announced funding for tools aimed at shippers and education providers.",
+   "stories": [
+    "7d59721114e0",
+    "ab81abc2ec20"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Infrastructure reporting and app downloads",
+   "intro": "The reported collapse at the Nscale site is separate from the company’s stated reason for pausing work. Sensor Tower’s India figures measure downloads, not users.",
+   "stories": [
+    "70f04c6a515b",
+    "6937000baa4b"
    ],
    "concepts": []
   }
