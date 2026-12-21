@@ -1,0 +1,29 @@
+{
+ "id": "weekly-2026-W52",
+ "schema": 3,
+ "model": "agent-pass",
+ "lead": [
+  "The overnight update covers native compilation in Bun 1.5, two infrastructure explainers, strict liability arguments in court and an opinion on engineering roles."
+ ],
+ "sections": [
+  {
+   "title": "Monday overnight: Compilers and AI infrastructure",
+   "intro": "Bun 1.5 ships ahead-of-time compilation. Raschka explains Mistral 5 architecture choices, and DeepSeek documents changes in a 3FS development branch.",
+   "stories": [
+    "17770c43dca0",
+    "cfb250f332cb",
+    "5688cf443361"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday overnight: AI liability and engineering roles",
+   "intro": "The Conversation explains a legal argument, and The Tangent Effect makes a case for generalist engineering skills.",
+   "stories": [
+    "b97e51269b95",
+    "277c26fe322e"
+   ],
+   "concepts": []
+  }
+ ]
+}

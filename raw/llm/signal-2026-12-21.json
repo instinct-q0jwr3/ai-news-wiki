@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-21",
+ "date": "2026-12-21",
+ "status": "provisional",
+ "reserve": "e1715c05df86",
+ "picks": [
+  {
+   "id": "17770c43dca0",
+   "front": "Development",
+   "source": "The New Stack",
+   "why": "The release makes native compilation available beyond Claude Code."
+  },
+  {
+   "id": "cfb250f332cb",
+   "front": "Models",
+   "source": "Sebastian Raschka",
+   "why": "The explainer distinguishes architecture details from benchmark results."
+  },
+  {
+   "id": "5688cf443361",
+   "front": "Infrastructure",
+   "source": "DeepSeek / GitHub",
+   "why": "The repository identifies what changed in the development branch."
+  },
+  {
+   "id": "b97e51269b95",
+   "front": "Law",
+   "source": "The Conversation",
+   "why": "It explains what plaintiffs must still prove under strict liability."
+  },
+  {
+   "id": "277c26fe322e",
+   "front": "Engineering work",
+   "source": "The Tangent Effect",
+   "why": "A practitioner perspective about engineering judgment, not labor-market data."
+  }
+ ]
+}

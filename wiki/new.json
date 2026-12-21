@@ -1,23 +1,35 @@
 {
- "generated_at": "2026-12-20T17:56:56+00:00",
+ "generated_at": "2026-12-20T23:57:41+00:00",
  "stories": [
   {
-   "id": "fe3eca1c9614",
-   "title": "FT reports lenders are seeking shorter terms for some OpenAI chip loans",
-   "source": "Techmeme",
-   "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f"
+   "id": "cfb250f332cb",
+   "title": "Sebastian Raschka compares the Mistral 5 Flash and Nano architectures",
+   "source": "Hacker News",
+   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
   },
   {
-   "id": "f62faaf67803",
-   "title": "Tax experts warn AI could shrink Europe's tax base on wages",
-   "source": "Techmeme",
-   "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8"
+   "id": "5688cf443361",
+   "title": "DeepSeek documents changes in the next branch of its 3FS file system",
+   "source": "Hacker News",
+   "url": "https://github.com/deepseek-ai/3fs"
   },
   {
-   "id": "e1715c05df86",
-   "title": "US Senate passes AI chip export package and sends it to the House",
+   "id": "b97e51269b95",
+   "title": "The Conversation explains strict liability in a US states' AI lawsuit",
+   "source": "Hacker News",
+   "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348"
+  },
+  {
+   "id": "277c26fe322e",
+   "title": "An engineering essay argues that AI tools favor generalists",
+   "source": "Hacker News",
+   "url": "https://tangenteffect.com/posts/the-chefs-won/"
+  },
+  {
+   "id": "17770c43dca0",
+   "title": "Bun 1.5 releases native compilation for JavaScript and TypeScript",
    "source": "Techmeme",
-   "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html"
+   "url": "https://thenewstack.io/bun-javascript-aot-compiler/"
   }
  ]
 }

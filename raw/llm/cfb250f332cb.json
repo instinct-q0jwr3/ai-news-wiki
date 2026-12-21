@@ -1,0 +1,9 @@
+{
+ "id": "cfb250f332cb",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Sebastian Raschka compares the two Mistral 5 preview models using their published model information. He describes how they combine different attention mechanisms and explains why his count of decoder blocks is not directly comparable with the count of sublayers in the Flash model card. It is an architecture walkthrough rather than a new benchmark or a new model release.",
+ "highlights": [
+  "The analysis distinguishes decoder blocks from the sublayers counted in the model card."
+ ]
+}

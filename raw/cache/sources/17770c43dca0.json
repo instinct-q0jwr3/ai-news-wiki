@@ -1,0 +1,7 @@
+{
+ "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+ "fetched_at": "2026-12-20T23:58:09.862714+00:00",
+ "status": "ok",
+ "note": "Readable publisher article recovered by text fetch",
+ "text": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone - The New Stack\n\n# Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone \n\n Developers can now compile JavaScript to native code, as Bun's creator argues that server-side JavaScript must get leaner in the age of AI agents. \n\n Dec 20th, 2026 9:58am by Paul Sawers \n\n ![Featued image for: Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone](https://cdn.thenewstack.io/media/2026/12/4cc797ae-bekeen-co-sfaxnu0hjz0-unsplash-1024x768.png) \n\nWe knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year, has shipped the compiler that substantially reduced Claude Code’s memory and CPU usage.\n\nBun 1.5 is available now, bringing ahead-of-time (AOT) compilation to a stable release for the first time, alongside a slew of new developer tools. The long and short of all this is that developers can now compile their JavaScript and TypeScript applications directly into native machine code before they run, making them faster to start and less resource-intensive.\n\nThe release comes as Bun creator Jarred Sumner argues that the growing role of AI agents in software development will make resource efficiency increasingly important to JavaScript’s future on the server.\n\n"
+}

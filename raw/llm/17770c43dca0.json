@@ -1,0 +1,9 @@
+{
+ "id": "17770c43dca0",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Bun 1.5 brings ahead-of-time compilation to the stable release of the JavaScript runtime. Bun says developers can turn existing JavaScript and TypeScript programs into native executables, including their npm dependencies. The New Stack reports that Anthropic measured roughly 40% lower memory and CPU use in Claude Code after switching to the compiler. Those figures describe that workload and are not guaranteed for other programs.",
+ "highlights": [
+  "The 40% figures are Anthropic's measurements for Claude Code."
+ ]
+}

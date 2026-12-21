@@ -1,0 +1,9 @@
+{
+ "id": "5688cf443361",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The DeepSeek 3FS repository describes a development branch of the distributed file system used for AI workloads. Compared with the main branch, it adds erasure coding and a dedicated client for storing model inference caches. The repository describes measurements from DeepSeek's own clusters, not independent benchmarks or figures that every deployment should expect.",
+ "highlights": [
+  "The changes are documented for the development branch, not the main branch."
+ ]
+}
