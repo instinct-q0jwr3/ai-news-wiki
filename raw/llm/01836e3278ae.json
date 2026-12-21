@@ -1,0 +1,10 @@
+{
+ "id": "01836e3278ae",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "An arXiv preprint tests variants of looped Transformers that selectively reuse information across passes through shared layers. The authors report better validation results than matched baselines in parts of their experiments and compare inference latency in a separate small-model test. These are results in the authors' chosen setups rather than independently replicated gains across model sizes.",
+ "highlights": [
+  "The architecture and comparisons are described in a preprint."
+ ],
+ "supplemental_reading": false
+}

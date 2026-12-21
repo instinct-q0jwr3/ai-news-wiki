@@ -1,6 +1,6 @@
 # LocalGPT offers a mobile chat client for self-hosted models
 
-_type: news-summary · created: 2026-12-16 · updated: 2026-12-20 · confidence: high_
+_type: news-summary · created: 2026-12-16 · updated: 2026-12-21 · confidence: high_
 
 `hacker-news` `openai`
 

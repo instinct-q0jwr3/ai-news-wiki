@@ -1,6 +1,6 @@
 # Morphik reports shifting invoice coding to smaller models
 
-_type: news-summary · created: 2026-12-19 · updated: 2026-12-20 · confidence: high_
+_type: news-summary · created: 2026-12-19 · updated: 2026-12-21 · confidence: high_
 
 `hacker-news`
 

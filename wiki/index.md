@@ -2,12 +2,12 @@
 
 A cumulative, cross-linked map of AI news. Every story has its own summary and original source.
 
-_Updated: `2026-12-20T23:57:41+00:00` · 5587 unique stories._
+_Updated: `2026-12-21T05:58:25+00:00` · 5595 unique stories._
 
 ## Explore
 
 - [Daily](daily/2026-12-21.md)
-- [Weekly](weekly/2026-W51.md)
+- [Weekly](weekly/2026-W52.md)
 - [Stories](summaries/000a95defbd3.md)
 - [Entities](entities/openai.md)
 - [Concepts](concepts/agentic-systems.md)

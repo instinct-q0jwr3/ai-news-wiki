@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This morning: surveys on AI at work and in education, US lawmakers’ plans for safeguards, a Transformer preprint, and funding for construction, design and healthcare administration.",
   "The overnight update covers native compilation in Bun 1.5, two infrastructure explainers, strict liability arguments in court and an opinion on engineering roles."
  ],
  "sections": [
@@ -22,6 +23,35 @@
    "stories": [
     "b97e51269b95",
     "277c26fe322e"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday morning: AI at work, in schools and in Congress",
+   "intro": "EY reports what employees expect from checking agent work. SchoolDash measures public website content, and Schumer sets out a priority rather than an enacted rule.",
+   "stories": [
+    "5bd8c151252d",
+    "d7fc83820066",
+    "1b1ec508683c"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday morning: Transformer research and hardware funding",
+   "intro": "A preprint compares looped Transformer designs. Bloomberg measures two financing instruments used by Taiwanese manufacturers.",
+   "stories": [
+    "01836e3278ae",
+    "81249823b45b"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday morning: Funding for construction, design and healthcare administration",
+   "intro": "AI Clearing and SuperDial announced Series B rounds. Spectral Labs reported cumulative funding and launched its design tool.",
+   "stories": [
+    "97de32478c6a",
+    "11d6a059c460",
+    "9ac01d9296c1"
    ],
    "concepts": []
   }

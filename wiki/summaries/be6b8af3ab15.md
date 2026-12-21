@@ -1,6 +1,6 @@
 # Axios reports how Meta plans to share Muse interests with Facebook and Instagram
 
-_type: news-summary · created: 2026-12-19 · updated: 2026-12-20 · confidence: high_
+_type: news-summary · created: 2026-12-19 · updated: 2026-12-21 · confidence: high_
 
 `techmeme` `meta` `muse` `agentic-systems`
 
