@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "At midday: Martel research on persistent 3D scenes, a check on AI writing detection, proposed and reported deals, and updates on payment disputes and chip policy.",
   "This morning: Moonshot rolls out Kimi K3.2 Flash to its apps, and Reflection opens applications for licensed Beam 2.0 Base weights.",
   "Overnight: two Claude model releases, Antigravity mobile, Muse Network, the House vote on chip exports, and updates on AI evaluation and device records."
  ],
@@ -42,6 +43,34 @@
    "stories": [
     "d18664bfb8e9",
     "e49d35546798"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "3D scenes and detector claims",
+   "intro": "World Labs showed persistent 3D scenes; XDA checked detector outputs on a small set of its own articles.",
+   "stories": [
+    "90dab4e788d7",
+    "aed0cf15bdee"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Deals and funding",
+   "intro": "SAP and Pigment announced exclusive talks, not a completed acquisition. Funding was reported for Dalpha and Pickle.",
+   "stories": [
+    "fa13ef1bc8d5",
+    "4b64ab07510c",
+    "3aefd6099426"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Payment disputes and export policy",
+   "intro": "A legal brief explores US payment disputes involving agents. Bloomberg reports China’s Commerce Ministry response to the US chip package.",
+   "stories": [
+    "b4dc370398e4",
+    "4e47cfe99b4c"
    ],
    "concepts": []
   }
