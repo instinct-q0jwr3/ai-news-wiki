@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-22",
+ "date": "2026-12-22",
+ "status": "provisional",
+ "reserve": "b84c1d519628",
+ "picks": [
+  {
+   "id": "e1634846d699",
+   "front": "Models",
+   "source": "Anthropic",
+   "why": "The release distinguishes provider results from an unchanged price."
+  },
+  {
+   "id": "1c99e1f00d96",
+   "front": "Developer tools",
+   "source": "The Next Web",
+   "why": "The rollout has clear regional limits."
+  },
+  {
+   "id": "144ddd62f180",
+   "front": "Policy",
+   "source": "CNBC",
+   "why": "House passage sends the package to the president."
+  },
+  {
+   "id": "6c959988a51e",
+   "front": "Assistants",
+   "source": "Meta",
+   "why": "Connecting two assistants requires an accepted invitation."
+  },
+  {
+   "id": "e096a73cb063",
+   "front": "Evaluation",
+   "source": "Andon Labs",
+   "why": "The teams are scored in a simulation, not a real business."
+  }
+ ]
+}

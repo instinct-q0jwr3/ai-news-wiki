@@ -1,6 +1,6 @@
 # Anthropic
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-21 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-22 · confidence: medium_
 
 `entity` `anthropic` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,8 @@ Anthropic develops the Claude model family and related coding and agent products
 
 ## Timeline
 
+- **2026-12-22** - Anthropic published version two of its Claude constitution, which describes the behavior it wants to train into Claude. The company says the update largely clarifies existing aims and adds guidance on collaboration with other agents. It does not expect… ([Anthropic publishes an updated Claude constitution](../summaries/360e1c5fc2fe.md) · [Anthropic](../entities/anthropic.md))
+- **2026-12-22** - Anthropic released Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors. The company reports improvements on coding and analysis tasks and says both models carry additional safeguards. TechCrunch reports a new 3D Build artifact… ([Anthropic releases Claude Opus 5.6 and Sonnet 5.6](../summaries/e1634846d699.md) · [Anthropic](../entities/anthropic.md))
 - **2026-12-21** - Bloomberg reports that several technology companies have posted jobs for energy traders, contract negotiators and engineers as they look for power for data centers. The report names firms including Amazon, Microsoft, Nvidia and OpenAI. The listings show… ([Bloomberg reports tech firms are hiring energy specialists for data centers](../summaries/28d3df646457.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Microsoft](../entities/microsoft.md) · [Amazon](../entities/amazon.md) · [NVIDIA](../entities/nvidia.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md)) 🔒
 - **2026-12-21** - DatacenterDynamics and Bloomberg relay a Financial Times report that a building at Nscale's Monarch Compute Campus partially collapsed before work at the West Virginia site was paused. The earlier company statement tied the pause to project financing. The… ([FT reports a partial collapse at Nscale's paused West Virginia site](../summaries/70f04c6a515b.md) · [Anthropic](../entities/anthropic.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md)) 🔒
 - **2026-12-20** - Bun 1.5 brings ahead-of-time compilation to the stable release of the JavaScript runtime. Bun says developers can turn existing JavaScript and TypeScript programs into native executables, including their npm dependencies. The New Stack reports that… ([Bun 1.5 releases native compilation for JavaScript and TypeScript](../summaries/17770c43dca0.md) · [Anthropic](../entities/anthropic.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))

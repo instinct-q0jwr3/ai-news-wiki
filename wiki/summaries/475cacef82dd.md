@@ -1,6 +1,6 @@
 # Forbes reports Google has paused work with Mercor
 
-_type: news-summary · created: 2026-12-12 · updated: 2026-12-21 · confidence: high_
+_type: news-summary · created: 2026-12-12 · updated: 2026-12-22 · confidence: high_
 
 `techmeme` `google`
 

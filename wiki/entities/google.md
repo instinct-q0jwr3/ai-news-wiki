@@ -1,6 +1,6 @@
 # Google
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-21 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-22 · confidence: medium_
 
 `entity` `google` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Google builds AI across Google DeepMind, Gemini and its consumer and cloud produ
 
 ## Timeline
 
+- **2026-12-22** - Google launched Android and iOS apps for its Antigravity coding platform. The company says users can follow and guide agents from a phone, with options for remote and paired local work. The initial mobile release excludes the European Economic Area, the UK… ([Google launches Antigravity on Android and iOS in supported regions](../summaries/1c99e1f00d96.md) · [Google](../entities/google.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
 - **2026-12-19** - Google introduced SpannerCG, an open-source code indexer and MCP tool that lets coding agents query a graph of a repository instead of scanning files repeatedly. Google reports up to 50% fewer tokens and up to 65% fewer tool calls in its benchmarks on… ([Google introduces SpannerCG for coding agents](../summaries/32d9a134b5be.md) · [Google](../entities/google.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
 - **2026-12-19** - The Electronic Frontier Foundation released a free browser extension that hides AI summaries in Google and Bing search results. EFF lists Chrome, Firefox and Safari among supported browsers. The extension changes the user's search experience; it does not… ([EFF releases Just the Links for Google and Bing search](../summaries/94d5cd019cc2.md) · [Google](../entities/google.md))
 - **2026-12-18** - The Guardian reports that interpretability researcher Neel Nanda is leaving Google DeepMind for METR. He argues that AI development is moving faster than researchers can build ways to understand or monitor models. The warning is his assessment, not… ([Interpretability researcher Neel Nanda leaves Google DeepMind for METR](../summaries/e0910f540a33.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [External AI evaluation](../concepts/external-evaluation.md))

@@ -1,0 +1,10 @@
+{
+ "id": "e096a73cb063",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Andon Labs released Vending-Bench 3, which tests pairs of AI agents running a simulated vending machine business over one year. The benchmark scores the final value of the simulated business and reports averages across six runs. The scores describe its simulation, not business returns outside the test.",
+ "highlights": [
+  "Results reflect a simulation with two agents per team."
+ ],
+ "supplemental_reading": false
+}

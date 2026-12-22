@@ -1,6 +1,6 @@
 # Stability AI introduces Stable Audio Signature Models
 
-_type: news-summary · created: 2026-12-18 · updated: 2026-12-21 · confidence: high_
+_type: news-summary · created: 2026-12-18 · updated: 2026-12-22 · confidence: high_
 
 `tldr-ai`
 

@@ -4586,9 +4586,65 @@
    }
   ],
   "reserve": "e1715c05df86",
-  "status": "provisional",
+  "status": "final",
   "thin": 2,
   "total": 27,
   "unreadable": 4
+ },
+ "2026-12-22": {
+  "ok": 7,
+  "paywall": 0,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Models",
+    "id": "e1634846d699",
+    "minutes": 38,
+    "source": "Anthropic",
+    "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+    "why": "The release distinguishes provider results from an unchanged price."
+   },
+   {
+    "cat": "ok",
+    "front": "Developer tools",
+    "id": "1c99e1f00d96",
+    "minutes": 2,
+    "source": "The Next Web",
+    "title": "Google launches Antigravity on Android and iOS in supported regions",
+    "why": "The rollout has clear regional limits."
+   },
+   {
+    "cat": "ok",
+    "front": "Policy",
+    "id": "144ddd62f180",
+    "minutes": 2,
+    "source": "CNBC",
+    "title": "US House sends AI chip export package to the president",
+    "why": "House passage sends the package to the president."
+   },
+   {
+    "cat": "ok",
+    "front": "Assistants",
+    "id": "6c959988a51e",
+    "minutes": 3,
+    "source": "Meta",
+    "title": "Meta introduces Muse Network for coordination among assistants",
+    "why": "Connecting two assistants requires an accepted invitation."
+   },
+   {
+    "cat": "ok",
+    "front": "Evaluation",
+    "id": "e096a73cb063",
+    "minutes": 14,
+    "source": "Andon Labs",
+    "title": "Andon Labs publishes a team-based vending business benchmark",
+    "why": "The teams are scored in a simulation, not a real business."
+   }
+  ],
+  "reserve": "b84c1d519628",
+  "status": "provisional",
+  "thin": 0,
+  "total": 7,
+  "unreadable": 0
  }
 }

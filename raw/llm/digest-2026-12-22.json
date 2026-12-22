@@ -1,0 +1,39 @@
+{
+ "id": "digest-2026-12-22",
+ "date": "2026-12-22",
+ "schema": 3,
+ "model": "agent-pass",
+ "lead": [
+  "Overnight: two Claude model releases, Antigravity mobile, Muse Network, the House vote on chip exports, and updates on AI evaluation and device records."
+ ],
+ "sections": [
+  {
+   "title": "Models and evaluation",
+   "intro": "Anthropic published Claude 5.6 models and an updated constitution. Andon Labs tests teams of agents in a simulated business.",
+   "stories": [
+    "e1634846d699",
+    "360e1c5fc2fe",
+    "e096a73cb063"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Mobile tools, coordination and funding",
+   "intro": "Antigravity mobile has regional exclusions, Meta announced Muse Network and Apkudo reported new financing.",
+   "stories": [
+    "1c99e1f00d96",
+    "6c959988a51e",
+    "b84c1d519628"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Chip export legislation",
+   "intro": "The US House approved the package and sent it to the president. The sources checked did not establish a signature.",
+   "stories": [
+    "144ddd62f180"
+   ],
+   "concepts": []
+  }
+ ]
+}
