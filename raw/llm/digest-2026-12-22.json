@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This morning: Moonshot rolls out Kimi K3.2 Flash to its apps, and Reflection opens applications for licensed Beam 2.0 Base weights.",
   "Overnight: two Claude model releases, Antigravity mobile, Muse Network, the House vote on chip exports, and updates on AI evaluation and device records."
  ],
  "sections": [
@@ -32,6 +33,15 @@
    "intro": "The US House approved the package and sent it to the president. The sources checked did not establish a signature.",
    "stories": [
     "144ddd62f180"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Two model releases with different access terms",
+   "intro": "Kimi Flash starts in Moonshot apps. Reflection says organizations can apply to use its base weights under a license.",
+   "stories": [
+    "d18664bfb8e9",
+    "e49d35546798"
    ],
    "concepts": []
   }
