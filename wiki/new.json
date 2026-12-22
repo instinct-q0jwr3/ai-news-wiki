@@ -1,47 +1,59 @@
 {
- "generated_at": "2026-12-22T12:04:28+00:00",
+ "generated_at": "2026-12-22T18:05:38+00:00",
  "stories": [
   {
-   "id": "b4dc370398e4",
-   "title": "Columbia law brief examines disputed payments initiated by AI agents",
+   "id": "870ff5e6a253",
+   "title": "Anthropic sets data retention by default for Claude Opus 5.6",
    "source": "Hacker News",
-   "url": "https://law-and-economy.law.columbia.edu/content/legal-risks-posed-ai-agents-accessing-bank-accounts"
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
   },
   {
-   "id": "90dab4e788d7",
-   "title": "World Labs presents Martel research on persistent 3D scenes",
-   "source": "Hacker News",
-   "url": "https://worldlabs.ai/blog/martel"
+   "id": "f6eecb977f42",
+   "title": "OpenRouter adds an option to route inference to protected environments",
+   "source": "TLDR AI",
+   "url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/"
   },
   {
-   "id": "3aefd6099426",
-   "title": "Bloomberg reports $73 million Series A for AI assistant startup Pickle",
+   "id": "4bb764b1668c",
+   "title": "Bloomberg reports pressure on startup margins from model costs",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/ai-agent-pickle-fund-capital-korea-altos-ventures-hongshan"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey"
   },
   {
-   "id": "aed0cf15bdee",
-   "title": "XDA reports false positives in a small AI-writing detector test",
-   "source": "Lobsters",
-   "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/"
-  },
-  {
-   "id": "fa13ef1bc8d5",
-   "title": "SAP enters exclusive talks to acquire Pigment",
+   "id": "f946c9e19344",
+   "title": "Mistral announces a research team for scientific collaboration",
    "source": "Techmeme",
-   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+   "url": "https://mistral.ai/news/mistral-discovery/"
   },
   {
-   "id": "4e47cfe99b4c",
-   "title": "Bloomberg reports China's commerce ministry criticism of US chip bills",
+   "id": "6c959988a51e",
+   "title": "Meta introduces Muse Network for coordination among assistants",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty"
+   "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
   },
   {
-   "id": "4b64ab07510c",
-   "title": "SiliconANGLE reports Dalpha's $35 million Series A",
+   "id": "1c01fe1c6ebb",
+   "title": "The Browser Company shuts down Arc on macOS and Windows",
    "source": "Techmeme",
-   "url": "https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior/"
+   "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy"
+  },
+  {
+   "id": "e1634846d699",
+   "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+   "source": "Techmeme",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "id": "b515f286fa7c",
+   "title": "Sergey Levine discusses simulation and real-world learning for robots",
+   "source": "Dwarkesh Podcast",
+   "url": "https://www.dwarkesh.com/p/sergey-levine-2"
+  },
+  {
+   "id": "4bdd99ebb0f9",
+   "title": "TechCrunch reports Pi Roam launch and $25 million Earendil seed round",
+   "source": "Techmeme",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
   }
  ]
 }

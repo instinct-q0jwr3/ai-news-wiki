@@ -1,0 +1,10 @@
+{
+ "id": "f6eecb977f42",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "OpenRouter announced an option that routes supported model requests to providers using trusted execution environments. The vendor describes these as hardware-isolated environments meant to protect prompts and outputs while the model runs. The announcement applies to supported routes and is not an independent audit or a guarantee for every model or integration.",
+ "highlights": [
+  "The option applies to providers and models that support it."
+ ],
+ "supplemental_reading": false
+}

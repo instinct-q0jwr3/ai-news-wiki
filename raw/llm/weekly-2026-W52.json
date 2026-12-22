@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This evening: Mistral’s science team, Opus data retention, a protected inference option, the Arc shutdown, robotics research and model costs.",
   "At midday: Martel research on persistent 3D scenes, a check on AI writing detection, proposed and reported deals, and updates on payment disputes and chip policy.",
   "This morning: Moonshot rolls out Kimi K3.2 Flash to its apps, and Reflection opens applications for licensed Beam 2.0 Base weights.",
   "Overnight: two Claude model releases, Antigravity mobile, Muse Network, the House vote on chip exports, and updates on AI evaluation and device records.",
@@ -178,6 +179,33 @@
    "stories": [
     "b4dc370398e4",
     "4e47cfe99b4c"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday evening: Science and robotics",
+   "intro": "Mistral announced a research team. Sergey Levine discussed why real-world outcomes matter for robot learning.",
+   "stories": [
+    "f946c9e19344",
+    "b515f286fa7c"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday evening: Data handling and product changes",
+   "intro": "Anthropic documented a default for Opus 5.6, OpenRouter announced a routing option and The Browser Company confirmed desktop Arc’s closure.",
+   "stories": [
+    "870ff5e6a253",
+    "f6eecb977f42",
+    "1c01fe1c6ebb"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday evening: Cost of running AI products",
+   "intro": "Bloomberg reports margin pressure at selected companies, not an industry-wide measure.",
+   "stories": [
+    "4bb764b1668c"
    ],
    "concepts": []
   }

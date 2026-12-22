@@ -84,6 +84,8 @@ EDITORIAL_EXCLUSIONS.update(['2318a69ec3ed', '23dacac165f4', '6231aa495a38', '72
 
 EDITORIAL_EXCLUSIONS.update(['0abb56efd039', '11d425c93bd9', '226bf4d5025c', '22d39a52cd32', '273559ab15a0', '3c2b80aca618', '469229f8ebde', '586aa2a6ffd2', '714a80142277', '77f5fdf3ada6', '7ce285a9300a', '81bf62627005', 'a47b2126b0b6', 'a4ab116bc9fb', 'c29ba41e24e6', 'e615c0a85345', 'f73ad90e1d41', 'f906b4776aa0', 'fe106ab76662'])
 
+EDITORIAL_EXCLUSIONS.update(['07fd51303323', '2c4fed5fbf89', '308bb00f5ce0', '314f369eaaac', '3b57f82c45be', '4342f28d058c', '4706ff1c5ead', '4e981e6e9fab', '5087dba26c90', '542bfa52e470', '5f86a9dc4bfe', '7fc91f27b5ea', '8085764152f1', '87351c4a9503', '8f2564af9c55', '9d8f6736f316', 'cf81cfd946f0', 'e288e93c1515', 'eade8a123072', 'f36ee8f242c3', 'fa77e4c1f7fb'])
+
 ENTITY_DEFS={
  'openai':('OpenAI','organization',['openai','chatgpt','gpt-','codex','sora'],'OpenAI develops frontier AI models and products, including the GPT, ChatGPT and Codex families. This page follows its model releases, agent products, partnerships, business moves, evaluations and safety record.'),
  'anthropic':('Anthropic','organization',['anthropic','claude'],'Anthropic develops the Claude model family and related coding and agent products. This page tracks its research, releases, enterprise strategy, evaluations and safety work.'),

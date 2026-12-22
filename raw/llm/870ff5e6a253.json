@@ -1,0 +1,10 @@
+{
+ "id": "870ff5e6a253",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Anthropic's changelog says Opus 5.6 requires data retention by default, both directly and through cloud providers. The Claude API returns an error to zero-data-retention customers who are not eligible for that model unless retention is enabled. This is the vendor's rule for Opus 5.6, not a statement that all Claude models have the same terms.",
+ "highlights": [
+  "Customers with zero data retention should check eligibility before switching to Opus 5.6."
+ ],
+ "supplemental_reading": true
+}
