@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-23",
+ "date": "2026-12-23",
+ "status": "provisional",
+ "reserve": "0645792b9f10",
+ "picks": [
+  {
+   "id": "3da086cfd90e",
+   "front": "Governance",
+   "source": "OpenAI",
+   "why": "The approval requirement covers internal inference research."
+  },
+  {
+   "id": "d7954c947891",
+   "front": "Climate",
+   "source": "Yale Climate Connections",
+   "why": "The study models a range, not a forecast."
+  },
+  {
+   "id": "a09e3a962171",
+   "front": "Privacy",
+   "source": "OpenRouter",
+   "why": "Providers can qualify through different kinds of review."
+  },
+  {
+   "id": "9b94f81fb9c0",
+   "front": "Models",
+   "source": "Google DeepMind",
+   "why": "Google describes how it tests Gemini internally."
+  },
+  {
+   "id": "fd195479211f",
+   "front": "Assistants",
+   "source": "TechCrunch",
+   "why": "The web service and the pendant use different pricing."
+  }
+ ]
+}

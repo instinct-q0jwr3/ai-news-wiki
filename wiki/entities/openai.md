@@ -1,6 +1,6 @@
 # OpenAI
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-22 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-23 · confidence: medium_
 
 `entity` `openai` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ OpenAI develops frontier AI models and products, including the GPT, ChatGPT and 
 
 ## Timeline
 
+- **2026-12-23** - OpenAI says every internal research job involving inference must be covered by an approved safety case before it can run. The company says its Control Room system enforces the requirement. The announcement describes an internal approval process, without… ([OpenAI requires approved safety cases for inference research jobs](../summaries/3da086cfd90e.md) · [OpenAI](../entities/openai.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))
 - **2026-12-22** - Andon Labs released Vending-Bench 3, which tests pairs of AI agents running a simulated vending machine business over one year. The benchmark scores the final value of the simulated business and reports averages across six runs. The scores describe its… ([Andon Labs publishes a team-based vending business benchmark](../summaries/e096a73cb063.md) · [OpenAI](../entities/openai.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md))
 - **2026-12-21** - OpenAI announced Voyager, a program that gives participating companies and research organizations early access to models and capabilities still in development. It names GPT-Ada as the first model available through the program and presents examples from its… ([OpenAI announces Voyager early-access program for GPT-Ada](../summaries/c2ad4a1cac61.md) · [OpenAI](../entities/openai.md))
 - **2026-12-21** - Bloomberg reports that several technology companies have posted jobs for energy traders, contract negotiators and engineers as they look for power for data centers. The report names firms including Amazon, Microsoft, Nvidia and OpenAI. The listings show… ([Bloomberg reports tech firms are hiring energy specialists for data centers](../summaries/28d3df646457.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Microsoft](../entities/microsoft.md) · [Amazon](../entities/amazon.md) · [NVIDIA](../entities/nvidia.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md)) 🔒

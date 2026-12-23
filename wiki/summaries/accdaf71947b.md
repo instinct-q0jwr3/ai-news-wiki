@@ -1,6 +1,6 @@
 # Reuters reports a proposal to change who appoints the Copyright Office director
 
-_type: news-summary · created: 2026-12-11 · updated: 2026-12-22 · confidence: high_
+_type: news-summary · created: 2026-12-11 · updated: 2026-12-23 · confidence: high_
 
 `techmeme` `ai-policy-regulation`
 

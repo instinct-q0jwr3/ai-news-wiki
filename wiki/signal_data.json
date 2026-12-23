@@ -4642,9 +4642,65 @@
    }
   ],
   "reserve": "b84c1d519628",
-  "status": "provisional",
+  "status": "final",
   "thin": 1,
   "total": 22,
+  "unreadable": 0
+ },
+ "2026-12-23": {
+  "ok": 6,
+  "paywall": 1,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Governance",
+    "id": "3da086cfd90e",
+    "minutes": 12,
+    "source": "OpenAI",
+    "title": "OpenAI requires approved safety cases for inference research jobs",
+    "why": "The approval requirement covers internal inference research."
+   },
+   {
+    "cat": "ok",
+    "front": "Climate",
+    "id": "d7954c947891",
+    "minutes": 11,
+    "source": "Yale Climate Connections",
+    "title": "A climate study models divergent emissions effects from AI",
+    "why": "The study models a range, not a forecast."
+   },
+   {
+    "cat": "ok",
+    "front": "Privacy",
+    "id": "a09e3a962171",
+    "minutes": 3,
+    "source": "OpenRouter",
+    "title": "OpenRouter introduces Verified ZDR for eligible endpoints",
+    "why": "Providers can qualify through different kinds of review."
+   },
+   {
+    "cat": "ok",
+    "front": "Models",
+    "id": "9b94f81fb9c0",
+    "minutes": 8,
+    "source": "Google DeepMind",
+    "title": "Google describes how it tests and post-trains Gemini",
+    "why": "Google describes how it tests Gemini internally."
+   },
+   {
+    "cat": "ok",
+    "front": "Assistants",
+    "id": "fd195479211f",
+    "minutes": 4,
+    "source": "TechCrunch",
+    "title": "Friend pivots from AI pendant toward a paid assistant",
+    "why": "The web service and the pendant use different pricing."
+   }
+  ],
+  "reserve": "0645792b9f10",
+  "status": "provisional",
+  "thin": 0,
+  "total": 7,
   "unreadable": 0
  }
 }

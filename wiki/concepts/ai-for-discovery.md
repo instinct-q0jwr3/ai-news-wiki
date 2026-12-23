@@ -1,6 +1,6 @@
 # Concept: Ai For Discovery
 
-_type: concept · created: 2026-12-22 · updated: 2026-12-22 · confidence: medium_
+_type: concept · created: 2026-12-23 · updated: 2026-12-23 · confidence: medium_
 
 `concept` `ai-for-discovery`
 

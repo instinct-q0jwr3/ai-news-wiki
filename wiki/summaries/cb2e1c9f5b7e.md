@@ -1,6 +1,6 @@
 # Platformer tests Skydive’s accessibility gains and privacy trade-offs
 
-_type: news-summary · created: 2026-12-16 · updated: 2026-12-22 · confidence: high_
+_type: news-summary · created: 2026-12-16 · updated: 2026-12-23 · confidence: high_
 
 `techmeme` `openai` `agentic-systems` `compute-buildout`
 

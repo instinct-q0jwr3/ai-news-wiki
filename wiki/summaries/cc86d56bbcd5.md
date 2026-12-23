@@ -1,6 +1,6 @@
 # Parliamentary speeches likely written with AI, analysis finds
 
-_type: news-summary · created: 2026-12-09 · updated: 2026-12-22 · confidence: high_
+_type: news-summary · created: 2026-12-09 · updated: 2026-12-23 · confidence: high_
 
 `hacker-news`
 

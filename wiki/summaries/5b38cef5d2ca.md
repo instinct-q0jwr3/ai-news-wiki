@@ -1,6 +1,6 @@
 # Type inference and narrowing with reverse arrows
 
-_type: news-summary · created: 2026-11-19 · updated: 2026-12-22 · confidence: high_
+_type: news-summary · created: 2026-11-19 · updated: 2026-12-23 · confidence: high_
 
 `lobsters`
 

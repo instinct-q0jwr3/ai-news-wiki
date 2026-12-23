@@ -1,6 +1,6 @@
 # Google Gemini
 
-_type: product · created: 2026-09-19 · updated: 2026-12-22 · confidence: medium_
+_type: product · created: 2026-09-19 · updated: 2026-12-23 · confidence: medium_
 
 `entity` `gemini` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Google's Gemini family spans the consumer app, the API, and a growing set of age
 
 ## Timeline
 
+- **2026-12-23** - Google DeepMind VP Melvin Johnson says the Gemini team rebuilt its coding data, post-training and evaluations after identifying gaps in agentic coding. He describes daily blind tests and feedback from internal use. The interview is an account of Google’s… ([Google describes how it tests and post-trains Gemini](../summaries/9b94f81fb9c0.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))
 - **2026-12-18** - The Guardian reports that interpretability researcher Neel Nanda is leaving Google DeepMind for METR. He argues that AI development is moving faster than researchers can build ways to understand or monitor models. The warning is his assessment, not… ([Interpretability researcher Neel Nanda leaves Google DeepMind for METR](../summaries/e0910f540a33.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [External AI evaluation](../concepts/external-evaluation.md))
 - **2026-12-18** - Google is rolling out Gemini Helium in the Gemini API, AI Studio, Antigravity and the Gemini app. In Google Search, the company says AI Mode access is for Google AI Pro and Ultra subscribers. The API launch price is $1.50 per million input tokens and $7.50… ([Google releases Gemini Helium for high-volume work](../summaries/b5202ee7acd5.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))
 - **2026-12-17** - Canarics describes losing access to a cloud project after a suspected Gemini terms violation. It recounts the effect on its own services and the difficulty of getting a review. This is one company’s account and does not establish the frequency of… ([Canarics describes a Google Cloud suspension and a slow appeal](../summaries/0d413a9482f2.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))

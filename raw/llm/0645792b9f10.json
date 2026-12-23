@@ -1,0 +1,10 @@
+{
+ "id": "0645792b9f10",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "An arXiv preprint compares methods for representing taxonomies in hyperbolic space. On its WordNet test, the authors report that at ten parameters per noun the average rank of a true ancestor fell from 1.46 to 1.05. The result concerns that benchmark, not general-purpose model accuracy.",
+ "highlights": [
+  "Lower rank is better on the reported WordNet measure."
+ ],
+ "supplemental_reading": false
+}

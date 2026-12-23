@@ -1,6 +1,6 @@
 # Researchers test scaling laws across pretraining and post-training
 
-_type: news-summary · created: 2026-12-17 · updated: 2026-12-22 · confidence: high_
+_type: news-summary · created: 2026-12-17 · updated: 2026-12-23 · confidence: high_
 
 `tldr-ai` `amazon`
 

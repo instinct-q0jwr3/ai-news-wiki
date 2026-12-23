@@ -1,6 +1,6 @@
 # Singapore robotics company LionsBot raises $84.4 million
 
-_type: news-summary · created: 2026-12-18 · updated: 2026-12-22 · confidence: high_
+_type: news-summary · created: 2026-12-18 · updated: 2026-12-23 · confidence: high_
 
 `techmeme`
 

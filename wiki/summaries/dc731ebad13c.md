@@ -1,6 +1,6 @@
 # OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"
 
-_type: news-summary · created: 2026-12-04 · updated: 2026-12-22 · confidence: high_
+_type: news-summary · created: 2026-12-04 · updated: 2026-12-23 · confidence: high_
 
 `hacker-news` `openai`
 

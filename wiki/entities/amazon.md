@@ -1,6 +1,6 @@
 # Amazon
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-22 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-23 · confidence: medium_
 
 `entity` `amazon` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,7 @@ Amazon operates the largest cloud platform and a growing AI stack, from AWS infr
 
 ## Timeline
 
+- **2026-12-23** - [The Verge](https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement) reports that Superhuman agreed to pay $3 million to $3.5 million to settle a lawsuit over Grammarly’s Expert Review feature, which used… ([Superhuman agrees to settle the Grammarly Expert Review lawsuit](../summaries/bbad6e0daaad.md) · [Amazon](../entities/amazon.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md)) 🔒
 - **2026-12-21** - Amazon says Instinct users in the United States can receive Amazon product recommendations through iMessage or RCS. The announcement says no account link is needed to browse and that checkout takes place in Amazon's app or website. The Aisle reports that… ([Amazon and Instinct announce US shopping recommendations over text](../summaries/3f561d033b3a.md) · [Amazon](../entities/amazon.md) · [Agentic systems](../concepts/agentic-systems.md)) ⚠
 - **2026-12-21** - Bloomberg reports that several technology companies have posted jobs for energy traders, contract negotiators and engineers as they look for power for data centers. The report names firms including Amazon, Microsoft, Nvidia and OpenAI. The listings show… ([Bloomberg reports tech firms are hiring energy specialists for data centers](../summaries/28d3df646457.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Microsoft](../entities/microsoft.md) · [Amazon](../entities/amazon.md) · [NVIDIA](../entities/nvidia.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md)) 🔒
 - **2026-12-20** - A legal scholar writing in The Conversation explains why four US state attorneys general asked a federal court to apply strict liability for harms allegedly caused by advanced AI products. The analysis distinguishes liability without proving negligence… ([The Conversation explains strict liability in a US states' AI lawsuit](../summaries/b97e51269b95.md) · [Amazon](../entities/amazon.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))

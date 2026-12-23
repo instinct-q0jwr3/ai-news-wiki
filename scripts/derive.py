@@ -86,6 +86,11 @@ EDITORIAL_EXCLUSIONS.update(['0abb56efd039', '11d425c93bd9', '226bf4d5025c', '22
 
 EDITORIAL_EXCLUSIONS.update(['07fd51303323', '2c4fed5fbf89', '308bb00f5ce0', '314f369eaaac', '3b57f82c45be', '4342f28d058c', '4706ff1c5ead', '4e981e6e9fab', '5087dba26c90', '542bfa52e470', '5f86a9dc4bfe', '7fc91f27b5ea', '8085764152f1', '87351c4a9503', '8f2564af9c55', '9d8f6736f316', 'cf81cfd946f0', 'e288e93c1515', 'eade8a123072', 'f36ee8f242c3', 'fa77e4c1f7fb'])
 
+EDITORIAL_EXCLUSIONS.update(['457267244614', '5a49f33eb03b', '5d84907eee40', '6a01c37a587a', '9f8d87eacbbe', 'a3d73d5a6575', 'a9b3e4fb3d69', 'b3846079969a', 'b72168d17045', 'bb8653672cde', 'bc9db8e3bec1', 'be7bed23180c', 'beb778465fd4', 'de4cb47687ef', 'e64956dd9171', 'ea2f24a571d8', 'ea5c8a292537', 'f1b6ab423d65'])
+
+# This alternate receipt already redirects to the reviewed canonical story.
+EDITORIAL_EXCLUSIONS.add('9b9df912be57')
+
 ENTITY_DEFS={
  'openai':('OpenAI','organization',['openai','chatgpt','gpt-','codex','sora'],'OpenAI develops frontier AI models and products, including the GPT, ChatGPT and Codex families. This page follows its model releases, agent products, partnerships, business moves, evaluations and safety record.'),
  'anthropic':('Anthropic','organization',['anthropic','claude'],'Anthropic develops the Claude model family and related coding and agent products. This page tracks its research, releases, enterprise strategy, evaluations and safety work.'),
