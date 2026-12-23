@@ -1,0 +1,10 @@
+{
+ "id": "a288fb2bc708",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "CompileCAD reviewed the beta and examined a sample STEP export. It distinguishes exported solid geometry from the editable feature history in a traditional CAD workflow, and says the sample does not settle whether assembly structure is preserved. This is a review of particular examples, not a validation of generated parts for manufacturing.",
+ "highlights": [
+  "A sample export does not establish behavior for every assembly."
+ ],
+ "supplemental_reading": false
+}

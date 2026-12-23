@@ -1,0 +1,10 @@
+{
+ "id": "6d1fa9014f2c",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Vercel announced a beta for asynchronous text generation batches in AI Gateway. It forwards jobs to providers’ native batch APIs at their batch prices and says Vercel does not store prompts or responses. The claim is about Vercel’s handling, not a blanket guarantee about each provider’s retention terms.",
+ "highlights": [
+  "The feature is in beta and uses providers’ own batch APIs."
+ ],
+ "supplemental_reading": false
+}

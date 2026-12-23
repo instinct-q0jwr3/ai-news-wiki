@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This evening: Claude project messaging, Devin on iPhone and iPad, a closer look at Claude 3D Builds, cheaper background inference, batch processing and open-source AI outreach in Washington.",
   "At midday: how the best laptop-sized open models compare, shorter planning cycles for Claude Code, and AI guidance for people representing themselves in employment tribunals.",
   "This morning: Cloudflare’s wording change, Bloom design specifications, a Wikipedia compression result, infrastructure spending and reported chip constraints in China.",
   "Overnight: OpenAI’s internal research rule, OpenRouter’s retention checks, Gemini’s internal tests, climate scenarios, Friend’s new offer, WordNet research and the Grammarly agreement."
@@ -77,6 +78,33 @@
    "intro": "The employment tribunal guidance for England and Wales asks people representing themselves to verify what AI helps them submit.",
    "stories": [
     "3475e3c5ab83"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Project messaging, mobile access and 3D exports",
+   "intro": "Claude adds messaging with permission, Devin moves session management to iPhone and iPad, and CompileCAD checks a sample export.",
+   "stories": [
+    "29556e8ea409",
+    "051bd97cf125",
+    "a288fb2bc708"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Inference prices and batch processing",
+   "intro": "Fireworks makes Flex and Spot generally available, and Vercel adds a batch beta.",
+   "stories": [
+    "a2f4221c48fb",
+    "6d1fa9014f2c"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Open-source AI outreach",
+   "intro": "Semafor reports early efforts to brief lawmakers and coordinate around US AI legislation.",
+   "stories": [
+    "13ffffa72356"
    ],
    "concepts": []
   }
