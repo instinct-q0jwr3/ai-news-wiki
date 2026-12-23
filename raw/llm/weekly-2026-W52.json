@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This morning: Cloudflare’s wording change, Bloom design specifications, a Wikipedia compression result, infrastructure spending and reported chip constraints in China.",
   "Overnight: OpenAI’s internal research rule, OpenRouter’s retention checks, Gemini’s internal tests, climate scenarios, Friend’s new offer, WordNet research and the Grammarly agreement.",
   "This evening: Mistral’s science team, Opus data retention, a protected inference option, the Arc shutdown, robotics research and model costs.",
   "At midday: Martel research on persistent 3D scenes, a check on AI writing detection, proposed and reported deals, and updates on payment disputes and chip policy.",
@@ -235,6 +236,32 @@
    "stories": [
     "fd195479211f",
     "bbad6e0daaad"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday morning: Cloudflare’s AI wording",
+   "intro": "Two archived versions show a change in wording, not proof of a change in training practice.",
+   "stories": [
+    "2652b17e32c5"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday morning: Design and compression",
+   "intro": "Bloom is an early design-language proposal. A public leaderboard lists the size reported for Tufazip v2 on a Wikipedia corpus.",
+   "stories": [
+    "68f36a5b462b",
+    "727eb8de7139"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday morning: Infrastructure spending and chip access",
+   "intro": "J.P. Morgan tracks spending and margins. Bloomberg reports pressure on Chinese developers as US restrictions limit access to Nvidia’s top chips.",
+   "stories": [
+    "d54df141403a",
+    "82a3554bd607"
    ],
    "concepts": []
   }

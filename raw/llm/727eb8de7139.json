@@ -1,0 +1,10 @@
+{
+ "id": "727eb8de7139",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The Large Text Compression Benchmark lists Tufazip v2 at 105,388,353 bytes for a one-billion-byte Wikipedia corpus, including its smaller model and decoder allowance. Tufa Labs describes using a Transformer as the sole predictor. This is a result on one corpus and does not establish the same compression ratio for other files. ([benchmark table](https://www.mattmahoney.net/dc/text.html)).",
+ "highlights": [
+  "The benchmark confirms the size; the project’s stated rank was at submission."
+ ],
+ "supplemental_reading": false
+}
