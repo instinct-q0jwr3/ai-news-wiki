@@ -1,0 +1,10 @@
+{
+ "id": "9803f28289be",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The Nocklayer project uses integer operations to test reproducibility across a set of Transformer operations. The author reports checking agreement between implementations and says the project has only been tested on Ubuntu and macOS. It is a prototype, not evidence that whole training runs reproduce across all hardware.",
+ "highlights": [
+  "The author reports tests on Ubuntu and macOS only."
+ ],
+ "supplemental_reading": false
+}

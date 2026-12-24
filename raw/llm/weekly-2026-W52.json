@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This morning: browser-based SQLite editing, tracking intent in generated code, a GPU reproducibility prototype and Forbes’s Oracle-linked wealth estimate.",
   "Overnight: a planned chip fund commitment, automated screening for research integrity, a Hacker News sentiment dashboard and an essay on possible public backlash.",
   "This evening: Claude project messaging, Devin on iPhone and iPad, a closer look at Claude 3D Builds, cheaper background inference, batch processing and open-source AI outreach in Washington.",
   "At midday: how the best laptop-sized open models compare, shorter planning cycles for Claude Code, and AI guidance for people representing themselves in employment tribunals.",
@@ -327,6 +328,24 @@
    "stories": [
     "4cdaea38ca5b",
     "825eff8cdc88"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Thursday morning: Local editing and code review",
+   "intro": "Datasette Edit separates local work from optional AI assistance. A developer essay proposes recording intent alongside generated code.",
+   "stories": [
+    "8549e550dc1a",
+    "4ad4c967eb85"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Thursday morning: GPU reproducibility and investor concerns",
+   "intro": "Nocklayer tries integer arithmetic, while Forbes reports investor concern about Oracle’s AI spending.",
+   "stories": [
+    "9803f28289be",
+    "a106ea07bf97"
    ],
    "concepts": []
   }

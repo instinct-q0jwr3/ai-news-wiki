@@ -1,0 +1,10 @@
+{
+ "id": "4ad4c967eb85",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A developer describes recording the intended behavior of a change in a comment and marking which code it applies to. The aim is to give reviewers a way to compare an AI-generated implementation with what its author meant to build. The essay presents an approach tried in personal projects, not a measured improvement.",
+ "highlights": [
+  "The proposal records both the rationale and the code it applies to."
+ ],
+ "supplemental_reading": false
+}

@@ -1,0 +1,10 @@
+{
+ "id": "8549e550dc1a",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Simon Willison describes Datasette Edit, a browser tool that can create, modify and clean SQLite files locally. AI assistance is optional and uses a separate Datasette Agent backend with an existing OpenRouter account. The local editing workflow and the optional AI workflow have different data paths. ([Datasette Edit](https://edit.datasette.io/)).",
+ "highlights": [
+  "Local editing does not require turning on AI features."
+ ],
+ "supplemental_reading": false
+}

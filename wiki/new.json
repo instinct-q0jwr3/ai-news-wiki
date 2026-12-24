@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-24T00:09:25+00:00",
+ "generated_at": "2026-12-24T06:10:08+00:00",
  "stories": [
   {
-   "id": "4cdaea38ca5b",
-   "title": "An independent dashboard tracks Hacker News sentiment on AI labs and models",
+   "id": "9803f28289be",
+   "title": "Nocklayer experiments with deterministic integer arithmetic for GPU workloads",
    "source": "Hacker News",
-   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
+   "url": "https://github.com/dj-haley/nocklayer"
   },
   {
-   "id": "825eff8cdc88",
-   "title": "An essay predicts a public backlash over AI’s immediate effects",
-   "source": "Hacker News",
-   "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/"
-  },
-  {
-   "id": "46d900952643",
-   "title": "A study flags cancer research papers for further integrity review",
-   "source": "Hacker News",
-   "url": "https://www.sciencedaily.com/releases/2026/07/260714225538.htm"
-  },
-  {
-   "id": "e7782bd51638",
-   "title": "SK Hynix plans a $10 billion commitment to an AI and chip fund",
+   "id": "a106ea07bf97",
+   "title": "Forbes estimates a fall in Larry Ellison’s net worth as Oracle shares slide",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund"
+   "url": "http://www.forbes.com/sites/aliciapark/2026/12/23/how-larry-ellison-lost-86-billion-in-2026/"
+  },
+  {
+   "id": "8549e550dc1a",
+   "title": "Datasette Edit lets users work with SQLite files in the browser",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+  },
+  {
+   "id": "4ad4c967eb85",
+   "title": "An essay proposes recording the intent behind AI-generated code",
+   "source": "Lobsters",
+   "url": "https://dlants.me/intents.html"
   }
  ]
 }
