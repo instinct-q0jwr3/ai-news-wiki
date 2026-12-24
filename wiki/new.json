@@ -1,35 +1,59 @@
 {
- "generated_at": "2026-12-24T12:11:10+00:00",
+ "generated_at": "2026-12-24T18:12:06+00:00",
  "stories": [
   {
-   "id": "b0bbf253e791",
-   "title": "Jensen Huang sets out Nvidia’s strategy for open AI models",
+   "id": "d64a624e79c2",
+   "title": "Loyal releases a compact version of Muse Glimmer 1.5",
    "source": "Hacker News",
-   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+   "url": "https://loyal.ai/puli1.5"
   },
   {
-   "id": "8e2071dff7f2",
-   "title": "An educator argues that an AI cheating experiment missed what students learn",
+   "id": "06f7ea69f363",
+   "title": "Court filing quotes Meta employees discussing risks to publishers",
    "source": "Hacker News",
-   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/"
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
   },
   {
-   "id": "094e5c6801e1",
-   "title": "David Jordan describes formalizing quantum topology in Lean",
-   "source": "Techmeme",
-   "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+   "id": "ce3b92722aa3",
+   "title": "Astronomers warn about the effects of proposed orbital AI data centers",
+   "source": "Hacker News",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers"
   },
   {
-   "id": "36305d31ac0d",
-   "title": "Pangram retrains its AI text detector for version 4.2",
-   "source": "Techmeme",
-   "url": "https://www.pangram.com/research/model-card/pangram-4-2"
+   "id": "33a7e19937ed",
+   "title": "A voluntary developer survey asks about returning to a pre-LLM world",
+   "source": "Hacker News",
+   "url": "https://cassidoo.co/post/pre-llm-world-survey/"
   },
   {
-   "id": "cdcbdcaedb9f",
-   "title": "Bloomberg reports OpenAI plans to resume internal EIM-1 use under tighter controls",
-   "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls"
+   "id": "671b5956b52f",
+   "title": "Google publishes 3D human modeling tools in its GNM project",
+   "source": "TLDR AI",
+   "url": "https://github.com/google/GNM"
+  },
+  {
+   "id": "7954813e6eab",
+   "title": "OpenAI documents sound generation in ChatGPT and Codex",
+   "source": "TLDR AI",
+   "url": "https://deploymentsafety.openai.com/sound"
+  },
+  {
+   "id": "9ae32099b65d",
+   "title": "OpenAI previews an editable animation workflow with GPT-Ada",
+   "source": "TLDR AI",
+   "url": "https://openai.com/index/animating-worlds/"
+  },
+  {
+   "id": "08330e9f183a",
+   "title": "Epoch AI compares Rubin’s rated compute gains with benchmark results",
+   "source": "TLDR AI",
+   "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout"
+  },
+  {
+   "id": "a1f436277cf6",
+   "title": "Cohere says it completed its combination with Aleph Alpha",
+   "source": "TLDR AI",
+   "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
   }
  ]
 }

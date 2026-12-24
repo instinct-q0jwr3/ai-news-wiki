@@ -1,0 +1,10 @@
+{
+ "id": "d64a624e79c2",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Loyal says Puli 1.5 packages a 30-billion-parameter model derived from Muse Glimmer 1.5 in a 6.9 GB download for local use. Its own tests show a trade-off: the compressed model scores below the full model on one customer-service benchmark. The download size is not a measure of total runtime memory.",
+ "highlights": [
+  "Loyal reports a 6.9 GB download for the text model."
+ ],
+ "supplemental_reading": false
+}

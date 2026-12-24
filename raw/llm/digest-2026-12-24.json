@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This evening: editable animation and sound, model and chip updates, the Cohere–Aleph Alpha closing, and reporting on publishers, developers and astronomy.",
   "At midday: Nvidia’s open-model strategy, formal proofs in Lean, an educator’s response to an AI cheating experiment, a detector update and tighter oversight for EIM-1.",
   "This morning: browser-based SQLite editing, tracking intent in generated code, a GPU reproducibility prototype and Forbes’s Oracle-linked wealth estimate.",
   "Overnight: a planned chip fund commitment, automated screening for research integrity, a Hacker News sentiment dashboard and an essay on possible public backlash."
@@ -61,6 +62,36 @@
     "094e5c6801e1",
     "36305d31ac0d",
     "8e2071dff7f2"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tools for audio, animation and 3D",
+   "intro": "OpenAI documents text-to-audio and previews editable animation. Google publishes human modeling tools.",
+   "stories": [
+    "7954813e6eab",
+    "9ae32099b65d",
+    "671b5956b52f"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Models, chips and a completed combination",
+   "intro": "Loyal releases a compact model, Epoch AI checks what Rubin’s specifications mean in practice, and Cohere announces the closing of its Aleph Alpha deal.",
+   "stories": [
+    "d64a624e79c2",
+    "08330e9f183a",
+    "a1f436277cf6"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Publishers, developers and the night sky",
+   "intro": "A court filing quotes Meta staff, a voluntary survey asks about large language models, and astronomers discuss proposed satellites.",
+   "stories": [
+    "06f7ea69f363",
+    "33a7e19937ed",
+    "ce3b92722aa3"
    ],
    "concepts": []
   }
