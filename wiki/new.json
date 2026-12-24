@@ -1,29 +1,35 @@
 {
- "generated_at": "2026-12-24T06:10:08+00:00",
+ "generated_at": "2026-12-24T12:11:10+00:00",
  "stories": [
   {
-   "id": "9803f28289be",
-   "title": "Nocklayer experiments with deterministic integer arithmetic for GPU workloads",
+   "id": "b0bbf253e791",
+   "title": "Jensen Huang sets out Nvidia’s strategy for open AI models",
    "source": "Hacker News",
-   "url": "https://github.com/dj-haley/nocklayer"
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
   },
   {
-   "id": "a106ea07bf97",
-   "title": "Forbes estimates a fall in Larry Ellison’s net worth as Oracle shares slide",
+   "id": "8e2071dff7f2",
+   "title": "An educator argues that an AI cheating experiment missed what students learn",
+   "source": "Hacker News",
+   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/"
+  },
+  {
+   "id": "094e5c6801e1",
+   "title": "David Jordan describes formalizing quantum topology in Lean",
    "source": "Techmeme",
-   "url": "http://www.forbes.com/sites/aliciapark/2026/12/23/how-larry-ellison-lost-86-billion-in-2026/"
+   "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
   },
   {
-   "id": "8549e550dc1a",
-   "title": "Datasette Edit lets users work with SQLite files in the browser",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+   "id": "36305d31ac0d",
+   "title": "Pangram retrains its AI text detector for version 4.2",
+   "source": "Techmeme",
+   "url": "https://www.pangram.com/research/model-card/pangram-4-2"
   },
   {
-   "id": "4ad4c967eb85",
-   "title": "An essay proposes recording the intent behind AI-generated code",
-   "source": "Lobsters",
-   "url": "https://dlants.me/intents.html"
+   "id": "cdcbdcaedb9f",
+   "title": "Bloomberg reports OpenAI plans to resume internal EIM-1 use under tighter controls",
+   "source": "Techmeme",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls"
   }
  ]
 }

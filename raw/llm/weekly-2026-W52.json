@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "At midday: Nvidia’s open-model strategy, formal proofs in Lean, an educator’s response to an AI cheating experiment, a detector update and tighter oversight for EIM-1.",
   "This morning: browser-based SQLite editing, tracking intent in generated code, a GPU reproducibility prototype and Forbes’s Oracle-linked wealth estimate.",
   "Overnight: a planned chip fund commitment, automated screening for research integrity, a Hacker News sentiment dashboard and an essay on possible public backlash.",
   "This evening: Claude project messaging, Devin on iPhone and iPad, a closer look at Claude 3D Builds, cheaper background inference, batch processing and open-source AI outreach in Washington.",
@@ -346,6 +347,25 @@
    "stories": [
     "9803f28289be",
     "a106ea07bf97"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Thursday midday: Model strategy and oversight",
+   "intro": "Nvidia wants partners to adapt its base models, while Bloomberg reports that OpenAI plans to resume internal EIM-1 use.",
+   "stories": [
+    "b0bbf253e791",
+    "cdcbdcaedb9f"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Thursday midday: Checking proofs, text and learning",
+   "intro": "A Lean project tests what its formal statements mean, Pangram retrains its detector, and an educator questions what a degree experiment actually measured.",
+   "stories": [
+    "094e5c6801e1",
+    "36305d31ac0d",
+    "8e2071dff7f2"
    ],
    "concepts": []
   }

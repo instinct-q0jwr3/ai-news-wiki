@@ -1,0 +1,10 @@
+{
+ "id": "36305d31ac0d",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Pangram Labs says version 4.2 adds synthetic examples from newer models without changing the detector architecture. Its model card describes the intended input as prose of at least 50 words and says longer passages are more reliable. These are vendor-reported results. An individual flag is not proof of authorship.",
+ "highlights": [
+  "Pangram acknowledges that the detector can make mistakes."
+ ],
+ "supplemental_reading": false
+}
