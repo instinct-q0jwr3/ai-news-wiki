@@ -4698,9 +4698,65 @@
    }
   ],
   "reserve": "0645792b9f10",
-  "status": "provisional",
+  "status": "final",
   "thin": 1,
   "total": 21,
   "unreadable": 1
+ },
+ "2026-12-24": {
+  "ok": 3,
+  "paywall": 1,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Research integrity",
+    "id": "46d900952643",
+    "minutes": 4,
+    "source": "ScienceDaily",
+    "title": "A study flags cancer research papers for further integrity review",
+    "why": "A classifier flag calls for review; it is not a finding of fraud."
+   },
+   {
+    "cat": "ok",
+    "front": "Community",
+    "id": "4cdaea38ca5b",
+    "minutes": 1,
+    "source": "Adrian Krebs",
+    "title": "An independent dashboard tracks Hacker News sentiment on AI labs and models",
+    "why": "The dashboard separates company sentiment from model ratings."
+   },
+   {
+    "cat": "ok",
+    "front": "Developer tools",
+    "id": "051bd97cf125",
+    "minutes": 3,
+    "source": "TechCrunch",
+    "title": "Cognition brings Devin to iPhone and iPad",
+    "why": "The phone manages sessions; the work still runs in the cloud."
+   },
+   {
+    "cat": "ok",
+    "front": "Inference",
+    "id": "a2f4221c48fb",
+    "minutes": 7,
+    "source": "Fireworks",
+    "title": "Fireworks makes Flex and Spot inference generally available",
+    "why": "The cheaper modes differ in speed and capacity."
+   },
+   {
+    "cat": "ok",
+    "front": "Platforms",
+    "id": "6d1fa9014f2c",
+    "minutes": 3,
+    "source": "Vercel",
+    "title": "Vercel adds AI Gateway batch processing in beta",
+    "why": "Batch jobs go to the providers’ own APIs."
+   }
+  ],
+  "reserve": "825eff8cdc88",
+  "status": "provisional",
+  "thin": 0,
+  "total": 4,
+  "unreadable": 0
  }
 }

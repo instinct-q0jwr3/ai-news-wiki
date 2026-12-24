@@ -1,6 +1,6 @@
 # Hugging Face previews Diffusers.js for browser-based media generation
 
-_type: news-summary · created: 2026-12-16 · updated: 2026-12-23 · confidence: high_
+_type: news-summary · created: 2026-12-16 · updated: 2026-12-24 · confidence: high_
 
 `tldr-ai` `hugging-face`
 

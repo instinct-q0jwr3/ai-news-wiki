@@ -1,0 +1,10 @@
+{
+ "id": "4cdaea38ca5b",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Adrian Krebs built a classifier to track positive and negative Hacker News comments about AI companies and their models. The dashboard distinguishes judgments about a model from sentiment about its maker, and marks entries with few ratings. It describes one forum and does not measure public opinion or model quality.",
+ "highlights": [
+  "The dashboard separates opinions about a model from opinions about its maker."
+ ],
+ "supplemental_reading": false
+}

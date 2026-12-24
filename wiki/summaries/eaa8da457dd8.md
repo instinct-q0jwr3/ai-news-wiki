@@ -1,6 +1,6 @@
 # The Economist explores what people might do if paid work shrinks
 
-_type: news-summary · created: 2026-12-17 · updated: 2026-12-23 · confidence: high_
+_type: news-summary · created: 2026-12-17 · updated: 2026-12-24 · confidence: high_
 
 `hacker-news` `labor-displacement`
 

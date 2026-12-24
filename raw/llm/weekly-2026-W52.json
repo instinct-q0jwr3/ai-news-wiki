@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "Overnight: a planned chip fund commitment, automated screening for research integrity, a Hacker News sentiment dashboard and an essay on possible public backlash.",
   "This evening: Claude project messaging, Devin on iPhone and iPad, a closer look at Claude 3D Builds, cheaper background inference, batch processing and open-source AI outreach in Washington.",
   "At midday: how the best laptop-sized open models compare, shorter planning cycles for Claude Code, and AI guidance for people representing themselves in employment tribunals.",
   "This morning: Cloudflare’s wording change, Bloom design specifications, a Wikipedia compression result, infrastructure spending and reported chip constraints in China.",
@@ -308,6 +309,24 @@
    "intro": "Semafor reports early efforts to brief lawmakers and coordinate around US AI legislation.",
    "stories": [
     "13ffffa72356"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Thursday overnight: Chip investment and research integrity",
+   "intro": "SK Hynix plans an external fund commitment. A BMJ study flags articles for review without making individual findings of misconduct.",
+   "stories": [
+    "e7782bd51638",
+    "46d900952643"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Thursday overnight: Forum sentiment and public reaction",
+   "intro": "One dashboard classifies Hacker News comments; a separate essay predicts a wider backlash. Neither is a public opinion survey.",
+   "stories": [
+    "4cdaea38ca5b",
+    "825eff8cdc88"
    ],
    "concepts": []
   }

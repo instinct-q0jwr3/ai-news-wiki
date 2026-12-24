@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-24",
+ "date": "2026-12-24",
+ "status": "provisional",
+ "reserve": "825eff8cdc88",
+ "picks": [
+  {
+   "id": "46d900952643",
+   "front": "Research integrity",
+   "source": "ScienceDaily",
+   "why": "A classifier flag calls for review; it is not a finding of fraud."
+  },
+  {
+   "id": "4cdaea38ca5b",
+   "front": "Community",
+   "source": "Adrian Krebs",
+   "why": "The dashboard separates company sentiment from model ratings."
+  },
+  {
+   "id": "051bd97cf125",
+   "front": "Developer tools",
+   "source": "TechCrunch",
+   "why": "The phone manages sessions; the work still runs in the cloud."
+  },
+  {
+   "id": "a2f4221c48fb",
+   "front": "Inference",
+   "source": "Fireworks",
+   "why": "The cheaper modes differ in speed and capacity."
+  },
+  {
+   "id": "6d1fa9014f2c",
+   "front": "Platforms",
+   "source": "Vercel",
+   "why": "Batch jobs go to the providers’ own APIs."
+  }
+ ]
+}
