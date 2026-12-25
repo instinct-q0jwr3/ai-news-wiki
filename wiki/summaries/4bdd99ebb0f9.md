@@ -1,6 +1,6 @@
 # TechCrunch reports Pi Roam launch and $25 million Earendil seed round
 
-_type: news-summary · created: 2026-12-21 · updated: 2026-12-24 · confidence: high_
+_type: news-summary · created: 2026-12-21 · updated: 2026-12-25 · confidence: high_
 
 `techmeme` `agentic-systems`
 

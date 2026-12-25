@@ -1,6 +1,6 @@
 # Superhuman agrees to settle the Grammarly Expert Review lawsuit
 
-_type: news-summary · created: 2026-12-23 · updated: 2026-12-24 · confidence: high_
+_type: news-summary · created: 2026-12-23 · updated: 2026-12-25 · confidence: high_
 
 `techmeme` `amazon` `ai-policy-regulation`
 

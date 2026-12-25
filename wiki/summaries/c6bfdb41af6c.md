@@ -1,6 +1,6 @@
 # Ask HN: How do you deal with AI anxiety?
 
-_type: news-summary · created: 2026-12-14 · updated: 2026-12-24 · confidence: high_
+_type: news-summary · created: 2026-12-14 · updated: 2026-12-25 · confidence: high_
 
 `hacker-news` `labor-displacement`
 

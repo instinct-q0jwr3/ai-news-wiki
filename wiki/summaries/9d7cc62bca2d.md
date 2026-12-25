@@ -1,6 +1,6 @@
 # Hacktron reports a software supply-chain risk
 
-_type: news-summary · created: 2026-11-02 · updated: 2026-12-24 · confidence: high_
+_type: news-summary · created: 2026-11-02 · updated: 2026-12-25 · confidence: high_
 
 `lobsters` `ai-safety-incidents`
 

@@ -1,6 +1,6 @@
 # Two House bills target open-weight AI with KYC checks and weight-release bans
 
-_type: news-summary · created: 2026-12-10 · updated: 2026-12-24 · confidence: high_
+_type: news-summary · created: 2026-12-10 · updated: 2026-12-25 · confidence: high_
 
 `hacker-news`
 

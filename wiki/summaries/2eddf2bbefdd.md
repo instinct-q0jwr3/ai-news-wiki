@@ -1,6 +1,6 @@
 # Ian Barber argues model and hardware design still shape one another
 
-_type: news-summary · created: 2026-12-16 · updated: 2026-12-24 · confidence: high_
+_type: news-summary · created: 2026-12-16 · updated: 2026-12-25 · confidence: high_
 
 `tldr-ai`
 

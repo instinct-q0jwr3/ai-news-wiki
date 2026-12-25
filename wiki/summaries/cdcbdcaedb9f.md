@@ -1,6 +1,6 @@
 # Bloomberg reports OpenAI plans to resume internal EIM-1 use under tighter controls
 
-_type: news-summary · created: 2026-12-24 · updated: 2026-12-24 · confidence: high_
+_type: news-summary · created: 2026-12-24 · updated: 2026-12-25 · confidence: high_
 
 `techmeme` `openai` `agentic-systems` `ai-policy-regulation`
 

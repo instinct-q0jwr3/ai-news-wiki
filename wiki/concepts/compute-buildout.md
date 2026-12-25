@@ -1,6 +1,6 @@
 # Concept: Compute and the data-center build-out
 
-_type: concept · created: 2026-09-19 · updated: 2026-12-24 · confidence: medium_
+_type: concept · created: 2026-09-19 · updated: 2026-12-25 · confidence: medium_
 
 `concept` `compute-buildout`
 
@@ -31,6 +31,7 @@ The race for compute links chip supply, energy, financing and geopolitics. This 
 
 ## Timeline
 
+- **2026-12-25** - New York Governor Kathy Hochul signed a law extending the state’s pause on development of data centers of 36 megawatts or more by six months after completion of an ongoing environmental review, according to her office. The law also requires covered… ([New York enacts rules for large data centers](../summaries/ab94bfacc024.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md)) 🔒
 - **2026-12-24** - NPR spoke with astronomers about the effect of satellite trails on observations and what could happen if SpaceX’s proposed orbital data centers add many more satellites. The reporting distinguishes problems observers already see from the potential impact… ([Astronomers warn about the effects of proposed orbital AI data centers](../summaries/ce3b92722aa3.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-24** - Epoch AI says Nvidia’s Rubin chips continue the historical trend in rated computing performance and energy efficiency under its chosen metric. The group also notes that benchmarks suggest the practical advantage over the GB300 may be smaller than the… ([Epoch AI compares Rubin’s rated compute gains with benchmark results](../summaries/08330e9f183a.md) · [NVIDIA](../entities/nvidia.md) · [External AI evaluation](../concepts/external-evaluation.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-24** - The Nocklayer project uses integer operations to test reproducibility across a set of Transformer operations. The author reports checking agreement between implementations and says the project has only been tested on Ubuntu and macOS. It is a prototype,… ([Nocklayer experiments with deterministic integer arithmetic for GPU workloads](../summaries/9803f28289be.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
@@ -60,4 +61,3 @@ The race for compute links chip supply, energy, financing and geopolitics. This 
 - **2026-12-14** - Nat Rubio-Licht / The Deep View : OpenAI says Skydive uses a live video feed to inform its actions and is built on top of GPT-6.1 Terra — OpenAI just gave computer use some rocket fuel. — On Monday, the AI lab unveiled Skydive, an… ([OpenAI says Skydive uses a live video feed to inform its actions and is built on top of GPT-6.1 Terra](../summaries/9d7501d3510f.md) · [OpenAI](../entities/openai.md) · [Agentic systems](../concepts/agentic-systems.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-14** - British AI cloud company Nscale explored a merger with data-center partner Ionic Digital (IOND.O) to gain a backdoor stock market listing … ([Nscale explored a merger with data center partner Ionic to gain a backdoor public listing and tap Ionic's $561M cash, but the talks recently ended](../summaries/d943e2e02004.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md)) ⚠
 - **2026-12-14** - The last paradigm was one device and many apps; the new paradigm is one AI and many devices. ([AI Computers](../summaries/f15a65b962d0.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
-- **2026-12-14** - Chinese artificial intelligence firm DeepSeek has upgraded its most advanced model using Nvidia Corp. and Huawei Technologies Co. ([DeepSeek says it trained V4.1-Flash-1214 using unnamed Nvidia chips and Huawei Ascend 950DT GPUs, as the US works to limit China's access to its top AI chips](../summaries/85a602cf8f89.md) · [NVIDIA](../entities/nvidia.md) · [DeepSeek](../entities/deepseek.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md)) 🔒

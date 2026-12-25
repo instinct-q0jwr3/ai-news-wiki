@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-25",
+ "date": "2026-12-25",
+ "status": "provisional",
+ "reserve": "33a7e19937ed",
+ "picks": [
+  {
+   "id": "a1f436277cf6",
+   "front": "Business",
+   "source": "Cohere",
+   "why": "Cohere says the combination is complete after regulatory approvals."
+  },
+  {
+   "id": "9ae32099b65d",
+   "front": "Creative tools",
+   "source": "OpenAI",
+   "why": "The animation can be edited scene by scene; access remains limited."
+  },
+  {
+   "id": "671b5956b52f",
+   "front": "3D modeling",
+   "source": "Google GNM",
+   "why": "The head model is available; the full-body model is a preview."
+  },
+  {
+   "id": "d64a624e79c2",
+   "front": "Local models",
+   "source": "Loyal",
+   "why": "The text-model download is 6.9 GB; that is not its runtime memory."
+  },
+  {
+   "id": "08330e9f183a",
+   "front": "Hardware",
+   "source": "Epoch AI",
+   "why": "Rated throughput does not necessarily carry over to actual workloads."
+  }
+ ]
+}
