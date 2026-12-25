@@ -1,0 +1,10 @@
+{
+ "id": "04e28e51a79d",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Tencent’s repository says Hy4.1 flash takes text and image inputs and produces text. It lists 220 billion total parameters, 12 billion active per token and a context window of up to one million tokens. These are published specifications, not independent measurements of speed or quality.",
+ "highlights": [
+  "The repository lists the Tencent Hy License."
+ ],
+ "supplemental_reading": false
+}

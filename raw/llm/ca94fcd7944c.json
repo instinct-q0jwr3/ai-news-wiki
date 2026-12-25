@@ -1,0 +1,10 @@
+{
+ "id": "ca94fcd7944c",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Perplexity says it reorganized data fetching and reduced rendering work in its web app. It reports that median session loading during in-app navigation fell from 860 ms to 545 ms. The figures come from the company’s own measurement and refer to web session loading, not model response speed.",
+ "highlights": [
+  "The reported timings concern session loading."
+ ],
+ "supplemental_reading": true
+}

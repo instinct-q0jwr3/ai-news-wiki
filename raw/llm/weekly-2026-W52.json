@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This evening: compact and multimodal models, a cooperative for AI access, faster Perplexity sessions and two software experiments.",
   "At midday: a Datasette plugin release walkthrough, Plaud’s reported Series A and Pope Leo XIV’s Christmas remarks on AI.",
   "Overnight: New York tightens its rules for large data centers, and The Atlantic reports on the debate over delegating decisions to AI.",
   "This evening: editable animation and sound, model and chip updates, the Cohere–Aleph Alpha closing, and reporting on publishers, developers and astronomy.",
@@ -425,6 +426,27 @@
    "intro": "Pope Leo XIV addressed the role of technology in his Christmas homily.",
    "stories": [
     "a06b5174ee67"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday evening: Model releases and access",
+   "intro": "Loyal, Fermion and Tencent describe new models, and Inference Cooperative documents its member-governed service.",
+   "stories": [
+    "8619e810b5df",
+    "acb165b963e1",
+    "04e28e51a79d",
+    "95bc97f735ce"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday evening: A faster web app and two experiments",
+   "intro": "Perplexity reports quicker session loading. Two independent projects explore shared mobile code and generated graphics for different platforms.",
+   "stories": [
+    "ca94fcd7944c",
+    "f39236e4b62b",
+    "175b1fd837b6"
    ],
    "concepts": []
   }

@@ -1,0 +1,10 @@
+{
+ "id": "f39236e4b62b",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The Swift Native repository demonstrates a shared Swift codebase that renders native views on iOS and Android. The author shows hot reload that keeps app state in the demo. The project is a proof of concept, not a claim of production readiness.",
+ "highlights": [
+  "The project is labeled a proof of concept."
+ ],
+ "supplemental_reading": false
+}
