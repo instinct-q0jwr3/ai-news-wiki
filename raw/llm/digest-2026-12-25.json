@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "At midday: a Datasette plugin release walkthrough, Plaud’s reported Series A and Pope Leo XIV’s Christmas remarks on AI.",
   "Overnight: New York tightens its rules for large data centers, and The Atlantic reports on the debate over delegating decisions to AI."
  ],
  "sections": [
@@ -13,6 +14,23 @@
    "stories": [
     "ab94bfacc024",
     "5c2178fbc00e"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Software and funding",
+   "intro": "Simon Willison walks through a plugin release, and Inc. reports Plaud’s Series A.",
+   "stories": [
+    "873e7f63b277",
+    "cfd034bcabe8"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "AI and human dignity",
+   "intro": "Pope Leo XIV addressed the role of technology in his Christmas homily.",
+   "stories": [
+    "a06b5174ee67"
    ],
    "concepts": []
   }

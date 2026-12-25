@@ -1,0 +1,10 @@
+{
+ "id": "873e7f63b277",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Simon Willison describes how he built and released datasette-sparklines, a plugin that turns JSON arrays of numbers into small inline charts. His demonstration uses the Datasette plugin template, GitHub Actions and some help from Claude Code. He says the plugin is available on PyPI and can be tried in Datasette Lite.",
+ "highlights": [
+  "The demonstration follows one plugin from setup to release."
+ ],
+ "supplemental_reading": false
+}
