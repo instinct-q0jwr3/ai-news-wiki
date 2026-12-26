@@ -1,6 +1,6 @@
 # Kioxia agrees to buy Toshiba's SSD manufacturing business in the Philippines
 
-_type: news-summary · created: 2026-12-20 · updated: 2026-12-25 · confidence: high_
+_type: news-summary · created: 2026-12-20 · updated: 2026-12-26 · confidence: high_
 
 `techmeme`
 

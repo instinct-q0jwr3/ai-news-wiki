@@ -1,7 +1,7 @@
 <!-- en-sha: 6b456d3be0 -->
 # Usuarios informan de integraciones inesperadas con agentes en Postman
 
-_type: news-summary · created: 2026-11-03 · updated: 2026-12-25 · confidence: high_
+_type: news-summary · created: 2026-11-03 · updated: 2026-12-26 · confidence: high_
 
 `hacker-news` `agentic-systems`
 

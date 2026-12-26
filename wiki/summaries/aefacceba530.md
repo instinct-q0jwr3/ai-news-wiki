@@ -1,6 +1,6 @@
 # NVIDIA Nemotron 4
 
-_type: news-summary · created: 2026-12-02 · updated: 2026-12-25 · confidence: high_
+_type: news-summary · created: 2026-12-02 · updated: 2026-12-26 · confidence: high_
 
 `tldr-ai` `nvidia`
 

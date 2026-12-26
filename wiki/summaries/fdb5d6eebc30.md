@@ -1,6 +1,6 @@
 # NVIDIA loses roughly $2.9 trillion in market value from its October peak
 
-_type: news-summary · created: 2026-12-16 · updated: 2026-12-25 · confidence: high_
+_type: news-summary · created: 2026-12-16 · updated: 2026-12-26 · confidence: high_
 
 `techmeme` `nvidia`
 

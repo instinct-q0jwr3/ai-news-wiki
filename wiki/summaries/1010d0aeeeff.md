@@ -1,6 +1,6 @@
 # Zurich-based LatentWorlds, whose platform helps physical AI companies collect, annotate, store, and query training data, raised a $31M seed led by Northzone
 
-_type: news-summary · created: 2026-12-14 · updated: 2026-12-25 · confidence: high_
+_type: news-summary · created: 2026-12-14 · updated: 2026-12-26 · confidence: high_
 
 `techmeme`
 

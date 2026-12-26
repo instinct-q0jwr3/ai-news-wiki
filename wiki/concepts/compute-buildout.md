@@ -1,6 +1,6 @@
 # Concept: Compute and the data-center build-out
 
-_type: concept · created: 2026-09-19 · updated: 2026-12-25 · confidence: medium_
+_type: concept · created: 2026-09-19 · updated: 2026-12-26 · confidence: medium_
 
 `concept` `compute-buildout`
 
@@ -27,10 +27,11 @@ The race for compute links chip supply, energy, financing and geopolitics. This 
 
 ## Related entities
 
-[Anthropic](../entities/anthropic.md) · [OpenAI](../entities/openai.md) · [Amazon](../entities/amazon.md) · [Google](../entities/google.md) · [NVIDIA](../entities/nvidia.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md) · [Microsoft](../entities/microsoft.md)
+[Anthropic](../entities/anthropic.md) · [OpenAI](../entities/openai.md) · [Google](../entities/google.md) · [Amazon](../entities/amazon.md) · [NVIDIA](../entities/nvidia.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md) · [Microsoft](../entities/microsoft.md)
 
 ## Timeline
 
+- **2026-12-26** - Google’s developer blog describes an internal supply-chain platform for data center equipment, built on the company’s Agent Development Kit, Gemini 4 Hydrogen, BigQuery, Spanner and the Model Context Protocol. The post says the platform spans more than 100… ([Google details the agent platform behind its data center supply chain](../summaries/39089a3a9981.md) · [Google](../entities/google.md) · [Agentic systems](../concepts/agentic-systems.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-25** - New York Governor Kathy Hochul signed a law extending the state’s pause on development of data centers of 36 megawatts or more by six months after completion of an ongoing environmental review, according to her office. The law also requires covered… ([New York enacts rules for large data centers](../summaries/ab94bfacc024.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md)) 🔒
 - **2026-12-24** - NPR spoke with astronomers about the effect of satellite trails on observations and what could happen if SpaceX’s proposed orbital data centers add many more satellites. The reporting distinguishes problems observers already see from the potential impact… ([Astronomers warn about the effects of proposed orbital AI data centers](../summaries/ce3b92722aa3.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-24** - Epoch AI says Nvidia’s Rubin chips continue the historical trend in rated computing performance and energy efficiency under its chosen metric. The group also notes that benchmarks suggest the practical advantage over the GB300 may be smaller than the… ([Epoch AI compares Rubin’s rated compute gains with benchmark results](../summaries/08330e9f183a.md) · [NVIDIA](../entities/nvidia.md) · [External AI evaluation](../concepts/external-evaluation.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
@@ -60,4 +61,3 @@ The race for compute links chip supply, energy, financing and geopolitics. This 
 - **2026-12-14** - Since personal computers took off nearly 50 years ago, using them has meant learning an array of commands, shortcuts and clicks to get them to do what we want. ([OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS](../summaries/16d09f00b358.md) · [OpenAI](../entities/openai.md) · [Agentic systems](../concepts/agentic-systems.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md)) ⚠
 - **2026-12-14** - Nat Rubio-Licht / The Deep View : OpenAI says Skydive uses a live video feed to inform its actions and is built on top of GPT-6.1 Terra — OpenAI just gave computer use some rocket fuel. — On Monday, the AI lab unveiled Skydive, an… ([OpenAI says Skydive uses a live video feed to inform its actions and is built on top of GPT-6.1 Terra](../summaries/9d7501d3510f.md) · [OpenAI](../entities/openai.md) · [Agentic systems](../concepts/agentic-systems.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-14** - British AI cloud company Nscale explored a merger with data-center partner Ionic Digital (IOND.O) to gain a backdoor stock market listing … ([Nscale explored a merger with data center partner Ionic to gain a backdoor public listing and tap Ionic's $561M cash, but the talks recently ended](../summaries/d943e2e02004.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md)) ⚠
-- **2026-12-14** - The last paradigm was one device and many apps; the new paradigm is one AI and many devices. ([AI Computers](../summaries/f15a65b962d0.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))

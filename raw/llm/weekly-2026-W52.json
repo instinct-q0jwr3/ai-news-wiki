@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "Overnight: Google’s internal supply-chain agents, an essay against zero-sum race framing and a guide to a private AI server.",
   "This evening: compact and multimodal models, a cooperative for AI access, faster Perplexity sessions and two software experiments.",
   "At midday: a Datasette plugin release walkthrough, Plaud’s reported Series A and Pope Leo XIV’s Christmas remarks on AI.",
   "Overnight: New York tightens its rules for large data centers, and The Atlantic reports on the debate over delegating decisions to AI.",
@@ -447,6 +448,23 @@
     "ca94fcd7944c",
     "f39236e4b62b",
     "175b1fd837b6"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday overnight: Supply-chain agents",
+   "intro": "Google describes the internal platform it uses to track long-lead data center equipment.",
+   "stories": [
+    "39089a3a9981"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday overnight: Race arguments and a home server",
+   "intro": "An essay argues against zero-sum race framing, and a builder explains what a private AI server costs.",
+   "stories": [
+    "583a87376349",
+    "1aec9551d0a4"
    ],
    "concepts": []
   }

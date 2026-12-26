@@ -1,6 +1,6 @@
 # The Verge tests Skydive on spreadsheets and calendar tasks
 
-_type: news-summary · created: 2026-12-17 · updated: 2026-12-25 · confidence: high_
+_type: news-summary · created: 2026-12-17 · updated: 2026-12-26 · confidence: high_
 
 `daring-fireball` `openai` `apple`
 

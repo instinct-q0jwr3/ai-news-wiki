@@ -1,0 +1,10 @@
+{
+ "id": "39089a3a9981",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Google’s developer blog describes an internal supply-chain platform for data center equipment, built on the company’s Agent Development Kit, Gemini 4 Hydrogen, BigQuery, Spanner and the Model Context Protocol. The post says the platform spans more than 100 data sources. It reports that the system caught a multi-unit chiller shortfall that planning views had missed, months before a campus build, and that the same governed layer serves operations staff and coding agents inside IDEs, with a two-tier identity check at the entry boundary and SQL validated before it runs. The caught shortfall, the timings and the time saved come from Google’s own engineering blog, with no independent audit.",
+ "highlights": [
+  "The platform is described as spanning more than 100 data sources."
+ ],
+ "supplemental_reading": false
+}

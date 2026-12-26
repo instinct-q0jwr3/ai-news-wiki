@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-26",
+ "date": "2026-12-26",
+ "status": "provisional",
+ "reserve": "f39236e4b62b",
+ "picks": [
+  {
+   "id": "95bc97f735ce",
+   "front": "Access",
+   "source": "Inference Cooperative",
+   "why": "Members pay sliding-scale dues for chat and API access; the documentation covers how they take part in governance."
+  },
+  {
+   "id": "04e28e51a79d",
+   "front": "Model releases",
+   "source": "Tencent",
+   "why": "220 billion total parameters, 12 billion active per token and a context window of up to one million tokens."
+  },
+  {
+   "id": "acb165b963e1",
+   "front": "Model compression",
+   "source": "Fermion Research",
+   "why": "The developer reports 98.8% of the original accuracy across nine benchmarks of its own choosing."
+  },
+  {
+   "id": "8619e810b5df",
+   "front": "Local models",
+   "source": "Loyal AI",
+   "why": "A 6.16 GB download for a first checkpoint; that size is not the runtime memory it needs."
+  },
+  {
+   "id": "873e7f63b277",
+   "front": "Developer tools",
+   "source": "Simon Willison",
+   "why": "A step-by-step walkthrough for building a Datasette plugin, with the commands shown."
+  }
+ ]
+}

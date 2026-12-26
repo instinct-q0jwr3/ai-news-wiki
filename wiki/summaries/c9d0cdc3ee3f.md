@@ -1,6 +1,6 @@
 # SCMP reports Alibaba's AI annualized recurring revenue crossed 30 billion yuan
 
-_type: news-summary · created: 2026-12-19 · updated: 2026-12-25 · confidence: high_
+_type: news-summary · created: 2026-12-19 · updated: 2026-12-26 · confidence: high_
 
 `techmeme` `alibaba`
 

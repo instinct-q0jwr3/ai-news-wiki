@@ -1,6 +1,6 @@
 # Meta launches Muse Video 2 and Muse Image 2
 
-_type: news-summary · created: 2026-12-16 · updated: 2026-12-25 · confidence: high_
+_type: news-summary · created: 2026-12-16 · updated: 2026-12-26 · confidence: high_
 
 `techmeme` `meta` `muse`
 

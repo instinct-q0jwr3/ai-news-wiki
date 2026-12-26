@@ -1,6 +1,6 @@
 # Maryland declares state of emergency as cyber-attacks affect government websites
 
-_type: news-summary · created: 2026-12-14 · updated: 2026-12-25 · confidence: high_
+_type: news-summary · created: 2026-12-14 · updated: 2026-12-26 · confidence: high_
 
 `hacker-news`
 

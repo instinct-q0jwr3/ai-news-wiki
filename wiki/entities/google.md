@@ -1,6 +1,6 @@
 # Google
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-25 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-26 · confidence: medium_
 
 `entity` `google` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Google builds AI across Google DeepMind, Gemini and its consumer and cloud produ
 
 ## Timeline
 
+- **2026-12-26** - Google’s developer blog describes an internal supply-chain platform for data center equipment, built on the company’s Agent Development Kit, Gemini 4 Hydrogen, BigQuery, Spanner and the Model Context Protocol. The post says the platform spans more than 100… ([Google details the agent platform behind its data center supply chain](../summaries/39089a3a9981.md) · [Google](../entities/google.md) · [Agentic systems](../concepts/agentic-systems.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-24** - Google’s GNM repository includes a statistical 3D head model, a preview of a model that combines the body, head and hands, and a head-fitting tool for single-camera input. The repository lists Apache 2.0 for the project and distinguishes the available… ([Google publishes 3D human modeling tools in its GNM project](../summaries/671b5956b52f.md) · [Google](../entities/google.md))
 - **2026-12-23** - Google DeepMind VP Melvin Johnson says the Gemini team rebuilt its coding data, post-training and evaluations after identifying gaps in agentic coding. He describes daily blind tests and feedback from internal use. The interview is an account of Google’s… ([Google describes how it tests and post-trains Gemini](../summaries/9b94f81fb9c0.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))
 - **2026-12-22** - Google launched Android and iOS apps for its Antigravity coding platform. The company says users can follow and guide agents from a phone, with options for remote and paired local work. The initial mobile release excludes the European Economic Area, the UK… ([Google launches Antigravity on Android and iOS in supported regions](../summaries/1c99e1f00d96.md) · [Google](../entities/google.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))

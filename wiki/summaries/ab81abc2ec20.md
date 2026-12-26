@@ -1,6 +1,6 @@
 # Kira announces $35 million in new funding for education software
 
-_type: news-summary · created: 2026-12-21 · updated: 2026-12-25 · confidence: high_
+_type: news-summary · created: 2026-12-21 · updated: 2026-12-26 · confidence: high_
 
 `techmeme` `agentic-systems`
 

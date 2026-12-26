@@ -1,0 +1,10 @@
+{
+ "id": "1aec9551d0a4",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A guide published on 25 December describes a private AI server built around a 32 GB graphics card for about $2,590 before tax in August 2026, and puts the same parts at about $3,223 now, after the card rose by $700 as memory prices climbed. The author runs Qwen4 35B-A3B through Ollama, reports 75 to 89 tokens per second while writing, and advises trying a small model on hardware you already own before spending. Network security comes before the model: SSH without passwords, a Tailscale network, a default-deny firewall and services bound to the local machine. The guide also warns that a model reading a web page can follow instructions hidden in it. Prices, temperatures and speeds are the author’s own measurements and store listings, and it repeats TrendForce and PC Gamer forecasts it does not verify.",
+ "highlights": [
+  "The same parts now cost the author about $3,223, up from $2,591 in August."
+ ],
+ "supplemental_reading": false
+}

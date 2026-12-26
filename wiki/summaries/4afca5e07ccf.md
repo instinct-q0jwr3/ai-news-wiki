@@ -1,6 +1,6 @@
 # Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026
 
-_type: news-summary · created: 2026-12-01 · updated: 2026-12-25 · confidence: high_
+_type: news-summary · created: 2026-12-01 · updated: 2026-12-26 · confidence: high_
 
 `tldr-ai` `anthropic` `google`
 

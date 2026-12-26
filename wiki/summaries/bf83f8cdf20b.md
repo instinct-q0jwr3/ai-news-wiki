@@ -1,6 +1,6 @@
 # Nvidia Kubernetes Engine
 
-_type: news-summary · created: 2026-11-06 · updated: 2026-12-25 · confidence: high_
+_type: news-summary · created: 2026-11-06 · updated: 2026-12-26 · confidence: high_
 
 `hacker-news` `nvidia`
 

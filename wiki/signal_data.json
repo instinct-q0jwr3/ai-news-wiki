@@ -4810,9 +4810,65 @@
    }
   ],
   "reserve": "33a7e19937ed",
-  "status": "provisional",
+  "status": "final",
   "thin": 0,
   "total": 12,
   "unreadable": 3
+ },
+ "2026-12-26": {
+  "ok": 3,
+  "paywall": 0,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Access",
+    "id": "95bc97f735ce",
+    "minutes": 2,
+    "source": "Inference Cooperative",
+    "title": "Inference Cooperative offers member-governed AI access",
+    "why": "Members pay sliding-scale dues for chat and API access; the documentation covers how they take part in governance."
+   },
+   {
+    "cat": "ok",
+    "front": "Model releases",
+    "id": "04e28e51a79d",
+    "minutes": 7,
+    "source": "Tencent",
+    "title": "Tencent publishes Hy4.1 flash for text and images",
+    "why": "220 billion total parameters, 12 billion active per token and a context window of up to one million tokens."
+   },
+   {
+    "cat": "ok",
+    "front": "Model compression",
+    "id": "acb165b963e1",
+    "minutes": 13,
+    "source": "Fermion Research",
+    "title": "Fermion Research publishes the compact Neutrino-2 model",
+    "why": "The developer reports 98.8% of the original accuracy across nine benchmarks of its own choosing."
+   },
+   {
+    "cat": "ok",
+    "front": "Local models",
+    "id": "8619e810b5df",
+    "minutes": 3,
+    "source": "Loyal AI",
+    "title": "Loyal publishes a first checkpoint of its 6.16 GB local model",
+    "why": "A 6.16 GB download for a first checkpoint; that size is not the runtime memory it needs."
+   },
+   {
+    "cat": "ok",
+    "front": "Developer tools",
+    "id": "873e7f63b277",
+    "minutes": 1,
+    "source": "Simon Willison",
+    "title": "Simon Willison demonstrates how he ships a Datasette plugin",
+    "why": "A step-by-step walkthrough for building a Datasette plugin, with the commands shown."
+   }
+  ],
+  "reserve": "f39236e4b62b",
+  "status": "provisional",
+  "thin": 0,
+  "total": 3,
+  "unreadable": 0
  }
 }

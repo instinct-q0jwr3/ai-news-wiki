@@ -1,6 +1,6 @@
 # NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026
 
-_type: news-summary · created: 2026-12-06 · updated: 2026-12-25 · confidence: high_
+_type: news-summary · created: 2026-12-06 · updated: 2026-12-26 · confidence: high_
 
 `latent.space` `agentic-systems`
 

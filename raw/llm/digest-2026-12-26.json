@@ -1,0 +1,28 @@
+{
+ "id": "digest-2026-12-26",
+ "date": "2026-12-26",
+ "schema": 3,
+ "model": "agent-pass",
+ "lead": [
+  "Overnight: Google’s internal supply-chain agents, an essay against zero-sum race framing and a guide to a private AI server."
+ ],
+ "sections": [
+  {
+   "title": "Supply-chain agents",
+   "intro": "Google describes the internal platform it uses to track long-lead data center equipment.",
+   "stories": [
+    "39089a3a9981"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Race arguments and a home server",
+   "intro": "An essay argues against zero-sum race framing, and a builder explains what a private AI server costs.",
+   "stories": [
+    "583a87376349",
+    "1aec9551d0a4"
+   ],
+   "concepts": []
+  }
+ ]
+}

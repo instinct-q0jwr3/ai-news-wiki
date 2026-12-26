@@ -1,6 +1,6 @@
 # Harness Adapters for All, Now!
 
-_type: news-summary · created: 2026-12-09 · updated: 2026-12-25 · confidence: high_
+_type: news-summary · created: 2026-12-09 · updated: 2026-12-26 · confidence: high_
 
 `tldr-ai`
 

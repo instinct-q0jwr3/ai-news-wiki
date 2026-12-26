@@ -1,6 +1,6 @@
 # Quoting Josh Dunsterville
 
-_type: news-summary · created: 2026-12-01 · updated: 2026-12-25 · confidence: high_
+_type: news-summary · created: 2026-12-01 · updated: 2026-12-26 · confidence: high_
 
 `simon-willison` `xai`
 
