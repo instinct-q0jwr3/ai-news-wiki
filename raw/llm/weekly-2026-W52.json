@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "At midday: an Anthropic staffer on Opus 5.6’s over-caution, China’s planned data rules and a WSJ investigation into chatbot misuse.",
   "Overnight: Google’s internal supply-chain agents, an essay against zero-sum race framing and a guide to a private AI server.",
   "This evening: compact and multimodal models, a cooperative for AI access, faster Perplexity sessions and two software experiments.",
   "At midday: a Datasette plugin release walkthrough, Plaud’s reported Series A and Pope Leo XIV’s Christmas remarks on AI.",
@@ -465,6 +466,23 @@
    "stories": [
     "583a87376349",
     "1aec9551d0a4"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday midday: Model behavior and data rules",
+   "intro": "An Anthropic staffer describes Opus 5.6 as too cautious about rules, and China plans faster data rules for AI training.",
+   "stories": [
+    "a5a607363be9",
+    "c7cbdbbde51a"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday midday: Investigations and misuse",
+   "intro": "The Wall Street Journal reports how a North Korean group used American chatbots across a large theft scheme.",
+   "stories": [
+    "333e1c4a2760"
    ],
    "concepts": []
   }
