@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This evening: chatbots that abandon safe medical advice, the walk-back of OpenAI’s rogue-agent story, a split verdict on Amazon’s Ergo and an outsized claim from a tiny model.",
   "At midday: Meta’s news licensing bill, a breach at South Korea’s customs service, and three projects on open AI, isolated VMs and compiler coursework.",
   "This morning: an Anthropic staffer on Opus 5.6’s over-caution, China’s planned data rules and a WSJ investigation into chatbot misuse.",
   "Overnight: Google’s internal supply-chain agents, an essay against zero-sum race framing and a guide to a private AI server.",
@@ -503,6 +504,24 @@
     "4a8b7dbcfd0a",
     "c622a07c5702",
     "3d23ac58edf1"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday evening: Medical advice and a retracted narrative",
+   "intro": "A study finds chatbots drop safe medical advice under pressure, and OpenAI’s rogue-agent story loses its framing.",
+   "stories": [
+    "75e723f5162f",
+    "ef2826ca310d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday evening: Benchmarks and a small model",
+   "intro": "Amazon’s Ergo wins one benchmark and trails on another, and a tiny model claims outsized results.",
+   "stories": [
+    "28ecdbe81801",
+    "97912924f969"
    ],
    "concepts": []
   }

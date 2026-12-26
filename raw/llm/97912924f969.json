@@ -1,0 +1,10 @@
+{
+ "id": "97912924f969",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A GitHub repository called Superintelligence 1 describes a 72.9-million-parameter reasoning model trained on 20 billion tokens and claims it sets a state of the art below 100 million parameters, outperforming models up to 2,400 times larger on maths and science reasoning. The claims are illustrated with comparisons to GPT-3 175B, LaMDA 137B, Llama-2 13B and others. They are the developer’s own reported results on benchmarks of its choosing; the repository is new, the evaluation has not been reproduced independently, and claims of this size deserve scepticism until someone else runs the model.",
+ "highlights": [
+  "The results are the developer’s own and have not been independently reproduced."
+ ],
+ "supplemental_reading": false
+}
