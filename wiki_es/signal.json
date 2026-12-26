@@ -481,5 +481,32 @@
    "front": "Hardware",
    "why": "El rendimiento teórico no siempre se traslada a las tareas reales."
   }
+ },
+ "2026-12-26": {
+  "95bc97f735ce": {
+   "title": "Inference Cooperative ofrece acceso a IA gestionado por sus miembros",
+   "front": "Acceso",
+   "why": "Los miembros pagan cuotas ajustadas por acceso a chat y API; la documentación explica cómo participan en la gestión."
+  },
+  "04e28e51a79d": {
+   "title": "Tencent publica Hy4.1 flash para texto e imágenes",
+   "front": "Nuevos modelos",
+   "why": "220.000 millones de parámetros totales, 12.000 millones activos por token y una ventana de hasta un millón de tokens."
+  },
+  "acb165b963e1": {
+   "title": "Fermion Research publica el modelo compacto Neutrino-2",
+   "front": "Compresión de modelos",
+   "why": "El desarrollador afirma conservar el 98,8 % de la precisión original en nueve pruebas elegidas por él."
+  },
+  "8619e810b5df": {
+   "title": "Loyal publica una primera versión de su modelo local de 6,16 GB",
+   "front": "Modelos locales",
+   "why": "Una descarga de 6,16 GB para una primera versión; ese tamaño no es la memoria que necesita al ejecutarse."
+  },
+  "873e7f63b277": {
+   "title": "Simon Willison muestra cómo publica un complemento de Datasette",
+   "front": "Herramientas de desarrollo",
+   "why": "Un recorrido paso a paso para crear un complemento de Datasette, con los comandos a la vista."
+  }
  }
 }
