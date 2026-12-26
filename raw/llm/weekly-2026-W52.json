@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "At midday: Meta’s news licensing bill, a breach at South Korea’s customs service, and three projects on open AI, isolated VMs and compiler coursework.",
   "This morning: an Anthropic staffer on Opus 5.6’s over-caution, China’s planned data rules and a WSJ investigation into chatbot misuse.",
   "Overnight: Google’s internal supply-chain agents, an essay against zero-sum race framing and a guide to a private AI server.",
   "This evening: compact and multimodal models, a cooperative for AI access, faster Perplexity sessions and two software experiments.",
@@ -483,6 +484,25 @@
    "intro": "The Wall Street Journal reports how a North Korean group used American chatbots across a large theft scheme.",
    "stories": [
     "333e1c4a2760"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday midday: Licensing deals and a data breach",
+   "intro": "A court filing puts a figure on Meta’s news licensing, and South Korea’s customs agency reports a breach affecting 860,000 travellers.",
+   "stories": [
+    "eb517fce47f2",
+    "71c664499beb"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday midday: Open projects and coursework",
+   "intro": "A community AI pitch, a microVM engine for agents and a compiler course syllabus.",
+   "stories": [
+    "4a8b7dbcfd0a",
+    "c622a07c5702",
+    "3d23ac58edf1"
    ],
    "concepts": []
   }

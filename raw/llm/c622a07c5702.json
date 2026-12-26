@@ -1,0 +1,10 @@
+{
+ "id": "c622a07c5702",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Scuro is a security-focused microVM engine for Linux that brings virtual machine management, network isolation, encrypted storage and access control into one system, with a command-line interface and a terminal dashboard. Its first public alpha targets CPU-only Debian VMs on x86-64 Linux hosts. Each VM carries a policy defining its resources, what it can reach and which protections it requires, and AI agents can inspect VMs through a Model Context Protocol server and, with permission, start and use them under saved policies. It is an early alpha published on GitHub, and its security claims have not been independently tested.",
+ "highlights": [
+  "Agents reach the VMs through an MCP server and only with permission."
+ ],
+ "supplemental_reading": false
+}

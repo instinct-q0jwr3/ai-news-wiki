@@ -2,7 +2,7 @@
 
 _type: organization · created: 2026-09-20 · updated: 2026-12-26 · confidence: medium_
 
-`entity` `nvidia` `agentic-systems` `ai-policy-regulation` `ai-price-war` `ai-safety-incidents`
+`entity` `nvidia` `agentic-systems` `ai-coding-agents` `ai-policy-regulation` `ai-price-war`
 
 ## Overview
 
@@ -10,6 +10,7 @@ NVIDIA supplies the GPUs, networking and software behind most frontier AI traini
 
 ## Timeline
 
+- **2026-12-26** - Scuro is a security-focused microVM engine for Linux that brings virtual machine management, network isolation, encrypted storage and access control into one system, with a command-line interface and a terminal dashboard. Its first public alpha targets… ([Scuro packages isolated Linux VMs for agents to use under saved policies](../summaries/c622a07c5702.md) · [Google](../entities/google.md) · [Alibaba](../entities/alibaba.md) · [NVIDIA](../entities/nvidia.md) · [Mistral](../entities/mistral.md) · [Qwen](../entities/qwen.md) · [Google Gemini](../entities/gemini.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))
 - **2026-12-24** - Epoch AI says Nvidia’s Rubin chips continue the historical trend in rated computing performance and energy efficiency under its chosen metric. The group also notes that benchmarks suggest the practical advantage over the GB300 may be smaller than the… ([Epoch AI compares Rubin’s rated compute gains with benchmark results](../summaries/08330e9f183a.md) · [NVIDIA](../entities/nvidia.md) · [External AI evaluation](../concepts/external-evaluation.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-24** - Speaking on No Priors, Nvidia CEO Jensen Huang said he wants the company to compete near the frontier in general-purpose language models and give partners a base to adapt to specific tasks. The remarks describe Nvidia’s strategy, not a new release or… ([Jensen Huang sets out Nvidia’s strategy for open AI models](../summaries/b0bbf253e791.md) · [NVIDIA](../entities/nvidia.md))
 - **2026-12-23** - Bloomberg reports that US restrictions on access to Nvidia’s top chips are putting pressure on Chinese AI developers. The available excerpt follows MiniMax around the launch of its M4 model and attributes details of its discussions with partners and… ([Bloomberg reports on Chinese AI firms adapting to Nvidia chip curbs](../summaries/82a3554bd607.md) · [Alibaba](../entities/alibaba.md) · [NVIDIA](../entities/nvidia.md)) 🔒

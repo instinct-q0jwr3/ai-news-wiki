@@ -1,0 +1,10 @@
+{
+ "id": "3d23ac58edf1",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A draft syllabus for course 10-411 at Carnegie Mellon, listed for Spring 2027, describes a one-semester course in which students build a machine learning compiler from scratch, from elementwise programs up to LLM-based optimisation of GPU kernels. The topics listed include term rewriting, code generation, kernel fusion, memory hierarchies, automatic differentiation and flash attention. The page is a draft and marks several items as still to be finalised; it is a course plan, not a report of results.",
+ "highlights": [
+  "The course ends with LLM-based optimisation of GPU kernels."
+ ],
+ "supplemental_reading": false
+}
