@@ -1,47 +1,29 @@
 {
- "generated_at": "2026-12-27T12:21:55+00:00",
+ "generated_at": "2026-12-27T18:22:27+00:00",
  "stories": [
   {
-   "id": "fea4f8f761e8",
-   "title": "Japan's word of the year is 'gyurareru', for being brushed aside by AI",
+   "id": "9a242c022c31",
+   "title": "Nvidia's AI chips now use 6–9% of the world's EUV capacity",
    "source": "Hacker News",
-   "url": "https://www.nippon.com/en/articles/-/58275"
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
   },
   {
-   "id": "263ad0f3e5fd",
-   "title": "Intel previews a D270 inference GPU with 480GB of memory",
+   "id": "8b99713537b2",
+   "title": "Google adds Gemini safeguards against breaking cryptography",
    "source": "Hacker News",
-   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
   },
   {
-   "id": "611fc6118d30",
-   "title": "Sony's PlayStation privacy policy now allows AI training, with no opt-out",
+   "id": "70f7aa25a697",
+   "title": "AI's Next Big Thing Is a Silicon Valley Secret",
    "source": "Hacker News",
-   "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY"
+   "url": "https://www.bloomberg.com/opinion/articles/2026-12-23/ai-s-next-big-leap-on-sentience-is-shrouded-in-silicon-valley-secrecy"
   },
   {
-   "id": "f17bc2956ffb",
-   "title": "OpenAI posts a manuscript claiming the BSD formula for every elliptic curve",
-   "source": "Hacker News",
-   "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026"
-  },
-  {
-   "id": "cf6f4f59fca4",
-   "title": "An end-of-year review asks what agentic engineering needs next",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
-  },
-  {
-   "id": "b0999ce3d9fc",
-   "title": "An essay argues Rust's LLM policy cannot work as written",
+   "id": "c14a948e370b",
+   "title": "A Rust ebook vault compresses 3.4GB of books to 627MB",
    "source": "Lobsters",
-   "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/"
-  },
-  {
-   "id": "71089b8aa708",
-   "title": "Caixin: attacks on Chinese payment accounts used AI tools",
-   "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin"
+   "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/"
   }
  ]
 }

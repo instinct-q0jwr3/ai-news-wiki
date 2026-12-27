@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This evening: Nvidia’s AI chips now take 6–9% of the world’s EUV lithography capacity, Google adds Gemini safeguards against breaking cryptography, and a Rust ebook vault that fits thousands of books on a pen drive.",
   "At midday: Intel’s high-memory inference GPU, a manuscript claiming a famous number-theory conjecture now holds for every elliptic curve, and a PlayStation privacy policy that allows AI training with no opt-out.",
   "This morning: China’s university shake-up as AI reshapes what gets taught, and an argument that security must be designed around human trust rather than individual vigilance.",
   "Overnight: a bill that would put identity checks on model downloads, probes for catching a model about to cheat, and an argument that AI still cannot do your taxes.",
@@ -600,6 +601,30 @@
    "intro": "A Japanese dictionary names the year’s word for being overtaken by AI.",
    "stories": [
     "fea4f8f761e8"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Sunday evening: Hardware and supply",
+   "intro": "Epoch AI puts Nvidia’s share of world EUV capacity at 6–9%.",
+   "stories": [
+    "9a242c022c31"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Sunday evening: Model policy",
+   "intro": "Google adds safeguards against using Gemini to break cryptography.",
+   "stories": [
+    "8b99713537b2"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Sunday evening: Tools",
+   "intro": "A Rust ebook vault squeezes a 3.4GB library into 627MB.",
+   "stories": [
+    "c14a948e370b"
    ],
    "concepts": []
   }

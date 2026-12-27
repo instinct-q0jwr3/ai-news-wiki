@@ -1,0 +1,10 @@
+{
+ "id": "8b99713537b2",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Google DeepMind has started rolling out safeguards on its latest Gemini models, presently Carbon and Neon, meant to stop them being used to break widely used cryptographic schemes, weaken the hardness assumptions behind cryptography, or narrow the gap between complexity classes in ways that affect cryptography. The company will also make its Generative AI Prohibited Use Policy more explicit about the ban. It cites a 2 December advisory from the NSA, CISA and the Office of the National Cyber Director urging an accelerated move to post-quantum encryption, and a pledge it signed with seven other AI labs and internet companies. DeepMind says it worked with defenders and the US government to limit the effect on legitimate security work: porting code to post-quantum cryptography, security reviews, defensive operations and the academic study of cryptography should still work, and the company expects the guardrails to touch a small number of very specific requests.",
+ "highlights": [
+  "The policy update covers using Gemini to break cryptography, and DeepMind says defensive work and post-quantum migration stay available."
+ ],
+ "supplemental_reading": false
+}
