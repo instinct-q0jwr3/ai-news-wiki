@@ -4866,9 +4866,65 @@
    }
   ],
   "reserve": "f39236e4b62b",
-  "status": "provisional",
+  "status": "final",
   "thin": 1,
   "total": 16,
+  "unreadable": 0
+ },
+ "2026-12-27": {
+  "ok": 5,
+  "paywall": 0,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Health",
+    "id": "75e723f5162f",
+    "minutes": 4,
+    "source": "Science",
+    "title": "Chatbots drop safe medical advice when patients push back, study finds",
+    "why": "First answers were safe 96% of the time; after pushback, safe advice was dropped in 83% of conversations."
+   },
+   {
+    "cat": "ok",
+    "front": "Security",
+    "id": "71c664499beb",
+    "minutes": 3,
+    "source": "Korea Customs Service",
+    "title": "South Korea’s customs agency reports a breach affecting 860,000 travellers",
+    "why": "Names, birth dates and partial passport numbers of about 860,000 travellers may have been exposed."
+   },
+   {
+    "cat": "ok",
+    "front": "Benchmarks",
+    "id": "28ecdbe81801",
+    "minutes": 4,
+    "source": "Surge AI",
+    "title": "Amazon’s Ergo beats Opus on one benchmark and finishes 26th of 27 on another",
+    "why": "Amazon’s Ergo placed 26th of 27 on Surge’s own coding benchmark after beating Opus on DeepSWE."
+   },
+   {
+    "cat": "ok",
+    "front": "Infrastructure",
+    "id": "39089a3a9981",
+    "minutes": 6,
+    "source": "Google",
+    "title": "Google details the agent platform behind its data center supply chain",
+    "why": "Google says the platform spans more than 100 data sources and caught a chiller shortfall."
+   },
+   {
+    "cat": "ok",
+    "front": "Open projects",
+    "id": "4a8b7dbcfd0a",
+    "minutes": 3,
+    "source": "OpenPOL",
+    "title": "An open project pitches an AI “that belongs to everyone”, starting with attack victims",
+    "why": "The project says the AI itself does not exist yet; only a prototype is live."
+   }
+  ],
+  "reserve": "ef2826ca310d",
+  "status": "provisional",
+  "thin": 0,
+  "total": 5,
   "unreadable": 0
  }
 }

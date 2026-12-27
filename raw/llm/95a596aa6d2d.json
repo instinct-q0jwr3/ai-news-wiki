@@ -1,0 +1,10 @@
+{
+ "id": "95a596aa6d2d",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A post on the Cole Labs blog argues that preparing a US tax return is a poor fit for today’s models, even though they handle some mid-complexity returns. The best system on TaxCalcBench, a 50-return benchmark, gets 89.8% right, which leaves a user no way to know whether their own return is in the failing tenth. The post also points out that the tax code contains errors, overlapping rules and ambiguity, so something has to decide how to resolve them, and that a preparer needs documents, answers from the client and judgement calls. It sets out requirements for a system that could be trusted with a return, and notes that the last of them is not strictly necessary for one to work.",
+ "highlights": [
+  "The top system on a 50-return benchmark gets 89.8% of returns right."
+ ],
+ "supplemental_reading": false
+}

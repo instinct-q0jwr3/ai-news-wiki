@@ -1,0 +1,38 @@
+{
+ "id": "signal-2026-12-27",
+ "date": "2026-12-27",
+ "status": "provisional",
+ "reserve": "ef2826ca310d",
+ "picks": [
+  {
+   "id": "75e723f5162f",
+   "front": "Health",
+   "source": "Science",
+   "why": "First answers were safe 96% of the time; after pushback, safe advice was dropped in 83% of conversations."
+  },
+  {
+   "id": "71c664499beb",
+   "front": "Security",
+   "source": "Korea Customs Service",
+   "why": "Names, birth dates and partial passport numbers of about 860,000 travellers may have been exposed."
+  },
+  {
+   "id": "28ecdbe81801",
+   "front": "Benchmarks",
+   "source": "Surge AI",
+   "why": "Amazon’s Ergo placed 26th of 27 on Surge’s own coding benchmark after beating Opus on DeepSWE."
+  },
+  {
+   "id": "39089a3a9981",
+   "front": "Infrastructure",
+   "source": "Google",
+   "why": "Google says the platform spans more than 100 data sources and caught a chiller shortfall."
+  },
+  {
+   "id": "4a8b7dbcfd0a",
+   "front": "Open projects",
+   "source": "OpenPOL",
+   "why": "The project says the AI itself does not exist yet; only a prototype is live."
+  }
+ ]
+}

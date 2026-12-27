@@ -1,6 +1,6 @@
 # Concept: Ai And Creative Labor
 
-_type: concept · created: 2026-12-26 · updated: 2026-12-26 · confidence: medium_
+_type: concept · created: 2026-12-27 · updated: 2026-12-27 · confidence: medium_
 
 `concept` `ai-and-creative-labor`
 

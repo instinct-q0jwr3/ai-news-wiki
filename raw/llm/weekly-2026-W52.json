@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "Overnight: a bill that would put identity checks on model downloads, probes for catching a model about to cheat, and an argument that AI still cannot do your taxes.",
   "This evening: chatbots that abandon safe medical advice, the walk-back of OpenAI’s rogue-agent story, a split verdict on Amazon’s Ergo and an outsized claim from a tiny model.",
   "At midday: Meta’s news licensing bill, a breach at South Korea’s customs service, and three projects on open AI, isolated VMs and compiler coursework.",
   "This morning: an Anthropic staffer on Opus 5.6’s over-caution, China’s planned data rules and a WSJ investigation into chatbot misuse.",
@@ -522,6 +523,23 @@
    "stories": [
     "28ecdbe81801",
     "97912924f969"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Sunday overnight: Model access and oversight",
+   "intro": "A House bill would put identity checks on model downloads, and a research team describes probes for catching a model about to cheat.",
+   "stories": [
+    "a6bba4544001",
+    "48de78266c06"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Sunday overnight: Practical limits",
+   "intro": "A builder explains why tax preparation remains out of reach.",
+   "stories": [
+    "95a596aa6d2d"
    ],
    "concepts": []
   }
