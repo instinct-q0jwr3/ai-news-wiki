@@ -3,6 +3,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This morning: China’s university shake-up as AI reshapes what gets taught, and an argument that security must be designed around human trust rather than individual vigilance.",
   "Overnight: a bill that would put identity checks on model downloads, probes for catching a model about to cheat, and an argument that AI still cannot do your taxes.",
   "This evening: chatbots that abandon safe medical advice, the walk-back of OpenAI’s rogue-agent story, a split verdict on Amazon’s Ergo and an outsized claim from a tiny model.",
   "At midday: Meta’s news licensing bill, a breach at South Korea’s customs service, and three projects on open AI, isolated VMs and compiler coursework.",
@@ -540,6 +541,22 @@
    "intro": "A builder explains why tax preparation remains out of reach.",
    "stories": [
     "95a596aa6d2d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Sunday morning: Universities and AI",
+   "intro": "China is cutting humanities degrees and adding AI programmes.",
+   "stories": [
+    "bf3f6bd3e21b"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Sunday morning: Security and trust",
+   "intro": "An essay argues that phishing and agent attacks exploit how people decide to trust.",
+   "stories": [
+    "489dd7d657b7"
    ],
    "concepts": []
   }

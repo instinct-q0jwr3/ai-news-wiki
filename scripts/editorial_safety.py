@@ -53,6 +53,7 @@ WITHHELD_RECEIPT_TITLES.update({'b9a0b0b8aa66': 'Unreviewed single-source politi
 WITHHELD_RECEIPT_TITLES.update({})
 WITHHELD_RECEIPT_TITLES.update({'0c497059c2c0': 'Unverified or offensive single-source receipt withheld', '8be639da12c3': 'Unverified or offensive single-source receipt withheld'})
 WITHHELD_RECEIPT_TITLES.update({})
+WITHHELD_RECEIPT_TITLES.update({'02ed8decff87': 'Opinion or tabloid receipt with personal allegations withheld', '6898393f3f9f': 'Opinion or tabloid receipt with personal allegations withheld'})
 EXCLUDED_RECEIPTS.update(WITHHELD_RECEIPT_TITLES)
 CACHE_WITHHELD = WITHHELD | EXCLUDED_RECEIPTS | {'489008422033', 'b0c31fca6029'}
 

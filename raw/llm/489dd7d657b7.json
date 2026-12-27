@@ -1,0 +1,10 @@
+{
+ "id": "489dd7d657b7",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "An essay in Communications of the ACM by Alex Vakulov argues that attacks succeed less because of skill gaps than because of cognitive states: the hurried, the confident, the tempted and the trusting. It cites the Arup case in Hong Kong, where an employee transferred about $25 million after a video call with deepfakes, and the delegation problem, in which an agent reading poisoned content can act with its user’s authority through indirect prompt injection. It also notes research showing that persuasion techniques from social science can jailbreak the models tested. The essay’s answer is not better individual vigilance but the aviation model: move judgement into procedures and institutions, treat error as a product of system design, and price trust by consequence, limiting what any approval authorises and requiring independent evidence where harm is irreversible.",
+ "highlights": [
+  "It argues the fix is procedural, modelled on aviation safety reporting, not better individual vigilance."
+ ],
+ "supplemental_reading": false
+}

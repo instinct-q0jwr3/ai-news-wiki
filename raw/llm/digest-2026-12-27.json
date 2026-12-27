@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This morning: China’s university shake-up as AI reshapes what gets taught, and an argument that security must be designed around human trust rather than individual vigilance.",
   "Overnight: a bill that would put identity checks on model downloads, probes for catching a model about to cheat, and an argument that AI still cannot do your taxes."
  ],
  "sections": [
@@ -21,6 +22,22 @@
    "intro": "A builder explains why tax preparation remains out of reach.",
    "stories": [
     "95a596aa6d2d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Universities and AI",
+   "intro": "China is cutting humanities degrees and adding AI programmes.",
+   "stories": [
+    "bf3f6bd3e21b"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Security and trust",
+   "intro": "An essay argues that phishing and agent attacks exploit how people decide to trust.",
+   "stories": [
+    "489dd7d657b7"
    ],
    "concepts": []
   }
