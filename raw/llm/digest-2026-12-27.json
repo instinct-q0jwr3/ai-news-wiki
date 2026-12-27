@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "At midday: Intel’s high-memory inference GPU, a manuscript claiming a famous number-theory conjecture now holds for every elliptic curve, and a PlayStation privacy policy that allows AI training with no opt-out.",
   "This morning: China’s university shake-up as AI reshapes what gets taught, and an argument that security must be designed around human trust rather than individual vigilance.",
   "Overnight: a bill that would put identity checks on model downloads, probes for catching a model about to cheat, and an argument that AI still cannot do your taxes."
  ],
@@ -38,6 +39,48 @@
    "intro": "An essay argues that phishing and agent attacks exploit how people decide to trust.",
    "stories": [
     "489dd7d657b7"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Infrastructure and research",
+   "intro": "Intel previews a high-memory inference card and OpenAI posts a number-theory manuscript.",
+   "stories": [
+    "263ad0f3e5fd",
+    "f17bc2956ffb"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Open source and agents",
+   "intro": "An end-of-year review of agentic engineering, and an argument that Rust’s LLM policy cannot be complete.",
+   "stories": [
+    "cf6f4f59fca4",
+    "b0999ce3d9fc"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Consumer platforms",
+   "intro": "Sony’s privacy policy now covers AI training and lists no opt-out.",
+   "stories": [
+    "611fc6118d30"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Security",
+   "intro": "Caixin reports Christmas Eve attacks on the settlement accounts of Chinese payment institutions.",
+   "stories": [
+    "71089b8aa708"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Culture",
+   "intro": "A Japanese dictionary names the year’s word for being overtaken by AI.",
+   "stories": [
+    "fea4f8f761e8"
    ],
    "concepts": []
   }

@@ -1,0 +1,10 @@
+{
+ "id": "f17bc2956ffb",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "OpenAI’s mathematics repository carries a manuscript dated 25 December, “The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields”, which states that the BSD leading coefficient formula holds for every elliptic curve over the rationals. The summary walks through a rank-two curve of conductor 389 and its twists by -2 and -1, recovering L''(E,1)/2 from the central value of a quotient and the coefficients of the two twists, and compares the quantity with the ratio of arithmetic volumes of E×F₀ and F₁². The repository text is an overview rather than the argument itself; it says the LaTeX source is included and that the PDF rebuilds with pdfLaTeX through latexmk. No independent verification is posted alongside it.",
+ "highlights": [
+  "A preprint in OpenAI's math repository claims the BSD leading coefficient formula for every elliptic curve over Q; no external check is posted."
+ ],
+ "supplemental_reading": false
+}
