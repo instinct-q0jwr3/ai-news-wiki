@@ -1,6 +1,6 @@
 # Mistral
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-27 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-28 · confidence: medium_
 
 `entity` `mistral` `agentic-systems` `ai-coding-agents` `ai-policy-regulation` `ai-price-war`
 
@@ -10,6 +10,7 @@ Mistral is Europe's flagship foundation-model lab, pairing frontier model releas
 
 ## Timeline
 
+- **2026-12-28** - Mistral AI suffered a “security incident” in November that affected some of the French startup’s sandboxes, the company said, according to Bloomberg. The incident was contained within hours, stolen credentials were revoked and all affected sandbox… ([Mistral says a November incident touched some Vibe sandboxes](../summaries/00ad6479209b.md) · [Mistral](../entities/mistral.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
 - **2026-12-26** - Scuro is a security-focused microVM engine for Linux that brings virtual machine management, network isolation, encrypted storage and access control into one system, with a command-line interface and a terminal dashboard. Its first public alpha targets… ([Scuro packages isolated Linux VMs for agents to use under saved policies](../summaries/c622a07c5702.md) · [Google](../entities/google.md) · [Alibaba](../entities/alibaba.md) · [NVIDIA](../entities/nvidia.md) · [Mistral](../entities/mistral.md) · [Qwen](../entities/qwen.md) · [Google Gemini](../entities/gemini.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))
 - **2026-12-22** - Mistral announced Mistral Discovery, an internal group bringing together scientists, AI researchers and engineers. The company says the team will work with research partners and focus on tools that scientists can use and results others can reproduce. The… ([Mistral announces a research team for scientific collaboration](../summaries/f946c9e19344.md) · [Mistral](../entities/mistral.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-20** - Sebastian Raschka compares the two Mistral 5 preview models using their published model information. He describes how they combine different attention mechanisms and explains why his count of decoder blocks is not directly comparable with the count of… ([Sebastian Raschka compares the Mistral 5 Flash and Nano architectures](../summaries/cfb250f332cb.md) · [Mistral](../entities/mistral.md))

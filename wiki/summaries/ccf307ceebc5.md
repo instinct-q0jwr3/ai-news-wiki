@@ -1,6 +1,6 @@
 # llm-glm 0.1
 
-_type: news-summary · created: 2026-12-01 · updated: 2026-12-27 · confidence: high_
+_type: news-summary · created: 2026-12-01 · updated: 2026-12-28 · confidence: high_
 
 `simon-willison`
 

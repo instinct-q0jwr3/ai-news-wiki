@@ -4922,9 +4922,65 @@
    }
   ],
   "reserve": "ef2826ca310d",
-  "status": "provisional",
+  "status": "final",
   "thin": 1,
   "total": 20,
   "unreadable": 2
+ },
+ "2026-12-28": {
+  "ok": 6,
+  "paywall": 0,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Policy",
+    "id": "fbbb7f0a64c5",
+    "minutes": 55,
+    "source": "CNN",
+    "title": "Trump says he will not sign the chip export bill but will let it take effect",
+    "why": "Trump will not sign the chip export bill, and taking no action still lets the unanimously passed limits become law."
+   },
+   {
+    "cat": "ok",
+    "front": "Security",
+    "id": "590e56fe0bb7",
+    "minutes": 5,
+    "source": "BleepingComputer",
+    "title": "Orlando Health confirms an AI-powered ARTEX attack took systems offline",
+    "why": "Orlando Health says the ARTEX attack forced selected systems offline on 20 December, with recovery possibly taking weeks."
+   },
+   {
+    "cat": "ok",
+    "front": "Finance",
+    "id": "205a0cc4211b",
+    "minutes": 1,
+    "source": "Financial Times",
+    "title": "The cost of insuring AI debt rises to a record",
+    "why": "CDS costs on AI-linked debt hit records, and Morgan Stanley expects about $940bn of issuance in 2027."
+   },
+   {
+    "cat": "ok",
+    "front": "Research",
+    "id": "449b67d24354",
+    "minutes": 2,
+    "source": "arXiv",
+    "title": "A report maps four routes from AGI to superintelligence",
+    "why": "The report sets out four routes from human-level AGI to superintelligence, each with its own frictions."
+   },
+   {
+    "cat": "ok",
+    "front": "Security",
+    "id": "00ad6479209b",
+    "minutes": 1,
+    "source": "Bloomberg",
+    "title": "Mistral says a November incident touched some Vibe sandboxes",
+    "why": "Mistral says a November incident touched some Vibe sandboxes and was contained within hours."
+   }
+  ],
+  "reserve": "3c7bdc40ff73",
+  "status": "provisional",
+  "thin": 0,
+  "total": 6,
+  "unreadable": 0
  }
 }

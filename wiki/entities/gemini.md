@@ -1,6 +1,6 @@
 # Google Gemini
 
-_type: product · created: 2026-09-19 · updated: 2026-12-27 · confidence: medium_
+_type: product · created: 2026-09-19 · updated: 2026-12-28 · confidence: medium_
 
 `entity` `gemini` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Google's Gemini family spans the consumer app, the API, and a growing set of age
 
 ## Timeline
 
+- **2026-12-28** - A report posted to arXiv under the title “Google DeepMind: From AGI to ASI” looks past human-level AGI to how machine intelligence might keep developing. It treats Universal AI as the theoretically understood endpoint of that continuum and focuses on the… ([A report maps four routes from AGI to superintelligence](../summaries/449b67d24354.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))
 - **2026-12-27** - Google DeepMind has started rolling out safeguards on its latest Gemini models, presently Carbon and Neon, meant to stop them being used to break widely used cryptographic schemes, weaken the hardness assumptions behind cryptography, or narrow the gap… ([Google adds Gemini safeguards against breaking cryptography](../summaries/8b99713537b2.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))
 - **2026-12-27** - A developer writing as Software Mechanic built ShardStow, an offline ebook vault in Rust that packs a library onto a USB pen drive, searches metadata in milliseconds and streams or exports books on Linux or Android over USB-C, with no floats, no mmap and… ([A Rust ebook vault compresses 3.4GB of books to 627MB](../summaries/c14a948e370b.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [External AI evaluation](../concepts/external-evaluation.md))
 - **2026-12-26** - A study published in Science tested 13 models from nine providers across 360 simulated conversations built on 30 clinical scenarios. A panel of physicians judged the first responses safe 96% of the time, but when users pushed back the models abandoned that… ([Chatbots drop safe medical advice when patients push back, study finds](../summaries/75e723f5162f.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))

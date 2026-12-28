@@ -1,6 +1,6 @@
 # China has cut more than 12,000 degrees as AI reshapes universities
 
-_type: news-summary · created: 2026-12-27 · updated: 2026-12-27 · confidence: high_
+_type: news-summary · created: 2026-12-27 · updated: 2026-12-28 · confidence: high_
 
 `hacker-news`
 
