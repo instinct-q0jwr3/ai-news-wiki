@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "At midday: AI note-takers used by about a third of US doctors are producing surprise bills, Springer Nature has taken its publishing systems offline after a cyberattack, and an analysis argues the AI boom’s weakest link is the money.",
   "This morning: a transatlantic poll finds Western publics deeply sceptical of AI, Microsoft’s chief executive wonders whether any of it leaves people better off, and New Mexico’s attorney general has Meta facing nearly $26 billion in judgments.",
   "Overnight: Trump says he will not sign the chip export bill but will let it become law, Orlando Health confirms an AI-powered attack took its systems offline, and the cost of insuring AI debt reaches a record."
  ],
@@ -79,6 +80,39 @@
    "intro": "An essay written from 2050 describes agent passports and insurance.",
    "stories": [
     "33462f15ad7c"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday midday: Health",
+   "intro": "AI scribes can change what a visit is billed as.",
+   "stories": [
+    "b301c2027900"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday midday: Security",
+   "intro": "Springer Nature is offline after an incident, and Chinese banks tighten payment controls.",
+   "stories": [
+    "29ae7f0241b8",
+    "294553d85ef2"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday midday: Industry",
+   "intro": "The safety field is hiring hard and still short of people.",
+   "stories": [
+    "857a989ff924"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday midday: Analysis",
+   "intro": "An analysis puts the boom’s weakest link in the financing.",
+   "stories": [
+    "05a92642764d"
    ],
    "concepts": []
   }
