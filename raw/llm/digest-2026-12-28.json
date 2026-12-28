@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This evening: Hinton says AI could have its Chernobyl in 2027 and wants open weights banned, Mistral tells Vibe users to rotate credentials after a breach, and an essay asks who the agents that hold our lives will actually serve.",
   "At midday: AI note-takers used by about a third of US doctors are producing surprise bills, Springer Nature has taken its publishing systems offline after a cyberattack, and an analysis argues the AI boom’s weakest link is the money.",
   "This morning: a transatlantic poll finds Western publics deeply sceptical of AI, Microsoft’s chief executive wonders whether any of it leaves people better off, and New Mexico’s attorney general has Meta facing nearly $26 billion in judgments.",
   "Overnight: Trump says he will not sign the chip export bill but will let it become law, Orlando Health confirms an AI-powered attack took its systems offline, and the cost of insuring AI debt reaches a record."
@@ -105,6 +106,31 @@
    "intro": "An analysis puts the boom’s weakest link in the financing.",
    "stories": [
     "05a92642764d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Safety debate",
+   "intro": "Hinton wants pre-release testing and an open-weight ban.",
+   "stories": [
+    "b19bf9917dcf"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Labs",
+   "intro": "Safe Superintelligence files trademarks, and testers spot new Gemini routing.",
+   "stories": [
+    "4ca41c208133",
+    "d0106f1a42f6"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Essay",
+   "intro": "An essay asks who the agents that hold our lives will serve.",
+   "stories": [
+    "595d74812675"
    ],
    "concepts": []
   }

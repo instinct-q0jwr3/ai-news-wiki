@@ -1,0 +1,10 @@
+{
+ "id": "e3b9f7e4b57a",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Mistral AI has told customers to revoke or rotate secrets and credentials stored in its Vibe sandboxes after confirming unauthorised access by an unidentified third party to a limited number of environments created on 3 and 4 November, BleepingComputer reports. Only sandboxes active during the attack could be reached. Mistral said it cannot confirm precisely which data was present in each sandbox or what was copied, and that depending on usage this may include source code in GitHub repositories, files uploaded to Vibe, and the content and history of sessions. The emails went out on 24 December; customers were told to look for suspicious activity, and information shared with Vibe after 4 November is unaffected. Mistral has not said how many customers were affected and has not attributed the attack.",
+ "highlights": [
+  "Mistral cannot say exactly what was copied: possibly GitHub source code, uploaded files and session histories."
+ ],
+ "supplemental_reading": false
+}

@@ -1,0 +1,10 @@
+{
+ "id": "d0106f1a42f6",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Testers have spotted Google routing Gemini 4 Neon to a new Neon model and Carbon to “carbon-ultra-b”, and an identifier for a Gemini 4 Hydrogen “Fast” model, gemini-4-hydrogen-fast-qcd, in Google Cloud quota records, TestingCatalog reports. One tester says the routed Neon model takes roughly one to two minutes to answer; another reports at least ten new internal Cobalt snapshots under the codename Cobalt-C since Neon launched. The identifiers are unconfirmed and Google has not announced anything.",
+ "highlights": [
+  "Two model identifiers and a slower routed Neon point to work in progress; Google has announced nothing."
+ ],
+ "supplemental_reading": false
+}
