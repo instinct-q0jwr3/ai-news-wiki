@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This morning: a transatlantic poll finds Western publics deeply sceptical of AI, Microsoft’s chief executive wonders whether any of it leaves people better off, and New Mexico’s attorney general has Meta facing nearly $26 billion in judgments.",
   "Overnight: Trump says he will not sign the chip export bill but will let it become law, Orlando Health confirms an AI-powered attack took its systems offline, and the cost of insuring AI debt reaches a record."
  ],
  "sections": [
@@ -45,6 +46,39 @@
    "intro": "A forecaster lists 25 things AI will not do in 2027.",
    "stories": [
     "3c7bdc40ff73"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Public opinion",
+   "intro": "A YouGov poll across six countries finds pessimism and a demand for tighter rules.",
+   "stories": [
+    "c44f758d1108"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Industry",
+   "intro": "Nadella questions the benefits, and Venice passes 6 million users.",
+   "stories": [
+    "3bfda4920db5",
+    "53c67e37f750"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Regulation",
+   "intro": "New Mexico’s attorney general has Meta facing nearly $26 billion in judgments.",
+   "stories": [
+    "357ff610fb3a"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Long view",
+   "intro": "An essay written from 2050 describes agent passports and insurance.",
+   "stories": [
+    "33462f15ad7c"
    ],
    "concepts": []
   }
