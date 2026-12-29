@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "At midday: Ohio State is folding AI into every major and its own faculty say students use it to avoid learning, Bloomberg reports a Chinese companion app doubling to a $1bn valuation months after Apple pulled it, a detector vendor says 5.5% of op-eds at six major outlets scan as AI-written, and Latent.Space makes the #deClaude backlash its lead story.",
   "This morning: Anthropic has removed the Claude Desktop test that profiled devices and says it is deleting the data, The Register reports a user counted 128 data points across its apps, and two essays look at how AI flattens culture and how “rogue AI” stories get their framing.",
   "Overnight: Anthropic says a hidden device-inspection module in Claude Desktop was an anti-abuse test and is now off, OpenAI adds iPhone and iPad previews to Codex Cloud, and two essays ask what AI does to mathematics and to memory.",
   "This evening: Hinton says AI could have its Chernobyl in 2027 and wants open weights banned, Mistral tells Vibe users to rotate credentials after a breach, and an essay asks who the agents that hold our lives will actually serve.",
@@ -193,6 +194,38 @@
    "stories": [
     "76c9a76171d1",
     "369f9cb3137f"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday midday: Platforms",
+   "intro": "The backlash against Anthropic becomes the story, against a $2tn valuation.",
+   "stories": [
+    "c3e13fdfd2dd"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday midday: Business",
+   "intro": "A Chinese AI companion app doubles to a $1bn valuation after Apple pulled it.",
+   "stories": [
+    "5bdeffc55cd9"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday midday: Policy",
+   "intro": "Ohio State puts AI in every major and meets its own doubts.",
+   "stories": [
+    "09cb947c69d2"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday midday: Essays",
+   "intro": "A detector vendor counts AI-written op-eds at six major outlets.",
+   "stories": [
+    "327de9b9a9bb"
    ],
    "concepts": []
   }

@@ -1,35 +1,65 @@
 {
- "generated_at": "2026-12-29T06:27:33+00:00",
+ "generated_at": "2026-12-29T12:28:36+00:00",
  "stories": [
   {
-   "id": "2f6406ef4a31",
-   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "id": "bfbba0f2487f",
+   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
    "source": "Hacker News",
-   "url": "https://github.com/LayoutXML/Umber-Finch-check"
+   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+  },
+  {
+   "id": "ea2c9fa9720c",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "source": "Hacker News",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+  },
+  {
+   "id": "327de9b9a9bb",
+   "title": "GPTZero flags 5.5% of op-ed columns at six major outlets as AI-written",
+   "source": "Hacker News",
+   "url": "https://gptzero.me/news/ai-generated-writing-is-infiltrating-the-op-ed"
+  },
+  {
+   "id": "c3e13fdfd2dd",
+   "title": "Latent.Space makes the '#deClaude' backlash its lead story",
+   "source": "Latent.Space",
+   "url": "https://latent.space/p/ainews-declaude/"
+  },
+  {
+   "id": "fd316953f920",
+   "title": "DrawerLLM: Always on local AI Server for the tablets sitting in your drawer",
+   "source": "Lobsters",
+   "url": "https://yazlabs.com/case-studies/drawerllm/"
+  },
+  {
+   "id": "5bdeffc55cd9",
+   "title": "Chinese AI companion app Tipsy Chat doubles its valuation past $1bn",
+   "source": "Techmeme",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value"
+  },
+  {
+   "id": "ea17abd54885",
+   "title": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO in 2027; sources say OpenAI plans to grow sales in part by selling custom chips",
+   "source": "Techmeme",
+   "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?syn-25a6b1a6=1"
+  },
+  {
+   "id": "09cb947c69d2",
+   "title": "Ohio State bets on an 'AI-first' curriculum, and its own faculty are unsure",
+   "source": "Techmeme",
+   "url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22?st=s4acHr&reflink=desktopwebshare_permalink"
+  },
+  {
+   "id": "f1305f870707",
+   "title": "Robbyant, a Chinese humanoid robotics startup founded by Ant Group in 2024, raised an ~$840M Series A, sources say at a ~$3B valuation, to develop AI models",
+   "source": "Techmeme",
+   "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/"
   },
   {
    "id": "8ecde71cc57b",
    "title": "Anthropic says it removed the Claude Desktop test and is deleting the data",
    "source": "Hacker News",
    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
-  },
-  {
-   "id": "369f9cb3137f",
-   "title": "An essay argues 'rogue AI' stories hide the prompt",
-   "source": "Hacker News",
-   "url": "https://emeraldbook.org/news/dec-2526-2/"
-  },
-  {
-   "id": "5a7d159f1870",
-   "title": "The Register: Claude's apps could profile a user from metadata",
-   "source": "Hacker News",
-   "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
-  },
-  {
-   "id": "76c9a76171d1",
-   "title": "An essay argues AI is making everything sound the same",
-   "source": "Hacker News",
-   "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/"
   }
  ]
 }

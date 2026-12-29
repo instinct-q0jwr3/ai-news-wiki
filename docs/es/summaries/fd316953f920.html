@@ -1,0 +1,23 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DrawerLLM: Always on local AI Server for the tablets sitting in your drawer · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1798547877"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/fd316953f920.html">Ver el original</a></p><h1>DrawerLLM: Always on local AI Server for the tablets sitting in your drawer</h1>
+<p class="meta">tipo: resumen de noticia · creado: 2026-12-29 · actualizado: 2026-12-29 · confianza: alta</p>
+<h2 id="summary">Summary</h2>
+<p>I built DrawerLLM because I wanted to run large language models locally without buying expensive hardware or relying on cloud subscriptions.</p>
+<p>It turns any idle Android phone or tablet into a silent, 24/7 OpenAI-compatible inference server using llama.cpp and Vulkan GPU offload.</p>
+<p>Comments Turn any idle Android tablet or phone into a silent, low-power 24/7 OpenAI-compatible llama.cpp server — with Vulkan GPU offload, UFS flash streaming for 6–12 GB MoE models, live chat, and zero cloud subscriptions.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>The app handles UFS flash streaming for large MoE models and supports direct Hugging Face GGUF downloads, so you can serve your own models over Wi-Fi with no external dependencies.</li>
+<li>I'm looking for feedback on stability across different Android devices and how the latency feels in real-world chat scenarios.</li>
+<li>Millions of capable Android tablets and phones with fast 64-bit ARM CPUs, Adreno/Mali Vulkan GPUs, and UFS 3.1/4.0 flash sit unused in drawers while developers pay monthly fees for cloud AI APIs or keep 100W desktop GPUs idling overnight.</li>
+<li>Running local LLMs on Android previously meant wrestling with fragile Termux scripts, manual CMake builds, and OEM battery managers that silently killed the server ten minutes after the screen turned off.</li>
+<li>DrawerLLM packages a real, production llama.cpp server into a clean, zero-setup Kotlin &amp; Jetpack Compose Android app built specifically to stay alive 24/7 on a home or studio Wi-Fi network: We benchmarked DrawerLLM ( llama-server…</li>
+<li>Running gemma-4-E2B-it-Q4_K_M.gguf natively through DrawerLLM delivers ~116.5 tok/s prompt evaluation and 14.4–15.6 tok/s generation over Tailscale—outperforming both our previous Termux setup and an Intel Core i7-8700T CPU server.</li>
+<li>In our own homelab, the tablet runs 24/7 as the primary worker for short/fast small_text_generation jobs, keeping bigger desktop GPU machines free while automatically failing over if the tablet goes offline.</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://yazlabs.com/case-studies/drawerllm/">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/openai.html">OpenAI</a> · <a href="../entities/meta.html">Meta</a> · <a href="../entities/hugging-face.html">Hugging Face</a> · <a href="../concepts/compute-buildout.html">Compute and the data-center build-out</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

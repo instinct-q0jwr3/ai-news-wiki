@@ -1,0 +1,10 @@
+{
+ "id": "327de9b9a9bb",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "GPTZero, a company that sells AI-text detection, ran its own detector over 13,743 opinion columns published between 1 September 2025 and 19 November 2026 by the Washington Post, the Wall Street Journal, the New York Times, the Financial Times, the Economist and the Atlantic, and reports that 5.5% were flagged as AI-written or mixed, with 352 judged 100% AI-generated. Guest columns were flagged at more than 12%, against a rate the company puts at about 13 times lower for staff writers, editors and journalists. Flag rates by paper ranged from 1.1% at the Atlantic to 9.6% at the Washington Post; the Journal accounted for 29% of the corpus but 148 of the 352 columns it calls fully AI-generated. The share of columns scanning as 100% AI tripled between September 2025 and April 2026 and then fell, which the company ties to the Financial Times' own flag rate dropping from 4.5-9% to about 1% while its share of the corpus rose. The numbers come from the vendor's own tool and its own corpus and have not been independently checked.",
+ "highlights": [
+  "A detector vendor's scan of 13,743 columns finds guest op-eds flagged far more often than staff work."
+ ],
+ "supplemental_reading": false
+}
