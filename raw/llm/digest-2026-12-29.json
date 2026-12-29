@@ -1,0 +1,37 @@
+{
+ "id": "digest-2026-12-29",
+ "date": "2026-12-29",
+ "schema": 3,
+ "model": "agent-pass",
+ "lead": [
+  "Overnight: Anthropic says a hidden device-inspection module in Claude Desktop was an anti-abuse test and is now off, OpenAI adds iPhone and iPad previews to Codex Cloud, and two essays ask what AI does to mathematics and to memory."
+ ],
+ "sections": [
+  {
+   "title": "Platforms",
+   "intro": "Anthropic explains the Umber Finch module, and Codex Cloud gains phone previews.",
+   "stories": [
+    "c3eb2170c07c",
+    "5b81f06944be"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Policy",
+   "intro": "A Fortune column argues open weights need protection from regulatory capture.",
+   "stories": [
+    "757f00f57428"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Essays",
+   "intro": "Two essays on what AI does to mathematics and to memory.",
+   "stories": [
+    "4b3d264dbe9e",
+    "d2994545208e"
+   ],
+   "concepts": []
+  }
+ ]
+}

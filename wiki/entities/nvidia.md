@@ -1,6 +1,6 @@
 # NVIDIA
 
-_type: organization · created: 2026-09-20 · updated: 2026-12-28 · confidence: medium_
+_type: organization · created: 2026-09-20 · updated: 2026-12-29 · confidence: medium_
 
 `entity` `nvidia` `agentic-systems` `ai-coding-agents` `ai-policy-regulation` `ai-price-war`
 

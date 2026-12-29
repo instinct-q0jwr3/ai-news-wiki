@@ -1,6 +1,6 @@
 # An end-of-year review asks what agentic engineering needs next
 
-_type: news-summary · created: 2026-12-27 · updated: 2026-12-28 · confidence: high_
+_type: news-summary · created: 2026-12-27 · updated: 2026-12-29 · confidence: high_
 
 `simon-willison` `agentic-systems`
 

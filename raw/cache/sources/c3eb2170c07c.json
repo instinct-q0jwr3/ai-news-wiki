@@ -1,0 +1,8 @@
+{
+ "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+ "fetched_at": "2026-12-29T00:31:49.275827+00:00",
+ "status": "ok",
+ "note": "rescued with tools web_fetch on 2026-12-29",
+ "text": "Claude Desktop quietly ran hidden system checks on users' PCs - Neowin. The Umber Finch module collected hardware IDs and security settings; Anthropic says it was an anti-abuse test and is now off. Addy Osmani, who works on Claude Code at Anthropic, has confirmed that Claude Desktop shipped with a built-in device inspection module called Umber Finch, which some users online have branded as malware. According to Osmani, Umber Finch was included on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. Osmani said that Umber Finch doesn't read your Claude chats and that right now it is switched off, and that if it graduates from being a test Anthropic will share more about how it works. An analysis of Umber Finch by X user WildVariable01 found the module performed 153 system queries and generated a report containing 136 fields, covering location and language settings, unique device identifiers, hardware, network and proxy information, user activity, Windows system and security status, virtual machines, client and runtime environment and Claude Code CLI information.",
+ "block": "bot-block"
+}

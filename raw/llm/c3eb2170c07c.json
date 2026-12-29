@@ -1,0 +1,10 @@
+{
+ "id": "c3eb2170c07c",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Claude Desktop shipped with a built-in device-inspection module called Umber Finch, which some users have called malware, and Anthropic says it was an anti-abuse test that is now switched off, Neowin reports. Addy Osmani, who works on Claude Code at Anthropic, said the module went to some Claude Desktop accounts “to help us catch account farms and people who resell access to Claude”, that it does not read chats, and that Anthropic will explain more if it graduates from a test. An analysis by the X user WildVariable01 found the module ran 153 system queries and produced a report with 136 fields, covering location and language settings, device identifiers, hardware, network and proxy details, activity, Windows security status, virtual machines and Claude Code CLI information.",
+ "highlights": [
+  "An independent analysis counted 153 system queries and a 136-field report, including device identifiers and Windows security status."
+ ],
+ "supplemental_reading": false
+}

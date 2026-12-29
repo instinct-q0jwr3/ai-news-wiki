@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "Overnight: Anthropic says a hidden device-inspection module in Claude Desktop was an anti-abuse test and is now off, OpenAI adds iPhone and iPad previews to Codex Cloud, and two essays ask what AI does to mathematics and to memory.",
   "This evening: Hinton says AI could have its Chernobyl in 2027 and wants open weights banned, Mistral tells Vibe users to rotate credentials after a breach, and an essay asks who the agents that hold our lives will actually serve.",
   "At midday: AI note-takers used by about a third of US doctors are producing surprise bills, Springer Nature has taken its publishing systems offline after a cyberattack, and an analysis argues the AI boom’s weakest link is the money.",
   "This morning: a transatlantic poll finds Western publics deeply sceptical of AI, Microsoft’s chief executive wonders whether any of it leaves people better off, and New Mexico’s attorney general has Meta facing nearly $26 billion in judgments.",
@@ -147,6 +148,32 @@
    "intro": "An essay asks who the agents that hold our lives will serve.",
    "stories": [
     "595d74812675"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday overnight: Platforms",
+   "intro": "Anthropic explains the Umber Finch module, and Codex Cloud gains phone previews.",
+   "stories": [
+    "c3eb2170c07c",
+    "5b81f06944be"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday overnight: Policy",
+   "intro": "A Fortune column argues open weights need protection from regulatory capture.",
+   "stories": [
+    "757f00f57428"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Monday overnight: Essays",
+   "intro": "Two essays on what AI does to mathematics and to memory.",
+   "stories": [
+    "4b3d264dbe9e",
+    "d2994545208e"
    ],
    "concepts": []
   }

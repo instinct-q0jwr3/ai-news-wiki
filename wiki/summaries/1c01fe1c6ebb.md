@@ -1,6 +1,6 @@
 # The Browser Company shuts down Arc on macOS and Windows
 
-_type: news-summary · created: 2026-12-22 · updated: 2026-12-28 · confidence: high_
+_type: news-summary · created: 2026-12-22 · updated: 2026-12-29 · confidence: high_
 
 `techmeme` `ai-safety-incidents`
 

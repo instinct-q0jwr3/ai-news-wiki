@@ -1,6 +1,6 @@
 # Concept: Frontier Model Launches
 
-_type: concept · created: 2026-12-28 · updated: 2026-12-28 · confidence: medium_
+_type: concept · created: 2026-12-29 · updated: 2026-12-29 · confidence: medium_
 
 `concept` `frontier-model-launches`
 

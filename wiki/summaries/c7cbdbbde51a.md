@@ -1,6 +1,6 @@
 # China plans faster data rules for AI training, CCTV says
 
-_type: news-summary · created: 2026-12-26 · updated: 2026-12-28 · confidence: high_
+_type: news-summary · created: 2026-12-26 · updated: 2026-12-29 · confidence: high_
 
 `techmeme`
 

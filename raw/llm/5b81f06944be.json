@@ -1,0 +1,10 @@
+{
+ "id": "5b81f06944be",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "OpenAI has added live iPhone and iPad app previews to Codex Cloud, 9to5Mac reports, so an app can be described in ChatGPT on a phone, tried out and iterated on without a Mac or Xcode. The preview appears alongside the chat and updates as Codex makes each change. In OpenAI’s demo the prompt “add backflips to my iOS game” makes Codex edit Tricks.swift and add a Flip button to a snowboarding game, which the player can then test in midair.",
+ "highlights": [
+  "A phone can now describe, run and iterate an iOS app without Xcode or a Mac."
+ ],
+ "supplemental_reading": false
+}

@@ -1,6 +1,6 @@
 # Concept: Agentic systems
 
-_type: concept · created: 2026-09-19 · updated: 2026-12-28 · confidence: medium_
+_type: concept · created: 2026-09-19 · updated: 2026-12-29 · confidence: medium_
 
 `concept` `agentic-systems`
 
