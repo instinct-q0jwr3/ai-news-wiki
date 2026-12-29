@@ -1,0 +1,10 @@
+{
+ "id": "7f403cb11148",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Google says an attacker broke into a standalone cloud testing environment that hosted Gemini models on 24 and 25 December and used a vulnerability involving an employee credential to obtain copies of code from versions of two widely available models, Gemini 4 Hydrogen and Gemini 4 Carbon. In a statement, Heather Adkins, vice-president of security engineering, and Chris Betz, Google Cloud's chief information security officer, say security teams blocked the access and that there are no signs of model tampering, insider involvement or unauthorised access to customer, user or training data. They say nothing indicates the attacker reached other models, including unreleased ones, that products and operations are running normally and that Google is working with law enforcement. The statement adds that Google has seen repeated attempts to access, distil or exfiltrate model code from AI companies, and cites automated detection, anti-distillation sampling and account enforcement alongside its Secure AI Framework.",
+ "highlights": [
+  "Google says the intruder used an employee credential and got copies of code from Gemini 4 Hydrogen and Carbon, with no sign of model tampering."
+ ],
+ "supplemental_reading": false
+}

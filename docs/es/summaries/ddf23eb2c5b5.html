@@ -1,0 +1,24 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Amazon Bedrock Introduces Managed Agents for OpenAI · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1798569657"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/ddf23eb2c5b5.html">Ver el original</a></p><h1>Amazon Bedrock Introduces Managed Agents for OpenAI</h1>
+<p class="meta">tipo: resumen de noticia · creado: 2026-12-29 · actualizado: 2026-12-29 · confianza: alta</p>
+<h2 id="summary">Summary</h2>
+<p>With Amazon Bedrock Managed Agents for OpenAI (BMA), you can build and run stateful, long-running agents with OpenAI models.</p>
+<p>Inference and session state stay on Amazon Bedrock, tool execution stays on compute you control, and your existing identity and permissions apply.</p>
+<p>BMA provides that loop as a managed offering, running OpenAI’s Codex harness on Amazon Bedrock.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Building an agent usually means writing and running the agent loop, establishing a safe place for it to run code, and maintaining storage for its sessions.</li>
+<li>In this post, we explain what an agent is and show how BMA works through one representative example: an invoice that initially arrives 15% over its approved purchase order.</li>
+<li>An agent checks it, then checks it again in the same session when the supplier later corrects it.</li>
+<li>Then, we walk you through starting your first agent and session .</li>
+<li>Around that loop are the parts that make an agent yours: With BMA, you create an agent with these, such as an invoice checker.</li>
+<li>BMA runs the Codex harness, the agent loop behind OpenAI’s Codex products, as a managed capability on Amazon Bedrock.</li>
+<li>The agent can also call remote MCP tools through Amazon Bedrock AgentCore gateway, with or without an execution environment.</li>
+<li>With Amazon Bedrock Managed Agents for OpenAI, you can focus on what makes your agent yours.</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview">Read the original story</a> · <a href="https://tldr.tech/ai/2026-12-29">TLDR AI issue</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/openai.html">OpenAI</a> · <a href="../entities/amazon.html">Amazon</a> · <a href="../concepts/agentic-systems.html">Agentic systems</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

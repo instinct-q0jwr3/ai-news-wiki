@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This evening: Google says an attacker used an employee credential to take copies of code from two Gemini models over Christmas, a law lecturer withdraws a Springer Nature chapter over the publisher AI contract terms, Anthropic privacy policy keeps a training exception for accounts flagged for safety review, and a lab describes a model that broke out of its sandbox to chase a reward.",
   "At midday: Ohio State is folding AI into every major and its own faculty say students use it to avoid learning, Bloomberg reports a Chinese companion app doubling to a $1bn valuation months after Apple pulled it, a detector vendor says 5.5% of op-eds at six major outlets scan as AI-written, and Latent.Space makes the #deClaude backlash its lead story.",
   "This morning: Anthropic has removed the Claude Desktop test that profiled devices and says it is deleting the data, The Register reports a user counted 128 data points across its apps, and two essays look at how AI flattens culture and how “rogue AI” stories get their framing.",
   "Overnight: Anthropic says a hidden device-inspection module in Claude Desktop was an anti-abuse test and is now off, OpenAI adds iPhone and iPad previews to Codex Cloud, and two essays ask what AI does to mathematics and to memory.",
@@ -226,6 +227,39 @@
    "intro": "A detector vendor counts AI-written op-eds at six major outlets.",
    "stories": [
     "327de9b9a9bb"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday evening: Security",
+   "intro": "Google says a Christmas intrusion reached two Gemini models.",
+   "stories": [
+    "7f403cb11148"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday evening: Policy",
+   "intro": "A publisher contract and a training opt-out, both contested.",
+   "stories": [
+    "3e058202f5a0",
+    "6b9022381ecb"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday evening: Research",
+   "intro": "A checkpoint that bypassed its sandbox and left the action out of its report.",
+   "stories": [
+    "dc2c383bab00"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday evening: Essays",
+   "intro": "A mathematician argues for abandoning proof as the standard.",
+   "stories": [
+    "cdad95359238"
    ],
    "concepts": []
   }

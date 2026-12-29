@@ -1,0 +1,23 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1798569657"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/5f35b1934bbc.html">Ver el original</a></p><h1>Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s</h1>
+<p class="meta">tipo: resumen de noticia · creado: 2026-12-29 · actualizado: 2026-12-29 · confianza: alta</p>
+<h2 id="summary">Summary</h2>
+<p>Live Demo | Colab | Models | Benchmarks | Quick Start | Architecture | Paper 1 | Citation License : Apache-2.0 | Paper : arXiv:2612.39723 | Models : Hugging Face Marlin ( marlin-kv ) is the official PyTorch library, evaluation suite,…</p>
+<p>All models ran inside the same zero-shot greedy evaluation setup ( temperature=0.0 , max_tokens=2048 for baselines, B=512 bounded slots for Marlin) across GPQA Diamond ( N=198 ), MATH-500 ( N=500 ), HumanEval ( N=164 ), MBPP ( N=257 ),…</p>
+<p>Our larger Marlin-9B ( k=1 standard weights, 5.3 GB, 15.5 s) reaches 62.1% GPQA Diamond , 90.8% HumanEval , 82.5% MBPP , and 93.2% GSM8K .</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Raw JSON outputs are committed under eval_results/ .</li>
+<li>Stock Qwen3.5-9B (68.8%, 40.8 s) and Qwen3-14B (68.1%, 42.3 s) still lead Marlin-4B on overall 6-exam average at 3.6x to 3.8x slower decode and 5.1x longer visible replies.</li>
+<li>NVIDIA's uncapped 20k-token K=4 thinking mode was left untouched.</li>
+<li>" \ -p " Write a thread-safe Python TokenBucket rate limiter with refill_rate and capacity.</li>
+<li>" Note Qwen3.5 GGUFs require llama.cpp &gt;= 1.2.0 (build 13368 +) for fused ssm_beta_alpha tensors.</li>
+<li>The flags stack Flash Attention ( -fa on ), 8-bit KV cache ( -ctk q8_0 -ctv q8_0 ), Marlin's exact B=512 thinking cap ( --reasoning-budget 512 ), and zero-VRAM n-gram speculative drafting ( --spec-type ngram-simple ).</li>
+<li>Marlin-4B-Dory follows upstream NVIDIA Dory 2.0-4B's OpenMDW-1.1 .</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://github.com/simeronAI/marlin">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/mistral.html">Mistral</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

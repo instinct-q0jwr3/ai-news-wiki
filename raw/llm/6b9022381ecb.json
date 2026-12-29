@@ -1,0 +1,10 @@
+{
+ "id": "6b9022381ecb",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Anthropic's privacy policy says the company may use inputs and outputs to train and improve its models unless a user opts out in account settings, and then sets out two cases where it will use them for model improvement even after an opt-out: when conversations or an account are flagged for safety review, to improve detection of harmful content, enforce policies or advance safety research, and when the user has explicitly reported the material, for example through feedback. The same section says Anthropic may use automated systems, including AI models, to review activity across conversations and accounts for potential harm. The clause drew attention on Hacker News, where readers read it as a limit on what opting out means for accounts that trip a safety review. The policy describes the exception as part of its safety work; it does not say how long flagged material is kept or how a user learns that an account has been flagged.",
+ "highlights": [
+  "Opting out of training does not cover conversations or accounts flagged for safety review, the policy says."
+ ],
+ "supplemental_reading": false
+}

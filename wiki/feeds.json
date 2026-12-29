@@ -2,20 +2,20 @@
  {
   "name": "Hacker News",
   "url": "https://news.ycombinator.com/",
-  "stories": 2070,
+  "stories": 2081,
   "last": "2026-12-29"
  },
  {
   "name": "Techmeme",
   "url": "https://www.techmeme.com/feed.xml",
-  "stories": 2032,
+  "stories": 2040,
   "last": "2026-12-29"
  },
  {
   "name": "TLDR AI",
   "url": "https://tldr.tech/ai",
-  "stories": 781,
-  "last": "2026-12-28"
+  "stories": 793,
+  "last": "2026-12-29"
  },
  {
   "name": "Simon Willison",
@@ -26,7 +26,7 @@
  {
   "name": "Lobsters",
   "url": "https://lobste.rs/rss",
-  "stories": 121,
+  "stories": 124,
   "last": "2026-12-29"
  },
  {
@@ -38,8 +38,8 @@
  {
   "name": "Daring Fireball",
   "url": "https://daringfireball.net/feeds/main",
-  "stories": 86,
-  "last": "2026-12-17"
+  "stories": 88,
+  "last": "2026-12-29"
  },
  {
   "name": "Pluralistic",
@@ -54,6 +54,12 @@
   "last": "2026-12-17"
  },
  {
+  "name": "Marcus on AI",
+  "url": "https://garymarcus.substack.com/feed",
+  "stories": 36,
+  "last": "2026-12-29"
+ },
+ {
   "name": "X (from Grok Bot)",
   "url": "",
   "stories": 36,
@@ -64,12 +70,6 @@
   "url": "https://berthub.eu/articles/index.xml",
   "stories": 35,
   "last": "2026-12-16"
- },
- {
-  "name": "Marcus on AI",
-  "url": "https://garymarcus.substack.com/feed",
-  "stories": 35,
-  "last": "2026-12-01"
  },
  {
   "name": "antirez",
