@@ -4,15 +4,18 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This morning: Anthropic has removed the Claude Desktop test that profiled devices and says it is deleting the data, The Register reports a user counted 128 data points across its apps, and two essays look at how AI flattens culture and how “rogue AI” stories get their framing.",
   "Overnight: Anthropic says a hidden device-inspection module in Claude Desktop was an anti-abuse test and is now off, OpenAI adds iPhone and iPad previews to Codex Cloud, and two essays ask what AI does to mathematics and to memory."
  ],
  "sections": [
   {
    "title": "Platforms",
-   "intro": "Anthropic explains the Umber Finch module, and Codex Cloud gains phone previews.",
+   "intro": "Anthropic explains the Umber Finch module, and Codex Cloud gains phone previews. Anthropic removes the device-profiling test and explains what it collected.",
    "stories": [
     "c3eb2170c07c",
-    "5b81f06944be"
+    "5b81f06944be",
+    "8ecde71cc57b",
+    "5a7d159f1870"
    ],
    "concepts": []
   },
@@ -26,10 +29,12 @@
   },
   {
    "title": "Essays",
-   "intro": "Two essays on what AI does to mathematics and to memory.",
+   "intro": "Two essays on what AI does to mathematics and to memory. Two essays on flattened culture and on the framing of rogue AI.",
    "stories": [
     "4b3d264dbe9e",
-    "d2994545208e"
+    "d2994545208e",
+    "76c9a76171d1",
+    "369f9cb3137f"
    ],
    "concepts": []
   }

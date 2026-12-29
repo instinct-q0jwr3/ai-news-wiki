@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This morning: Anthropic has removed the Claude Desktop test that profiled devices and says it is deleting the data, The Register reports a user counted 128 data points across its apps, and two essays look at how AI flattens culture and how “rogue AI” stories get their framing.",
   "Overnight: Anthropic says a hidden device-inspection module in Claude Desktop was an anti-abuse test and is now off, OpenAI adds iPhone and iPad previews to Codex Cloud, and two essays ask what AI does to mathematics and to memory.",
   "This evening: Hinton says AI could have its Chernobyl in 2027 and wants open weights banned, Mistral tells Vibe users to rotate credentials after a breach, and an essay asks who the agents that hold our lives will actually serve.",
   "At midday: AI note-takers used by about a third of US doctors are producing surprise bills, Springer Nature has taken its publishing systems offline after a cyberattack, and an analysis argues the AI boom’s weakest link is the money.",
@@ -174,6 +175,24 @@
    "stories": [
     "4b3d264dbe9e",
     "d2994545208e"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday morning: Platforms",
+   "intro": "Anthropic removes the device-profiling test and explains what it collected.",
+   "stories": [
+    "8ecde71cc57b",
+    "5a7d159f1870"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Tuesday morning: Essays",
+   "intro": "Two essays on flattened culture and on the framing of rogue AI.",
+   "stories": [
+    "76c9a76171d1",
+    "369f9cb3137f"
    ],
    "concepts": []
   }

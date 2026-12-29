@@ -1,0 +1,10 @@
+{
+ "id": "5a7d159f1870",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The Register reports that Anthropic's desktop and command-line tools could collect enough metadata to build a detailed profile of a customer, and that a user counted 128 data points and checks across Claude Desktop's Umber Finch module and a separate collection mechanism in the Claude Code CLI. The list includes regional and language settings, unique device identifiers, hardware details, network and proxy information, activity and system configuration. The piece notes that collecting some metadata is normal, but that the volume here goes well beyond anonymised telemetry, and that an Anthropic employee has acknowledged part of the collection was a test.",
+ "highlights": [
+  "A user counted 128 data points and checks across Claude Desktop and the Claude Code CLI."
+ ],
+ "supplemental_reading": false
+}

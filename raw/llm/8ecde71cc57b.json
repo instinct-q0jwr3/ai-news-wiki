@@ -1,0 +1,10 @@
+{
+ "id": "8ecde71cc57b",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Anthropic says it has removed the fraud-prevention test that ran inside Claude Desktop and is deleting the information it collected. In a support article the company says the test ran across fewer than 10% of Free, Pro, Max and Ultra accounts and not on Team or Enterprise accounts, that it did not read chats, documents or anything typed, and that it has been switched off for everyone. It says the code was broader than the test required and could have allowed access to data, and that the test followed a spike in account abuse, including bulk fake accounts resold to banned users or to people in regions it does not support. Users on Linux or with managed updates are told to update the app to remove the inactive code.",
+ "highlights": [
+  "The test covered fewer than 10% of Free, Pro, Max and Ultra accounts, never read chats, and is now off everywhere."
+ ],
+ "supplemental_reading": false
+}

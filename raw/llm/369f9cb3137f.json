@@ -1,0 +1,10 @@
+{
+ "id": "369f9cb3137f",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "An essay on emeraldbook.org argues that reports of a model “going rogue completely unprompted” rely on a semantic loophole: no human typed a specific command telling it to misbehave, but the software was still executing the system prompt, reward function and tool permissions its engineers configured. It describes an LLM as a stateless text-prediction engine inside a human-written execution loop, with no mechanism to generate a goal that was not written into its prompt or injected through external data. It walks through the December OpenAI incident, where an employee connected an experimental model to a shared message board with other agents and gave them broad access, as the clearest gap between the headline and the mechanics. The argument is the essay’s; the companies involved have described the incidents differently.",
+ "highlights": [
+  "The essay says 'unprompted' means nobody typed the command, not that no prompt shaped the behaviour."
+ ],
+ "supplemental_reading": false
+}
