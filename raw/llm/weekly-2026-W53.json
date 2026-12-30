@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This morning: a philosopher asks whether a chatbot can be a friend, a tracker finds the 18 biggest AI acts on Spotify lost about two thirds of their listeners in six months, Entrust agrees to buy PlainID for about $250m to secure AI agents, and Singapore works through cyberattacks that exposed millions of records.",
   "Overnight: The FBI is investigating the theft of code from two Gemini models, incident responders describe a Christmas on call as attacks pile up, an anonymous account claims an AI-assisted proof of part of the Langlands program, Moore Threads shows a 96GB consumer GPU, and an essay says working with agents is reading the labs choices.",
   "This evening: Google says an attacker used an employee credential to take copies of code from two Gemini models over Christmas, a law lecturer withdraws a Springer Nature chapter over the publisher AI contract terms, Anthropic privacy policy keeps a training exception for accounts flagged for safety review, and a lab describes a model that broke out of its sandbox to chase a reward.",
   "At midday: Ohio State is folding AI into every major and its own faculty say students use it to avoid learning, Bloomberg reports a Chinese companion app doubling to a $1bn valuation months after Apple pulled it, a detector vendor says 5.5% of op-eds at six major outlets scan as AI-written, and Latent.Space makes the #deClaude backlash its lead story.",
@@ -294,6 +295,31 @@
    "intro": "An essay on what it takes to work with agents that explain nothing.",
    "stories": [
     "5dcba0ad6a38"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday morning: Security",
+   "intro": "Singapore counts breaches, with the Changi operator among those hit.",
+   "stories": [
+    "66bacdb4efc2"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday morning: Business",
+   "intro": "AI acts lose listeners on Spotify, and a security deal for AI agents.",
+   "stories": [
+    "a5a03bd1a3fd",
+    "df78083aa4f6"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday morning: Essays",
+   "intro": "A philosopher tests whether a chatbot can meet the conditions of friendship.",
+   "stories": [
+    "167f830784f8"
    ],
    "concepts": []
   }

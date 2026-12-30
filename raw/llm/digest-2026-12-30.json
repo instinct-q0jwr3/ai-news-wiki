@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This morning: a philosopher asks whether a chatbot can be a friend, a tracker finds the 18 biggest AI acts on Spotify lost about two thirds of their listeners in six months, Entrust agrees to buy PlainID for about $250m to secure AI agents, and Singapore works through cyberattacks that exposed millions of records.",
   "Overnight: The FBI is investigating the theft of code from two Gemini models, incident responders describe a Christmas on call as attacks pile up, an anonymous account claims an AI-assisted proof of part of the Langlands program, Moore Threads shows a 96GB consumer GPU, and an essay says working with agents is reading the labs choices."
  ],
  "sections": [
@@ -11,7 +12,9 @@
    "title": "Business",
    "intro": "Moore Threads puts 96GB of video memory on a consumer card.",
    "stories": [
-    "3a72beba64c3"
+    "3a72beba64c3",
+    "a5a03bd1a3fd",
+    "df78083aa4f6"
    ],
    "concepts": []
   },
@@ -20,7 +23,8 @@
    "intro": "The FBI investigates the Gemini code theft, and responders describe a Christmas on call.",
    "stories": [
     "e53e4538091a",
-    "c6b7f2569fe1"
+    "c6b7f2569fe1",
+    "66bacdb4efc2"
    ],
    "concepts": []
   },
@@ -36,7 +40,8 @@
    "title": "Essays",
    "intro": "An essay on what it takes to work with agents that explain nothing.",
    "stories": [
-    "5dcba0ad6a38"
+    "5dcba0ad6a38",
+    "167f830784f8"
    ],
    "concepts": []
   }
