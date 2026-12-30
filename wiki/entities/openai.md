@@ -1,6 +1,6 @@
 # OpenAI
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-29 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-30 · confidence: medium_
 
 `entity` `openai` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,8 @@ OpenAI develops frontier AI models and products, including the GPT, ChatGPT and 
 
 ## Timeline
 
+- **2026-12-30** - It seems that as AI models get better, they can do more and more work without human intervention. ([Ask HN: What is the end game of AI?](../summaries/73b77d47428a.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))
+- **2026-12-30** - From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. ([Datasette video advent calendar retrospective](../summaries/8b6d2503b7ba.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md) · [Alibaba](../entities/alibaba.md) · [NVIDIA](../entities/nvidia.md) · [Qwen](../entities/qwen.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md) · [Small and specialist models](../concepts/small-specialist-models.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
 - **2026-12-29** - With Amazon Bedrock Managed Agents for OpenAI (BMA), you can build and run stateful, long-running agents with OpenAI models. ([Amazon Bedrock Introduces Managed Agents for OpenAI](../summaries/ddf23eb2c5b5.md) · [OpenAI](../entities/openai.md) · [Amazon](../entities/amazon.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-29** - OpenAI Adds iPhone App Previews to Codex Cloud. TLDR AI selected it as an AI-relevant development. ([OpenAI Adds iPhone App Previews to Codex Cloud](../summaries/4374748dc5e7.md) · [OpenAI](../entities/openai.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
 - **2026-12-29** - I built DrawerLLM because I wanted to run large language models locally without buying expensive hardware or relying on cloud subscriptions. ([DrawerLLM: Always on local AI Server for the tablets sitting in your drawer](../summaries/fd316953f920.md) · [OpenAI](../entities/openai.md) · [Meta](../entities/meta.md) · [Hugging Face](../entities/hugging-face.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))

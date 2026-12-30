@@ -1,6 +1,6 @@
 # Amazon
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-29 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-30 · confidence: medium_
 
 `entity` `amazon` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,7 @@ Amazon operates the largest cloud platform and a growing AI stack, from AWS infr
 
 ## Timeline
 
+- **2026-12-30** - Cade Metz, reporting for The New York Times: But at a private event this past summer, Alexandr Wang, Meta’s chief A.I. officer, discussed the impact of A.I. in very different terms. ([At a private event, Alexandr Wang said AI will be better than humans at building businesses, as "we're such retards", AI labs could hollow out the economy, more](../summaries/91640ed97603.md) · [Meta](../entities/meta.md) · [Amazon](../entities/amazon.md)) 🔒
 - **2026-12-29** - Andrea Maria Pelliconi, a human rights law lecturer at the University of Southampton, has withdrawn a co-authored chapter from a Springer Nature book after refusing to sign a contributor contract that covers AI use of the work, Times Higher Education… ([A law lecturer withdraws a Springer Nature chapter over AI contract terms](../summaries/3e058202f5a0.md) · [Amazon](../entities/amazon.md))
 - **2026-12-29** - With Amazon Bedrock Managed Agents for OpenAI (BMA), you can build and run stateful, long-running agents with OpenAI models. ([Amazon Bedrock Introduces Managed Agents for OpenAI](../summaries/ddf23eb2c5b5.md) · [OpenAI](../entities/openai.md) · [Amazon](../entities/amazon.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-26** - Surge AI tested Amazon’s open-weight Ergo 1.0 after Amazon reported it beating Claude Opus 5.5 on DeepSWE, 74.2% to 71.3%. On Surge’s own behavioural coding benchmark, sudo L7, Ergo finished 26th of the 27 models tested, and Inkling 2 Small beat it 14.1%… ([Amazon’s Ergo beats Opus on one benchmark and finishes 26th of 27 on another](../summaries/28ecdbe81801.md) · [Amazon](../entities/amazon.md) · [External AI evaluation](../concepts/external-evaluation.md))

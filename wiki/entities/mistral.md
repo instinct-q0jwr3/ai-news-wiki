@@ -1,6 +1,6 @@
 # Mistral
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-29 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-30 · confidence: medium_
 
 `entity` `mistral` `agentic-systems` `ai-coding-agents` `ai-policy-regulation` `ai-price-war`
 
@@ -10,6 +10,7 @@ Mistral is Europe's flagship foundation-model lab, pairing frontier model releas
 
 ## Timeline
 
+- **2026-12-30** - A hacker stole software code from two of Google's widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon … ([Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a "security incident"](../summaries/493ff2e584c2.md) · [Google](../entities/google.md) · [Mistral](../entities/mistral.md) · [Google Gemini](../entities/gemini.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md)) ⚠
 - **2026-12-29** - Live Demo | Colab | Models | Benchmarks | Quick Start | Architecture | Paper 1 | Citation License : Apache-2.0 | Paper : arXiv:2612.39723 | Models : Hugging Face Marlin ( marlin-kv ) is the official PyTorch library, evaluation suite,… ([Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](../summaries/5f35b1934bbc.md) · [Mistral](../entities/mistral.md))
 - **2026-12-29** - Intruder Breached Mistral AI's Vibe Sandboxes. TLDR AI selected it as an AI-relevant development. ([Intruder Breached Mistral AI's Vibe Sandboxes](../summaries/955cc7da03ef.md) · [Mistral](../entities/mistral.md)) ⚠
 - **2026-12-28** - Mistral AI has told customers to revoke or rotate secrets and credentials stored in its Vibe sandboxes after confirming unauthorised access by an unidentified third party to a limited number of environments created on 3 and 4 November, BleepingComputer… ([Mistral tells Vibe users to rotate credentials after a breach](../summaries/e3b9f7e4b57a.md) · [Mistral](../entities/mistral.md))

@@ -1,0 +1,10 @@
+{
+ "id": "5dcba0ad6a38",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "An essay published on 29 December argues that working with AI agents is mostly a matter of developing a feel for them, because models are opaque, undocumented and unauthorised to explain themselves, and that this is getting harder as labs disclose less about what they train on and hide reasoning. The author argues that models are increasingly cultivated appliances rather than averages of everything, carrying skill sets and biases that product owners select directly or indirectly, and that this shows up in how developers talk about them: attributing a model's mistakes to a lab's caution or competitiveness, and its successes to a purchase of good data. Agents, the essay says, are the result of ordinary product tradeoffs rather than objective views from nowhere, so the practical skill is learning each product's preferences, which are local to a project and reset when a new model lands.",
+ "highlights": [
+  "The essay argues agents reflect product tradeoffs, so the skill is learning each product's local preferences."
+ ],
+ "supplemental_reading": false
+}

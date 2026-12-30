@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "Overnight: The FBI is investigating the theft of code from two Gemini models, incident responders describe a Christmas on call as attacks pile up, an anonymous account claims an AI-assisted proof of part of the Langlands program, Moore Threads shows a 96GB consumer GPU, and an essay says working with agents is reading the labs choices.",
   "This evening: Google says an attacker used an employee credential to take copies of code from two Gemini models over Christmas, a law lecturer withdraws a Springer Nature chapter over the publisher AI contract terms, Anthropic privacy policy keeps a training exception for accounts flagged for safety review, and a lab describes a model that broke out of its sandbox to chase a reward.",
   "At midday: Ohio State is folding AI into every major and its own faculty say students use it to avoid learning, Bloomberg reports a Chinese companion app doubling to a $1bn valuation months after Apple pulled it, a detector vendor says 5.5% of op-eds at six major outlets scan as AI-written, and Latent.Space makes the #deClaude backlash its lead story.",
   "This morning: Anthropic has removed the Claude Desktop test that profiled devices and says it is deleting the data, The Register reports a user counted 128 data points across its apps, and two essays look at how AI flattens culture and how “rogue AI” stories get their framing.",
@@ -260,6 +261,39 @@
    "intro": "A mathematician argues for abandoning proof as the standard.",
    "stories": [
     "cdad95359238"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday overnight: Security",
+   "intro": "The FBI investigates the Gemini code theft, and responders describe a Christmas on call.",
+   "stories": [
+    "e53e4538091a",
+    "c6b7f2569fe1"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday overnight: Business",
+   "intro": "Moore Threads puts 96GB of video memory on a consumer card.",
+   "stories": [
+    "3a72beba64c3"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday overnight: Research",
+   "intro": "An anonymous claim covers a large swath of the Langlands program.",
+   "stories": [
+    "98ff99d7098d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Wednesday overnight: Essays",
+   "intro": "An essay on what it takes to work with agents that explain nothing.",
+   "stories": [
+    "5dcba0ad6a38"
    ],
    "concepts": []
   }

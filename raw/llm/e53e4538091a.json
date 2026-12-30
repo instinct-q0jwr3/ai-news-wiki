@@ -1,0 +1,10 @@
+{
+ "id": "e53e4538091a",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The FBI is investigating a cyber attack in which a hacker stole proprietary code from two of Google's most advanced AI models, the Financial Times reports. Google said on Tuesday that there was a cyber intrusion into a testing environment hosting its Gemini models on 24 and 25 December, and that copies of code were taken from Gemini 4 Hydrogen and Carbon; it describes Carbon as its strongest model, with state of the art capabilities in cyber security, complex coding and scientific reasoning. Google repeated that there are no signs of model tampering, insider involvement or unauthorised access to customer, user or training data, or to other released or unreleased models, but it did not say whether the model weights themselves were stolen. According to a person familiar with the matter, the company has reported the incident to the FBI and is working with the agency; Alphabet disclosed it to the Securities and Exchange Commission as material. The paper quotes Cynthia Kaiser, a ransomware expert at Halcyon and a former deputy assistant director in the FBI's cyber division, on the risk from nation states.",
+ "highlights": [
+  "The FBI is investigating, and Google has not said whether the model weights themselves were taken."
+ ],
+ "supplemental_reading": false
+}

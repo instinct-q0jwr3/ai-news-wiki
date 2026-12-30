@@ -1,6 +1,6 @@
 # Meta
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-29 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-30 · confidence: medium_
 
 `entity` `meta` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,8 @@ Meta develops open-weight Llama models and deploys AI across its social products
 
 ## Timeline
 
+- **2026-12-30** - From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. ([Datasette video advent calendar retrospective](../summaries/8b6d2503b7ba.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md) · [Alibaba](../entities/alibaba.md) · [NVIDIA](../entities/nvidia.md) · [Qwen](../entities/qwen.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md) · [Small and specialist models](../concepts/small-specialist-models.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
+- **2026-12-30** - Cade Metz, reporting for The New York Times: But at a private event this past summer, Alexandr Wang, Meta’s chief A.I. officer, discussed the impact of A.I. in very different terms. ([At a private event, Alexandr Wang said AI will be better than humans at building businesses, as "we're such retards", AI labs could hollow out the economy, more](../summaries/91640ed97603.md) · [Meta](../entities/meta.md) · [Amazon](../entities/amazon.md)) 🔒
 - **2026-12-29** - I built DrawerLLM because I wanted to run large language models locally without buying expensive hardware or relying on cloud subscriptions. ([DrawerLLM: Always on local AI Server for the tablets sitting in your drawer](../summaries/fd316953f920.md) · [OpenAI](../entities/openai.md) · [Meta](../entities/meta.md) · [Hugging Face](../entities/hugging-face.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-29** - The Register reports that Anthropic's desktop and command-line tools could collect enough metadata to build a detailed profile of a customer, and that a user counted 128 data points and checks across Claude Desktop's Umber Finch module and a separate… ([The Register: Claude's apps could profile a user from metadata](../summaries/5a7d159f1870.md) · [Anthropic](../entities/anthropic.md) · [Meta](../entities/meta.md))
 - **2026-12-28** - New Mexico attorney general Raúl Torrez won nearly $26 billion in judgments against Meta this year over child safety, data privacy and content moderation, and the company is fighting back, the Wall Street Journal reports. Meta says it will win on appeal… ([New Mexico's attorney general has Meta facing nearly $26 billion in judgments](../summaries/357ff610fb3a.md) · [Meta](../entities/meta.md))

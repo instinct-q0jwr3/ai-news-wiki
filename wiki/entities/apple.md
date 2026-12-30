@@ -1,6 +1,6 @@
 # Apple
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-29 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-30 · confidence: medium_
 
 `entity` `apple` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Apple integrates AI into devices and services, with an emphasis on on-device pro
 
 ## Timeline
 
+- **2026-12-30** - From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. ([Datasette video advent calendar retrospective](../summaries/8b6d2503b7ba.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md) · [Alibaba](../entities/alibaba.md) · [NVIDIA](../entities/nvidia.md) · [Qwen](../entities/qwen.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md) · [Small and specialist models](../concepts/small-specialist-models.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
 - **2026-12-29** - Tipsy Chat, a two-year-old Chinese app where users talk to AI-generated avatars and pay to unlock more stories and characters, has doubled its valuation to more than $1bn in a funding round, Bloomberg reports, citing people familiar with the matter. 5Y… ([Chinese AI companion app Tipsy Chat doubles its valuation past $1bn](../summaries/5bdeffc55cd9.md) · [Apple](../entities/apple.md))
 - **2026-12-17** - In a hands-on column, The Verge’s Allison Johnson reports that Skydive completed some spreadsheet and calendar tasks through the visible Mac desktop without adding a persistent calendar connection. The trade-off was granting screen access, and several… ([The Verge tests Skydive on spreadsheets and calendar tasks](../summaries/f4bdc732cfdb.md) · [OpenAI](../entities/openai.md) · [Apple](../entities/apple.md))
 - **2026-12-16** - Arden’s maintainers released the source for a personal assistant built around a local Mac server and a companion iPhone app. The project supports multiple model providers and an optional relay it says users can host themselves. Local-first storage does not… ([Arden publishes a local-first personal assistant for Mac and iPhone](../summaries/ad9715103791.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md) · [SpaceXAI (xAI)](../entities/xai.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))

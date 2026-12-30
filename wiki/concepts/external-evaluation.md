@@ -1,6 +1,6 @@
 # Concept: External AI evaluation
 
-_type: concept · created: 2026-09-19 · updated: 2026-12-29 · confidence: medium_
+_type: concept · created: 2026-09-19 · updated: 2026-12-30 · confidence: medium_
 
 `concept` `external-evaluation`
 
@@ -23,10 +23,11 @@ Methods used by third parties, standards groups and labs to measure model capabi
 
 ## Related entities
 
-[Anthropic](../entities/anthropic.md) · [OpenAI](../entities/openai.md) · [Google](../entities/google.md) · [Meta](../entities/meta.md) · [Amazon](../entities/amazon.md) · [Apple](../entities/apple.md) · [Google Gemini](../entities/gemini.md) · [NVIDIA](../entities/nvidia.md)
+[OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Meta](../entities/meta.md) · [Amazon](../entities/amazon.md) · [Apple](../entities/apple.md) · [Google Gemini](../entities/gemini.md) · [NVIDIA](../entities/nvidia.md)
 
 ## Timeline
 
+- **2026-12-30** - From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. ([Datasette video advent calendar retrospective](../summaries/8b6d2503b7ba.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md) · [Alibaba](../entities/alibaba.md) · [NVIDIA](../entities/nvidia.md) · [Qwen](../entities/qwen.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md) · [Small and specialist models](../concepts/small-specialist-models.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
 - **2026-12-29** - Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. ([Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](../summaries/5539e9539edf.md) · [Hugging Face](../entities/hugging-face.md) · [External AI evaluation](../concepts/external-evaluation.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-29** - Buck Shlegeris, writing at Redwood Research ( via Kottke ): I really appreciated the section in this report where they give general background on how AIs are used at Anthropic . ([How Anthropic Runs](../summaries/e6b1133c3c3f.md) · [Anthropic](../entities/anthropic.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))
 - **2026-12-29** - Today I’m happy to share a reflection by Jessica Dai on AI evaluations. ([Open Problems for AI Evaluations](../summaries/1045e51ff10a.md) · [External AI evaluation](../concepts/external-evaluation.md))
@@ -56,4 +57,3 @@ Methods used by third parties, standards groups and labs to measure model capabi
 - **2026-12-13** - Physics Today reports on TheoPhysEval, a theoretical-physics benchmark of 50 expert-level problems assembled by Suvrat Raju and Praneeth Netrapalli with contributions from 31 theorists, designed so the solutions could stay unpublished. Tested with and… ([Physics benchmark: frontier model solves all but one of 50 expert problems](../summaries/8f0934603283.md) · [External AI evaluation](../concepts/external-evaluation.md))
 - **2026-12-12** - A Hacker News user reports making a procedural 2D game with one prompt in about 15 minutes and proposes a time-boxed test with no pre-made assets. It is a personal experiment, not a standard benchmark or a controlled model comparison. ([A developer proposes a one-prompt game benchmark](../summaries/24c17f79e751.md) · [External AI evaluation](../concepts/external-evaluation.md))
 - **2026-12-12** - The newsletter reviews the rollout, native audio and video understanding and early reactions to Persistent mode. It distinguishes the features from mixed benchmark and reviewer reactions; task-cost figures depend on the comparison. ([Latent Space rounds up reactions to GPT-6.3 Astra](../summaries/c0f378f64e4b.md) · [OpenAI](../entities/openai.md) · [External AI evaluation](../concepts/external-evaluation.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
-- **2026-12-11** - OpenAI announced GPT-6.3 Astra on December 11 for paid ChatGPT and Codex plans and the API. The model can understand audio and video directly. OpenAI says Plus, Pro and Business get triple the Astra usage versus 6.2. X (from Grok Bot) flagged the release;… ([OpenAI launches GPT-6.3 Astra](../summaries/1a7892e91015.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))

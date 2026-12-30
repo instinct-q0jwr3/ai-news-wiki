@@ -1,6 +1,6 @@
 # Google
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-29 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-30 · confidence: medium_
 
 `entity` `google` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,9 @@ Google builds AI across Google DeepMind, Gemini and its consumer and cloud produ
 
 ## Timeline
 
+- **2026-12-30** - Martin Steinegger, a computational biology researcher at Seoul National University, last week in a post on LinkedIn (emphasis added): I’m planning to move my lab away from Claude. ([Trust in Claude Is Eroding](../summaries/9bf0d2200fe4.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md) · [Google Gemini](../entities/gemini.md))
+- **2026-12-30** - A hacker stole software code from two of Google's widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon … ([Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a "security incident"](../summaries/493ff2e584c2.md) · [Google](../entities/google.md) · [Mistral](../entities/mistral.md) · [Google Gemini](../entities/gemini.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md)) ⚠
+- **2026-12-30** - The FBI is investigating a cyber attack in which a hacker stole proprietary code from two of Google's most advanced AI models, the Financial Times reports. Google said on Tuesday that there was a cyber intrusion into a testing environment hosting its… ([The FBI is investigating the theft of Gemini model code](../summaries/e53e4538091a.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
 - **2026-12-29** - Google says an attacker broke into a standalone cloud testing environment that hosted Gemini models on 24 and 25 December and used a vulnerability involving an employee credential to obtain copies of code from versions of two widely available models,… ([Google says an attacker took code from two Gemini models over Christmas](../summaries/7f403cb11148.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
 - **2026-12-29** - Comments How clicking on an AI Overview I thought would take me to Baidu, a “strange” redirect took me to another dimension What I saw It all started with a Funko of Russell, the boy who stars in the Pixar movie Up. ([When a Google AI Overview sends you to Baidu URLs and… there's something “strange”](../summaries/a3690ca85ced.md) · [Google](../entities/google.md))
 - **2026-12-29** - Claude Opus 5.6 and Sonnet 5.6 Are Now Available on Google Cloud. TLDR AI selected it as an AI-relevant development. ([Claude Opus 5.6 and Sonnet 5.6 Are Now Available on Google Cloud](../summaries/69187ba3bfe6.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md))

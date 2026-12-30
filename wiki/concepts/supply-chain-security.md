@@ -1,6 +1,6 @@
 # Concept: Supply Chain Security
 
-_type: concept · created: 2026-12-29 · updated: 2026-12-29 · confidence: medium_
+_type: concept · created: 2026-12-30 · updated: 2026-12-30 · confidence: medium_
 
 `concept` `supply-chain-security`
 

@@ -5034,9 +5034,65 @@
    }
   ],
   "reserve": "449b67d24354",
-  "status": "provisional",
+  "status": "final",
   "thin": 4,
   "total": 56,
   "unreadable": 3
+ },
+ "2026-12-30": {
+  "ok": 14,
+  "paywall": 3,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Security",
+    "id": "e53e4538091a",
+    "minutes": 5,
+    "source": "Financial Times",
+    "title": "The FBI is investigating the theft of Gemini model code",
+    "why": "The FBI is investigating the Gemini code theft, and Google has not said whether the model weights were taken."
+   },
+   {
+    "cat": "ok",
+    "front": "Security",
+    "id": "c6b7f2569fe1",
+    "minutes": 9,
+    "source": "Ground Level AI",
+    "title": "Incident responders describe a Christmas on call as attacks pile up",
+    "why": "Incident responders spent Christmas on call, and one security chief calls the job continuous mass casualty mode."
+   },
+   {
+    "cat": "ok",
+    "front": "Research",
+    "id": "98ff99d7098d",
+    "minutes": 5,
+    "source": "Popular Science",
+    "title": "An anonymous GitHub user claims an AI-assisted proof of part of the Langlands program",
+    "why": "An anonymous account posted about 18 million lines claiming a large part of the Langlands program, with no sign of verification."
+   },
+   {
+    "cat": "ok",
+    "front": "Business",
+    "id": "3a72beba64c3",
+    "minutes": 7,
+    "source": "Tom's Hardware",
+    "title": "Moore Threads shows a 96GB consumer GPU aimed at local AI",
+    "why": "96GB of video memory and a 768-bit bus on a consumer card, with the RTX 5080 comparison as the company's own claim."
+   },
+   {
+    "cat": "ok",
+    "front": "Essays",
+    "id": "5dcba0ad6a38",
+    "minutes": 10,
+    "source": "Essay (29 December)",
+    "title": "An essay says working with agents means reading the labs' choices",
+    "why": "Agents reflect product tradeoffs, so the practical skill is learning each product's local preferences."
+   }
+  ],
+  "reserve": "7b9182e70b65",
+  "status": "provisional",
+  "thin": 3,
+  "total": 22,
+  "unreadable": 2
  }
 }

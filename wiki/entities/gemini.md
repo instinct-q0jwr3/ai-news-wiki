@@ -1,6 +1,6 @@
 # Google Gemini
 
-_type: product · created: 2026-09-19 · updated: 2026-12-29 · confidence: medium_
+_type: product · created: 2026-09-19 · updated: 2026-12-30 · confidence: medium_
 
 `entity` `gemini` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,9 @@ Google's Gemini family spans the consumer app, the API, and a growing set of age
 
 ## Timeline
 
+- **2026-12-30** - Martin Steinegger, a computational biology researcher at Seoul National University, last week in a post on LinkedIn (emphasis added): I’m planning to move my lab away from Claude. ([Trust in Claude Is Eroding](../summaries/9bf0d2200fe4.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md) · [Google Gemini](../entities/gemini.md))
+- **2026-12-30** - A hacker stole software code from two of Google's widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon … ([Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a "security incident"](../summaries/493ff2e584c2.md) · [Google](../entities/google.md) · [Mistral](../entities/mistral.md) · [Google Gemini](../entities/gemini.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md)) ⚠
+- **2026-12-30** - The FBI is investigating a cyber attack in which a hacker stole proprietary code from two of Google's most advanced AI models, the Financial Times reports. Google said on Tuesday that there was a cyber intrusion into a testing environment hosting its… ([The FBI is investigating the theft of Gemini model code](../summaries/e53e4538091a.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
 - **2026-12-29** - Google says an attacker broke into a standalone cloud testing environment that hosted Gemini models on 24 and 25 December and used a vulnerability involving an employee credential to obtain copies of code from versions of two widely available models,… ([Google says an attacker took code from two Gemini models over Christmas](../summaries/7f403cb11148.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
 - **2026-12-29** - Alphabet Inc.'s Google said a hacker breached a cloud-testing environment that hosted its Gemini artificial intelligence models … ([Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data](../summaries/525e4b31576e.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md)) 🔒
 - **2026-12-28** - Testers have spotted Google routing Gemini 4 Neon to a new Neon model and Carbon to “carbon-ultra-b”, and an identifier for a Gemini 4 Hydrogen “Fast” model, gemini-4-hydrogen-fast-qcd, in Google Cloud quota records, TestingCatalog reports. One tester says… ([Testers spot Gemini 4 Neon routing and a Hydrogen Fast model](../summaries/d0106f1a42f6.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))
