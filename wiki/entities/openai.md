@@ -10,6 +10,7 @@ OpenAI develops frontier AI models and products, including the GPT, ChatGPT and 
 
 ## Timeline
 
+- **2026-12-30** - Oracle borrowing up to $16B to buy OpenAI's Jalapeño chips. Hacker News selected it as an AI-relevant development. ([Oracle borrowing up to $16B to buy OpenAI's Jalapeño chips](../summaries/787116b165a4.md) · [OpenAI](../entities/openai.md)) ⚠
 - **2026-12-30** - A guest post in a philosophy of psychology blog by Grace Helton, the first of two parts, asks whether a person can be friends with a chatbot and answers through what she calls the caring constraint: two people are friends only if each cares about the other… ([A philosopher asks whether ChatGPT can be a friend](../summaries/167f830784f8.md) · [OpenAI](../entities/openai.md))
 - **2026-12-30** - Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. ([Jarvis](../summaries/af0e7b1845ab.md) · [OpenAI](../entities/openai.md))
 - **2026-12-30** - Oracle has arranged to borrow nearly $16 billion for the purchase of OpenAI's custom-designed data center chips … ([Filings: Oracle is borrowing $15.7B from Broadcom; sources: Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom](../summaries/869d547812f8.md) · [OpenAI](../entities/openai.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md)) 🔒

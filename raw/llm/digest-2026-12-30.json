@@ -4,10 +4,19 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "At midday: an analysis argues that stealing code and data pipelines may help a competitor as much as stealing model weights, an Oxford tool finds hidden heart inflammation in scans already taken, customers who defended Anthropic are rethinking after the desktop data test, and a WSJ columnist asks what AI actually proved in mathematics this year.",
   "This morning: a philosopher asks whether a chatbot can be a friend, a tracker finds the 18 biggest AI acts on Spotify lost about two thirds of their listeners in six months, Entrust agrees to buy PlainID for about $250m to secure AI agents, and Singapore works through cyberattacks that exposed millions of records.",
   "Overnight: The FBI is investigating the theft of code from two Gemini models, incident responders describe a Christmas on call as attacks pile up, an anonymous account claims an AI-assisted proof of part of the Langlands program, Moore Threads shows a 96GB consumer GPU, and an essay says working with agents is reading the labs choices."
  ],
  "sections": [
+  {
+   "title": "Platforms",
+   "intro": "The backlash over the desktop test reaches customers who defended the company.",
+   "stories": [
+    "f6f276567b5a"
+   ],
+   "concepts": []
+  },
   {
    "title": "Business",
    "intro": "Moore Threads puts 96GB of video memory on a consumer card.",
@@ -24,7 +33,16 @@
    "stories": [
     "e53e4538091a",
     "c6b7f2569fe1",
-    "66bacdb4efc2"
+    "66bacdb4efc2",
+    "d1e3ee68656e"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Health",
+   "intro": "A tool reads routine CT scans for inflammation the eye cannot see.",
+   "stories": [
+    "9770c9265c54"
    ],
    "concepts": []
   },
@@ -41,7 +59,8 @@
    "intro": "An essay on what it takes to work with agents that explain nothing.",
    "stories": [
     "5dcba0ad6a38",
-    "167f830784f8"
+    "167f830784f8",
+    "6e1ab77438c0"
    ],
    "concepts": []
   }
