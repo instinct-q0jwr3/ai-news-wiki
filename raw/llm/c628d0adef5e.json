@@ -1,0 +1,10 @@
+{
+ "id": "c628d0adef5e",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Mathematicians say the safeguards Anthropic put around its newest models are rendering Claude Opus 5.6 and Sonnet 5.6 useless for some research, according to a report. The piece says Anthropic released the two models on Monday, blocked Claude from helping pretrain new AI models, and added what it describes as conservative safeguards in fields it considers risky, including biology and mathematics. It ties the maths restriction to encryption: number theory underpins modern cryptography, and the report says Anthropic fears its models could be used to break the encryption that protects the internet, a worry sharpened by its own earlier, poorly communicated research on the subject. The article quotes a mathematician saying the restriction renders Opus 5.6 useless for most mathematicians, and describes the tension between a lab selling capability and a lab limiting it.",
+ "highlights": [
+  "The report ties the maths limits to encryption fears and quotes a mathematician calling the model useless for the field."
+ ],
+ "supplemental_reading": false
+}

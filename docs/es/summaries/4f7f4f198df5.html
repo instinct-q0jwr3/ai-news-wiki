@@ -1,0 +1,24 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How AI21 Tests Reward Graders Before Training · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1798655879"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/4f7f4f198df5.html">Ver el original</a></p><h1>How AI21 Tests Reward Graders Before Training</h1>
+<p class="meta">tipo: resumen de noticia · creado: 2026-12-30 · actualizado: 2026-12-30 · confianza: alta</p>
+<h2 id="summary">Summary</h2>
+<p>If you’ve run training on a model, then you’ve probably gone through some version of this loop: You see the reward has climbed during your latest run.</p>
+<p>Yet later, when you’re eyeballing the rollouts, you discover the model didn’t get better, it just learned how to cheat.</p>
+<p>You fix the grader and train again, hoping the model doesn’t find a new reward hack, but too often it does: if the first solution the model stumbled upon gets a reward, it’s often reinforced.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Hardening graders with this loop is slow and expensive.</li>
+<li>In this post, we present Adversarial Data Refiner (ADR), the offline framework researchers at AI21 developed to efficiently harden the graders of every type of eval against reward hacking.</li>
+<li>ADR complements our work automating online reward hack detection (see use case #4); our researchers utilize both within the AI21 Platform to audit RL environments for post-training customers and data providers alike.</li>
+<li>ADR is an offline alternative that involves no training.</li>
+<li>In our experiments, every competition ended with the Fixer winning.</li>
+<li>ADR runs as a loop containing four steps: Step #1: It starts by generating rollouts with your agent on every task, as usual.</li>
+<li>These get read by a judge, so a hack your agent finds on its own is caught right away, and the honest successful rollouts become examples of work that must keep passing a hardened grader.</li>
+<li>Figure 4: Rollouts until one specific kind of hack first shows up, ADR vs RL training (GRPO).</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://www.ai21.com/blog/find-reward-hacks-before-rl-training">Read the original story</a> · <a href="https://tldr.tech/ai/2026-12-30">TLDR AI issue</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p class="meta">No related entity or concept page yet.</p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

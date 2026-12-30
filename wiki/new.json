@@ -1,95 +1,173 @@
 {
- "generated_at": "2026-12-30T12:31:51+00:00",
+ "generated_at": "2026-12-30T18:32:33+00:00",
  "stories": [
   {
-   "id": "1c8798a8d719",
-   "title": "Anthropic refused $100k refund to AI researcher",
+   "id": "c628d0adef5e",
+   "title": "Mathematicians say new Claude safeguards make the models useless for their work",
    "source": "Hacker News",
-   "url": "https://twitter.com/VictorTaelin/status/2138069426578805175"
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
   },
   {
-   "id": "320969564566",
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "id": "3c263ceb2268",
+   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
    "source": "Hacker News",
-   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+   "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/"
   },
   {
-   "id": "787116b165a4",
-   "title": "Oracle borrowing up to $16B to buy OpenAI's Jalapeño chips",
+   "id": "a18fd4912391",
+   "title": "Ask HN: How has your attention span changed in 2026?",
    "source": "Hacker News",
-   "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
+   "url": "https://news.ycombinator.com/item?id=51119725"
   },
   {
-   "id": "0901f7a697bf",
-   "title": "I built Culm, a JavaScript framework for coding agents",
+   "id": "ba330429d39f",
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
    "source": "Hacker News",
-   "url": "https://culm.dev/"
+   "url": "https://www.bbc.com/news/articles/c6877pgrel7jo"
   },
   {
-   "id": "1606816fc289",
-   "title": "Gate of the Era, which sold ~$400M in smuggled Nvidia B200s in China, is using its profits and compute resources to build AI software and operate a data center",
+   "id": "008a257fcb65",
+   "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+   "source": "Hacker News",
+   "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+  },
+  {
+   "id": "e5aa9d84c2b2",
+   "title": "Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51121498"
+  },
+  {
+   "id": "81a13980e252",
+   "title": "A library maintainer explains why AI is making him drop dependencies",
+   "source": "Hacker News",
+   "url": "https://coreui.io/blog/ai-is-making-me-remove-dependencies/"
+  },
+  {
+   "id": "5ba9fe76cad8",
+   "title": "Giving Coding Agents Their Own GitHub Identity",
+   "source": "TLDR AI",
+   "url": "https://www.alexghr.me/blog/coding-agent-identity"
+  },
+  {
+   "id": "36f48e0c42f7",
+   "title": "How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks",
    "source": "Techmeme",
-   "url": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31"
+   "url": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?st=GzxYcE&reflink=desktopwebshare_permalink"
   },
   {
-   "id": "d1e3ee68656e",
-   "title": "An analysis says stealing code may matter as much as stealing weights",
+   "id": "3fc986bb3fd9",
+   "title": "Quoting Helen Toner",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/30/helen-toner/"
+  },
+  {
+   "id": "53266a49048e",
+   "title": "Can you take Pass@k to the Cost-Intelligence Frontier?",
+   "source": "TLDR AI",
+   "url": "https://lukasschwab.me/blog/gen/pass-at-k.html"
+  },
+  {
+   "id": "5bbcaa7d8a89",
+   "title": "SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's",
    "source": "Techmeme",
-   "url": "https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the"
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.JE3-.y7QxCHAL5E0I&smid=url-share"
   },
   {
-   "id": "6e1ab77438c0",
-   "title": "A WSJ columnist on the year AI did mathematics",
+   "id": "4aebe7692c6d",
+   "title": "Agent-Aware Scheduling in vLLM-Router",
+   "source": "TLDR AI",
+   "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling"
+  },
+  {
+   "id": "f9f8215f07d3",
+   "title": "An independent check of the Langlands proof library passes six of eight tests",
+   "source": "TLDR AI",
+   "url": "https://math.mit.edu/~drew/gln/"
+  },
+  {
+   "id": "f9f71ab302e2",
+   "title": "‘Clear and Present Danger: The AI Broligarchy’",
+   "source": "Daring Fireball",
+   "url": "https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a"
+  },
+  {
+   "id": "668e1e7be4ac",
+   "title": "What the hell is going on at the other labs?",
+   "source": "TLDR AI",
+   "url": "https://www.lesswrong.com/posts/MZYzpfq4cdfgRu3kv/what-the-hell-is-going-on-at-the-other-labs"
+  },
+  {
+   "id": "4f7f4f198df5",
+   "title": "How AI21 Tests Reward Graders Before Training",
+   "source": "TLDR AI",
+   "url": "https://www.ai21.com/blog/find-reward-hacks-before-rl-training"
+  },
+  {
+   "id": "8b18ea5a6292",
+   "title": "A task AGI RSI plan",
+   "source": "TLDR AI",
+   "url": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan"
+  },
+  {
+   "id": "42cc609cf099",
+   "title": "Meta's Stem Fission",
+   "source": "TLDR AI",
+   "url": "https://github.com/facebookresearch/stem-fission"
+  },
+  {
+   "id": "f6314df8c52a",
+   "title": "Where AI is heading in 2027",
+   "source": "TLDR AI",
+   "url": "https://foundationcapital.com/ideas/where-ai-is-heading-in-2027"
+  },
+  {
+   "id": "fa35e7535256",
+   "title": "How to Find the Training Examples a Robot Needs",
+   "source": "TLDR AI",
+   "url": "https://rerun.com/blog/counterfactual-learning"
+  },
+  {
+   "id": "9ec57e63875a",
+   "title": "NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW",
    "source": "Techmeme",
-   "url": "https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313?st=Yf7uYN&reflink=desktopwebshare_permalink"
+   "url": "http://www.reuters.com/"
   },
   {
-   "id": "39b3a8521c1f",
-   "title": "Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals",
+   "id": "7f403cb11148",
+   "title": "Google says an attacker took code from two Gemini models over Christmas",
+   "source": "Lobsters",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+  },
+  {
+   "id": "3a72beba64c3",
+   "title": "Moore Threads shows a 96GB consumer GPU aimed at local AI",
    "source": "Techmeme",
-   "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/"
+   "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
   },
   {
-   "id": "0577e1f58553",
-   "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
-   "source": "Latent.Space",
-   "url": "https://latent.space/p/ainews-gemini-4-breach/"
-  },
-  {
-   "id": "869d547812f8",
-   "title": "Filings: Oracle is borrowing $15.7B from Broadcom; sources: Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom",
+   "id": "6e6d5bba4839",
+   "title": "Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images",
    "source": "Techmeme",
-   "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips"
+   "url": "https://qwen.ai/"
   },
   {
-   "id": "9770c9265c54",
-   "title": "An Oxford AI tool finds hidden heart inflammation in routine scans",
-   "source": "Techmeme",
-   "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack"
+   "id": "0ff829ece963",
+   "title": "15 Predictions for AI in 2027",
+   "source": "TLDR AI",
+   "url": "https://threadreaderapp.com/thread/2137942334503370810.html"
   },
   {
-   "id": "c906a182fa59",
-   "title": "AI predictions for 2027: frontier labs pull ahead with 100x more compute, RSI causes an \"intelligence takeoff,\" open-weight models fall behind, and more",
-   "source": "Techmeme",
-   "url": "https://x.com/mustafasuleyman"
+   "id": "5dcba0ad6a38",
+   "title": "An essay says working with agents means reading the labs' choices",
+   "source": "Hacker News",
+   "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html"
   },
   {
-   "id": "d7ed7d285978",
-   "title": "China accuses Taiwan of betraying its own interests over a US bill to curb Beijing's access to advanced AI chips, saying it will hurt Taiwan's chip supply chain",
-   "source": "Techmeme",
-   "url": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/"
-  },
-  {
-   "id": "67febdc50629",
-   "title": "Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027",
-   "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear"
-  },
-  {
-   "id": "f6f276567b5a",
-   "title": "The Claude Desktop backlash tests Anthropic's safety pitch",
-   "source": "Techmeme",
-   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+   "id": "c353191426a2",
+   "title": "Private remarks by Meta's AI chief differ sharply from the public line",
+   "source": "TLDR AI",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
   }
  ]
 }

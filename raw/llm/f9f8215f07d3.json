@@ -1,0 +1,10 @@
+{
+ "id": "f9f8215f07d3",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Andrew V. Sutherland has published files for an independent check of a Lean proof library behind the claimed Langlands result, with results as of 30 December. The repository, constantterm/gln at commit 2e2c0bfdd88e, holds 129,496 Lean files and 18,164,373 lines, built with Lean v4.34.1 and Mathlib at the same tag. He ran the author's comparator challenge on a separate isolated machine and reports six of eight checks passed, two gave no verdict because the export was too large for the tool, and nothing was rejected. The page also states what the check does not settle: whether the statements prove what their names suggest is a separate question, and the challenge defines everything its statements use on top of Mathlib in 37,779 lines. The verification therefore covers the proof of the author's own statements, not the claim that those statements are the Langlands theorems.",
+ "highlights": [
+  "Six of eight checks pass, two give no verdict, and nothing is rejected, but the statements' meaning is untested."
+ ],
+ "supplemental_reading": false
+}

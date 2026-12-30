@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Meta&#x27;s Stem Fission · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1798655879"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Signal</a><a href="../daily/index.html">Daily</a><a href="../weekly/index.html">Weekly</a><a href="../summaries/index.html" class="active" aria-current="page">Stories</a><a href="../entities/index.html">Entities</a><a href="../concepts/index.html">Concepts</a><a href="../feeds/index.html">Feeds</a></nav><a class="search-link" href="../index.html#search">Search</a><div class="lang"><a data-l="en" href="../index.html" class="on">EN</a><a data-l="es" href="../es/index.html">ES</a></div></header><main><article><h1>Meta's Stem Fission</h1>
+<p class="meta">type: news-summary · created: 2026-12-30 · updated: 2026-12-30 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>It takes a song and splits it into vocals, bass, drums, and other instruments.</p>
+<p>At the time of release, it's state-of-the-art, providing extremely high quality results.</p>
+<p>Human listeners rate the quality of its outputs just as highly as ground truth stems (on average). v1-Large is our highest quality model. v1-Small is our smaller model for on-device inference, and it runs around 40x faster than the…</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Use v1-Small when you need fast results, or when you need to run on consumer hardware.</li>
+<li>This repository contains the reference inference code for the model.</li>
+<li>However, inference can be optimized much further using tuned kernels (which are not provided here, but are relatively easy to create given this implementation).</li>
+<li>This example uses Python 3.12. uv tool install --python 3.12 git+https://github.com/facebookresearch/stem-fission If your shell can't find stem-fission , run uv tool update-shell and restart your shell.</li>
+<li>The result maps the name of each stem to a stereo tensor [2, samples] at the same sample rate.</li>
+<li>The other stem of v1-Large and the reverb stem of dereverb-v1-Large are the residuals after subtracting the other stems, rather than a model output specifically for other instruments.</li>
+<li>Stem Fission downloads the weights it needs from Hugging Face on first use.</li>
+<li>If you use Stem Fission in your research, please cite the paper :</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://github.com/facebookresearch/stem-fission">Read the original story</a> · <a href="https://tldr.tech/ai/2026-12-30">TLDR AI issue</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/meta.html">Meta</a></p></article></main><footer>AI News Wiki · Sources linked in every entry</footer><script>(function(){var R="../",D="en";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>
