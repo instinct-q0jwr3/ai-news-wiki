@@ -1,6 +1,6 @@
 # Meta
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-30 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-31 · confidence: medium_
 
 `entity` `meta` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,7 @@ Meta develops open-weight Llama models and deploys AI across its social products
 
 ## Timeline
 
+- **2026-12-31** - Meta AI chief: Humans are 'retards' and tech will replace them. Hacker News selected it as an AI-relevant development. ([Meta AI chief: Humans are 'retards' and tech will replace them](../summaries/2f0291097f75.md) · [Meta](../entities/meta.md) · [AI, jobs and displacement](../concepts/labor-displacement.md)) ⚠
 - **2026-12-30** - Meta's chief AI officer Alexandr Wang has apologised after leaked audio captured him calling humans "stupid" and using an offensive slur about human intelligence at a private event. ([Meta AI boss apologises for using slur and calling humans 'stupid'](../summaries/ba330429d39f.md) · [Meta](../entities/meta.md))
 - **2026-12-30** - To think otherwise is something between a category logical error and a form of sociopathy. ([‘Clear and Present Danger: The AI Broligarchy’](../summaries/f9f71ab302e2.md) · [Meta](../entities/meta.md) · [Amazon](../entities/amazon.md))
 - **2026-12-30** - The New York Times reported on private remarks that Alexandr Wang, Meta's 29-year-old chief AI officer, made to startup founders last summer at an event hosted by the investment firm Greenoaks, and they differ from what his employer says in public. While… ([Private remarks by Meta's AI chief differ sharply from the public line](../summaries/c353191426a2.md) · [Meta](../entities/meta.md))

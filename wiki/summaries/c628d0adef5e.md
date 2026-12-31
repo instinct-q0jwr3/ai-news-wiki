@@ -1,6 +1,6 @@
 # Mathematicians say new Claude safeguards make the models useless for their work
 
-_type: news-summary · created: 2026-12-30 · updated: 2026-12-30 · confidence: high_
+_type: news-summary · created: 2026-12-30 · updated: 2026-12-31 · confidence: high_
 
 `hacker-news` `anthropic`
 

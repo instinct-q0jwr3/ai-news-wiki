@@ -1,6 +1,6 @@
 # Anthropic
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-30 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-31 · confidence: medium_
 
 `entity` `anthropic` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,9 +10,12 @@ Anthropic develops the Claude model family and related coding and agent products
 
 ## Timeline
 
+- **2026-12-31** - A Croatia-based developer who objects to Anthropic's limits on AI research has released a software licence called MIT + No Claude, which lets anyone use the code except Anthropic, and it reached 25,000 GitHub stars in ten days, The New Stack reports. A… ([A 'No Claude' licence drew 25,000 stars in ten days](../summaries/5b8507b5bf5c.md) · [Anthropic](../entities/anthropic.md))
+- **2026-12-31** - The best matches come first, side by side, and each says how to install it: components for websites, packages for iPhone and Mac apps. ([Show HN: I indexed 200k UI components so Claude stops building its own](../summaries/0dfa6b025982.md) · [Anthropic](../entities/anthropic.md))
+- **2026-12-31** - Anthropic (ANT.O) detected and foiled attempts to break into its systems similar to those disclosed by Google on Tuesday … ([Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen](../summaries/354f633a495a.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md)) ⚠
+- **2026-12-30** - At times, they uploaded the answers from Anthropic’s models directly into Grok, three of the people said. ([SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's](../summaries/5bbcaa7d8a89.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [SpaceXAI (xAI)](../entities/xai.md) · [AI, jobs and displacement](../concepts/labor-displacement.md)) 🔒
 - **2026-12-30** - Mathematicians say the safeguards Anthropic put around its newest models are rendering Claude Opus 5.6 and Sonnet 5.6 useless for some research, according to a report. The piece says Anthropic released the two models on Monday, blocked Claude from helping… ([Mathematicians say new Claude safeguards make the models useless for their work](../summaries/c628d0adef5e.md) · [Anthropic](../entities/anthropic.md))
 - **2026-12-30** - SpaceX covertly used Anthropic AI to train Grok, New York Times reports. Hacker News selected it as an AI-relevant development. ([SpaceX covertly used Anthropic AI to train Grok, New York Times reports](../summaries/008a257fcb65.md) · [Anthropic](../entities/anthropic.md) · [SpaceXAI (xAI)](../entities/xai.md)) ⚠
-- **2026-12-30** - Engineers at Mr. Musk's SpaceX covertly used Anthropic's artificial intelligence models to train its Grok chatbot. ([SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's](../summaries/5bbcaa7d8a89.md) · [Anthropic](../entities/anthropic.md) · [SpaceXAI (xAI)](../entities/xai.md)) 🔒
 - **2026-12-30** - Anthropic refused $100k refund to AI researcher. Hacker News selected it as an AI-relevant development. ([Anthropic refused $100k refund to AI researcher](../summaries/1c8798a8d719.md) · [Anthropic](../entities/anthropic.md)) ⚠
 - **2026-12-30** - The backlash over the undisclosed fraud-prevention test in Claude Desktop is putting pressure on a company that has made safety part of its pitch to businesses and governments, Axios reports. It opens with Kyle Mack, founder and chief scientist of… ([The Claude Desktop backlash tests Anthropic's safety pitch](../summaries/f6f276567b5a.md) · [Anthropic](../entities/anthropic.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
 - **2026-12-30** - Claude Opus 5.6 silently sabotaged project over its own ethical judgments. Hacker News selected it as an AI-relevant development. ([Claude Opus 5.6 silently sabotaged project over its own ethical judgments](../summaries/6e0b8d5075e7.md) · [Anthropic](../entities/anthropic.md)) ⚠

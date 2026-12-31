@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1798677481"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Signal</a><a href="../daily/index.html">Daily</a><a href="../weekly/index.html">Weekly</a><a href="../summaries/index.html" class="active" aria-current="page">Stories</a><a href="../entities/index.html">Entities</a><a href="../concepts/index.html">Concepts</a><a href="../feeds/index.html">Feeds</a></nav><a class="search-link" href="../index.html#search">Search</a><div class="lang"><a data-l="en" href="../index.html" class="on">EN</a><a data-l="es" href="../es/index.html">ES</a></div></header><main><article><h1>Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale</h1>
+<p class="meta">type: news-summary · created: 2026-12-31 · updated: 2026-12-31 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Here is how we built a dual-lane Apple Silicon ScreenCaptureKit + VideoToolbox pipeline directly over Tailscale—plus measured codec benchmarks and honest headless macOS trade-offs.</p>
+<p>Minimum hardware: 2 Apple Silicon Macs (M1–M4) running macOS 26+ on the same Tailscale network (e.g., a MacBook + one headless Mac mini).</p>
+<p>If you already have two Apple Silicon Macs on Tailscale, macOS includes built-in Screen Sharing with a High Performance mode (introduced in macOS Sonoma).</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Managing headless Mac minis over SSH works until Xcode needs a notarization dialog, a Keychain prompt, or an iOS Simulator check.</li>
+<li>Works completely standalone—zero CI runners, zero fleet server, and zero Strict account required.</li>
+<li>Also includes a WebCodecs browser viewer via Local Standalone (Linux/Windows browsers; relayed web sessions require on-host approval) and a native iOS viewer app currently in App Store review.</li>
+<li>Strict is built independently and runs over your existing Tailscale network (not a Tailscale product).</li>
+<li>We should be upfront about where Apple's built-in client genuinely wins—and where it still falls short: Honest rule of thumb: if Finder + Apple High Performance Screen Sharing over Tailscale already handles your 1–2 home Macs cleanly,…</li>
+<li>Strict is built for engineers who hit WAN fallback lag, want one-click same-owner access across headless Macs, or want Screen Sharing unified with Keep-Awake, security monitoring, CI runners, and AI Computer Use.</li>
+<li>Tailscale only provides the encrypted WireGuard IP path and cryptographic peer identity—the interesting engineering is the native macOS media and input pipeline running directly on top of it: Strict ships with three selectable quality…</li>
+<li>Running third-party screen sharing on unattended Macs comes with real macOS platform constraints that are worth knowing before you deploy: Explore full specs and supported clients on the Screen Sharing page , review our Security…</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://strict.ai/blog/peer-to-peer-mac-screen-sharing">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p class="meta">No related entity or concept page yet.</p></article></main><footer>AI News Wiki · Sources linked in every entry</footer><script>(function(){var R="../",D="en";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

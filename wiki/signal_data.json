@@ -5090,9 +5090,65 @@
    }
   ],
   "reserve": "7b9182e70b65",
-  "status": "provisional",
+  "status": "final",
   "thin": 8,
   "total": 73,
   "unreadable": 8
+ },
+ "2026-12-31": {
+  "ok": 9,
+  "paywall": 1,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Platforms",
+    "id": "5b8507b5bf5c",
+    "minutes": 6,
+    "source": "The New Stack",
+    "title": "A 'No Claude' licence drew 25,000 stars in ten days",
+    "why": "A No Claude licence drew 25,000 GitHub stars in ten days and may be widened to other labs."
+   },
+   {
+    "cat": "ok",
+    "front": "Business",
+    "id": "9f8c9c5b1184",
+    "minutes": 13,
+    "source": "Silver Bulletin",
+    "title": "A newsletter reads the Wang reaction as a fight over the future labs are selling",
+    "why": "The reaction to Wang's remarks is a fight over the future labs are selling, with 2027 as the test."
+   },
+   {
+    "cat": "ok",
+    "front": "Essays",
+    "id": "8c73f3005098",
+    "minutes": 44,
+    "source": "Feng Ji",
+    "title": "A game studio founder asks how society should value people after AI",
+    "why": "The Game Science founder argues valuing people after AI is political economy, not philosophy."
+   },
+   {
+    "cat": "ok",
+    "front": "Security",
+    "id": "d1e3ee68656e",
+    "minutes": 38,
+    "source": "Analysis (30 December)",
+    "title": "An analysis says stealing code may matter as much as stealing weights",
+    "why": "Stealing code and data pipelines may help a competitor as much as stealing model weights."
+   },
+   {
+    "cat": "ok",
+    "front": "Health",
+    "id": "9770c9265c54",
+    "minutes": 5,
+    "source": "The Guardian",
+    "title": "An Oxford AI tool finds hidden heart inflammation in routine scans",
+    "why": "An Oxford tool finds hidden heart inflammation in scans already taken, years before an attack."
+   }
+  ],
+  "reserve": "1184ef3e7b6a",
+  "status": "provisional",
+  "thin": 1,
+  "total": 13,
+  "unreadable": 2
  }
 }

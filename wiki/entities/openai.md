@@ -1,6 +1,6 @@
 # OpenAI
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-30 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-31 · confidence: medium_
 
 `entity` `openai` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ OpenAI develops frontier AI models and products, including the GPT, ChatGPT and 
 
 ## Timeline
 
+- **2026-12-30** - At times, they uploaded the answers from Anthropic’s models directly into Grok, three of the people said. ([SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's](../summaries/5bbcaa7d8a89.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [SpaceXAI (xAI)](../entities/xai.md) · [AI, jobs and displacement](../concepts/labor-displacement.md)) 🔒
 - **2026-12-30** - Oracle borrowing up to $16B to buy OpenAI's Jalapeño chips. Hacker News selected it as an AI-relevant development. ([Oracle borrowing up to $16B to buy OpenAI's Jalapeño chips](../summaries/787116b165a4.md) · [OpenAI](../entities/openai.md)) ⚠
 - **2026-12-30** - A guest post in a philosophy of psychology blog by Grace Helton, the first of two parts, asks whether a person can be friends with a chatbot and answers through what she calls the caring constraint: two people are friends only if each cares about the other… ([A philosopher asks whether ChatGPT can be a friend](../summaries/167f830784f8.md) · [OpenAI](../entities/openai.md))
 - **2026-12-30** - Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. ([Jarvis](../summaries/af0e7b1845ab.md) · [OpenAI](../entities/openai.md))

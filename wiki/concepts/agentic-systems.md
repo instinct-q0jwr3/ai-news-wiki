@@ -1,6 +1,6 @@
 # Concept: Agentic systems
 
-_type: concept · created: 2026-09-19 · updated: 2026-12-30 · confidence: medium_
+_type: concept · created: 2026-09-19 · updated: 2026-12-31 · confidence: medium_
 
 `concept` `agentic-systems`
 
@@ -36,6 +36,7 @@ Systems that plan or act through tools. This page tracks architecture, control, 
 
 ## Timeline
 
+- **2026-12-31** - Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own Open video on YouTube ↗ Commure ’s AI agents now… ([How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure](../summaries/68285e3fdc64.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-30** - Hi HN, As the year winds down, time for a little introspection. ([Ask HN: How has your attention span changed in 2026?](../summaries/a18fd4912391.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-30** - Expected net benefit = probability that the next turn arrives before expiry × recomputation time − mean retention time Optimizing throughput and latency for multi-turn agent inference by balancing cluster load and reusing cached… ([Agent-Aware Scheduling in vLLM-Router](../summaries/4aebe7692c6d.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-30** - A few times this year I came back to my desk to find that a coding agent had finished the task I'd given it, run the tests, reviewed its own work, pushed a branch and opened a pull request. ([Giving Coding Agents Their Own GitHub Identity](../summaries/5ba9fe76cad8.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
@@ -65,4 +66,3 @@ Systems that plan or act through tools. This page tracks architecture, control, 
 - **2026-12-23** - Claude Code creator Boris Cherny says his team stopped making long-term roadmaps after successive plans took less time to complete, and now focuses on deciding what to build next in shorter cycles. He also estimates that Claude writes nearly all the code… ([Boris Cherny describes shorter planning cycles for Claude Code](../summaries/059b5638ac2d.md) · [Anthropic](../entities/anthropic.md) · [Agentic systems](../concepts/agentic-systems.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md))
 - **2026-12-23** - Niko Matsakis describes Bloom, an early proposal for stating software requirements in a dedicated design language and linking the specification to the implementation. The aim is to make human intent explicit when agents write code. The author says the… ([Bloom proposes design specifications for agent-assisted software development](../summaries/68f36a5b462b.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-23** - TechCrunch reports that Friend is adding web browsing and shopping to its companion service. The founder confirmed pricing of $199 a month for the web service beyond the free message allowance, and $999 a month for the pendant and software together. The… ([Friend pivots from AI pendant toward a paid assistant](../summaries/fd195479211f.md) · [Agentic systems](../concepts/agentic-systems.md))
-- **2026-12-22** - A Columbia Law School issue brief examines how US consumer-protection rules might apply when an AI agent makes a payment its user did not want. It distinguishes disputes over authorization from situations that could be covered by error-resolution rules.… ([Columbia law brief examines disputed payments initiated by AI agents](../summaries/b4dc370398e4.md) · [Agentic systems](../concepts/agentic-systems.md))

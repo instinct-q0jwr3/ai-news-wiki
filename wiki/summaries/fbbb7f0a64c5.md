@@ -1,6 +1,6 @@
 # Trump says he will not sign the chip export bill but will let it take effect
 
-_type: news-summary · created: 2026-12-28 · updated: 2026-12-30 · confidence: high_
+_type: news-summary · created: 2026-12-28 · updated: 2026-12-31 · confidence: high_
 
 `techmeme` `small-specialist-models`
 

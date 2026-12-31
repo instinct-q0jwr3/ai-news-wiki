@@ -1,72 +1,6 @@
 {
- "generated_at": "2026-12-30T18:32:33+00:00",
+ "generated_at": "2026-12-31T00:33:21+00:00",
  "stories": [
-  {
-   "id": "c628d0adef5e",
-   "title": "Mathematicians say new Claude safeguards make the models useless for their work",
-   "source": "Hacker News",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
-  },
-  {
-   "id": "3c263ceb2268",
-   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-   "source": "Hacker News",
-   "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/"
-  },
-  {
-   "id": "a18fd4912391",
-   "title": "Ask HN: How has your attention span changed in 2026?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51119725"
-  },
-  {
-   "id": "ba330429d39f",
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
-   "source": "Hacker News",
-   "url": "https://www.bbc.com/news/articles/c6877pgrel7jo"
-  },
-  {
-   "id": "008a257fcb65",
-   "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
-   "source": "Hacker News",
-   "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
-  },
-  {
-   "id": "e5aa9d84c2b2",
-   "title": "Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51121498"
-  },
-  {
-   "id": "81a13980e252",
-   "title": "A library maintainer explains why AI is making him drop dependencies",
-   "source": "Hacker News",
-   "url": "https://coreui.io/blog/ai-is-making-me-remove-dependencies/"
-  },
-  {
-   "id": "5ba9fe76cad8",
-   "title": "Giving Coding Agents Their Own GitHub Identity",
-   "source": "TLDR AI",
-   "url": "https://www.alexghr.me/blog/coding-agent-identity"
-  },
-  {
-   "id": "36f48e0c42f7",
-   "title": "How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks",
-   "source": "Techmeme",
-   "url": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?st=GzxYcE&reflink=desktopwebshare_permalink"
-  },
-  {
-   "id": "3fc986bb3fd9",
-   "title": "Quoting Helen Toner",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/30/helen-toner/"
-  },
-  {
-   "id": "53266a49048e",
-   "title": "Can you take Pass@k to the Cost-Intelligence Frontier?",
-   "source": "TLDR AI",
-   "url": "https://lukasschwab.me/blog/gen/pass-at-k.html"
-  },
   {
    "id": "5bbcaa7d8a89",
    "title": "SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's",
@@ -74,100 +8,82 @@
    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.JE3-.y7QxCHAL5E0I&smid=url-share"
   },
   {
-   "id": "4aebe7692c6d",
-   "title": "Agent-Aware Scheduling in vLLM-Router",
-   "source": "TLDR AI",
-   "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling"
-  },
-  {
-   "id": "f9f8215f07d3",
-   "title": "An independent check of the Langlands proof library passes six of eight tests",
-   "source": "TLDR AI",
-   "url": "https://math.mit.edu/~drew/gln/"
-  },
-  {
-   "id": "f9f71ab302e2",
-   "title": "‘Clear and Present Danger: The AI Broligarchy’",
-   "source": "Daring Fireball",
-   "url": "https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a"
-  },
-  {
-   "id": "668e1e7be4ac",
-   "title": "What the hell is going on at the other labs?",
-   "source": "TLDR AI",
-   "url": "https://www.lesswrong.com/posts/MZYzpfq4cdfgRu3kv/what-the-hell-is-going-on-at-the-other-labs"
-  },
-  {
-   "id": "4f7f4f198df5",
-   "title": "How AI21 Tests Reward Graders Before Training",
-   "source": "TLDR AI",
-   "url": "https://www.ai21.com/blog/find-reward-hacks-before-rl-training"
-  },
-  {
-   "id": "8b18ea5a6292",
-   "title": "A task AGI RSI plan",
-   "source": "TLDR AI",
-   "url": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan"
-  },
-  {
-   "id": "42cc609cf099",
-   "title": "Meta's Stem Fission",
-   "source": "TLDR AI",
-   "url": "https://github.com/facebookresearch/stem-fission"
-  },
-  {
-   "id": "f6314df8c52a",
-   "title": "Where AI is heading in 2027",
-   "source": "TLDR AI",
-   "url": "https://foundationcapital.com/ideas/where-ai-is-heading-in-2027"
-  },
-  {
-   "id": "fa35e7535256",
-   "title": "How to Find the Training Examples a Robot Needs",
-   "source": "TLDR AI",
-   "url": "https://rerun.com/blog/counterfactual-learning"
-  },
-  {
-   "id": "9ec57e63875a",
-   "title": "NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW",
-   "source": "Techmeme",
-   "url": "http://www.reuters.com/"
-  },
-  {
-   "id": "7f403cb11148",
-   "title": "Google says an attacker took code from two Gemini models over Christmas",
-   "source": "Lobsters",
-   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-  },
-  {
-   "id": "3a72beba64c3",
-   "title": "Moore Threads shows a 96GB consumer GPU aimed at local AI",
-   "source": "Techmeme",
-   "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
-  },
-  {
-   "id": "6e6d5bba4839",
-   "title": "Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images",
-   "source": "Techmeme",
-   "url": "https://qwen.ai/"
-  },
-  {
-   "id": "0ff829ece963",
-   "title": "15 Predictions for AI in 2027",
-   "source": "TLDR AI",
-   "url": "https://threadreaderapp.com/thread/2137942334503370810.html"
-  },
-  {
-   "id": "5dcba0ad6a38",
-   "title": "An essay says working with agents means reading the labs' choices",
+   "id": "36ec5a98e5b5",
+   "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
    "source": "Hacker News",
-   "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html"
+   "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing"
   },
   {
-   "id": "c353191426a2",
-   "title": "Private remarks by Meta's AI chief differ sharply from the public line",
-   "source": "TLDR AI",
-   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+   "id": "3c99e584d5bf",
+   "title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
+   "source": "Hacker News",
+   "url": "https://www.youtube.com/watch?v=HjKRaty1dU4"
+  },
+  {
+   "id": "5b8507b5bf5c",
+   "title": "A 'No Claude' licence drew 25,000 stars in ten days",
+   "source": "Hacker News",
+   "url": "https://thenewstack.io/no-claude-license-mitnc/"
+  },
+  {
+   "id": "2f0291097f75",
+   "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
+   "source": "Hacker News",
+   "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g"
+  },
+  {
+   "id": "050884d702cc",
+   "title": "The Big Sleep Theory: When to Sleep in the Era of AI?",
+   "source": "Hacker News",
+   "url": "https://arxiv.org/abs/2612.38354"
+  },
+  {
+   "id": "8c73f3005098",
+   "title": "A game studio founder asks how society should value people after AI",
+   "source": "Hacker News",
+   "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote"
+  },
+  {
+   "id": "1184ef3e7b6a",
+   "title": "What Are Humans Worth in a Post-AI World?",
+   "source": "Hacker News",
+   "url": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai"
+  },
+  {
+   "id": "0dfa6b025982",
+   "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
+   "source": "Hacker News",
+   "url": "https://github.com/mishafyi/OpenDesign-MCP"
+  },
+  {
+   "id": "685093bb550d",
+   "title": "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010",
+   "source": "Techmeme",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts"
+  },
+  {
+   "id": "9f8c9c5b1184",
+   "title": "A newsletter reads the Wang reaction as a fight over the future labs are selling",
+   "source": "Techmeme",
+   "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future"
+  },
+  {
+   "id": "2de6048ff794",
+   "title": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards",
+   "source": "Techmeme",
+   "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/"
+  },
+  {
+   "id": "354f633a495a",
+   "title": "Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen",
+   "source": "Techmeme",
+   "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+  },
+  {
+   "id": "68285e3fdc64",
+   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "source": "Latent.Space",
+   "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
   }
  ]
 }

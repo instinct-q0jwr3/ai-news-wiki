@@ -1,6 +1,6 @@
 # Sony updates PlayStation privacy policy with AI rules users can't opt out of
 
-_type: news-summary · created: 2026-12-29 · updated: 2026-12-30 · confidence: high_
+_type: news-summary · created: 2026-12-29 · updated: 2026-12-31 · confidence: high_
 
 `hacker-news` `ai-policy-regulation`
 

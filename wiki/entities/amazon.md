@@ -1,6 +1,6 @@
 # Amazon
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-30 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-31 · confidence: medium_
 
 `entity` `amazon` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,7 @@ Amazon operates the largest cloud platform and a growing AI stack, from AWS infr
 
 ## Timeline
 
+- **2026-12-31** - The Silver Bulletin's end-of-year newsletter argues that the intense reaction to the New York Times report on Meta chief AI officer Alexandr Wang's private remarks is about more than one word: the labs are promising a future that most people do not want,… ([A newsletter reads the Wang reaction as a fight over the future labs are selling](../summaries/9f8c9c5b1184.md) · [Amazon](../entities/amazon.md))
 - **2026-12-30** - To think otherwise is something between a category logical error and a form of sociopathy. ([‘Clear and Present Danger: The AI Broligarchy’](../summaries/f9f71ab302e2.md) · [Meta](../entities/meta.md) · [Amazon](../entities/amazon.md))
 - **2026-12-30** - Cade Metz, reporting for The New York Times: But at a private event this past summer, Alexandr Wang, Meta’s chief A.I. officer, discussed the impact of A.I. in very different terms. ([At a private event, Alexandr Wang said AI will be better than humans at building businesses, as "we're such retards", AI labs could hollow out the economy, more](../summaries/91640ed97603.md) · [Meta](../entities/meta.md) · [Amazon](../entities/amazon.md)) 🔒
 - **2026-12-29** - Andrea Maria Pelliconi, a human rights law lecturer at the University of Southampton, has withdrawn a co-authored chapter from a Springer Nature book after refusing to sign a contributor contract that covers AI use of the work, Times Higher Education… ([A law lecturer withdraws a Springer Nature chapter over AI contract terms](../summaries/3e058202f5a0.md) · [Amazon](../entities/amazon.md))

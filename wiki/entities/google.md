@@ -1,6 +1,6 @@
 # Google
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-30 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2026-12-31 · confidence: medium_
 
 `entity` `google` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,8 @@ Google builds AI across Google DeepMind, Gemini and its consumer and cloud produ
 
 ## Timeline
 
+- **2026-12-31** - Anthropic (ANT.O) detected and foiled attempts to break into its systems similar to those disclosed by Google on Tuesday … ([Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen](../summaries/354f633a495a.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md)) ⚠
+- **2026-12-30** - At times, they uploaded the answers from Anthropic’s models directly into Grok, three of the people said. ([SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's](../summaries/5bbcaa7d8a89.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [SpaceXAI (xAI)](../entities/xai.md) · [AI, jobs and displacement](../concepts/labor-displacement.md)) 🔒
 - **2026-12-30** - If Google's model weights were not stolen, they should make that crystal clear immediately. ([Quoting Helen Toner](../summaries/3fc986bb3fd9.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))
 - **2026-12-30** - Image source, Getty Images By Osmond Chia Business reporter Published 30 December 2026, 01:21 GMT Updated 1 hour ago Google said on Tuesday , external that hackers have stolen copies of the code behind two of its cutting-edge artificial… ([Google says cutting-edge AI code stolen in Christmas hack](../summaries/320969564566.md) · [Google](../entities/google.md) · [Small and specialist models](../concepts/small-specialist-models.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
 - **2026-12-30** - A month after Jensen Huang's abrupt departure and return as Nvidia (NVDA.O) CEO, the chipmaker faces growing competition … ([Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals](../summaries/39b3a8521c1f.md) · [Google](../entities/google.md) · [NVIDIA](../entities/nvidia.md)) ⚠
