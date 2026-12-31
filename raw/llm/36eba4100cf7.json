@@ -1,0 +1,10 @@
+{
+ "id": "36eba4100cf7",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The GNU Project has posted a note asking contributors not to install or accept any LLM-generated code into GNU packages until the Free Software Foundation reaches a conclusion on the copyright questions it raises. The note, initially posted on 21 May 2026, says the FSF is examining the conditions under which LLM output can be considered safe to install and what precautions and records are needed, and names one concern plainly: LLM output in a program's source may complicate copyright registration or make the program's copyright invalid, because the output may not be able to carry a copyright. It adds that anyone who has already installed such code need not rush to delete it.",
+ "highlights": [
+  "The concern is that LLM output may not be able to carry copyright, and the pause lasts until the FSF concludes."
+ ],
+ "supplemental_reading": false
+}

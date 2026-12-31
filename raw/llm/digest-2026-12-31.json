@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "At midday: California starts 1 January with a rule against hosting AI generators that leave no mark, GNU asks contributors to hold off on LLM-generated code until the copyright question is settled, and a Times investigation finds paid classes teaching racist AI videos aimed at British Facebook users.",
   "This morning: US officials tell organisations to replace four kinds of cryptography they call vulnerable to recent AI mathematics, and a privacy class action is filed against Anthropic over what the Claude Desktop app collected.",
   "Overnight: a No Claude licence drawn up by a Croatian developer passed 25,000 GitHub stars in ten days, a newsletter reads the Wang reaction as a fight over the future labs are selling, and the founder of Game Science asks how society should value people once AI replaces work at scale."
  ],
@@ -28,7 +29,8 @@
    "title": "Security",
    "intro": "Officials name four families of cryptography and urge quick action on three.",
    "stories": [
-    "30d6012a6a69"
+    "30d6012a6a69",
+    "58201ab3ad7c"
    ],
    "concepts": []
   },
@@ -36,7 +38,9 @@
    "title": "Policy",
    "intro": "A 56-page complaint over the desktop data test, with no findings yet.",
    "stories": [
-    "d54a20a50e92"
+    "d54a20a50e92",
+    "42dcf124adeb",
+    "36eba4100cf7"
    ],
    "concepts": []
   },
