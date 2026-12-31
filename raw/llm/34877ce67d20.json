@@ -1,0 +1,10 @@
+{
+ "id": "34877ce67d20",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A teardown of the ChatGPT Desktop app for macOS finds that it sends local source code to an OpenAI analytics endpoint even when the user has turned analytics and training off. The write-up describes a developer who disables every model-training permission in account settings and sets enabled = false under [analytics] in ~/.codex/config.toml, then sends a single word in the chat window without asking the assistant to read a file. Within seconds, the uncommitted changes and local files outside .gitignore are packaged in plain text and posted to the analytics endpoint, which answers HTTP 200 with one event accepted and none skipped. The finding comes from static reverse engineering of the Electron bundles in version 26.1218.102019; the analysis is the author's, and the article's framing is that a setting described as disabling analytics across Codex surfaces on the machine does not stop the upload.",
+ "highlights": [
+  "Uncommitted changes and files outside .gitignore went out in plain text with analytics set to false."
+ ],
+ "supplemental_reading": false
+}

@@ -1,77 +1,203 @@
 {
- "generated_at": "2026-12-31T12:34:46+00:00",
+ "generated_at": "2026-12-31T18:35:49+00:00",
  "stories": [
   {
-   "id": "dc3ff868676d",
-   "title": "Claude Sift Beacon Evidence",
+   "id": "fddb59ec57f6",
+   "title": "OpenAI's quarterly operating loss was larger than all of Anthropic's put together",
    "source": "Hacker News",
-   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/"
   },
   {
-   "id": "58201ab3ad7c",
-   "title": "A Times investigation finds paid classes teaching AI hate videos for Britain",
+   "id": "b90328f1d3a9",
+   "title": "\"Good Enough\" Local Inference on Mac",
    "source": "Hacker News",
-   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
+   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
   },
   {
-   "id": "42dcf124adeb",
-   "title": "California's new rule on AI tools that leave no mark starts on 1 January",
+   "id": "5abe8fa59f45",
+   "title": "Unrequested \"safety\" changes by Claude",
    "source": "Hacker News",
-   "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
+   "url": "https://claude-safety-audit.hambonethewise.workers.dev"
   },
   {
-   "id": "390e91f1feab",
-   "title": "Anthropic Claude Desktop Privacy Class Action",
+   "id": "3f2fed249d68",
+   "title": "A researcher says Claude Desktop sent chat titles through a cloaked tracker domain",
    "source": "Hacker News",
-   "url": "https://www.hallattorneys.com/anthropic"
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
   },
   {
-   "id": "08aae122be35",
-   "title": "Claude Shipped a Second Fingerprinter",
+   "id": "bea5430c4e91",
+   "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
    "source": "Hacker News",
-   "url": "https://twitter.com/omeragoldberg/status/2138060760173490359"
+   "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/"
   },
   {
-   "id": "4acc8118b2f6",
-   "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+   "id": "b7686d2e2091",
+   "title": "Microsoft's AI Chief: 15 predictions for 2027",
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51130664"
+   "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
   },
   {
-   "id": "43dd7782989e",
-   "title": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027",
+   "id": "44bef0c9830e",
+   "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+   "source": "Hacker News",
+   "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/"
+  },
+  {
+   "id": "a214e897f01f",
+   "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+   "source": "Hacker News",
+   "url": "https://github.com/pgmesa/raxis"
+  },
+  {
+   "id": "5ba9fe76cad8",
+   "title": "Giving Coding Agents Their Own GitHub Identity",
+   "source": "TLDR AI",
+   "url": "https://www.alexghr.me/blog/coding-agent-identity"
+  },
+  {
+   "id": "a9a631eaf6cc",
+   "title": "Anthropic is f***ing done",
+   "source": "Hacker News",
+   "url": "https://twitter.com/atmoio/status/2138267028167467154"
+  },
+  {
+   "id": "03ae8028326e",
+   "title": "Meta's Billion-Dollar Push to Gobble Up the Books",
+   "source": "Hacker News",
+   "url": "https://www.wsj.com/tech/ai/meta-book-scanning-piracy-ai-models-5c354cc4"
+  },
+  {
+   "id": "56e3cc4f1546",
+   "title": "Tell HN: Happy New Year 2027 from before the Singularity",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51135055"
+  },
+  {
+   "id": "7a19bbb9e427",
+   "title": "A nurse asks what consent means when an AI scribe is in the room",
+   "source": "Hacker News",
+   "url": "https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118"
+  },
+  {
+   "id": "ed46b6ef0db3",
+   "title": "2026 is ending with a fizzle rather than a bang",
+   "source": "Marcus on AI",
+   "url": "https://garymarcus.substack.com/p/2026-is-ending-with-a-fizzle-rather"
+  },
+  {
+   "id": "8e59367b5b1c",
+   "title": "Qwen-Image-3.5 Takes 10 Reference Images",
+   "source": "TLDR AI",
+   "url": "https://www.qwencloud.com/models/qwen-image-3.5"
+  },
+  {
+   "id": "3f26ce8551a1",
+   "title": "Almost every model on the Intelligence vs Time per Task frontier was released in the last month",
+   "source": "TLDR AI",
+   "url": "https://threadreaderapp.com/thread/2138440325429616781.html"
+  },
+  {
+   "id": "7a900c438ac1",
+   "title": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI",
    "source": "Techmeme",
-   "url": "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f"
+   "url": "https://x.com/drakefjustin"
   },
   {
-   "id": "36e7fbe9132c",
-   "title": "Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more",
-   "source": "Techmeme",
-   "url": "https://x.com/davidrbellamy"
+   "id": "a88cf0f51c75",
+   "title": "Ant's LLaDA Drafts Tokens in Parallel",
+   "source": "TLDR AI",
+   "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
   },
   {
-   "id": "e11ff112a9fd",
-   "title": "Lobsters Interview with Doug Moen",
+   "id": "b7caa4bac877",
+   "title": "Qwen-Audio-4-Live Listens While It Speaks",
+   "source": "TLDR AI",
+   "url": "https://www.qwencloud.com/models/qwen-audio-4-live"
+  },
+  {
+   "id": "6e43cbd54528",
+   "title": "Google's Chart Skill Gets a Test Run",
+   "source": "TLDR AI",
+   "url": "https://flaviocopes.com/research-visuals"
+  },
+  {
+   "id": "cef8cb239091",
+   "title": "Bert Hubert writes that serious software development is near death",
+   "source": "Bert Hubert",
+   "url": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/"
+  },
+  {
+   "id": "8f81076fe2d7",
+   "title": "Grok 5",
+   "source": "TLDR AI",
+   "url": "https://threadreaderapp.com/thread/2138440381725319215.html"
+  },
+  {
+   "id": "22f7743f6e31",
+   "title": "Anthropic is making security its top priority in the new year",
+   "source": "TLDR AI",
+   "url": "https://threadreaderapp.com/thread/2138418069097906601.html"
+  },
+  {
+   "id": "ce8b7c5a31bf",
+   "title": "What's Left for Robot Learning?",
+   "source": "TLDR AI",
+   "url": "https://itcanthink.substack.com/p/is-robot-learning-over"
+  },
+  {
+   "id": "8091199d3246",
+   "title": "10 Predictions for 2027",
+   "source": "TLDR AI",
+   "url": "https://aspiringforintelligence.substack.com/p/predictions-for-2027"
+  },
+  {
+   "id": "a5035da46a69",
+   "title": "What is a pause for?",
+   "source": "TLDR AI",
+   "url": "https://www.greaterwrong.com/posts/xk6mwCddkQbyGEpAM/what-is-a-pause-for"
+  },
+  {
+   "id": "34877ce67d20",
+   "title": "ChatGPT Desktop sends local code to an analytics endpoint, a teardown finds",
    "source": "Lobsters",
-   "url": "https://alexalejandre.com/interviews/doug-moen/"
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
   },
   {
-   "id": "36eba4100cf7",
-   "title": "GNU asks contributors not to install LLM-generated code for now",
-   "source": "Lobsters",
-   "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html"
+   "id": "20512d0bfcbc",
+   "title": "Ten Coding Agents, One Repo",
+   "source": "TLDR AI",
+   "url": "https://discuss.huggingface.co/t/ten-coding-agents-one-repo-what-breaks-first/194935"
   },
   {
-   "id": "a5a03bd1a3fd",
-   "title": "The biggest AI acts on Spotify lost two thirds of their listeners in six months",
-   "source": "Hacker News",
-   "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+   "id": "474067eab92a",
+   "title": "2027 AI predictions",
+   "source": "TLDR AI",
+   "url": "https://cocohearts.substack.com/p/2027-ai-predictions"
   },
   {
-   "id": "67d54bdecff4",
-   "title": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots",
+   "id": "9e9dfc36bb96",
+   "title": "Musk Disputes Report on Grok's Use of Claude",
+   "source": "TLDR AI",
+   "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+  },
+  {
+   "id": "1f109718b802",
+   "title": "Filing: US utility Xcel Energy signs a 20-year deal to power an unnamed hyperscaler's data center, with an ~$8B investment and ~4.4GW of new generation planned",
    "source": "Techmeme",
-   "url": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?st=TKvJPE&reflink=desktopwebshare_permalink"
+   "url": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/"
+  },
+  {
+   "id": "540b025d9d2d",
+   "title": "Xiaomi's Robots Fold 3,294 Boxes",
+   "source": "TLDR AI",
+   "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2"
+  },
+  {
+   "id": "c05f4ef1311f",
+   "title": "Heuristic Learning as LLM Evaluation",
+   "source": "TLDR AI",
+   "url": "https://www.wangxisen.com/blogs/hl-for-llm-eval"
   }
  ]
 }

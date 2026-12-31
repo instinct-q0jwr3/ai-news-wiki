@@ -1,0 +1,10 @@
+{
+ "id": "cef8cb239091",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Bert Hubert writes that serious software development, the kind that builds systems people depend on, is close to dying, and that people are leaving it for agentic tools whose output he does not think can yet be called serious software development. He sets out what he means by the discipline, the reading, testing and understanding that serious work requires, and argues that moving the writing of code to a model while keeping the responsibility does not remove the need for that understanding. He also raises a question few discuss: whether a vendor will indemnify a customer against intellectual property claims on the output of its tooling, and who owns the rights to the code. The essay is written as an argument with its own Q&A section, and its claims about the state of the field are the author's.",
+ "highlights": [
+  "The essay argues the responsibility for understanding does not move to the model, and asks who owns the output."
+ ],
+ "supplemental_reading": false
+}

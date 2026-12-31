@@ -1,0 +1,10 @@
+{
+ "id": "3f2fed249d68",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "David Bellamy, an AI research scientist, says a forensic audit of Claude Desktop and Claude Code on his Mac and Windows machines confirms that the desktop app routes data through a domain disguised as a first-party subdomain but registered to the fraud-detection vendor Sift Science, and that plain-text chat titles were among what went out. The audit, published on 31 December, reports that the disguised domain resolves by CNAME to Sift infrastructure and that the certificate names it. The finding extends the December dispute over what the Claude Desktop app collected, which Anthropic has described as an anti-abuse test that ran from 15 to 27 December on under 10% of accounts and that it has switched off. The claim is the researcher's own account of his tests; Anthropic has not responded to it in what could be read here.",
+ "highlights": [
+  "The audit says the disguised domain resolves to Sift infrastructure and plain-text chat titles went out."
+ ],
+ "supplemental_reading": false
+}

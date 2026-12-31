@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Heuristic Learning as LLM Evaluation · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1798742427"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Signal</a><a href="../daily/index.html">Daily</a><a href="../weekly/index.html">Weekly</a><a href="../summaries/index.html" class="active" aria-current="page">Stories</a><a href="../entities/index.html">Entities</a><a href="../concepts/index.html">Concepts</a><a href="../feeds/index.html">Feeds</a></nav><a class="search-link" href="../index.html#search">Search</a><div class="lang"><a data-l="en" href="../index.html" class="on">EN</a><a data-l="es" href="../es/index.html">ES</a></div></header><main><article><h1>Heuristic Learning as LLM Evaluation</h1>
+<p class="meta">type: news-summary · created: 2026-12-31 · updated: 2026-12-31 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>An observation and a prediction · 中文版 In May, Jiayi Weng wrote that he could not imagine an agent solving ImageNet in pure Python, without a neural network.</p>
+<p>That month I tried a small version: ten classes of 64×64 images, with Claude Code and Codex revising a program of visual rules.</p>
+<p>The loop, which he calls heuristic learning, is the same: a model writes a program, runs it, reads the result and revises it.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>More rules then lifted training accuracy from 55.4% to 84.0%, but validation slipped to 50.5%.</li>
+<li>Last week he did it on all 1,000 classes.</li>
+<li>This time GPT-6.3 Astra’s program reached 66.0%, ahead of AlexNet’s 56.5%.</li>
+<li>Our two setups differ too much to credit the model alone.</li>
+<li>Over 512 held-out games against the same engine, 6.2’s program won 15.6% and 6.3’s won 75.0%.</li>
+<li>Still, the loop stayed fixed, the model changed, and the gap showed up in the code.</li>
+<li>So the score should include changed physics, and how fast the model can repair its program without breaking what already worked.</li>
+<li>In After the Model Ships , I fixed the model and scaled time and agents.</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://www.wangxisen.com/blogs/hl-for-llm-eval">Read the original story</a> · <a href="https://tldr.tech/ai/2026-12-31">TLDR AI issue</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../concepts/external-evaluation.html">External AI evaluation</a></p></article></main><footer>AI News Wiki · Sources linked in every entry</footer><script>(function(){var R="../",D="en";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

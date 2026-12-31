@@ -1,0 +1,24 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Show HN: Raxis – I rebuilt PyTorch&#x27;s core to understand how it works · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1798742427"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Señal</a><a href="../daily/index.html">Diario</a><a href="../weekly/index.html">Semanal</a><a href="../summaries/index.html" class="active" aria-current="page">Historias</a><a href="../entities/index.html">Entidades</a><a href="../concepts/index.html">Conceptos</a><a href="../feeds/index.html">Fuentes</a></nav><a class="search-link" href="../index.html#search">Buscar</a><div class="lang"><a data-l="en" href="../../index.html">EN</a><a data-l="es" href="../index.html" class="on">ES</a></div></header><main><article><p class="langnote">Traducción al español pendiente. Se muestra el original en inglés. <a href="../../summaries/a214e897f01f.html">Ver el original</a></p><h1>Show HN: Raxis – I rebuilt PyTorch's core to understand how it works</h1>
+<p class="meta">tipo: resumen de noticia · creado: 2026-12-31 · actualizado: 2026-12-31 · confianza: alta</p>
+<h2 id="summary">Summary</h2>
+<p>For three and a half years I've wanted to know what really happens inside PyTorch when you add two tensors, and why it is so fast while supporting so much.</p>
+<p>The result is Raxis, a distillation of the PyTorch source code that keeps the techniques that make PyTorch fast and little else, with no generated code and far fewer layers, so you can actually follow it, and it's about as fast.</p>
+<p>It's on PyPI (pip install raxis), tested against PyTorch, and it trains real models like CNNs, Vision Transformers and nanoGPT.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>After two projects of my own, I came to the conclusion that diving into its source was the only way to really understand the most important parts, and the best way I found to understand each piece was to rebuild it, from tensors and…</li>
+<li>It has no distributed training, no torch.compile, no float16/bfloat16 and only NVIDIA GPUs, and much of what makes PyTorch's source hard to read exists because of exactly those features.</li>
+<li>I have also written a series of articles for anyone as curious as I was, explaining what I learned along the way, how PyTorch really works inside and what makes it so fast, with the PyTorch code and measurements side by side:…</li>
+<li>My goal was never to rewrite PyTorch line by line, but to understand it.</li>
+<li>I ported a lot of its functions, classes or even whole files almost as they were, and did the rest by hand, like the code that ties it all together, removing unnecessary parts and rewriting others, building and testing against PyTorch,…</li>
+<li>The project took me about a year, and at first chatbots helped me to extract the pieces too tied to PyTorch's machinery, or even to understand the reasons behind some of PyTorch's decisions and algorithms.</li>
+<li>Raxis is a from-scratch re-implementation of the core of PyTorch, the ATen tensor library and the autograd engine, in C++20 with Python bindings.</li>
+<li>Raxis has no runtime dependencies; numpy is optional ( .numpy() , raxis.from_numpy ).</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://github.com/pgmesa/raxis">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/nvidia.html">NVIDIA</a> · <a href="../concepts/agentic-systems.html">Agentic systems</a> · <a href="../concepts/compute-buildout.html">Compute and the data-center build-out</a> · <a href="../concepts/labor-displacement.html">AI, jobs and displacement</a></p></article></main><footer>AI News Wiki · Fuentes enlazadas en cada entrada</footer><script>(function(){var R="../",D="es";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>
