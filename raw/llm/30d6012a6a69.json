@@ -1,0 +1,10 @@
+{
+ "id": "30d6012a6a69",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "US officials urged organisations on Wednesday to secure systems that rely on four categories of cryptography they identified as vulnerable to recent mathematical discoveries made by American AI labs, Nextgov reports. Senior administration officials briefing reporters called for quick action on three of them: the Digital Signature Algorithm used to sign electronic records, outdated forms of Diffie-Hellman, which lets devices agree on a secret key, and a specialised form of elliptic curve cryptography known as pairing-based cryptography. The fourth category covers more widely used elliptic curve methods, including ones that rely on the P-256 standard to establish keys, and the report says officials want those replaced over time rather than immediately. The warning follows weeks of speculation about what the new mathematics implies; the article does not report a demonstrated attack on any of the listed methods.",
+ "highlights": [
+  "Three methods need quick action, including DSA and outdated Diffie-Hellman, with P-256 to follow over time."
+ ],
+ "supplemental_reading": false
+}

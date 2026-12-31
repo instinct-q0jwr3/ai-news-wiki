@@ -1,89 +1,53 @@
 {
- "generated_at": "2026-12-31T00:33:21+00:00",
+ "generated_at": "2026-12-31T06:34:09+00:00",
  "stories": [
   {
-   "id": "5bbcaa7d8a89",
-   "title": "SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's",
+   "id": "bb8430707421",
+   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "source": "Hacker News",
+   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
+  },
+  {
+   "id": "bfa2fb63b5d4",
+   "title": "Request Your Claude Data",
+   "source": "Hacker News",
+   "url": "https://declauding.org/"
+  },
+  {
+   "id": "d54a20a50e92",
+   "title": "A privacy class action is filed against Anthropic over Claude Desktop",
+   "source": "Hacker News",
+   "url": "https://www.hallattorneys.com/dockets/anthropic"
+  },
+  {
+   "id": "603b66f444b5",
+   "title": "Claude sending plain-text chat titles to Sift Science",
+   "source": "Hacker News",
+   "url": "https://twitter.com/DavidRBellamy/status/2138458339247833340"
+  },
+  {
+   "id": "274fdbe00343",
+   "title": "Dario Amodei says Anthropic is \"making security its top priority in the new year\" and supports legislation tying AI labs' R&D compute to security milestones",
    "source": "Techmeme",
-   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.JE3-.y7QxCHAL5E0I&smid=url-share"
+   "url": "https://x.com/darioamodei"
   },
   {
-   "id": "36ec5a98e5b5",
-   "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-   "source": "Hacker News",
-   "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing"
-  },
-  {
-   "id": "3c99e584d5bf",
-   "title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
-   "source": "Hacker News",
-   "url": "https://www.youtube.com/watch?v=HjKRaty1dU4"
-  },
-  {
-   "id": "5b8507b5bf5c",
-   "title": "A 'No Claude' licence drew 25,000 stars in ten days",
-   "source": "Hacker News",
-   "url": "https://thenewstack.io/no-claude-license-mitnc/"
-  },
-  {
-   "id": "2f0291097f75",
-   "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
-   "source": "Hacker News",
-   "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g"
-  },
-  {
-   "id": "050884d702cc",
-   "title": "The Big Sleep Theory: When to Sleep in the Era of AI?",
-   "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2612.38354"
-  },
-  {
-   "id": "8c73f3005098",
-   "title": "A game studio founder asks how society should value people after AI",
-   "source": "Hacker News",
-   "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote"
-  },
-  {
-   "id": "1184ef3e7b6a",
-   "title": "What Are Humans Worth in a Post-AI World?",
-   "source": "Hacker News",
-   "url": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai"
-  },
-  {
-   "id": "0dfa6b025982",
-   "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
-   "source": "Hacker News",
-   "url": "https://github.com/mishafyi/OpenDesign-MCP"
-  },
-  {
-   "id": "685093bb550d",
-   "title": "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010",
+   "id": "c588541a6214",
+   "title": "Following a probe, China's market regulator issues 10 food delivery rules, including a ban on subsidies that drive prices below cost or disrupt \"normal pricing\"",
    "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts"
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-issues-new-rules-to-curb-food-delivery-subsidy-competition"
   },
   {
-   "id": "9f8c9c5b1184",
-   "title": "A newsletter reads the Wang reaction as a fight over the future labs are selling",
+   "id": "30d6012a6a69",
+   "title": "US officials tell organisations to replace four kinds of cryptography",
    "source": "Techmeme",
-   "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future"
+   "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
   },
   {
-   "id": "2de6048ff794",
-   "title": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards",
+   "id": "4cf7fa19a870",
+   "title": "Hedge funds are on track for their worst year since the 2022 tech stock slump, after the AI trade began to unwind in the second half of 2026",
    "source": "Techmeme",
-   "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/"
-  },
-  {
-   "id": "354f633a495a",
-   "title": "Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen",
-   "source": "Techmeme",
-   "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
-  },
-  {
-   "id": "68285e3fdc64",
-   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
-   "source": "Latent.Space",
-   "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
+   "url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066"
   }
  ]
 }

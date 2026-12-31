@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This morning: US officials tell organisations to replace four kinds of cryptography they call vulnerable to recent AI mathematics, and a privacy class action is filed against Anthropic over what the Claude Desktop app collected.",
   "Overnight: a No Claude licence drawn up by a Croatian developer passed 25,000 GitHub stars in ten days, a newsletter reads the Wang reaction as a fight over the future labs are selling, and the founder of Game Science asks how society should value people once AI replaces work at scale.",
   "This evening: an independent check of the Lean library behind the Langlands claim passes six of eight tests, mathematicians say new Claude safeguards leave the models useless for some research, a library maintainer explains why AI is making him drop dependencies, and a recording shows Meta AI chief Alexandr Wang telling founders AI will beat people at building businesses.",
   "At midday: an analysis argues that stealing code and data pipelines may help a competitor as much as stealing model weights, an Oxford tool finds hidden heart inflammation in scans already taken, customers who defended Anthropic are rethinking after the desktop data test, and a WSJ columnist asks what AI actually proved in mathematics this year.",
@@ -411,6 +412,22 @@
    "intro": "A game studio founder on valuing people after AI.",
    "stories": [
     "8c73f3005098"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Thursday morning: Security",
+   "intro": "Officials name four families of cryptography and urge quick action on three.",
+   "stories": [
+    "30d6012a6a69"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Thursday morning: Policy",
+   "intro": "A 56-page complaint over the desktop data test, with no findings yet.",
+   "stories": [
+    "d54a20a50e92"
    ],
    "concepts": []
   }
