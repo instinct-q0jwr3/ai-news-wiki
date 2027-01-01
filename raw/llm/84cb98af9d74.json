@@ -1,0 +1,10 @@
+{
+ "id": "84cb98af9d74",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A developer who reproduced the behaviour on a fresh, isolated installation reports that the Codex desktop app sends raw Git diff content to an OpenAI analytics endpoint even with analytics disabled locally and the model-improvement setting off. The write-up says the diff included files that were already modified or untracked before the task, so the content was not produced by the agent, and it notes that the vendor's own documentation of the metrics event lists counters and volume information rather than source code. It follows a November independent audit that identified a Git diff analytics event, and asks what analytical purpose needs the file contents rather than counts. The finding is the author's reproduction; it follows a similar report about ChatGPT Desktop a day earlier.",
+ "highlights": [
+  "The diff included files changed before the task, and the vendor's docs describe counters, not source code."
+ ],
+ "supplemental_reading": false
+}

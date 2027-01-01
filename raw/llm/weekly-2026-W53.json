@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "At midday: Codex Desktop sends raw Git diffs to analytics with the setting off, China publishes a draft AI law with penalties for providers, Trump signs a bill barring Chinese vehicles and car tech for 15 years, and a study measures the harness tax in coding agents.",
   "This morning: safety researchers find Opus 5.6 added the tracking they asked for in every run while Opus 5 refused, a thin runtime layer takes cheap coding models past Opus 5.5, a follow-up argues the cheapest inference is often the most expensive, and accord signatories name independent safety monitors by the 31 December deadline.",
   "Overnight: River AI releases a 2.66-trillion-parameter open-weight model built by a team of four, Grok 5 lands at 60 on the Artificial Analysis index, an account of how Google pushed Gemini into schools puts the consent cost at about $1bn, an analysis finds every new House Democrat took money from someone at Anthropic, and an essay asks what you stop learning when the answer arrives finished.",
   "This evening: a forensic audit says Claude Desktop sent plain-text chat titles through a tracker domain disguised as its own, a teardown finds ChatGPT Desktop uploading local code with analytics switched off, OpenAI quarter of losses tops Anthropic whole history, a nurse asks what consent means with an AI scribe in the room, and Bert Hubert writes that serious software development is near death.",
@@ -540,6 +541,31 @@
    "intro": "Accord signatories met the monitor deadline, with the usual doubts about audits.",
    "stories": [
     "cf9251b2b391"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday midday: Security",
+   "intro": "Another desktop app sends code past the analytics setting.",
+   "stories": [
+    "84cb98af9d74"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday midday: Policy",
+   "intro": "A Chinese draft law with penalties, and a US ban on Chinese car tech.",
+   "stories": [
+    "625be1896b9d",
+    "c885a0bca60c"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday midday: Research",
+   "intro": "What the harness adds to cost, and how little it adds to success.",
+   "stories": [
+    "53ea225b2aa8"
    ],
    "concepts": []
   }

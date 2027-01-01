@@ -1,107 +1,53 @@
 {
- "generated_at": "2027-01-01T06:36:56+00:00",
+ "generated_at": "2027-01-01T12:37:31+00:00",
  "stories": [
   {
-   "id": "91083a4538e4",
-   "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+   "id": "84cb98af9d74",
+   "title": "Codex Desktop sends raw Git diffs to analytics with the setting off",
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51139671"
+   "url": "https://github.com/openai/codex/issues/71902"
   },
   {
-   "id": "bb52d37c4d8b",
-   "title": "Tell HN: Today I have some hope about programming",
+   "id": "446549d7132b",
+   "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51142125"
+   "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12"
   },
   {
-   "id": "81469c799e8a",
-   "title": "A thin runtime layer lifts cheap coding models past Opus 5.5",
+   "id": "93c674313c9f",
+   "title": "Tell HN: You can't ever change your Anthropic email",
    "source": "Hacker News",
-   "url": "https://pathguided.com/reports/workhorses"
+   "url": "https://news.ycombinator.com/item?id=51145835"
   },
   {
-   "id": "eddc47b8fd73",
-   "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+   "id": "76133f6fea13",
+   "title": "Apodex Flash – AI Foundation Model for Scientific Discovery",
    "source": "Hacker News",
-   "url": "https://opengamemaster.com/"
+   "url": "https://www.apodex.com/flash"
   },
   {
-   "id": "4aebe7692c6d",
-   "title": "Agent-Aware Scheduling in vLLM-Router",
-   "source": "TLDR AI",
-   "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling"
-  },
-  {
-   "id": "4ccf1e46971f",
-   "title": "AI prevents racism by erasing races",
+   "id": "53ea225b2aa8",
+   "title": "A study measures what the coding harness adds, and calls it a tax",
    "source": "Hacker News",
-   "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races"
+   "url": "https://arxiv.org/abs/2612.05657"
   },
   {
-   "id": "9d9cdc992ebd",
-   "title": "Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated",
-   "source": "Hacker News",
-   "url": "https://www.adashape.com"
-  },
-  {
-   "id": "7d20ae8bc777",
-   "title": "A follow-up finds the cheapest AI can be the most expensive",
-   "source": "Hacker News",
-   "url": "https://enholm.net/2026/12/31/the-cheapest-ai-can-be-the-most-expensive/"
-  },
-  {
-   "id": "10b3ae18e32d",
-   "title": "Coding Agents Are State-of-the-Art Computer Vision Models",
-   "source": "Hacker News",
-   "url": "https://code-vision-model.com/"
-  },
-  {
-   "id": "6bcfda5c352a",
-   "title": "Free AI Recommendations",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51141577"
-  },
-  {
-   "id": "a82271c69bbd",
-   "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
-   "source": "Hacker News",
-   "url": "https://henrygetz.github.io/PhotoBomb3D/"
-  },
-  {
-   "id": "ce86c448358a",
-   "title": "Show HN: Creating lean proofs for more minor theories with public agents",
-   "source": "Hacker News",
-   "url": "https://github.com/rubberduckmaths/octonary-cubic"
-  },
-  {
-   "id": "6a702251b50d",
-   "title": "Breakthrough in Millennium Prize Problem Using Ancient Indian Mathematics and AI",
-   "source": "Hacker News",
-   "url": "https://bsdproof.com/#conjecture"
-  },
-  {
-   "id": "dd295ce6fb76",
-   "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+   "id": "c885a0bca60c",
+   "title": "Trump signs a bill barring Chinese vehicles and car tech for 15 years",
    "source": "Techmeme",
-   "url": "https://x.com/anthropicai"
+   "url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d"
   },
   {
-   "id": "f0de46153a48",
-   "title": "Safety researchers asked Opus models to add tracking, and 5.6 built it every time",
+   "id": "625be1896b9d",
+   "title": "China publishes a draft law on artificial intelligence",
    "source": "Techmeme",
-   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+   "url": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77"
   },
   {
-   "id": "cf9251b2b391",
-   "title": "Accord signatories name independent safety monitors by the deadline",
+   "id": "97098ee57cd6",
+   "title": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems",
    "source": "Techmeme",
-   "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"
-  },
-  {
-   "id": "0df74bb82d0b",
-   "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
-   "source": "Latent.Space",
-   "url": "https://latent.space/p/ainews-grok-5/"
+   "url": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html?unlocked_article_code=1.cFE.sxWO.6w4GGQEpfD34&smid=url-share"
   }
  ]
 }

@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A study measures what the coding harness adds, and calls it a tax · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1798807298"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Signal</a><a href="../daily/index.html">Daily</a><a href="../weekly/index.html">Weekly</a><a href="../summaries/index.html" class="active" aria-current="page">Stories</a><a href="../entities/index.html">Entities</a><a href="../concepts/index.html">Concepts</a><a href="../feeds/index.html">Feeds</a></nav><a class="search-link" href="../index.html#search">Search</a><div class="lang"><a data-l="en" href="../index.html" class="on">EN</a><a data-l="es" href="../es/index.html">ES</a></div></header><main><article><h1>A study measures what the coding harness adds, and calls it a tax</h1>
+<p class="meta">type: news-summary · created: 2027-01-01 · updated: 2027-01-01 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>A paper studies how much of a coding agent's cost and success comes from the harness, the software that runs a model with tools and prompts, rather than the model. It evaluates eight models in three production harnesses, Claude Code, Codex and Pi, on four benchmarks, and finds that for a fixed model the harness barely changes the success rate but changes the cost a lot, which the authors call the harness tax: on one benchmark, Claude Fable 5 in Claude Code cost 2.1 times what it cost in Pi with no statistically detectable difference in success. Pi, with only four tools, sits on the cost-success frontier on every benchmark, and models often perform competitively outside their own provider's harness at lower cost. Much of the extra cost comes from the system prompt, tool definitions and accumulated context resent on every call.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>For a fixed model the harness barely moves success and moves cost a lot: 2.1 times on one benchmark.</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://arxiv.org/abs/2612.05657">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../concepts/agentic-systems.html">Agentic systems</a> · <a href="../concepts/ai-coding-agents.html">AI coding agents and the software pipeline</a></p></article></main><footer>AI News Wiki · Sources linked in every entry</footer><script>(function(){var R="../",D="en";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>
