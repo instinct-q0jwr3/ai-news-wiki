@@ -1,6 +1,6 @@
 # An essay says working with agents means reading the labs' choices
 
-_type: news-summary · created: 2026-12-30 · updated: 2026-12-31 · confidence: high_
+_type: news-summary · created: 2026-12-30 · updated: 2027-01-01 · confidence: high_
 
 `hacker-news` `anthropic` `agentic-systems` `ai-coding-agents`
 

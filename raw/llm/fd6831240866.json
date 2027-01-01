@@ -1,0 +1,10 @@
+{
+ "id": "fd6831240866",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "River AI, the lab founded by xAI co-founder Igor Babuschkin, has released River-1-Base, an open-weight foundation model with 2.66 trillion total parameters that activates 52.8 billion per token, a sparsity of 50 times, and a native context of 1 million tokens. The announcement says the model was built end to end by a team of four in about 60 days on Nvidia GB300 GPUs at 57% model FLOPs utilisation, and that it outperforms base and post-trained models built with two to ten times more pretraining compute. The pitch is that scaling total capacity while holding active compute fixed makes each token teach the model more, and that public open-weight mixture-of-experts models sit between 10 and 35 times sparsity. The performance and efficiency figures are the lab's own claims for a model released hours earlier.",
+ "highlights": [
+  "A team of four built it in about 60 days, with 52.8B parameters active per token and a 1M context."
+ ],
+ "supplemental_reading": false
+}

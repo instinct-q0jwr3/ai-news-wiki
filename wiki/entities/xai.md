@@ -1,6 +1,6 @@
 # SpaceXAI (xAI)
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-31 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2027-01-01 · confidence: medium_
 
 `entity` `xai` `agentic-systems` `ai-coding-agents` `ai-policy-regulation` `ai-price-war`
 
@@ -10,6 +10,12 @@ SpaceXAI (formerly xAI) develops the Grok model family and its voice and transcr
 
 ## Timeline
 
+- **2027-01-01** - River AI, the lab founded by xAI co-founder Igor Babuschkin, has released River-1-Base, an open-weight foundation model with 2.66 trillion total parameters that activates 52.8 billion per token, a sparsity of 50 times, and a native context of 1 million… ([River AI releases a 2.66-trillion-parameter open-weight model](../summaries/54d610305fc1.md) · [SpaceXAI (xAI)](../entities/xai.md))
+- **2027-01-01** - OK, after recent events, I guess I'm going to deClaude. ([Ask HN: Good Alternatives to Claude?](../summaries/1035a7a4db73.md) · [Anthropic](../entities/anthropic.md) · [SpaceXAI (xAI)](../entities/xai.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md))
+- **2027-01-01** - Grok 5 has been released as a proprietary model, and the evaluator Artificial Analysis scores the Max version at 60 on its Intelligence Index, above the median of 48 for models priced above $1 per million tokens. Its write-up describes a 500,000-token… ([Grok 5 arrives scoring 60 on the Artificial Analysis index](../summaries/c7ab75db91a4.md) · [SpaceXAI (xAI)](../entities/xai.md))
+- **2027-01-01** - It's the last day of 2026 and two separate labs are rushing out one last model. ([Grok 5 and River-1-Base](../summaries/bc2517e25aff.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Hugging Face](../entities/hugging-face.md) · [SpaceXAI (xAI)](../entities/xai.md) · [NVIDIA](../entities/nvidia.md) · [Google Gemini](../entities/gemini.md) · [External AI evaluation](../concepts/external-evaluation.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
+- **2027-01-01** - Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning. ([Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon](../summaries/a90fd5583cc2.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [SpaceXAI (xAI)](../entities/xai.md) · [Google Gemini](../entities/gemini.md) · [Agentic systems](../concepts/agentic-systems.md) · [Small and specialist models](../concepts/small-specialist-models.md))
+- **2027-01-01** - The company says its new AI model delivers the first reply in Grok Bot about 60% faster. ([Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta](../summaries/b9bd698203e4.md) · [SpaceXAI (xAI)](../entities/xai.md))
 - **2026-12-31** - How to get URL link on X (Twitter) App • • • Keep Current with Elon Musk Stay in touch and get notified when new unrolls are available from this author! ([Grok 5](../summaries/8f81076fe2d7.md) · [SpaceXAI (xAI)](../entities/xai.md))
 - **2026-12-31** - Musk Disputes Report on Grok's Use of Claude. ([Musk Disputes Report on Grok's Use of Claude](../summaries/9e9dfc36bb96.md) · [Anthropic](../entities/anthropic.md) · [SpaceXAI (xAI)](../entities/xai.md))
 - **2026-12-30** - At times, they uploaded the answers from Anthropic’s models directly into Grok, three of the people said. ([SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's](../summaries/5bbcaa7d8a89.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [SpaceXAI (xAI)](../entities/xai.md) · [AI, jobs and displacement](../concepts/labor-displacement.md)) 🔒

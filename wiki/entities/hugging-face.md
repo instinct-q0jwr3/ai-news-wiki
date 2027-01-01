@@ -1,6 +1,6 @@
 # Hugging Face
 
-_type: organization · created: 2026-09-20 · updated: 2026-12-31 · confidence: medium_
+_type: organization · created: 2026-09-20 · updated: 2027-01-01 · confidence: medium_
 
 `entity` `hugging-face` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,7 @@ Hugging Face operates a major platform for models, datasets and open AI tooling.
 
 ## Timeline
 
+- **2027-01-01** - It's the last day of 2026 and two separate labs are rushing out one last model. ([Grok 5 and River-1-Base](../summaries/bc2517e25aff.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Hugging Face](../entities/hugging-face.md) · [SpaceXAI (xAI)](../entities/xai.md) · [NVIDIA](../entities/nvidia.md) · [Google Gemini](../entities/gemini.md) · [External AI evaluation](../concepts/external-evaluation.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-29** - Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. ([Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](../summaries/5539e9539edf.md) · [Hugging Face](../entities/hugging-face.md) · [External AI evaluation](../concepts/external-evaluation.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-29** - I built DrawerLLM because I wanted to run large language models locally without buying expensive hardware or relying on cloud subscriptions. ([DrawerLLM: Always on local AI Server for the tablets sitting in your drawer](../summaries/fd316953f920.md) · [OpenAI](../entities/openai.md) · [Meta](../entities/meta.md) · [Hugging Face](../entities/hugging-face.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-23** - Semafor reports that researchers, nonprofits and technology firms including Hugging Face and Mozilla are discussing how to brief the incoming US Congress on open-source AI. Participants described efforts to coordinate outreach and consider alternatives to… ([Semafor reports open-source AI advocates are organizing in Washington](../summaries/13ffffa72356.md) · [Hugging Face](../entities/hugging-face.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))

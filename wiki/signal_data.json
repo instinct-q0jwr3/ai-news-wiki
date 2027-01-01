@@ -5146,9 +5146,65 @@
    }
   ],
   "reserve": "1184ef3e7b6a",
-  "status": "provisional",
+  "status": "final",
   "thin": 11,
   "total": 64,
   "unreadable": 5
+ },
+ "2027-01-01": {
+  "ok": 11,
+  "paywall": 4,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Platforms",
+    "id": "54d610305fc1",
+    "minutes": 14,
+    "source": "River AI",
+    "title": "River AI releases a 2.66-trillion-parameter open-weight model",
+    "why": "A 2.66-trillion-parameter open-weight model, 52.8B active per token, built by four people in about 60 days."
+   },
+   {
+    "cat": "ok",
+    "front": "Platforms",
+    "id": "c7ab75db91a4",
+    "minutes": 9,
+    "source": "Artificial Analysis",
+    "title": "Grok 5 arrives scoring 60 on the Artificial Analysis index",
+    "why": "Grok 5 scores 60 on the index, but its verbosity puts the cost near $7 a task."
+   },
+   {
+    "cat": "ok",
+    "front": "Policy",
+    "id": "508acce4d942",
+    "minutes": 10,
+    "source": "Reported account",
+    "title": "Google treated consent as a speed bump on the way to growing Gemini",
+    "why": "Google pushed Gemini into schools, and the consent cost is put at about $1bn."
+   },
+   {
+    "cat": "ok",
+    "front": "Policy",
+    "id": "dcfed07f9ee6",
+    "minutes": 4,
+    "source": "FEC filings analysis",
+    "title": "Every new House Democrat got money from someone at Anthropic, an analysis finds",
+    "why": "All 74 new House Democrats took money from someone at Anthropic; none of the 33 new Republicans did."
+   },
+   {
+    "cat": "ok",
+    "front": "Essays",
+    "id": "4759ca87beee",
+    "minutes": 14,
+    "source": "Essay (31 December)",
+    "title": "An essay on what you stop learning when the answer arrives finished",
+    "why": "What you stop learning when the answer arrives finished."
+   }
+  ],
+  "reserve": "1d64ec757fcd",
+  "status": "provisional",
+  "thin": 3,
+  "total": 21,
+  "unreadable": 3
  }
 }

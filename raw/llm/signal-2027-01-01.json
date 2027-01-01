@@ -1,0 +1,38 @@
+{
+ "id": "signal-2027-01-01",
+ "date": "2027-01-01",
+ "status": "provisional",
+ "reserve": "1d64ec757fcd",
+ "picks": [
+  {
+   "id": "54d610305fc1",
+   "front": "Platforms",
+   "source": "River AI",
+   "why": "A 2.66-trillion-parameter open-weight model, 52.8B active per token, built by four people in about 60 days."
+  },
+  {
+   "id": "c7ab75db91a4",
+   "front": "Platforms",
+   "source": "Artificial Analysis",
+   "why": "Grok 5 scores 60 on the index, but its verbosity puts the cost near $7 a task."
+  },
+  {
+   "id": "508acce4d942",
+   "front": "Policy",
+   "source": "Reported account",
+   "why": "Google pushed Gemini into schools, and the consent cost is put at about $1bn."
+  },
+  {
+   "id": "dcfed07f9ee6",
+   "front": "Policy",
+   "source": "FEC filings analysis",
+   "why": "All 74 new House Democrats took money from someone at Anthropic; none of the 33 new Republicans did."
+  },
+  {
+   "id": "4759ca87beee",
+   "front": "Essays",
+   "source": "Essay (31 December)",
+   "why": "What you stop learning when the answer arrives finished."
+  }
+ ]
+}

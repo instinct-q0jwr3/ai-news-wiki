@@ -1,0 +1,10 @@
+{
+ "id": "c7ab75db91a4",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Grok 5 has been released as a proprietary model, and the evaluator Artificial Analysis scores the Max version at 60 on its Intelligence Index, above the median of 48 for models priced above $1 per million tokens. Its write-up describes a 500,000-token context window, text and image input, and pricing of $2 per million input tokens and $6 per million output tokens. It also records two costs: the model is slower than average per task and verbose, generating 73,600 output tokens per task against a median of 57,000, which puts the cost at about $6.97 to evaluate one task. Other coverage reports that the beta is available to Ultra subscribers and invited testers. The scores are the evaluator's measurements of a model released in the last day.",
+ "highlights": [
+  "It scores 60 against a median of 48, and its verbosity pushes the cost per task to about $6.97."
+ ],
+ "supplemental_reading": false
+}

@@ -1,6 +1,6 @@
 # New York enacts rules for large data centers
 
-_type: news-summary · created: 2026-12-25 · updated: 2026-12-31 · confidence: high_
+_type: news-summary · created: 2026-12-25 · updated: 2027-01-01 · confidence: high_
 
 `techmeme` `compute-buildout` `ai-policy-regulation`
 

@@ -1,6 +1,6 @@
 # OpenAI's quarterly operating loss was larger than all of Anthropic's put together
 
-_type: news-summary · created: 2026-12-31 · updated: 2026-12-31 · confidence: high_
+_type: news-summary · created: 2026-12-31 · updated: 2027-01-01 · confidence: high_
 
 `hacker-news` `openai` `anthropic`
 

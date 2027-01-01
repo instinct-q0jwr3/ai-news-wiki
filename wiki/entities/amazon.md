@@ -1,6 +1,6 @@
 # Amazon
 
-_type: organization · created: 2026-09-19 · updated: 2026-12-31 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2027-01-01 · confidence: medium_
 
 `entity` `amazon` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,7 @@ Amazon operates the largest cloud platform and a growing AI stack, from AWS infr
 
 ## Timeline
 
+- **2027-01-01** - Meta Platforms' Chief AI Officer Alexandr Wang told employees that he doesn't believe humans are … ([Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are "stupid or replaceable" and he will be "more thoughtful" in the future](../summaries/0259e3517a54.md) · [Meta](../entities/meta.md) · [Amazon](../entities/amazon.md) · [AI, jobs and displacement](../concepts/labor-displacement.md)) 🔒
 - **2026-12-31** - A California law taking effect on 1 January says a website that knowingly offers downloads of AI image, video or audio generators which do not leave a hidden mark in what they produce must stop doing so, Reclaim The Net reports. The outlet quotes AB 853,… ([California's new rule on AI tools that leave no mark starts on 1 January](../summaries/42dcf124adeb.md) · [Amazon](../entities/amazon.md))
 - **2026-12-31** - @doug-moen created Curv to make and 3D print mathematical art. ([Lobsters Interview with Doug Moen](../summaries/e11ff112a9fd.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md) · [Amazon](../entities/amazon.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md) · [Small and specialist models](../concepts/small-specialist-models.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))
 - **2026-12-31** - The Silver Bulletin's end-of-year newsletter argues that the intense reaction to the New York Times report on Meta chief AI officer Alexandr Wang's private remarks is about more than one word: the labs are promising a future that most people do not want,… ([A newsletter reads the Wang reaction as a fight over the future labs are selling](../summaries/9f8c9c5b1184.md) · [Amazon](../entities/amazon.md))

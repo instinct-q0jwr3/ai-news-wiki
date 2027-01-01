@@ -1,6 +1,6 @@
 # Google Gemini
 
-_type: product · created: 2026-09-19 · updated: 2026-12-31 · confidence: medium_
+_type: product · created: 2026-09-19 · updated: 2027-01-01 · confidence: medium_
 
 `entity` `gemini` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
@@ -10,6 +10,10 @@ Google's Gemini family spans the consumer app, the API, and a growing set of age
 
 ## Timeline
 
+- **2027-01-01** - A reported account of how Google pushed Gemini into schools describes consent as a speed bump the company decided it could not afford. At the end of 2024, the piece says, executives worried Gemini was not growing fast enough and saw an advantage rivals… ([Google treated consent as a speed bump on the way to growing Gemini](../summaries/508acce4d942.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))
+- **2027-01-01** - It's the last day of 2026 and two separate labs are rushing out one last model. ([Grok 5 and River-1-Base](../summaries/bc2517e25aff.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Hugging Face](../entities/hugging-face.md) · [SpaceXAI (xAI)](../entities/xai.md) · [NVIDIA](../entities/nvidia.md) · [Google Gemini](../entities/gemini.md) · [External AI evaluation](../concepts/external-evaluation.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
+- **2027-01-01** - Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning. ([Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon](../summaries/a90fd5583cc2.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [SpaceXAI (xAI)](../entities/xai.md) · [Google Gemini](../entities/gemini.md) · [Agentic systems](../concepts/agentic-systems.md) · [Small and specialist models](../concepts/small-specialist-models.md))
+- **2027-01-01** - Simon Tokumine, a senior product executive at Google, used to send himself emails late at night with reminders and rambling thoughts. ([How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit](../summaries/bf1cadf181eb.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [Agentic systems](../concepts/agentic-systems.md)) 🔒
 - **2026-12-31** - Inflation is coming early in 2027, at least if you pay Google for tokens. ([2027 inflation comes early: Gemini Flash API prices double Jan 1](../summaries/4acc8118b2f6.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md) · [The frontier model price war](../concepts/ai-price-war.md))
 - **2026-12-30** - If Google's model weights were not stolen, they should make that crystal clear immediately. ([Quoting Helen Toner](../summaries/3fc986bb3fd9.md) · [Google](../entities/google.md) · [Google Gemini](../entities/gemini.md))
 - **2026-12-30** - Martin Steinegger, a computational biology researcher at Seoul National University, last week in a post on LinkedIn (emphasis added): I’m planning to move my lab away from Claude. ([Trust in Claude Is Eroding](../summaries/9bf0d2200fe4.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md) · [Google Gemini](../entities/gemini.md))

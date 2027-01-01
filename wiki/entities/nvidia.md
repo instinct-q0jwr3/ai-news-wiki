@@ -1,6 +1,6 @@
 # NVIDIA
 
-_type: organization · created: 2026-09-20 · updated: 2026-12-31 · confidence: medium_
+_type: organization · created: 2026-09-20 · updated: 2027-01-01 · confidence: medium_
 
 `entity` `nvidia` `agentic-systems` `ai-coding-agents` `ai-policy-regulation` `ai-price-war`
 
@@ -10,6 +10,7 @@ NVIDIA supplies the GPUs, networking and software behind most frontier AI traini
 
 ## Timeline
 
+- **2027-01-01** - It's the last day of 2026 and two separate labs are rushing out one last model. ([Grok 5 and River-1-Base](../summaries/bc2517e25aff.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Hugging Face](../entities/hugging-face.md) · [SpaceXAI (xAI)](../entities/xai.md) · [NVIDIA](../entities/nvidia.md) · [Google Gemini](../entities/gemini.md) · [External AI evaluation](../concepts/external-evaluation.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md))
 - **2026-12-31** - For three and a half years I've wanted to know what really happens inside PyTorch when you add two tensors, and why it is so fast while supporting so much. ([Show HN: Raxis – I rebuilt PyTorch's core to understand how it works](../summaries/a214e897f01f.md) · [NVIDIA](../entities/nvidia.md) · [Agentic systems](../concepts/agentic-systems.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md) · [AI, jobs and displacement](../concepts/labor-displacement.md))
 - **2026-12-30** - Corporate ties reveal how companies selling smuggled Nvidia chips are building legitimate technology businesses. ([Gate of the Era, which sold ~$400M in smuggled Nvidia B200s in China, is using its profits and compute resources to build AI software and operate a data center](../summaries/1606816fc289.md) · [NVIDIA](../entities/nvidia.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md)) 🔒
 - **2026-12-30** - A month after Jensen Huang's abrupt departure and return as Nvidia (NVDA.O) CEO, the chipmaker faces growing competition … ([Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals](../summaries/39b3a8521c1f.md) · [Google](../entities/google.md) · [NVIDIA](../entities/nvidia.md)) ⚠

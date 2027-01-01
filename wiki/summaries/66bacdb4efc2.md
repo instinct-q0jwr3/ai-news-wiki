@@ -1,6 +1,6 @@
 # Singapore reels from cyberattacks exposing millions of records
 
-_type: news-summary · created: 2026-12-30 · updated: 2026-12-31 · confidence: high_
+_type: news-summary · created: 2026-12-30 · updated: 2027-01-01 · confidence: high_
 
 `techmeme`
 

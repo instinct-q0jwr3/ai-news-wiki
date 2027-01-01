@@ -1,6 +1,6 @@
 # Just say no to OpenAI and Anthropic
 
-_type: news-summary · created: 2026-10-12 · updated: 2026-12-31 · confidence: high_
+_type: news-summary · created: 2026-10-12 · updated: 2027-01-01 · confidence: high_
 
 `hacker-news` `openai` `anthropic`
 

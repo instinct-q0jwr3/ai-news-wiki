@@ -1,6 +1,6 @@
 # An open project pitches an AI “that belongs to everyone”, starting with attack victims
 
-_type: news-summary · created: 2026-12-26 · updated: 2026-12-31 · confidence: high_
+_type: news-summary · created: 2026-12-26 · updated: 2027-01-01 · confidence: high_
 
 `hacker-news`
 
