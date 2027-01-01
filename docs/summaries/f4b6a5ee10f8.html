@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Four People Built River&#x27;s 2.66T Model · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1798828954"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Signal</a><a href="../daily/index.html">Daily</a><a href="../weekly/index.html">Weekly</a><a href="../summaries/index.html" class="active" aria-current="page">Stories</a><a href="../entities/index.html">Entities</a><a href="../concepts/index.html">Concepts</a><a href="../feeds/index.html">Feeds</a></nav><a class="search-link" href="../index.html#search">Search</a><div class="lang"><a data-l="en" href="../index.html" class="on">EN</a><a data-l="es" href="../es/index.html">ES</a></div></header><main><article><h1>Four People Built River's 2.66T Model</h1>
+<p class="meta">type: news-summary · created: 2027-01-01 · updated: 2027-01-01 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Today we are releasing River-1-Base , a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50× sparsity) with a native 1M-token context .</p>
+<p>Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs at unprecedented training efficiency (57% MFU) , River-1-Base outperforms base and post-trained models built with 2× to 10× more pretraining compute.</p>
+<p>Scaling total parameter capacity up while keeping active compute fixed lets the model learn much faster per token.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>Developed in the United States, River-1-Base advances two core goals at River: Making frontier open-weight models practical comes down to two numbers that multiply together during pretraining: Dense and moderately sparse models usually…</li>
+<li>Pushing sparsity higher shrinks per-expert matrix multiplies and increases all-to-all dispatch traffic, which normally drags GPU utilization down to 20%–35% MFU.</li>
+<li>With River-1-Base , we set out to maximize both efficiencies at once.</li>
+<li>Every transformer layer routes across 1,536 fine-grained experts with only 16 active per token , paired with Engram conditional memory , reaching 2.66T total parameters at 52.8B active per token (50.4× sparsity) , the highest sparsity…</li>
+<li>Trained on 15.42 trillion tokens (half the compute of 33T-token DeepSeek-V4-Pro-Base and an estimated 7×–13× less than Kimi K3.1 Pro), River-1-Base reaches the lowest held-out code and scientific loss of any open model we tested.</li>
+<li>River-1-Base separates model capacity from per-token compute and KV-cache size.</li>
+<li>River-1-Base is a pure base model focused on code, math, scientific reasoning, and long context.</li>
+<li>Client (api_key=os.environ[ "RIVER_API_KEY" ]) with client. session (experiment= "domain-specialist" ) as session: model = session. create_model ( base_model=BASE_MODEL, tokenizer=renderer.tokenizer, lora=river.</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://river.ai/river-1-base">Read the original story</a> · <a href="https://tldr.tech/ai/2027-01-01">TLDR AI issue</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p class="meta">No related entity or concept page yet.</p></article></main><footer>AI News Wiki · Sources linked in every entry</footer><script>(function(){var R="../",D="en";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

@@ -10,6 +10,7 @@ Alibaba develops the Qwen model family and AI cloud services. This page follows 
 
 ## Timeline
 
+- **2027-01-01** - At a glance Alibaba’s AgentScope team has released Piccolo1.5 , a set of three free AI models that make decisions. ([Alibaba Releases Three Piccolo Models](../summaries/57198def2b0b.md) · [Alibaba](../entities/alibaba.md))
 - **2026-12-31** - Service Deployment Scope Service deployment scope defines the boundary for inference processing. ([Qwen-Audio-4-Live Listens While It Speaks](../summaries/b7caa4bac877.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md))
 - **2026-12-31** - Service Deployment Scope Service deployment scope defines the boundary for inference processing. ([Qwen-Image-3.5 Takes 10 Reference Images](../summaries/8e59367b5b1c.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md))
 - **2026-12-30** - · QwenTeam丨Translations:.体中文 — Today, Alibaba ATH is introducing Qwen-Image-3.5, our new model for image generation and editing. ([Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images](../summaries/6e6d5bba4839.md) · [Alibaba](../entities/alibaba.md) · [Qwen](../entities/qwen.md)) ⚠

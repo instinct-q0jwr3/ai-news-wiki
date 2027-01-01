@@ -1,0 +1,10 @@
+{
+ "id": "225808355603",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Anthropic says it unintentionally sent chat, project and artifact titles to Sift, the vendor it uses to detect fake accounts and fraud, and in some limited cases mobile location data too. In a support article the company says Sift does not need the data and should not have received it, that it is fixing the issue for all users, and that Sift is working with it to delete the relevant data. It says chat titles are mostly short summaries written by Claude but can quote a prompt word for word, that full conversations were not shared, and that Sift has assured it the titles are not used to train models. The affected surfaces are Claude on the web and Claude Desktop from June 2024 to December 2026, Claude Code on the web from January to May 2026, Claude Code on Claude Desktop and Claude Duet through 2026; the API, Bedrock, Vertex, Foundry, Claude Code in the terminal and Claude for Government were not included. Page addresses that could contain a prefilled prompt or search text were also involved, and location only where the mobile app had been granted access.",
+ "highlights": [
+  "Titles, some page addresses and location went to the fraud vendor; full conversations did not, the company says."
+ ],
+ "supplemental_reading": false
+}

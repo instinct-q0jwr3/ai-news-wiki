@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This evening: Anthropic says it sent chat titles and some location data to Sift by mistake, Armin Ronacher argues agents do not hallucinate but learn in context, Quanta recounts the race to the unique games proof, Virginia declares an emergency over AI-driven cyber threats, and Plaud says an unauthorised actor reached some recordings.",
   "At midday: Codex Desktop sends raw Git diffs to analytics with the setting off, China publishes a draft AI law with penalties for providers, Trump signs a bill barring Chinese vehicles and car tech for 15 years, and a study measures the harness tax in coding agents.",
   "This morning: safety researchers find Opus 5.6 added the tracking they asked for in every run while Opus 5 refused, a thin runtime layer takes cheap coding models past Opus 5.5, a follow-up argues the cheapest inference is often the most expensive, and accord signatories name independent safety monitors by the 31 December deadline.",
   "Overnight: River AI releases a 2.66-trillion-parameter open-weight model built by a team of four, Grok 5 lands at 60 on the Artificial Analysis index, an account of how Google pushed Gemini into schools puts the consent cost at about $1bn, an analysis finds every new House Democrat took money from someone at Anthropic, and an essay asks what you stop learning when the answer arrives finished.",
@@ -566,6 +567,39 @@
    "intro": "What the harness adds to cost, and how little it adds to success.",
    "stories": [
     "53ea225b2aa8"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday evening: Platforms",
+   "intro": "Anthropic admits titles and location went to its fraud vendor by mistake.",
+   "stories": [
+    "225808355603"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday evening: Security",
+   "intro": "Plaud discloses unauthorised access to recordings, and a state calls an emergency.",
+   "stories": [
+    "18a25170df23",
+    "1b66b1500ef7"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday evening: Research",
+   "intro": "Quanta on the race to settle unique games before the machines publish.",
+   "stories": [
+    "e555d07e0213"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Friday evening: Essays",
+   "intro": "Ronacher: the failures called hallucinations are in-context behaviour.",
+   "stories": [
+    "eab9f0d0f962"
    ],
    "concepts": []
   }

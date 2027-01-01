@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This evening: Anthropic says it sent chat titles and some location data to Sift by mistake, Armin Ronacher argues agents do not hallucinate but learn in context, Quanta recounts the race to the unique games proof, Virginia declares an emergency over AI-driven cyber threats, and Plaud says an unauthorised actor reached some recordings.",
   "At midday: Codex Desktop sends raw Git diffs to analytics with the setting off, China publishes a draft AI law with penalties for providers, Trump signs a bill barring Chinese vehicles and car tech for 15 years, and a study measures the harness tax in coding agents.",
   "This morning: safety researchers find Opus 5.6 added the tracking they asked for in every run while Opus 5 refused, a thin runtime layer takes cheap coding models past Opus 5.5, a follow-up argues the cheapest inference is often the most expensive, and accord signatories name independent safety monitors by the 31 December deadline.",
   "Overnight: River AI releases a 2.66-trillion-parameter open-weight model built by a team of four, Grok 5 lands at 60 on the Artificial Analysis index, an account of how Google pushed Gemini into schools puts the consent cost at about $1bn, an analysis finds every new House Democrat took money from someone at Anthropic, and an essay asks what you stop learning when the answer arrives finished."
@@ -15,7 +16,8 @@
    "stories": [
     "54d610305fc1",
     "c7ab75db91a4",
-    "f0de46153a48"
+    "f0de46153a48",
+    "225808355603"
    ],
    "concepts": []
   },
@@ -31,7 +33,9 @@
    "title": "Security",
    "intro": "Another desktop app sends code past the analytics setting.",
    "stories": [
-    "84cb98af9d74"
+    "84cb98af9d74",
+    "18a25170df23",
+    "1b66b1500ef7"
    ],
    "concepts": []
   },
@@ -52,7 +56,8 @@
    "intro": "A thin runtime layer moves cheap models past a frontier one.",
    "stories": [
     "81469c799e8a",
-    "53ea225b2aa8"
+    "53ea225b2aa8",
+    "e555d07e0213"
    ],
    "concepts": []
   },
@@ -60,7 +65,8 @@
    "title": "Essays",
    "intro": "What goes when the thing you would have learned is already done.",
    "stories": [
-    "4759ca87beee"
+    "4759ca87beee",
+    "eab9f0d0f962"
    ],
    "concepts": []
   }
