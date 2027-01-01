@@ -1,0 +1,10 @@
+{
+ "id": "7d20ae8bc777",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A follow-up to a November investigation argues that the cheapest advertised AI inference is often the most expensive in practice. The earlier piece described a marketplace that looked like a department store where everything was advertised at a discount but turned out to be a bait and switch, and found that advertised capacity was a poor substitute for demonstrated operational capability, with providers that ranked well failing authentication or imposing throughput limits incompatible with ordinary use. The new piece extends the measurement to agentic software development, where a run has to finish a task rather than answer once, and argues that price per token says little about what a completed task costs. The analysis and its pricing data are the author's.",
+ "highlights": [
+  "The argument is that price per token says little about what a finished task costs."
+ ],
+ "supplemental_reading": false
+}

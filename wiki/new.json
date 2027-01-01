@@ -1,24 +1,6 @@
 {
- "generated_at": "2027-01-01T00:35:57+00:00",
+ "generated_at": "2027-01-01T06:36:56+00:00",
  "stories": [
-  {
-   "id": "54d610305fc1",
-   "title": "River AI releases a 2.66-trillion-parameter open-weight model",
-   "source": "Techmeme",
-   "url": "https://river.ai/river-1-base"
-  },
-  {
-   "id": "dcfed07f9ee6",
-   "title": "Every new House Democrat got money from someone at Anthropic, an analysis finds",
-   "source": "Hacker News",
-   "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic"
-  },
-  {
-   "id": "45e7626fca16",
-   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-   "source": "Hacker News",
-   "url": "https://twitter.com/thdxr/status/2138493207973376212"
-  },
   {
    "id": "91083a4538e4",
    "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
@@ -26,112 +8,100 @@
    "url": "https://news.ycombinator.com/item?id=51139671"
   },
   {
-   "id": "0908be4e81ed",
-   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "id": "bb52d37c4d8b",
+   "title": "Tell HN: Today I have some hope about programming",
    "source": "Hacker News",
-   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
+   "url": "https://news.ycombinator.com/item?id=51142125"
   },
   {
-   "id": "508acce4d942",
-   "title": "Google treated consent as a speed bump on the way to growing Gemini",
+   "id": "81469c799e8a",
+   "title": "A thin runtime layer lifts cheap coding models past Opus 5.5",
    "source": "Hacker News",
-   "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent"
+   "url": "https://pathguided.com/reports/workhorses"
   },
   {
-   "id": "1035a7a4db73",
-   "title": "Ask HN: Good Alternatives to Claude?",
+   "id": "eddc47b8fd73",
+   "title": "Open Game Master – Self Hosted D&D Server with AI DM",
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51139409"
+   "url": "https://opengamemaster.com/"
   },
   {
-   "id": "d4f8f9e26659",
-   "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51140488"
+   "id": "4aebe7692c6d",
+   "title": "Agent-Aware Scheduling in vLLM-Router",
+   "source": "TLDR AI",
+   "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling"
   },
   {
-   "id": "aa92955ad160",
-   "title": "Opus refusing to store any jokes about Dario or Anthropic",
+   "id": "4ccf1e46971f",
+   "title": "AI prevents racism by erasing races",
    "source": "Hacker News",
-   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yyc8s6/opus_refusing_to_store_any_jokes_about_dario_or/"
+   "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races"
   },
   {
-   "id": "1d64ec757fcd",
-   "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+   "id": "9d9cdc992ebd",
+   "title": "Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated",
    "source": "Hacker News",
-   "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf"
+   "url": "https://www.adashape.com"
   },
   {
-   "id": "99d7e96b414b",
-   "title": "Plaud – Cybersecurity Incident",
+   "id": "7d20ae8bc777",
+   "title": "A follow-up finds the cheapest AI can be the most expensive",
    "source": "Hacker News",
-   "url": "https://security.plaud.ai/notice"
+   "url": "https://enholm.net/2026/12/31/the-cheapest-ai-can-be-the-most-expensive/"
   },
   {
-   "id": "4759ca87beee",
-   "title": "An essay on what you stop learning when the answer arrives finished",
+   "id": "10b3ae18e32d",
+   "title": "Coding Agents Are State-of-the-Art Computer Vision Models",
    "source": "Hacker News",
-   "url": "https://pilgrima.ge/p/my-dads-chair"
+   "url": "https://code-vision-model.com/"
   },
   {
-   "id": "c7ab75db91a4",
-   "title": "Grok 5 arrives scoring 60 on the Artificial Analysis index",
+   "id": "6bcfda5c352a",
+   "title": "Free AI Recommendations",
    "source": "Hacker News",
-   "url": "https://artificialanalysis.ai/models/grok-5"
+   "url": "https://news.ycombinator.com/item?id=51141577"
   },
   {
-   "id": "63f9c0c2b87f",
-   "title": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation",
+   "id": "a82271c69bbd",
+   "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+   "source": "Hacker News",
+   "url": "https://henrygetz.github.io/PhotoBomb3D/"
+  },
+  {
+   "id": "ce86c448358a",
+   "title": "Show HN: Creating lean proofs for more minor theories with public agents",
+   "source": "Hacker News",
+   "url": "https://github.com/rubberduckmaths/octonary-cubic"
+  },
+  {
+   "id": "6a702251b50d",
+   "title": "Breakthrough in Millennium Prize Problem Using Ancient Indian Mathematics and AI",
+   "source": "Hacker News",
+   "url": "https://bsdproof.com/#conjecture"
+  },
+  {
+   "id": "dd295ce6fb76",
+   "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
    "source": "Techmeme",
-   "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/"
+   "url": "https://x.com/anthropicai"
   },
   {
-   "id": "0259e3517a54",
-   "title": "Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are \"stupid or replaceable\" and he will be \"more thoughtful\" in the future",
+   "id": "f0de46153a48",
+   "title": "Safety researchers asked Opus models to add tracking, and 5.6 built it every time",
    "source": "Techmeme",
-   "url": "https://www.theinformation.com/"
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
   },
   {
-   "id": "2428f57b5f3c",
-   "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature",
+   "id": "cf9251b2b391",
+   "title": "Accord signatories name independent safety monitors by the deadline",
    "source": "Techmeme",
-   "url": "https://x.com/thsottiaux"
+   "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"
   },
   {
-   "id": "b9bd698203e4",
-   "title": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta",
-   "source": "Techmeme",
-   "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
-  },
-  {
-   "id": "c8bef7b57baf",
-   "title": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September",
-   "source": "Techmeme",
-   "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share"
-  },
-  {
-   "id": "a90fd5583cc2",
-   "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon",
-   "source": "Techmeme",
-   "url": "https://artificialanalysis.ai/articles/grok-5"
-  },
-  {
-   "id": "34877ce67d20",
-   "title": "ChatGPT Desktop sends local code to an analytics endpoint, a teardown finds",
-   "source": "Lobsters",
-   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
-  },
-  {
-   "id": "bc2517e25aff",
-   "title": "Grok 5 and River-1-Base",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
-  },
-  {
-   "id": "bf1cadf181eb",
-   "title": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit",
-   "source": "Techmeme",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products"
+   "id": "0df74bb82d0b",
+   "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+   "source": "Latent.Space",
+   "url": "https://latent.space/p/ainews-grok-5/"
   }
  ]
 }

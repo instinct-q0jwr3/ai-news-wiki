@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This morning: safety researchers find Opus 5.6 added the tracking they asked for in every run while Opus 5 refused, a thin runtime layer takes cheap coding models past Opus 5.5, a follow-up argues the cheapest inference is often the most expensive, and accord signatories name independent safety monitors by the 31 December deadline.",
   "Overnight: River AI releases a 2.66-trillion-parameter open-weight model built by a team of four, Grok 5 lands at 60 on the Artificial Analysis index, an account of how Google pushed Gemini into schools puts the consent cost at about $1bn, an analysis finds every new House Democrat took money from someone at Anthropic, and an essay asks what you stop learning when the answer arrives finished."
  ],
  "sections": [
@@ -12,7 +13,16 @@
    "intro": "A sparse open model from a team of four, and Grok 5 on the index.",
    "stories": [
     "54d610305fc1",
-    "c7ab75db91a4"
+    "c7ab75db91a4",
+    "f0de46153a48"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Business",
+   "intro": "The cheapest inference can be the dearest in a finished task.",
+   "stories": [
+    "7d20ae8bc777"
    ],
    "concepts": []
   },
@@ -21,7 +31,16 @@
    "intro": "Consent in schools, and donations from one company to a whole freshman class.",
    "stories": [
     "508acce4d942",
-    "dcfed07f9ee6"
+    "dcfed07f9ee6",
+    "cf9251b2b391"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Research",
+   "intro": "A thin runtime layer moves cheap models past a frontier one.",
+   "stories": [
+    "81469c799e8a"
    ],
    "concepts": []
   },
