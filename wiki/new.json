@@ -1,47 +1,71 @@
 {
- "generated_at": "2027-01-02T12:40:23+00:00",
+ "generated_at": "2027-01-02T18:41:20+00:00",
  "stories": [
   {
-   "id": "44ad04f4e933",
-   "title": "An MIT-licensed library collapses the KV cache to one shared layer",
+   "id": "784e1be9b008",
+   "title": "AI doesn't seem to have lifted productivity",
    "source": "Hacker News",
-   "url": "https://github.com/Zefan-Cai/LastKV"
+   "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity"
   },
   {
-   "id": "089d6dbd3e83",
-   "title": "Three educators propose teaching novices to treat an agent as a flaky compiler",
+   "id": "59f6766efcb5",
+   "title": "Tell HN: Going back to hand coding feels great in 2027",
    "source": "Hacker News",
-   "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/"
+   "url": "https://news.ycombinator.com/item?id=51162049"
   },
   {
-   "id": "efa4bc1cef5a",
-   "title": "The Wall Street Journal examines the case against treating AI as a person",
+   "id": "dabf6c3abc97",
+   "title": "A 27B model at 128K context on a 55-euro second-hand desktop",
    "source": "Hacker News",
-   "url": "https://www.wsj.com/tech/ai/ai-personhood-philosophy-concerns-e6494a12"
+   "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/"
   },
   {
-   "id": "a45107d187c2",
-   "title": "Nvidia Nemotron 3.5 Decision",
+   "id": "32b071225469",
+   "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
    "source": "Hacker News",
-   "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data"
   },
   {
-   "id": "32a9c249553c",
-   "title": "Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats",
+   "id": "cf499375b0fa",
+   "title": "A congressional report finds no AI layoff wave, but slower hiring",
+   "source": "Hacker News",
+   "url": "https://www.everycrsreport.com/files/2026-12-29_IN12772_b1c0ecd204959d6d9dbce7c5ba9db4cc27cab526.pdf"
+  },
+  {
+   "id": "b7ccbf070127",
+   "title": "A university lab releases a decompiler built to be driven by agents",
+   "source": "Hacker News",
+   "url": "https://github.com/noelo-Lab/kuna"
+  },
+  {
+   "id": "0635ac2a355b",
+   "title": "What ChatGPT Desktop and Claude sent with privacy settings off, and how to check",
+   "source": "Hacker News",
+   "url": "https://parameterhq.substack.com/p/chatgpt-desktop-sent-code-even-with"
+  },
+  {
+   "id": "b190669968e8",
+   "title": "Dario Amodei welcomes the new chip export laws, arguing they should make those worried about competing with China more comfortable with strong AI safety laws",
    "source": "Techmeme",
-   "url": "https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72"
+   "url": "https://x.com/darioamodei"
   },
   {
-   "id": "5951e40ea0e0",
-   "title": "No more trivial problems",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2027/Jan/2/trivial/"
-  },
-  {
-   "id": "62105e7c48eb",
-   "title": "183 US startups became unicorns in 2026, most of them in AI",
+   "id": "d7a596671461",
+   "title": "Despite disruption fears, AI has created an unexpected boom in the legal industry, driven by copyright disputes, data center financing, M&A deals, and more",
    "source": "Techmeme",
-   "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+   "url": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb?st=tAWHQU"
+  },
+  {
+   "id": "8e6bd7ea3667",
+   "title": "A writer's wish for 2027: no more emails written by AI",
+   "source": "Daring Fireball",
+   "url": "https://sixcolors.com/post/2027/01/a-modest-proposal-leave-the-ai-out-of-email/"
+  },
+  {
+   "id": "3ee4674ddc3c",
+   "title": "Xbox's Asha Sharma says AI tools are lowering barriers to making games, gaming \"continues to advance superintelligence,\" and hardware could get cheaper",
+   "source": "Techmeme",
+   "url": "https://gamesbeat.com/"
   }
  ]
 }

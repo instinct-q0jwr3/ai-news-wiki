@@ -1,0 +1,10 @@
+{
+ "id": "b7ccbf070127",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "The Noelo Lab at the University of Georgia has published Kuna, a decompiler written in Rust and originally based on Ghidra, designed to be driven by agents rather than by people. It ships as a single binary for Linux, macOS and Windows and runs from the command line; the authors say it holds the top position on DecBench for perfect C recovery and decompiles a 19 MB binary in under three minutes. Kuna deliberately contains no MCP implementation, which the team says it found slower and less efficient than a command-line tool, and installs a skill file an agent can read instead. The README says the tool is used by thousands of people monthly and by companies securing software. The benchmark and speed claims are the authors' own.",
+ "highlights": [
+  "A Ghidra-derived Rust decompiler that installs a skill file instead of speaking MCP."
+ ],
+ "supplemental_reading": false
+}
