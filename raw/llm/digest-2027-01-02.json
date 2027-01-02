@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "This morning: Simon Willison calls 2026 the year of tools in a loop, RedNote quietly builds an AI stack with nearly 11 million Hugging Face downloads, a crowd-telemetry site reports a sustained quality drop in Gemini 4 Neon, and Dan Wang argues for becoming illegible to AI.",
   "Overnight: Arcee releases two open-weight base models, one trained on 65 trillion tokens, Claude fraud modules turn out to carry a prompt injection aimed at AI agents, China draft AI law would let Beijing destroy models that escape control, US startups raised a record $618.5bn in 2026 with 80% in AI, and Matthew Butterick answers the contrarian view of AI risk."
  ],
  "sections": [
@@ -12,7 +13,10 @@
    "intro": "Two open-weight base models, and a notice inside Claude aimed at agents.",
    "stories": [
     "eb1fd6fcc49c",
-    "0a0107f0d8ba"
+    "0a0107f0d8ba",
+    "b4b3135f5c2f",
+    "ae75d28488e2",
+    "0a95caf06592"
    ],
    "concepts": []
   },
@@ -36,7 +40,8 @@
    "title": "Essays",
    "intro": "Butterick answers the argument that no robots are coming.",
    "stories": [
-    "f03aee2ab25f"
+    "f03aee2ab25f",
+    "da7bc147a880"
    ],
    "concepts": []
   }

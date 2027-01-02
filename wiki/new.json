@@ -1,101 +1,47 @@
 {
- "generated_at": "2027-01-02T00:39:06+00:00",
+ "generated_at": "2027-01-02T06:39:35+00:00",
  "stories": [
   {
-   "id": "8e139f13bfab",
-   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "id": "0a95caf06592",
+   "title": "A crowd-telemetry site reports a sustained quality drop in Gemini 4 Neon",
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51147014"
+   "url": "https://www.nerfcheck.com"
   },
   {
-   "id": "97bcfdfe4243",
-   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "id": "d11f326c10f2",
+   "title": "Anthropic shared chat titles and location data with Sift for 18 months",
    "source": "Hacker News",
-   "url": "https://ooopsie.dev/"
+   "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"
   },
   {
-   "id": "6c0e02e4d6fd",
-   "title": "Detecting speech without AI in just 18 KiB of C",
-   "source": "Hacker News",
-   "url": "https://arxiv.org/abs/2612.49265"
-  },
-  {
-   "id": "eddc47b8fd73",
-   "title": "Open Game Master – Self Hosted D&D Server with AI DM",
-   "source": "Hacker News",
-   "url": "https://opengamemaster.com/"
-  },
-  {
-   "id": "c00fb1dcadf3",
-   "title": "Grok 5 has more horrendous terms than Anthropic",
-   "source": "Hacker News",
-   "url": "https://twitter.com/digitalnoah/status/2139037363905220667"
-  },
-  {
-   "id": "0a0107f0d8ba",
-   "title": "Claude's fraud modules carry a prompt injection aimed at AI agents",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51153304"
-  },
-  {
-   "id": "196108f3bd0d",
-   "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
-   "source": "Hacker News",
-   "url": "https://github.com/calebj0seph/yonder"
-  },
-  {
-   "id": "a38ea9b9787d",
-   "title": "Show HN: I typeset 27,000 books to make a new literature archive",
-   "source": "Hacker News",
-   "url": "https://whimsy.fm/archive"
-  },
-  {
-   "id": "03bc25a33338",
-   "title": "Porkbun's AI-generated blog post shilling for .web",
-   "source": "Hacker News",
-   "url": "https://porkbun.com/tld/web"
-  },
-  {
-   "id": "688d4dca619d",
-   "title": "How Hungry Is AI? Benchmarking Energy, Water, Carbon Footprint of LLM Inference",
-   "source": "Hacker News",
-   "url": "https://cacm.acm.org/research/how-hungry-is-ai-benchmarking-energy-water-and-carbon-footprint-of-llm-inference/"
-  },
-  {
-   "id": "fef56a627afb",
-   "title": "Ten reasons to be optimistic about software engineering and AI",
-   "source": "seangoedecke",
-   "url": "https://seangoedecke.com/reasons-to-be-optimistic/"
-  },
-  {
-   "id": "9abfa12b6b38",
-   "title": "US startups raised a record $618.5bn in 2026, 80% of it in AI",
+   "id": "7e28fbe49ce5",
+   "title": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data",
    "source": "Techmeme",
-   "url": "https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/"
+   "url": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0"
   },
   {
-   "id": "05ee1dc8817d",
-   "title": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York",
+   "id": "fe219c43a4aa",
+   "title": "How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media",
    "source": "Techmeme",
-   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+   "url": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1"
   },
   {
-   "id": "bc80a992857d",
-   "title": "China's draft AI law would let Beijing destroy models that escape control",
+   "id": "ae75d28488e2",
+   "title": "RedNote's Dots models pass 10 million Hugging Face downloads in a quiet AI push",
    "source": "Techmeme",
-   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models"
   },
   {
-   "id": "f03aee2ab25f",
-   "title": "Matthew Butterick argues against the contrarian view of AI risk",
-   "source": "Daring Fireball",
-   "url": "https://matthewbutterick.com/chron/domination.html"
+   "id": "b4b3135f5c2f",
+   "title": "Simon Willison's 2026 in LLMs: the year of tools in a loop",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
   },
   {
-   "id": "eb1fd6fcc49c",
-   "title": "Arcee releases two open-weight base models, one with a 65-trillion-token budget",
+   "id": "da7bc147a880",
+   "title": "Dan Wang's 2026 letter: becoming illegible to AI",
    "source": "Techmeme",
-   "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
+   "url": "https://danwang.co/2026-letter/"
   }
  ]
 }

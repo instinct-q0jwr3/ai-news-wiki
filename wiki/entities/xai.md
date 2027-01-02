@@ -2,7 +2,7 @@
 
 _type: organization · created: 2026-09-19 · updated: 2027-01-02 · confidence: medium_
 
-`entity` `xai` `agentic-systems` `ai-coding-agents` `ai-policy-regulation` `ai-price-war`
+`entity` `xai` `agent-incidents` `agentic-systems` `ai-coding-agents` `ai-policy-regulation`
 
 ## Overview
 
@@ -10,6 +10,7 @@ SpaceXAI (formerly xAI) develops the Grok model family and its voice and transcr
 
 ## Timeline
 
+- **2027-01-02** - Simon Willison's annual review argues that driving tools in a loop toward a goal became the defining capability of language models in 2026, and that the year's releases fall into three classes: agent-class models, which he dates to GPT-5.1 and Claude Opus… ([Simon Willison's 2026 in LLMs: the year of tools in a loop](../summaries/b4b3135f5c2f.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Google](../entities/google.md) · [Microsoft](../entities/microsoft.md) · [Meta](../entities/meta.md) · [Apple](../entities/apple.md) · [Alibaba](../entities/alibaba.md) · [Hugging Face](../entities/hugging-face.md) · [SpaceXAI (xAI)](../entities/xai.md) · [Amazon](../entities/amazon.md) · [Qwen](../entities/qwen.md) · [Google Gemini](../entities/gemini.md) · [Agentic systems](../concepts/agentic-systems.md) · [External AI evaluation](../concepts/external-evaluation.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI coding agents and the software pipeline](../concepts/ai-coding-agents.md) · [Compute and the data-center build-out](../concepts/compute-buildout.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md) · [AI, jobs and displacement](../concepts/labor-displacement.md) · [Agent incidents and rogue behavior](../concepts/agent-incidents.md))
 - **2027-01-02** - Grok 5 has more horrendous terms than Anthropic. Hacker News selected it as an AI-relevant development. ([Grok 5 has more horrendous terms than Anthropic](../summaries/c00fb1dcadf3.md) · [Anthropic](../entities/anthropic.md) · [SpaceXAI (xAI)](../entities/xai.md)) ⚠
 - **2027-01-01** - We’re launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work. ([Introducing Grok 5](../summaries/53d6c8a36880.md) · [SpaceXAI (xAI)](../entities/xai.md))
 - **2027-01-01** - Hi HN, I've released version 0.4.0 of my 3D modeler which I discussed last time in https://news.ycombinator.com/item?id=47638498 . ([Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated](../summaries/9d9cdc992ebd.md) · [SpaceXAI (xAI)](../entities/xai.md) · [External AI evaluation](../concepts/external-evaluation.md)) ⚠

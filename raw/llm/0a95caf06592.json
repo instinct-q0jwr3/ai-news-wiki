@@ -1,0 +1,10 @@
+{
+ "id": "0a95caf06592",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "NerfCheck, a site that aggregates anonymous user votes and public issue signals to track whether AI models and coding tools degrade over time, reported on 2 January a sustained nerf for Gemini 4 Neon at 6.1 times its calm baseline over 24 hours, with 39% of voters logging it as dumbed down. The site, submitted to Hacker News, buckets each model into 15-minute intervals against a 28-day baseline and covers Claude Opus 5.6 and 5.5, Claude Fable 5.2, GPT-6.3 Astra and Gemini 4 Carbon as well as Claude Code, ChatGPT and Codex, Cursor, Gemini and Antigravity. Its own FAQ concedes the limits of the method: fixed synthetic benchmark suites lag silent model regressions by hours or days and rarely catch usage-limit drain, ignored context, refusals or tone shifts. The figures are the site's own crowd-based measurement, not an independent evaluation.",
+ "highlights": [
+  "The claim rests on crowd votes and public incident signals, not controlled benchmarks."
+ ],
+ "supplemental_reading": false
+}
