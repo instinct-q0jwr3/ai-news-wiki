@@ -1,0 +1,10 @@
+{
+ "id": "089d6dbd3e83",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Three computing educators argue in Communications of the ACM that introductory programming courses should become early software-engineering courses now that agents write code, and propose thinking of an agent as a flaky compiler: it turns natural language into running code, as a compiler does, but its meaning is fuzzy, it is non-deterministic and it accepts input a compiler would reject. Kathi Fisler, Shriram Krishnamurthi and Michael Littman write that students should put their effort into specifications, plans, test suites, properties and constraints, the intermediate layer between a prompt and code, and that the mark of a trained computing person becomes the ability to stand behind what they ship, with assurances about correctness, security, speed, usability and accessibility. They offer a radical version that removes most hand-written code from introductory courses and a milder one that teaches reading code before writing it, and they say they do not yet know which works. The piece is an argument, not a study.",
+ "highlights": [
+  "Treat the agent as a flaky compiler, and grade the specification rather than the code."
+ ],
+ "supplemental_reading": false
+}

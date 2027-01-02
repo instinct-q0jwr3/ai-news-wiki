@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nvidia Nemotron 3.5 Decision · AI Wiki</title><link rel="stylesheet" href="../assets/style.css?v=1798894048"></head><body><header><a class="brand" href="../index.html"><span>AI</span> wiki</a><nav><a href="../signal/index.html">Signal</a><a href="../daily/index.html">Daily</a><a href="../weekly/index.html">Weekly</a><a href="../summaries/index.html" class="active" aria-current="page">Stories</a><a href="../entities/index.html">Entities</a><a href="../concepts/index.html">Concepts</a><a href="../feeds/index.html">Feeds</a></nav><a class="search-link" href="../index.html#search">Search</a><div class="lang"><a data-l="en" href="../index.html" class="on">EN</a><a data-l="es" href="../es/index.html">ES</a></div></header><main><article><h1>Nvidia Nemotron 3.5 Decision</h1>
+<p class="meta">type: news-summary · created: 2027-01-02 · updated: 2027-01-02 · confidence: high</p>
+<h2 id="summary">Summary</h2>
+<p>Every step an AI agent takes comes with small judgment calls.</p>
+<p>NVIDIA Nemotron 3.5 Decision —an open, customizable 8B model that’s available today—addresses this problem.</p>
+<p>The first decision model from NVIDIA makes fast, accurate choices from a set of options you define.</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li>If a large language model has to reason through and write out every one of those answers, your agent gets slower and more expensive with each decision.</li>
+<li>Decision calls are already a large share of AI traffic, despite being new: Decision models reached over 20% of all requests on OpenRouter from mid-September to late October 2026 .</li>
+<li>This post will walk through what Nemotron 3.5 Decision is and where it fits in an agentic system.</li>
+<li>The model sits on the speed-accuracy frontier on two independent leaderboards: the Decision Index on Hugging Face, where it’s the fastest model with 5 billion to 10 billion parameters, and EXO Labs’ local.ai benchmark on NVIDIA DGX Spark.</li>
+<li>On the Decision Index , Nemotron 3.5 Decision’s median latency is about 18 ms per decision on one NVIDIA RTX PRO 6000, the lowest of any model with 5 billion to 10 billion parameters.</li>
+<li>And in EXO Labs’ independent local.ai benchmark , Nemotron 3.5 Decision lands on the speed-accuracy frontier on NVIDIA DGX Spark (Figure 2).</li>
+<li>Anywhere your agent asks itself a question with a short list of possible answers, there’s a decision Nemotron 3.5 Decision can make.</li>
+<li>Because Nemotron 3.5 Decision is open, you can post-train it on your own examples with the open recipes in NVIDIA NeMo AutoModel and PyTorch .</li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/">Read the original story</a></p>
+<h2 id="related-pages">Related pages</h2>
+<p><a href="../entities/nvidia.html">NVIDIA</a></p></article></main><footer>AI News Wiki · Sources linked in every entry</footer><script>(function(){var R="../",D="en";try{var root=new URL(R,location.href),path=location.pathname.slice(root.pathname.length),pref=localStorage.getItem('wikilang');
+var en,es;if(D==='es'){es=location.href;en=new URL('../'+path,root).href}else{en=location.href;es=new URL('es/'+path,root).href}
+document.querySelectorAll('.lang a').forEach(function(a){var l=a.dataset.l;a.href=l==='es'?es:en;a.addEventListener('click',function(){localStorage.setItem('wikilang',l)})});
+if(pref&&pref!==D&&!/[?&]keep=1/.test(location.search)){location.replace(pref==='es'?es:en)}}catch(e){}})()</script></body></html>

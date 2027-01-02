@@ -1,47 +1,47 @@
 {
- "generated_at": "2027-01-02T06:39:35+00:00",
+ "generated_at": "2027-01-02T12:40:23+00:00",
  "stories": [
   {
-   "id": "0a95caf06592",
-   "title": "A crowd-telemetry site reports a sustained quality drop in Gemini 4 Neon",
+   "id": "44ad04f4e933",
+   "title": "An MIT-licensed library collapses the KV cache to one shared layer",
    "source": "Hacker News",
-   "url": "https://www.nerfcheck.com"
+   "url": "https://github.com/Zefan-Cai/LastKV"
   },
   {
-   "id": "d11f326c10f2",
-   "title": "Anthropic shared chat titles and location data with Sift for 18 months",
+   "id": "089d6dbd3e83",
+   "title": "Three educators propose teaching novices to treat an agent as a flaky compiler",
    "source": "Hacker News",
-   "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"
+   "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/"
   },
   {
-   "id": "7e28fbe49ce5",
-   "title": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data",
+   "id": "efa4bc1cef5a",
+   "title": "The Wall Street Journal examines the case against treating AI as a person",
+   "source": "Hacker News",
+   "url": "https://www.wsj.com/tech/ai/ai-personhood-philosophy-concerns-e6494a12"
+  },
+  {
+   "id": "a45107d187c2",
+   "title": "Nvidia Nemotron 3.5 Decision",
+   "source": "Hacker News",
+   "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+  },
+  {
+   "id": "32a9c249553c",
+   "title": "Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats",
    "source": "Techmeme",
-   "url": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0"
+   "url": "https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72"
   },
   {
-   "id": "fe219c43a4aa",
-   "title": "How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media",
-   "source": "Techmeme",
-   "url": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1"
-  },
-  {
-   "id": "ae75d28488e2",
-   "title": "RedNote's Dots models pass 10 million Hugging Face downloads in a quiet AI push",
-   "source": "Techmeme",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models"
-  },
-  {
-   "id": "b4b3135f5c2f",
-   "title": "Simon Willison's 2026 in LLMs: the year of tools in a loop",
+   "id": "5951e40ea0e0",
+   "title": "No more trivial problems",
    "source": "Simon Willison",
-   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+   "url": "https://simonwillison.net/2027/Jan/2/trivial/"
   },
   {
-   "id": "da7bc147a880",
-   "title": "Dan Wang's 2026 letter: becoming illegible to AI",
+   "id": "62105e7c48eb",
+   "title": "183 US startups became unicorns in 2026, most of them in AI",
    "source": "Techmeme",
-   "url": "https://danwang.co/2026-letter/"
+   "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
   }
  ]
 }

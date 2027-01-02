@@ -1,0 +1,10 @@
+{
+ "id": "44ad04f4e933",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "Zefan Cai has published LastKV, an MIT-licensed PyTorch and Triton library that replaces a model's multi-layer key-value cache with a single shared layer and applies the same operator across three generative modalities: 3D novel-view synthesis, autoregressive video, where LastKV-H3 goes from 50 layers to one, and language and vision-language models. The repository reports 24-fold KV compression on its 3D track and a retrofit of Qwen4-Preview from 10 layers to one with 90% less global KV, evaluated against the full-cache Qwen4-35B-A3B, and it documents the benchmarks where the compressed model does worse, including multi-hop and agentic tasks. It runs without vLLM as a dependency, with optional plugins, on NVIDIA cards from Turing to Blackwell, AMD ROCm, Apple MLX and GGUF files. The figures and comparisons are the author's own.",
+ "highlights": [
+  "One shared KV layer across 3D, video and language models, with its failure cases documented."
+ ],
+ "supplemental_reading": false
+}
