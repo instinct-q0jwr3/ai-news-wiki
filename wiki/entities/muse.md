@@ -1,6 +1,6 @@
 # Muse (Meta)
 
-_type: product · created: 2026-09-19 · updated: 2027-01-01 · confidence: medium_
+_type: product · created: 2026-09-19 · updated: 2027-01-02 · confidence: medium_
 
 `entity` `muse` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,7 @@ Muse is Meta's personal AI agent for consumers, built by Meta Superintelligence 
 
 ## Timeline
 
+- **2027-01-02** - I'm Michael, the typesetter behind a new book archive, Whimsy.FM. ([Show HN: I typeset 27,000 books to make a new literature archive](../summaries/a38ea9b9787d.md) · [Muse (Meta)](../entities/muse.md))
 - **2026-12-24** - Loyal says Puli 1.5 packages a 30-billion-parameter model derived from Muse Glimmer 1.5 in a 6.9 GB download for local use. Its own tests show a trade-off: the compressed model scores below the full model on one customer-service benchmark. The download… ([Loyal releases a compact version of Muse Glimmer 1.5](../summaries/d64a624e79c2.md) · [Muse (Meta)](../entities/muse.md))
 - **2026-12-22** - Meta announced Muse Network, which lets a Muse user invite people they trust to connect their assistants. Meta says connected assistants can help with coordination such as calendars and reminders, while each person keeps their own account context and… ([Meta introduces Muse Network for coordination among assistants](../summaries/6c959988a51e.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2026-12-19** - Axios reports that Meta's optional Interests feature shares summaries of Muse users' interests and shopping preferences with Facebook and Instagram. It says existing users can opt in and the setting will be on by default for new users who already have… ([Axios reports how Meta plans to share Muse interests with Facebook and Instagram](../summaries/be6b8af3ab15.md) · [Meta](../entities/meta.md) · [Muse (Meta)](../entities/muse.md) · [Agentic systems](../concepts/agentic-systems.md)) ⚠

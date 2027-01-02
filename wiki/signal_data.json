@@ -5202,9 +5202,65 @@
    }
   ],
   "reserve": "1d64ec757fcd",
-  "status": "provisional",
+  "status": "final",
   "thin": 14,
   "total": 74,
   "unreadable": 4
+ },
+ "2027-01-02": {
+  "ok": 13,
+  "paywall": 0,
+  "picks": [
+   {
+    "cat": "ok",
+    "front": "Platforms",
+    "id": "eb1fd6fcc49c",
+    "minutes": 15,
+    "source": "Arcee",
+    "title": "Arcee releases two open-weight base models, one with a 65-trillion-token budget",
+    "why": "Two open-weight base models, one reporting a 65-trillion-token budget, the largest published for an open model."
+   },
+   {
+    "cat": "ok",
+    "front": "Platforms",
+    "id": "0a0107f0d8ba",
+    "minutes": 3,
+    "source": "Hacker News",
+    "title": "Claude's fraud modules carry a prompt injection aimed at AI agents",
+    "why": "The Claude fraud modules carry a notice written to be read by AI agents, discouraging writeups."
+   },
+   {
+    "cat": "ok",
+    "front": "Policy",
+    "id": "bc80a992857d",
+    "minutes": 4,
+    "source": "The Guardian",
+    "title": "China's draft AI law would let Beijing destroy models that escape control",
+    "why": "China's 81-article draft would let Beijing destroy models that escape control, without mandatory outside tests."
+   },
+   {
+    "cat": "ok",
+    "front": "Business",
+    "id": "9abfa12b6b38",
+    "minutes": 3,
+    "source": "PitchBook via GeekWire",
+    "title": "US startups raised a record $618.5bn in 2026, 80% of it in AI",
+    "why": "US startups raised a record $618.5bn in 2026, with AI taking 80%."
+   },
+   {
+    "cat": "ok",
+    "front": "Essays",
+    "id": "f03aee2ab25f",
+    "minutes": 12,
+    "source": "Matthew Butterick",
+    "title": "Matthew Butterick argues against the contrarian view of AI risk",
+    "why": "A risk need not look like a sci-fi uprising to be consequential, with gorillas as the analogy."
+   }
+  ],
+  "reserve": "05ee1dc8817d",
+  "status": "provisional",
+  "thin": 1,
+  "total": 15,
+  "unreadable": 1
  }
 }

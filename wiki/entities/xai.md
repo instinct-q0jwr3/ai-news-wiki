@@ -1,6 +1,6 @@
 # SpaceXAI (xAI)
 
-_type: organization · created: 2026-09-19 · updated: 2027-01-01 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2027-01-02 · confidence: medium_
 
 `entity` `xai` `agentic-systems` `ai-coding-agents` `ai-policy-regulation` `ai-price-war`
 
@@ -10,6 +10,7 @@ SpaceXAI (formerly xAI) develops the Grok model family and its voice and transcr
 
 ## Timeline
 
+- **2027-01-02** - Grok 5 has more horrendous terms than Anthropic. Hacker News selected it as an AI-relevant development. ([Grok 5 has more horrendous terms than Anthropic](../summaries/c00fb1dcadf3.md) · [Anthropic](../entities/anthropic.md) · [SpaceXAI (xAI)](../entities/xai.md)) ⚠
 - **2027-01-01** - We’re launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work. ([Introducing Grok 5](../summaries/53d6c8a36880.md) · [SpaceXAI (xAI)](../entities/xai.md))
 - **2027-01-01** - Hi HN, I've released version 0.4.0 of my 3D modeler which I discussed last time in https://news.ycombinator.com/item?id=47638498 . ([Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated](../summaries/9d9cdc992ebd.md) · [SpaceXAI (xAI)](../entities/xai.md) · [External AI evaluation](../concepts/external-evaluation.md)) ⚠
 - **2027-01-01** - Would it still win if we dropped the four tasks Claude refused? ([AINews Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research](../summaries/0df74bb82d0b.md) · [Anthropic](../entities/anthropic.md) · [SpaceXAI (xAI)](../entities/xai.md) · [Small and specialist models](../concepts/small-specialist-models.md))

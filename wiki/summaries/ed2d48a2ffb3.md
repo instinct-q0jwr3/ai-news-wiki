@@ -1,6 +1,6 @@
 # Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang
 
-_type: news-summary · created: 2026-12-30 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-12-30 · updated: 2027-01-02 · confidence: high_
 
 `techmeme` `nvidia`
 

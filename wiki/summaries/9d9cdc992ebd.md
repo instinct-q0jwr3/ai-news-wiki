@@ -1,6 +1,6 @@
 # Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated
 
-_type: news-summary · created: 2027-01-01 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2027-01-01 · updated: 2027-01-02 · confidence: high_
 
 `hacker-news` `xai` `external-evaluation`
 

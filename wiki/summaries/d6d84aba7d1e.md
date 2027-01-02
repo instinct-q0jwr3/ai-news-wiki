@@ -1,6 +1,6 @@
 # Gemini 4 Argon hints emerge as Google tests Carbon checkpoint
 
-_type: news-summary · created: 2026-10-12 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-10-12 · updated: 2027-01-02 · confidence: high_
 
 `tldr-ai` `google` `gemini`
 

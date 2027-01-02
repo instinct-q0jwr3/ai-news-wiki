@@ -1,6 +1,6 @@
 # How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit
 
-_type: news-summary · created: 2027-01-01 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2027-01-01 · updated: 2027-01-02 · confidence: high_
 
 `techmeme` `google` `gemini` `agentic-systems`
 

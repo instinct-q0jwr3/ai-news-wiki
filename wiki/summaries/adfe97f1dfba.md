@@ -1,6 +1,6 @@
 # Gemini 4 Neon 2 spotted in a Linux kernel bug test
 
-_type: news-summary · created: 2027-01-01 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2027-01-01 · updated: 2027-01-02 · confidence: high_
 
 `tldr-ai` `google` `gemini`
 

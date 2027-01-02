@@ -1,6 +1,6 @@
 # Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots
 
-_type: news-summary · created: 2026-12-31 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-12-31 · updated: 2027-01-02 · confidence: high_
 
 `techmeme` `agentic-systems` `small-specialist-models`
 

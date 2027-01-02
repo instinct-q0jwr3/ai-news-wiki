@@ -1,6 +1,6 @@
 # Freehand: The Bitter Lesson Comes to Agent Harnesses
 
-_type: news-summary · created: 2026-12-07 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-12-07 · updated: 2027-01-02 · confidence: high_
 
 `tldr-ai` `agentic-systems`
 

@@ -1,6 +1,6 @@
 # OpenAI launches GPT-Live-1.2 with real-time video
 
-_type: news-summary · created: 2026-12-18 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-12-18 · updated: 2027-01-02 · confidence: high_
 
 `hacker-news` `openai`
 

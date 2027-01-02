@@ -1,6 +1,6 @@
 # SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's
 
-_type: news-summary · created: 2026-12-30 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-12-30 · updated: 2027-01-02 · confidence: high_
 
 `techmeme` `openai` `anthropic` `google` `xai` `labor-displacement`
 

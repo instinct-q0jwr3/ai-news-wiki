@@ -1,6 +1,6 @@
 # SubQSavant: 4M Context Window LLM
 
-_type: news-summary · created: 2026-12-02 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-12-02 · updated: 2027-01-02 · confidence: high_
 
 `hacker-news`
 

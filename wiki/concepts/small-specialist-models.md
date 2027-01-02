@@ -1,6 +1,6 @@
 # Concept: Small and specialist models
 
-_type: concept · created: 2026-09-19 · updated: 2027-01-01 · confidence: medium_
+_type: concept · created: 2026-09-19 · updated: 2027-01-02 · confidence: medium_
 
 `concept` `small-specialist-models`
 

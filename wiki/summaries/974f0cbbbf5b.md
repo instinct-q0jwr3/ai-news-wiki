@@ -1,6 +1,6 @@
 # November sponsors-only newsletter
 
-_type: news-summary · created: 2026-12-04 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-12-04 · updated: 2027-01-02 · confidence: high_
 
 `simon-willison` `anthropic` `agentic-systems` `ai-coding-agents`
 

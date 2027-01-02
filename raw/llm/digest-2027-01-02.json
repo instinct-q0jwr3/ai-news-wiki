@@ -1,0 +1,44 @@
+{
+ "id": "digest-2027-01-02",
+ "date": "2027-01-02",
+ "schema": 3,
+ "model": "agent-pass",
+ "lead": [
+  "Overnight: Arcee releases two open-weight base models, one trained on 65 trillion tokens, Claude fraud modules turn out to carry a prompt injection aimed at AI agents, China draft AI law would let Beijing destroy models that escape control, US startups raised a record $618.5bn in 2026 with 80% in AI, and Matthew Butterick answers the contrarian view of AI risk."
+ ],
+ "sections": [
+  {
+   "title": "Platforms",
+   "intro": "Two open-weight base models, and a notice inside Claude aimed at agents.",
+   "stories": [
+    "eb1fd6fcc49c",
+    "0a0107f0d8ba"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Business",
+   "intro": "A record venture year with four fifths of it in AI.",
+   "stories": [
+    "9abfa12b6b38"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Policy",
+   "intro": "A Chinese draft that can destroy a model, but not require outside tests.",
+   "stories": [
+    "bc80a992857d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Essays",
+   "intro": "Butterick answers the argument that no robots are coming.",
+   "stories": [
+    "f03aee2ab25f"
+   ],
+   "concepts": []
+  }
+ ]
+}

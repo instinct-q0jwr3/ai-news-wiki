@@ -1,6 +1,6 @@
 # Cognition reaches $78B valuation just 3 months after hitting $48B
 
-_type: news-summary · created: 2026-12-04 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-12-04 · updated: 2027-01-02 · confidence: high_
 
 `tldr-ai`
 

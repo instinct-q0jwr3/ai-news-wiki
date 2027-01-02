@@ -1,6 +1,6 @@
 # California's new rule on AI tools that leave no mark starts on 1 January
 
-_type: news-summary · created: 2026-12-31 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-12-31 · updated: 2027-01-02 · confidence: high_
 
 `hacker-news` `amazon`
 

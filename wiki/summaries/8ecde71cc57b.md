@@ -1,6 +1,6 @@
 # Anthropic says it removed the Claude Desktop test and is deleting the data
 
-_type: news-summary · created: 2026-12-29 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-12-29 · updated: 2027-01-02 · confidence: high_
 
 `hacker-news` `anthropic`
 

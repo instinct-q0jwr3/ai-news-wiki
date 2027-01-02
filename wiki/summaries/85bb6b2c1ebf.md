@@ -1,6 +1,6 @@
 # The search for intelligent aliens has yielded nothing
 
-_type: news-summary · created: 2026-12-08 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-12-08 · updated: 2027-01-02 · confidence: high_
 
 `hacker-news`
 

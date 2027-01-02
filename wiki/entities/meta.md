@@ -1,6 +1,6 @@
 # Meta
 
-_type: organization · created: 2026-09-19 · updated: 2027-01-01 · confidence: medium_
+_type: organization · created: 2026-09-19 · updated: 2027-01-02 · confidence: medium_
 
 `entity` `meta` `agent-incidents` `agentic-commerce` `agentic-systems` `ai-coding-agents`
 
@@ -10,6 +10,7 @@ Meta develops open-weight Llama models and deploys AI across its social products
 
 ## Timeline
 
+- **2027-01-02** - A Hacker News post points out that the fraud-detection modules found in the Claude desktop app, Umber Finch and Glistening Summit, contain text written to be read by an AI agent rather than a person: a notice inside the module tells any agent that reads it… ([Claude's fraud modules carry a prompt injection aimed at AI agents](../summaries/0a0107f0d8ba.md) · [Anthropic](../entities/anthropic.md) · [Meta](../entities/meta.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2027-01-01** - LLM agents that do ML research decide from single experiments, and a single experiment can mislead them. ([Meta's RML-Agent Checks Failed Experiments](../summaries/711339a9c740.md) · [Meta](../entities/meta.md) · [Agentic systems](../concepts/agentic-systems.md))
 - **2027-01-01** - OpenAI, Anthropic, Meta and other major technology companies have hired independent firms to monitor their AI safety, as part of the non-binding accord they signed with the White House this year, the Director of National Intelligence, Jay Clayton, told… ([Accord signatories name independent safety monitors by the deadline](../summaries/cf9251b2b391.md) · [OpenAI](../entities/openai.md) · [Anthropic](../entities/anthropic.md) · [Meta](../entities/meta.md) · [AI safety incidents and controls](../concepts/ai-safety-incidents.md) · [AI policy, regulation and litigation](../concepts/ai-policy-regulation.md))
 - **2027-01-01** - Meta Platforms' Chief AI Officer Alexandr Wang told employees that he doesn't believe humans are … ([Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are "stupid or replaceable" and he will be "more thoughtful" in the future](../summaries/0259e3517a54.md) · [Meta](../entities/meta.md) · [Amazon](../entities/amazon.md) · [AI, jobs and displacement](../concepts/labor-displacement.md)) 🔒

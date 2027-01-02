@@ -1,6 +1,6 @@
 # Open Game Master – Self Hosted D&D Server with AI DM
 
-_type: news-summary · created: 2027-01-01 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2027-01-01 · updated: 2027-01-02 · confidence: high_
 
 `hacker-news`
 

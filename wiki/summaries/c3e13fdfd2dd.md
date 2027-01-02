@@ -1,6 +1,6 @@
 # Latent.Space makes the '#deClaude' backlash its lead story
 
-_type: news-summary · created: 2026-12-29 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-12-29 · updated: 2027-01-02 · confidence: high_
 
 `latent.space` `anthropic` `ai-safety-incidents`
 

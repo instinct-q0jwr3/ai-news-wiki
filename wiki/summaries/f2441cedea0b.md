@@ -1,6 +1,6 @@
 # How to spot AI science slop
 
-_type: news-summary · created: 2026-10-22 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-10-22 · updated: 2027-01-02 · confidence: high_
 
 `hacker-news`
 

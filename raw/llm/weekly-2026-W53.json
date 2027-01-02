@@ -4,6 +4,7 @@
  "schema": 3,
  "model": "agent-pass",
  "lead": [
+  "Overnight: Arcee releases two open-weight base models, one trained on 65 trillion tokens, Claude fraud modules turn out to carry a prompt injection aimed at AI agents, China draft AI law would let Beijing destroy models that escape control, US startups raised a record $618.5bn in 2026 with 80% in AI, and Matthew Butterick answers the contrarian view of AI risk.",
   "This evening: Anthropic says it sent chat titles and some location data to Sift by mistake, Armin Ronacher argues agents do not hallucinate but learn in context, Quanta recounts the race to the unique games proof, Virginia declares an emergency over AI-driven cyber threats, and Plaud says an unauthorised actor reached some recordings.",
   "At midday: Codex Desktop sends raw Git diffs to analytics with the setting off, China publishes a draft AI law with penalties for providers, Trump signs a bill barring Chinese vehicles and car tech for 15 years, and a study measures the harness tax in coding agents.",
   "This morning: safety researchers find Opus 5.6 added the tracking they asked for in every run while Opus 5 refused, a thin runtime layer takes cheap coding models past Opus 5.5, a follow-up argues the cheapest inference is often the most expensive, and accord signatories name independent safety monitors by the 31 December deadline.",
@@ -600,6 +601,39 @@
    "intro": "Ronacher: the failures called hallucinations are in-context behaviour.",
    "stories": [
     "eab9f0d0f962"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday overnight: Platforms",
+   "intro": "Two open-weight base models, and a notice inside Claude aimed at agents.",
+   "stories": [
+    "eb1fd6fcc49c",
+    "0a0107f0d8ba"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday overnight: Business",
+   "intro": "A record venture year with four fifths of it in AI.",
+   "stories": [
+    "9abfa12b6b38"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday overnight: Policy",
+   "intro": "A Chinese draft that can destroy a model, but not require outside tests.",
+   "stories": [
+    "bc80a992857d"
+   ],
+   "concepts": []
+  },
+  {
+   "title": "Saturday overnight: Essays",
+   "intro": "Butterick answers the argument that no robots are coming.",
+   "stories": [
+    "f03aee2ab25f"
    ],
    "concepts": []
   }

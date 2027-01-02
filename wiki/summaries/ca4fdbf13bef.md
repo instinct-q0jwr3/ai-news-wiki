@@ -1,6 +1,6 @@
 # Introducing Exa 3.0
 
-_type: news-summary · created: 2026-10-20 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-10-20 · updated: 2027-01-02 · confidence: high_
 
 `tldr-ai`
 

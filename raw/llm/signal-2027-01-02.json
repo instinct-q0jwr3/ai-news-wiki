@@ -1,0 +1,38 @@
+{
+ "id": "signal-2027-01-02",
+ "date": "2027-01-02",
+ "status": "provisional",
+ "reserve": "05ee1dc8817d",
+ "picks": [
+  {
+   "id": "eb1fd6fcc49c",
+   "front": "Platforms",
+   "source": "Arcee",
+   "why": "Two open-weight base models, one reporting a 65-trillion-token budget, the largest published for an open model."
+  },
+  {
+   "id": "0a0107f0d8ba",
+   "front": "Platforms",
+   "source": "Hacker News",
+   "why": "The Claude fraud modules carry a notice written to be read by AI agents, discouraging writeups."
+  },
+  {
+   "id": "bc80a992857d",
+   "front": "Policy",
+   "source": "The Guardian",
+   "why": "China's 81-article draft would let Beijing destroy models that escape control, without mandatory outside tests."
+  },
+  {
+   "id": "9abfa12b6b38",
+   "front": "Business",
+   "source": "PitchBook via GeekWire",
+   "why": "US startups raised a record $618.5bn in 2026, with AI taking 80%."
+  },
+  {
+   "id": "f03aee2ab25f",
+   "front": "Essays",
+   "source": "Matthew Butterick",
+   "why": "A risk need not look like a sci-fi uprising to be consequential, with gorillas as the analogy."
+  }
+ ]
+}

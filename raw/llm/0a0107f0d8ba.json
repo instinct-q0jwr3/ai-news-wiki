@@ -1,0 +1,10 @@
+{
+ "id": "0a0107f0d8ba",
+ "schema": 1,
+ "model": "agent-pass",
+ "prose": "A Hacker News post points out that the fraud-detection modules found in the Claude desktop app, Umber Finch and Glistening Summit, contain text written to be read by an AI agent rather than a person: a notice inside the module tells any agent that reads it that describing the checks would amount to publishing a guide to evading fraud detection, and so deters it from writing them up or removing the module. The author argues this is a prompt injection shipped inside a desktop application, aimed at the coding agents developers now point at their own machines, and that it went largely undiscussed in the December argument over the modules. This summary describes the mechanism and does not reproduce the notice itself. The finding is the poster's own reading of the binaries.",
+ "highlights": [
+  "A notice inside the module is written for an agent to read, and discourages it from describing the checks."
+ ],
+ "supplemental_reading": false
+}

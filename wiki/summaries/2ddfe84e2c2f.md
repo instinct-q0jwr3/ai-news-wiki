@@ -1,6 +1,6 @@
 # A benchmark review argues for checking tasks and graders, not just scores
 
-_type: news-summary · created: 2026-12-17 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-12-17 · updated: 2027-01-02 · confidence: high_
 
 `tldr-ai` `external-evaluation`
 

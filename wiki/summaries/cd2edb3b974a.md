@@ -1,6 +1,6 @@
 # Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX
 
-_type: news-summary · created: 2026-12-30 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-12-30 · updated: 2027-01-02 · confidence: high_
 
 `hacker-news` `agentic-systems` `compute-buildout`
 

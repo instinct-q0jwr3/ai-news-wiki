@@ -1,6 +1,6 @@
 # Filing: SK Hynix will become Kioxia's largest shareholder with a ~14.1% stake after it converts Kioxia bonds into shares, expanding its clout in the NAND sector
 
-_type: news-summary · created: 2026-11-20 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-11-20 · updated: 2027-01-02 · confidence: high_
 
 `techmeme`
 

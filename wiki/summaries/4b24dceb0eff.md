@@ -1,6 +1,6 @@
 # Select Styling Specimens
 
-_type: news-summary · created: 2026-11-23 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-11-23 · updated: 2027-01-02 · confidence: high_
 
 `simon-willison` `anthropic`
 

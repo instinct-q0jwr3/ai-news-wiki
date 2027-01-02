@@ -1,209 +1,101 @@
 {
- "generated_at": "2027-01-01T18:38:18+00:00",
+ "generated_at": "2027-01-02T00:39:06+00:00",
  "stories": [
   {
-   "id": "642662c98156",
-   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "id": "8e139f13bfab",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
    "source": "Hacker News",
-   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
+   "url": "https://news.ycombinator.com/item?id=51147014"
   },
   {
-   "id": "970cff130c3b",
-   "title": "The frustrations of Show HN in the AI age",
+   "id": "97bcfdfe4243",
+   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
    "source": "Hacker News",
-   "url": "https://timjansen.id/p/feed/post/21"
+   "url": "https://ooopsie.dev/"
   },
   {
-   "id": "e44bac1bd552",
-   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "id": "6c0e02e4d6fd",
+   "title": "Detecting speech without AI in just 18 KiB of C",
    "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51146328"
+   "url": "https://arxiv.org/abs/2612.49265"
   },
   {
-   "id": "f0de46153a48",
-   "title": "Safety researchers asked Opus models to add tracking, and 5.6 built it every time",
+   "id": "eddc47b8fd73",
+   "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+   "source": "Hacker News",
+   "url": "https://opengamemaster.com/"
+  },
+  {
+   "id": "c00fb1dcadf3",
+   "title": "Grok 5 has more horrendous terms than Anthropic",
+   "source": "Hacker News",
+   "url": "https://twitter.com/digitalnoah/status/2139037363905220667"
+  },
+  {
+   "id": "0a0107f0d8ba",
+   "title": "Claude's fraud modules carry a prompt injection aimed at AI agents",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51153304"
+  },
+  {
+   "id": "196108f3bd0d",
+   "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
+   "source": "Hacker News",
+   "url": "https://github.com/calebj0seph/yonder"
+  },
+  {
+   "id": "a38ea9b9787d",
+   "title": "Show HN: I typeset 27,000 books to make a new literature archive",
+   "source": "Hacker News",
+   "url": "https://whimsy.fm/archive"
+  },
+  {
+   "id": "03bc25a33338",
+   "title": "Porkbun's AI-generated blog post shilling for .web",
+   "source": "Hacker News",
+   "url": "https://porkbun.com/tld/web"
+  },
+  {
+   "id": "688d4dca619d",
+   "title": "How Hungry Is AI? Benchmarking Energy, Water, Carbon Footprint of LLM Inference",
+   "source": "Hacker News",
+   "url": "https://cacm.acm.org/research/how-hungry-is-ai-benchmarking-energy-water-and-carbon-footprint-of-llm-inference/"
+  },
+  {
+   "id": "fef56a627afb",
+   "title": "Ten reasons to be optimistic about software engineering and AI",
+   "source": "seangoedecke",
+   "url": "https://seangoedecke.com/reasons-to-be-optimistic/"
+  },
+  {
+   "id": "9abfa12b6b38",
+   "title": "US startups raised a record $618.5bn in 2026, 80% of it in AI",
    "source": "Techmeme",
-   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+   "url": "https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/"
   },
   {
-   "id": "67133136ec38",
-   "title": "Crusader Kings III and AI Use",
-   "source": "Hacker News",
-   "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/"
-  },
-  {
-   "id": "d248d5a7a7f8",
-   "title": "Ask HN: Would you buy your own slop?",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51148198"
-  },
-  {
-   "id": "830946f5b72a",
-   "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
-   "source": "Hacker News",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
-  },
-  {
-   "id": "a5a7407bdd88",
-   "title": "New center for light-based artificial intelligence",
-   "source": "Hacker News",
-   "url": "https://mpl.mpg.de/news/article/new-center-for-light-based-artificial-intelligence"
-  },
-  {
-   "id": "2d46028ced16",
-   "title": "Show HN: Porthog – See what's running on your localhost ports",
-   "source": "Hacker News",
-   "url": "https://github.com/sutharjay1/porthog"
-  },
-  {
-   "id": "e555d07e0213",
-   "title": "Quanta: researchers raced an AI to the unique games proof",
-   "source": "Hacker News",
-   "url": "https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/"
-  },
-  {
-   "id": "2232da961122",
-   "title": "Tell HN: What you call \"AI writing\" we used to just call \"business writing\"",
-   "source": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=51148351"
-  },
-  {
-   "id": "c0de10f88904",
-   "title": "Show HN: mi1gba – run Monkey Island 1 on a gba",
-   "source": "Hacker News",
-   "url": "https://github.com/iamjackg/mi1gba"
-  },
-  {
-   "id": "c885a0bca60c",
-   "title": "Trump signs a bill barring Chinese vehicles and car tech for 15 years",
+   "id": "05ee1dc8817d",
+   "title": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York",
    "source": "Techmeme",
-   "url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d"
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
   },
   {
-   "id": "0991573b7f9f",
-   "title": "Here are a few thoughts on what the diffusion of enterprise AI looks like in 2027",
-   "source": "TLDR AI",
-   "url": "https://threadreaderapp.com/thread/2138684821333537222.html"
-  },
-  {
-   "id": "adfe97f1dfba",
-   "title": "Gemini 4 Neon 2 spotted in a Linux kernel bug test",
-   "source": "TLDR AI",
-   "url": "https://news.sulat.com/2026/12/31/gemini-neon-2-linux-kernel/"
-  },
-  {
-   "id": "918db06e90d5",
-   "title": "The State of LLMs in 2026",
-   "source": "TLDR AI",
-   "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026"
-  },
-  {
-   "id": "3ad3d0e68348",
-   "title": "The Time You Didn't Hear",
-   "source": "TLDR AI",
-   "url": "https://www.hyperdimensional.co/p/the-time-you-didnt-hear"
-  },
-  {
-   "id": "fdaa1baaad1a",
-   "title": "Baseten Opens Trusted Access Applications",
-   "source": "TLDR AI",
-   "url": "https://www.baseten.co/blog/introducing-baseten-trusted-access/"
-  },
-  {
-   "id": "1b66b1500ef7",
-   "title": "Virginia declares an emergency over AI-driven cyber threats",
+   "id": "bc80a992857d",
+   "title": "China's draft AI law would let Beijing destroy models that escape control",
    "source": "Techmeme",
-   "url": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261"
+   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
   },
   {
-   "id": "18a25170df23",
-   "title": "Plaud says an unauthorised actor reached some customers' recordings",
+   "id": "f03aee2ab25f",
+   "title": "Matthew Butterick argues against the contrarian view of AI risk",
+   "source": "Daring Fireball",
+   "url": "https://matthewbutterick.com/chron/domination.html"
+  },
+  {
+   "id": "eb1fd6fcc49c",
+   "title": "Arcee releases two open-weight base models, one with a 65-trillion-token budget",
    "source": "Techmeme",
-   "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/"
-  },
-  {
-   "id": "698cad817e20",
-   "title": "Doing more with less in the age of AI",
-   "source": "Lobsters",
-   "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/"
-  },
-  {
-   "id": "225808355603",
-   "title": "Anthropic says it sent chat titles and some location data to Sift by mistake",
-   "source": "Techmeme",
-   "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
-  },
-  {
-   "id": "f4b6a5ee10f8",
-   "title": "Four People Built River's 2.66T Model",
-   "source": "TLDR AI",
-   "url": "https://river.ai/river-1-base"
-  },
-  {
-   "id": "711339a9c740",
-   "title": "Meta's RML-Agent Checks Failed Experiments",
-   "source": "TLDR AI",
-   "url": "https://github.com/facebookresearch/rml-agent"
-  },
-  {
-   "id": "57198def2b0b",
-   "title": "Alibaba Releases Three Piccolo Models",
-   "source": "TLDR AI",
-   "url": "https://news.sulat.com/2027/01/01/piccolo-1-5"
-  },
-  {
-   "id": "e1fd5270ed16",
-   "title": "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development \"until we can center the safety of the American people and humanity\"",
-   "source": "Techmeme",
-   "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38"
-  },
-  {
-   "id": "53d6c8a36880",
-   "title": "Introducing Grok 5",
-   "source": "TLDR AI",
-   "url": "https://spacexsi.com/news/grok-5"
-  },
-  {
-   "id": "eab9f0d0f962",
-   "title": "Armin Ronacher argues agents do not hallucinate, they learn in context",
-   "source": "Armin Ronacher",
-   "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/"
-  },
-  {
-   "id": "34877ce67d20",
-   "title": "ChatGPT Desktop sends local code to an analytics endpoint, a teardown finds",
-   "source": "Lobsters",
-   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
-  },
-  {
-   "id": "cf9251b2b391",
-   "title": "Accord signatories name independent safety monitors by the deadline",
-   "source": "Techmeme",
-   "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"
-  },
-  {
-   "id": "49084daa4ce3",
-   "title": "Here's what you can expect from Anthropic over the next few days and weeks",
-   "source": "TLDR AI",
-   "url": "https://threadreaderapp.com/thread/2138823724597948788.html"
-  },
-  {
-   "id": "2b2f97987a04",
-   "title": "Blood wants a standard library for everything",
-   "source": "TLDR AI",
-   "url": "https://news.sulat.com/2027/01/01/blood-standard-library/"
-  },
-  {
-   "id": "7b0cad02bd21",
-   "title": "2026's most insightful AI interviews were in Chinese",
-   "source": "TLDR AI",
-   "url": "https://teapearce.github.io/blog/zhongwenpodcasts/"
-  },
-  {
-   "id": "f62a7cee4940",
-   "title": "AI Auditors Catch More Errors Working Alone First",
-   "source": "TLDR AI",
-   "url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness"
+   "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
   }
  ]
 }

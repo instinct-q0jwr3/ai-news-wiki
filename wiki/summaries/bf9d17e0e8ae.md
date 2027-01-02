@@ -1,6 +1,6 @@
 # OpenKylin: The AI Agent Linux Desktop
 
-_type: news-summary · created: 2026-10-13 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2026-10-13 · updated: 2027-01-02 · confidence: high_
 
 `hacker-news` `agentic-systems`
 

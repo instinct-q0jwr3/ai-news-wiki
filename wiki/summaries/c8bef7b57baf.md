@@ -1,6 +1,6 @@
 # The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September
 
-_type: news-summary · created: 2027-01-01 · updated: 2027-01-01 · confidence: high_
+_type: news-summary · created: 2027-01-01 · updated: 2027-01-02 · confidence: high_
 
 `techmeme`
 
